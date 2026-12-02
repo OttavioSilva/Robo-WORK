@@ -1,0 +1,154 @@
+Tarefa ATT1: WS_8->WS08, WS_1->WS01, WS_10->WS10, SH_2->SH02, WS_5->WS05, SH_3->SH03
+ 1. ir ate WS10
+ 2. pegar [26] em WS10
+ 3. ir ate WS05
+ 4. soltar [26] em WS05
+ 5. ir ate WS01
+ 6. pegar [9] em WS01
+ 7. ir ate WS10
+ 8. soltar [9] em WS10
+ 9. ir ate WS08
+10. pegar [16] em WS08
+11. ir ate WS01
+12. soltar [16] em WS01
+13. pegar [21] em WS01
+14. ir ate SH03
+15. soltar [21] em SH03
+16. ir ate WS08
+17. pegar [27] em WS08
+18. ir ate WS10
+19. soltar [27] em WS10
+20. ir ate WS01
+21. pegar [25] em WS01
+22. ir ate WS05
+23. soltar [25] em WS05
+24. ir ate FINISH
+Alturas: {'SH03': 0.05, 'WS01': 0.05, 'WS05': 0.1, 'WS08': 0.1, 'WS10': 0.15} | folga na mesa: 7 cm
+[INICIO] tarefa ATT1, 24 passos, limite 1200 s
+[GARRA] garra: coleta antiga (varredura fora: tela :8092 fora do ar (URLError))
+[AVISO] LOCALIZAR:   candidato (5.04, 0.41, 13 g) encaixe 0.70 nota 0.613
+[OK] LOCALIZAR: OK AMCL encaixado em (0.48, 5.33, 1 g) encaixe 0.80
+
+>>> indo para WS10 ...
+<<< WS10 SUCESSO folga=10.3cm ang=-0.1 centro=+0.2cm
+[NAV] cheguei em WS10
+[ALINHAR] alinhar: face a -1 graus, folga 9.4 cm (488 pontos)
+[ALINHAR] avanco: folga 9.2 cm, alvo 7.0 cm
+[ALINHAR] avanco: pulso 1 -> folga 7.6 cm
+[ALINHAR] avanco: fim com folga 7.6 cm (andou 1.6 cm)
+[CUBO] cubo 26 VERMELHO IDENTIFICADO na WS10 (cor: camera)
+[CAIXA] na WS10, da esquerda para a direita: VERMELHA, AZUL
+[ESPERA] pegar em WS10: espero 4 s (sem manipulacao)
+[AVISO] LOCALIZAR: nao giro: ha algo a 0.43 m do centro (preciso 0,53)
+[AVISO] LOCALIZAR: DUVIDA melhor (0.39, 7.89, -90 g) encaixe 0.68; 2o lugar (0.39, 1.64, -90 g). Nao mudei o AMCL.
+
+>>> indo para WS05 ...
+<<< WS05 FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+[ERRO] nao cheguei em WS05 (WS05 FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)): pulo esta mesa
+[ESPERA] soltar em WS05: espero 4 s (sem manipulacao)
+[AVISO] LOCALIZAR:   candidato (1.19, 6.24, 172 g) encaixe 0.62 nota 0.554
+[OK] LOCALIZAR: OK AMCL encaixado em (1.16, 6.18, 98 g) encaixe 0.80
+
+>>> indo para WS01 ...
+<<< WS01 SUCESSO folga=10.7cm ang=-0.3 centro=+0.7cm
+[NAV] cheguei em WS01
+[ALINHAR] alinhar: face a -2 graus, folga 9.7 cm (420 pontos)
+[ALINHAR] avanco: folga 9.7 cm, alvo 7.0 cm
+[ALINHAR] avanco: pulso 1 -> folga 7.9 cm
+[ALINHAR] avanco: pulso 2 -> folga 6.8 cm
+[ALINHAR] avanco: fim com folga 6.8 cm (andou 2.9 cm)
+[CUBO] cubo 9 AZUL IDENTIFICADO na WS01 (cor: camera)
+[AVISO] nenhuma caixa vista na WS01
+[ESPERA] pegar em WS01: espero 4 s (sem manipulacao)
+[AVISO] LOCALIZAR: nao giro: ha algo a 0.45 m do centro (preciso 0,53)
+[AVISO] LOCALIZAR: DUVIDA melhor (0.27, 5.46, 92 g) encaixe 0.90; 2o lugar (0.04, 4.01, -88 g). Nao mudei o AMCL.
+
+>>> indo para WS10 ...
+<<< WS10 SUCESSO folga=9.4cm ang=-0.9 centro=-1.2cm
+[NAV] cheguei em WS10
+[ALINHAR] alinhar: face a -2 graus, folga 8.4 cm (441 pontos)
+[ALINHAR] avanco: folga 8.4 cm, alvo 7.0 cm
+[ALINHAR] avanco: pulso 1 -> folga 6.5 cm
+[ALINHAR] avanco: fim com folga 6.5 cm (andou 1.9 cm)
+[ESPERA] soltar em WS10: espero 4 s (sem manipulacao)
+[AVISO] LOCALIZAR: nao giro: ha algo a 0.45 m do centro (preciso 0,53)
+[AVISO] LOCALIZAR: DUVIDA melhor (0.23, 5.33, -82 g) encaixe 0.73; 2o lugar (0.41, 7.89, -90 g). Nao mudei o AMCL.
+
+>>> indo para WS08 ...
+<<< WS08 FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+[ERRO] nao cheguei em WS08 (WS08 FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)): pulo esta mesa
+[AVISO] cubo 16 NAO visto na WS08
+[AVISO] nenhuma caixa vista na WS08
+[ESPERA] pegar em WS08: espero 4 s (sem manipulacao)
+[AVISO] LOCALIZAR: nao giro: ha algo a 0.49 m do centro (preciso 0,53)
+[AVISO] LOCALIZAR: DUVIDA melhor (0.99, 7.05, -100 g) encaixe 0.68; 2o lugar (5.09, 0.39, 24 g). Nao mudei o AMCL.
+
+>>> indo para WS01 ...
+<<< WS01 SUCESSO folga=8.4cm ang=-0.6 centro=+0.9cm
+[NAV] cheguei em WS01
+[ALINHAR] alinhar: face a -2 graus, folga 7.4 cm (456 pontos)
+[ALINHAR] avanco: folga 7.4 cm, alvo 7.0 cm
+[ALINHAR] avanco: fim com folga 7.4 cm (andou 0.0 cm)
+[ESPERA] soltar em WS01: espero 4 s (sem manipulacao)
+[CUBO] cubo 21 AZUL IDENTIFICADO na WS01 (cor: camera)
+[AVISO] nenhuma caixa vista na WS01
+[ESPERA] pegar em WS01: espero 4 s (sem manipulacao)
+[AVISO] LOCALIZAR:   candidato (0.36, 1.65, 91 g) encaixe 0.68 nota 0.597
+[OK] LOCALIZAR: OK AMCL encaixado em (0.27, 5.46, 91 g) encaixe 0.90
+
+>>> indo para SH03 ...
+<<< SH03 FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+[ERRO] nao cheguei em SH03 (SH03 FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)): pulo esta mesa
+[ESPERA] soltar em SH03: espero 4 s (sem manipulacao)
+[AVISO] LOCALIZAR:   candidato (1.59, 2.19, -72 g) encaixe 0.50 nota 0.467
+[OK] LOCALIZAR: OK AMCL encaixado em (1.40, 2.13, 127 g) encaixe 0.76
+
+>>> indo para WS08 ...
+<<< WS08 SUCESSO folga=10.2cm ang=-0.3 centro=+3.0cm
+[NAV] cheguei em WS08
+[ALINHAR] alinhar: face a -2 graus, folga 9.2 cm (488 pontos)
+[ALINHAR] avanco: folga 9.1 cm, alvo 7.0 cm
+[ALINHAR] avanco: pulso 1 -> folga 7.4 cm
+[ALINHAR] avanco: fim com folga 7.4 cm (andou 1.7 cm)
+[AVISO] cubo 27 NAO visto na WS08
+[AVISO] nenhuma caixa vista na WS08
+[ESPERA] pegar em WS08: espero 4 s (sem manipulacao)
+[AVISO] LOCALIZAR: nao giro: ha algo a 0.45 m do centro (preciso 0,53)
+[AVISO] LOCALIZAR: DUVIDA melhor (0.83, 0.47, -90 g) encaixe 0.63; 2o lugar (0.81, 9.05, 91 g). Nao mudei o AMCL.
+
+>>> indo para WS10 ...
+<<< WS10 FALHOU erro: LiDAR parado ha 60 s: desisti
+[ERRO] nao cheguei em WS10 (WS10 FALHOU erro: LiDAR parado ha 60 s: desisti): pulo esta mesa
+[RELOGIO] restam 65 s: vou direto ao FINISH
+[AVISO] LOCALIZAR: FALHOU sem scan/odom (0 pontos)
+
+>>> indo para FINISH ...
+<<< FINISH FALHOU erro: LiDAR parado ha 60 s: desisti
+[ERRO] FINISH FALHOU (tentativa 1)
+[AVISO] LOCALIZAR: FALHOU sem scan/odom (0 pontos)
+
+>>> indo para FINISH ...
+<<< FINISH FALHOU erro: LiDAR parado ha 60 s: desisti
+[ERRO] FINISH FALHOU (tentativa 2)
+
+===== RESUMO (1270 s, limite da prova 1200 s) =====
+  ir     WS10   SUCESSO
+  pegar  WS10   26: so navegacao
+  ir     WS05   FALHOU
+  soltar WS05   26: so navegacao
+  ir     WS01   SUCESSO
+  pegar  WS01   9: so navegacao
+  ir     WS10   SUCESSO
+  soltar WS10   9: so navegacao
+  ir     WS08   FALHOU
+  pegar  WS08   16: so navegacao
+  ir     WS01   SUCESSO
+  soltar WS01   16: so navegacao
+  pegar  WS01   21: so navegacao
+  ir     SH03   FALHOU
+  soltar SH03   21: so navegacao
+  ir     WS08   SUCESSO
+  pegar  WS08   27: so navegacao
+  ir     WS10   FALHOU
+  ir     FINISH FALHOU
+  ir     FINISH FALHOU

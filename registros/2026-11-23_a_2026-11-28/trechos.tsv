@@ -1,0 +1,125 @@
+data_da_execucao	execucao	origem	arquivo	linha	destino	resultado	motivo_registrado	mensagem
+2026-11-25	fusion_20261125_175953	console de missão	logs/fusion_20261125_175953/missao.log	3	MESA1	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou) (83 s)
+2026-11-25	fusion_20261125_175953	console de missão	logs/fusion_20261125_175953/missao.log	6	FINISH	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou) (43 s)
+2026-11-26	missao_bmt_125113	console de missão	logs/missao_bmt_125113.txt	22	WS04	sucesso		SUCESSO folga=8.0cm ang=-1.5 centro=+1.2cm
+2026-11-26	missao_bmt_125632	console de missão	logs/missao_bmt_125632.txt	22	WS04	sucesso		SUCESSO folga=10.0cm ang=-1.2 centro=-1.1cm
+2026-11-26	missao_bmt_125632	console de missão	logs/missao_bmt_125632.txt	36	WS05	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+2026-11-26	missao_cubo10_101237	console de missão	logs/missao_cubo10_101237.txt	5	MESA2	sucesso		SUCESSO folga=10.7cm ang=-0.8 centro=+2.1cm
+2026-11-26	missao_cubo10_101237	console de missão	logs/missao_cubo10_101237.txt	14	FINISH	sucesso		SUCESSO chegou (ponto sem mesa)
+2026-11-26	missao_direita_121015	console de missão	logs/missao_direita_121015.txt	6	WS05	sucesso		SUCESSO folga=9.7cm ang=-2.2 centro=+1.3cm
+2026-11-26	missao_ilha_122458	console de missão	logs/missao_ilha_122458.txt	6	WS04	falha	sem resposta	sem resposta
+2026-11-26	missao_mesa2_090129	console de missão	logs/missao_mesa2_090129.txt	3	MESA2	falha	face da mesa não encontrada	FALHOU encosto: nao vejo a face da mesa a frente
+2026-11-26	missao_mesa2_091110	console de missão	logs/missao_mesa2_091110.txt	3	MESA2	sucesso		SUCESSO folga=9.7cm ang=-0.7 centro=+1.8cm
+2026-11-26	missao_mesa2_091110	console de missão	logs/missao_mesa2_091110.txt	7	FINISH	falha	sem resposta	SEM RESPOSTA sem resposta em 240 s
+2026-11-26	missao_mesa2_092627	console de missão	logs/missao_mesa2_092627.txt	3	MESA2	sucesso		SUCESSO folga=10.0cm ang=-1.4 centro=+1.2cm
+2026-11-26	missao_mesa2_092627	console de missão	logs/missao_mesa2_092627.txt	7	FINISH	sucesso		SUCESSO chegou (ponto sem mesa)
+2026-11-26	missao_pegar10_102235	console de missão	logs/missao_pegar10_102235.txt	7	MESA2	sucesso		SUCESSO folga=10.7cm ang=-1.1 centro=+0.6cm
+2026-11-26	missao_pegar10_102235	console de missão	logs/missao_pegar10_102235.txt	25	FINISH	sucesso		SUCESSO chegou (ROTA_RETAS)
+2026-11-26	missao_pegar10_103008	console de missão	logs/missao_pegar10_103008.txt	7	MESA2	sucesso		SUCESSO folga=9.3cm ang=-1.6 centro=-0.5cm
+2026-11-26	missao_pegar10_103008	console de missão	logs/missao_pegar10_103008.txt	26	FINISH	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-26	missao_pegar10_110128	console de missão	logs/missao_pegar10_110128.txt	7	MESA2	sucesso		SUCESSO folga=10.3cm ang=-2.4 centro=+0.2cm
+2026-11-26	missao_pegar10_110128	console de missão	logs/missao_pegar10_110128.txt	23	FINISH	sucesso		SUCESSO chegou (ponto sem mesa)
+2026-11-26	missao_seq_043330	console de missão	logs/missao_seq_043330.txt	3	WS_1	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+2026-11-26	missao_seq_043330	console de missão	logs/missao_seq_043330.txt	6	WS_1	falha	face da mesa não encontrada	FALHOU encosto: nao vejo a face da mesa a frente
+2026-11-26	missao_seq_044059	console de missão	logs/missao_seq_044059.txt	3	WS_1	falha	face da mesa não encontrada	FALHOU encosto: nao vejo a face da mesa a frente
+2026-11-26	missao_seq_044059	console de missão	logs/missao_seq_044059.txt	6	WS_1	falha	face da mesa não encontrada	FALHOU encosto: nao vejo a face da mesa a frente
+2026-11-26	missao_seq_044417	console de missão	logs/missao_seq_044417.txt	3	WS_1	sucesso		SUCESSO folga=9.7cm ang=-1.1 centro=+4.2cm
+2026-11-26	missao_seq_044417	console de missão	logs/missao_seq_044417.txt	7	WS_2	sucesso		SUCESSO folga=9.8cm ang=-1.1 centro=+4.6cm
+2026-11-26	missao_tarefa_20261126_181656	console de missão	logs/missao_tarefa_20261126_181656.log	18	WS10	sucesso		SUCESSO folga=9.1cm ang=+0.5 centro=+1.8cm
+2026-11-26	missao_treino_113059	console de missão	logs/missao_treino_113059.txt	6	MESA2	sucesso		SUCESSO folga=9.2cm ang=-1.1 centro=+2.8cm
+2026-11-26	missao_ws03_122925	console de missão	logs/missao_ws03_122925.txt	6	WS03	sucesso		SUCESSO folga=10.7cm ang=-0.8 centro=+3.9cm
+2026-11-26	missao_ws03_122925	console de missão	logs/missao_ws03_122925.txt	19	FINISH	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+2026-11-26	missao_ws04_121956	console de missão	logs/missao_ws04_121956.txt	6	WS05	sucesso		SUCESSO folga=10.1cm ang=-1.6 centro=+4.0cm
+2026-11-26	missao_ws04_121956	console de missão	logs/missao_ws04_121956.txt	15	FINISH	sucesso		SUCESSO chegou (ROTA_RETAS)
+2026-11-26	missao_ws05_094059	console de missão	logs/missao_ws05_094059.txt	3	WS05	sucesso		SUCESSO folga=10.4cm ang=-0.2 centro=+4.6cm
+2026-11-26	missao_ws05_094059	console de missão	logs/missao_ws05_094059.txt	7	FINISH	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+2026-11-26	missao_ws05_095042	console de missão	logs/missao_ws05_095042.txt	3	WS05	sucesso		SUCESSO folga=10.0cm ang=-0.9 centro=+2.2cm
+2026-11-26	missao_ws05_095042	console de missão	logs/missao_ws05_095042.txt	7	FINISH	sucesso		SUCESSO chegou (ponto sem mesa, entrada transladando)
+2026-11-26	missao_ws2_042018	console de missão	logs/missao_ws2_042018.txt	3	WS_2	falha	face da mesa não encontrada	FALHOU encosto: nao vejo a face da mesa a frente
+2026-11-26	missao_ws2_042018	console de missão	logs/missao_ws2_042018.txt	6	WS_2	falha	face da mesa não encontrada	FALHOU encosto: nao vejo a face da mesa a frente
+2026-11-26	missao_ws_041634	console de missão	logs/missao_ws_041634.txt	3	WS_1	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+2026-11-26	missao_20261126_220648	simulação explícita	logs/painel/missao_20261126_220648/saida.log	19	WS10	sucesso		SUCESSO
+2026-11-26	missao_20261126_220648	simulação explícita	logs/painel/missao_20261126_220648/saida.log	25	WS09	falha	outro	FALHOU
+2026-11-26	missao_20261126_220648	simulação explícita	logs/painel/missao_20261126_220648/saida.log	30	WS10	sucesso		SUCESSO
+2026-11-26	missao_20261126_220648	simulação explícita	logs/painel/missao_20261126_220648/saida.log	36	WS09	falha	outro	FALHOU
+2026-11-26	missao_20261126_220648	simulação explícita	logs/painel/missao_20261126_220648/saida.log	41	WS10	sucesso		SUCESSO
+2026-11-26	missao_20261126_220648	simulação explícita	logs/painel/missao_20261126_220648/saida.log	47	WS09	falha	outro	FALHOU
+2026-11-26	missao_20261126_220648	simulação explícita	logs/painel/missao_20261126_220648/saida.log	52	FINISH	sucesso		SUCESSO
+2026-11-26	missao_20261126_230959	painel	logs/painel/missao_20261126_230959/saida.log	9	WS01	falha	sem resposta	sem resposta em 300 s
+2026-11-26	missao_20261126_230959	painel	logs/painel/missao_20261126_230959/saida.log	14	FINISH	falha	sem resposta	sem resposta em 300 s
+2026-11-26	missao_20261126_230959	painel	logs/painel/missao_20261126_230959/saida.log	18	FINISH	falha	sem resposta	sem resposta em 300 s
+2026-11-26	missao_20261126_234404	painel	logs/painel/missao_20261126_234404/saida.log	9	WS01	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+2026-11-26	missao_20261126_234404	painel	logs/painel/missao_20261126_234404/saida.log	16	FINISH	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+2026-11-26	missao_20261126_234404	painel	logs/painel/missao_20261126_234404/saida.log	20	FINISH	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+2026-11-26	missao_20261126_234838	painel	logs/painel/missao_20261126_234838/saida.log	9	WS01	falha	bloqueio no encosto	"FALHOU encosto: Collision Monitor bloqueando em ""recuar_cego"""
+2026-11-26	missao_20261126_234838	painel	logs/painel/missao_20261126_234838/saida.log	19	FINISH	sucesso		SUCESSO chegou (ponto sem mesa)
+2026-11-26	missao_20261126_235737	painel	logs/painel/missao_20261126_235737/saida.log	9	WS01	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+2026-11-26	missao_20261126_235737	painel	logs/painel/missao_20261126_235737/saida.log	16	FINISH	sucesso		SUCESSO chegou (ponto sem mesa)
+2026-11-27	missao_20261127_000025	painel	logs/painel/missao_20261127_000025/saida.log	9	WS01	falha	face da mesa não encontrada	FALHOU encosto: nao vejo a face da mesa a frente
+2026-11-27	missao_20261127_000025	painel	logs/painel/missao_20261127_000025/saida.log	16	FINISH	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+2026-11-27	missao_20261127_000025	painel	logs/painel/missao_20261127_000025/saida.log	20	FINISH	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+2026-11-27	missao_20261127_102250	painel	logs/painel/missao_20261127_102250/saida.log	19	WS10	sucesso		SUCESSO folga=8.1cm ang=-2.9 centro=+1.4cm
+2026-11-27	missao_20261127_102250	painel	logs/painel/missao_20261127_102250/saida.log	30	WS09	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+2026-11-27	missao_20261127_102250	painel	logs/painel/missao_20261127_102250/saida.log	35	WS10	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+2026-11-27	missao_20261127_102250	painel	logs/painel/missao_20261127_102250/saida.log	40	FINISH	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-27	missao_20261127_102250	painel	logs/painel/missao_20261127_102250/saida.log	44	FINISH	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-27	missao_20261127_111440	painel	logs/painel/missao_20261127_111440/saida.log	14	WS10	sucesso		SUCESSO folga=8.0cm ang=-2.2 centro=+2.8cm
+2026-11-27	missao_20261127_112104	painel	logs/painel/missao_20261127_112104/saida.log	14	WS10	sucesso		SUCESSO folga=10.0cm ang=+1.3 centro=+2.6cm
+2026-11-27	missao_20261127_112104	painel	logs/painel/missao_20261127_112104/saida.log	29	WS09	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+2026-11-27	missao_20261127_112104	painel	logs/painel/missao_20261127_112104/saida.log	37	WS06	falha	bloqueio no encosto	FALHOU encosto: obstaculo antes da face WS no corredor de avanco
+2026-11-27	missao_20261127_112104	painel	logs/painel/missao_20261127_112104/saida.log	50	FINISH	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-27	missao_20261127_112104	painel	logs/painel/missao_20261127_112104/saida.log	54	FINISH	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-27	missao_20261127_114310	painel	logs/painel/missao_20261127_114310/saida.log	16	WS10	sucesso		SUCESSO folga=10.0cm ang=-2.8 centro=+2.5cm
+2026-11-27	missao_20261127_114310	painel	logs/painel/missao_20261127_114310/saida.log	34	WS09	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-27	missao_20261127_114310	painel	logs/painel/missao_20261127_114310/saida.log	43	WS06	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-27	missao_20261127_132227	painel	logs/painel/missao_20261127_132227/saida.log	16	WS03	sucesso		SUCESSO folga=10.8cm ang=+0.4 centro=+5.3cm
+2026-11-27	missao_20261127_132227	painel	logs/painel/missao_20261127_132227/saida.log	29	WS02	sucesso		SUCESSO folga=10.3cm ang=-0.9 centro=+2.3cm
+2026-11-27	missao_20261127_132227	painel	logs/painel/missao_20261127_132227/saida.log	43	WS03	sucesso		SUCESSO folga=10.6cm ang=-1.8 centro=+2.9cm
+2026-11-27	missao_20261127_132227	painel	logs/painel/missao_20261127_132227/saida.log	59	FINISH	sucesso		SUCESSO chegou (ROTA_RETAS)
+2026-11-27	missao_20261127_134004	painel	logs/painel/missao_20261127_134004/saida.log	17	WS01	sucesso		SUCESSO folga=10.8cm ang=-3.1 centro=+3.5cm
+2026-11-27	missao_20261127_134004	painel	logs/painel/missao_20261127_134004/saida.log	38	WS05	sucesso		SUCESSO folga=10.6cm ang=-0.3 centro=+3.6cm
+2026-11-27	missao_20261127_134004	painel	logs/painel/missao_20261127_134004/saida.log	49	WS03	sucesso		SUCESSO folga=8.5cm ang=-1.3 centro=+0.2cm
+2026-11-27	missao_20261127_134004	painel	logs/painel/missao_20261127_134004/saida.log	63	WS01	sucesso		SUCESSO folga=8.1cm ang=+0.1 centro=+0.3cm
+2026-11-27	missao_20261127_134004	painel	logs/painel/missao_20261127_134004/saida.log	73	FINISH	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-27	missao_20261127_134004	painel	logs/painel/missao_20261127_134004/saida.log	78	FINISH	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-27	missao_20261127_180832	painel	logs/painel/missao_20261127_180832/saida.log	19	WS07	sucesso		SUCESSO folga=10.6cm ang=+1.0 centro=+2.0cm
+2026-11-27	missao_20261127_180832	painel	logs/painel/missao_20261127_180832/saida.log	32	WS01	sucesso		SUCESSO folga=10.7cm ang=-3.5 centro=+1.2cm
+2026-11-27	missao_20261127_180832	painel	logs/painel/missao_20261127_180832/saida.log	50	WS05	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-27	missao_20261127_180832	painel	logs/painel/missao_20261127_180832/saida.log	58	WS07	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-27	missao_20261127_180832	painel	logs/painel/missao_20261127_180832/saida.log	64	FINISH	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-27	missao_20261127_180832	painel	logs/painel/missao_20261127_180832/saida.log	69	FINISH	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-28	missao_20261128_132752	painel	logs/painel/missao_20261128_132752/saida.log	14	WS08	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-28	missao_20261128_133200	painel	logs/painel/missao_20261128_133200/saida.log	14	WS08	sucesso		SUCESSO folga=10.4cm ang=-1.2 centro=+3.4cm
+2026-11-28	missao_20261128_133200	painel	logs/painel/missao_20261128_133200/saida.log	31	WS07	sucesso		SUCESSO folga=10.6cm ang=-0.3 centro=+0.9cm
+2026-11-28	missao_20261128_133200	painel	logs/painel/missao_20261128_133200/saida.log	43	FINISH	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+2026-11-28	missao_20261128_133200	painel	logs/painel/missao_20261128_133200/saida.log	49	FINISH	sucesso		SUCESSO chegou (ponto sem mesa, entrada transladando)
+2026-11-28	missao_20261128_135327	painel	logs/painel/missao_20261128_135327/saida.log	13	WS08	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+2026-11-28	missao_20261128_135327	painel	logs/painel/missao_20261128_135327/saida.log	21	WS07	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-28	missao_20261128_141810	painel	logs/painel/missao_20261128_141810/saida.log	14	WS08	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+2026-11-28	missao_20261128_141810	painel	logs/painel/missao_20261128_141810/saida.log	22	WS07	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-28	missao_20261128_141810	painel	logs/painel/missao_20261128_141810/saida.log	28	FINISH	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-28	missao_20261128_141810	painel	logs/painel/missao_20261128_141810/saida.log	33	FINISH	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-28	missao_20261128_151448	painel	logs/painel/missao_20261128_151448/saida.log	14	WS08	falha	face da mesa não encontrada	FALHOU encosto: nao vejo a face da mesa a frente
+2026-11-28	missao_20261128_151448	painel	logs/painel/missao_20261128_151448/saida.log	22	WS07	falha	face da mesa não encontrada	FALHOU encosto: nao vejo a face da mesa a frente
+2026-11-28	missao_20261128_151448	painel	logs/painel/missao_20261128_151448/saida.log	29	FINISH	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-28	missao_20261128_151448	painel	logs/painel/missao_20261128_151448/saida.log	34	FINISH	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-28	missao_20261128_153258	painel	logs/painel/missao_20261128_153258/saida.log	14	WS08	sucesso		SUCESSO folga=10.4cm ang=-0.3 centro=-1.6cm
+2026-11-28	missao_20261128_153258	painel	logs/painel/missao_20261128_153258/saida.log	25	WS07	sucesso		SUCESSO folga=9.8cm ang=-0.5 centro=+1.0cm
+2026-11-28	missao_20261128_153258	painel	logs/painel/missao_20261128_153258/saida.log	35	FINISH	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-28	missao_20261128_153258	painel	logs/painel/missao_20261128_153258/saida.log	40	FINISH	falha	substituição por outro objetivo	FALHOU cancelado por outro goal
+2026-11-28	missao_20261128_154750	painel	logs/painel/missao_20261128_154750/saida.log	12	WS07	sucesso		SUCESSO folga=10.5cm ang=-0.2 centro=+2.7cm
+2026-11-28	missao_20261128_154750	painel	logs/painel/missao_20261128_154750/saida.log	26	FINISH	sucesso		SUCESSO chegou (ponto sem mesa, entrada transladando)
+2026-11-28	missao_20261128_160009	painel	logs/painel/missao_20261128_160009/saida.log	14	WS07	sucesso		SUCESSO folga=8.0cm ang=+0.1 centro=+1.0cm
+2026-11-28	missao_20261128_160009	painel	logs/painel/missao_20261128_160009/saida.log	26	WS08	sucesso		SUCESSO folga=10.1cm ang=+0.1 centro=+1.8cm
+2026-11-28	missao_20261128_160009	painel	logs/painel/missao_20261128_160009/saida.log	39	FINISH	sucesso		SUCESSO chegou (ponto sem mesa)
+2026-11-28	missao_20261128_185348	painel	logs/painel/missao_20261128_185348/saida.log	33	WS10	sucesso		SUCESSO folga=10.3cm ang=-0.1 centro=+0.2cm
+2026-11-28	missao_20261128_185348	painel	logs/painel/missao_20261128_185348/saida.log	46	WS05	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+2026-11-28	missao_20261128_185348	painel	logs/painel/missao_20261128_185348/saida.log	53	WS01	sucesso		SUCESSO folga=10.7cm ang=-0.3 centro=+0.7cm
+2026-11-28	missao_20261128_185348	painel	logs/painel/missao_20261128_185348/saida.log	67	WS10	sucesso		SUCESSO folga=9.4cm ang=-0.9 centro=-1.2cm
+2026-11-28	missao_20261128_185348	painel	logs/painel/missao_20261128_185348/saida.log	78	WS08	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+2026-11-28	missao_20261128_185348	painel	logs/painel/missao_20261128_185348/saida.log	87	WS01	sucesso		SUCESSO folga=8.4cm ang=-0.6 centro=+0.9cm
+2026-11-28	missao_20261128_185348	painel	logs/painel/missao_20261128_185348/saida.log	100	SH03	falha	pose de aproximação não alcançada	FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+2026-11-28	missao_20261128_185348	painel	logs/painel/missao_20261128_185348/saida.log	107	WS08	sucesso		SUCESSO folga=10.2cm ang=-0.3 centro=+3.0cm
+2026-11-28	missao_20261128_185348	painel	logs/painel/missao_20261128_185348/saida.log	120	WS10	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-28	missao_20261128_185348	painel	logs/painel/missao_20261128_185348/saida.log	126	FINISH	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti
+2026-11-28	missao_20261128_185348	painel	logs/painel/missao_20261128_185348/saida.log	131	FINISH	falha	LiDAR sem atualização por 60 s	FALHOU erro: LiDAR parado ha 60 s: desisti

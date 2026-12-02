@@ -1,0 +1,28 @@
+Rota: MESA2 -> FINISH
+Cubos: [10] | parado 6 s em cada mesa
+PEGAR: ligado, ate 2 tentativas; o BRACO VAI SE MOVER
+Altura da mesa para a camera e a garra: 15 cm
+
+>>> indo para MESA2 ...
+<<< MESA2 SUCESSO folga=10.3cm ang=-2.4 centro=+0.2cm
+    avanco: folga 9.7 cm, alvo 4.7 cm
+    avanco: pulso 1 -> folga 8.3 cm
+    avanco: pulso 2 -> folga 6.4 cm
+    avanco: pulso 3 -> folga 5.0 cm
+    avanco: fim com folga 5.0 cm (andou 4.8 cm)
+    parado em MESA2 por 6 s: identificando (simulando a pegada)...
+    MESA2: cubos identificados: [10] (25 leituras)
+
+**********************************************
+***  CUBO 10 IDENTIFICADO na MESA2
+**********************************************
+    pegada 1 de 2 do cubo 10...
+    coleta: ok 10
+
+>>> indo para FINISH ...
+<<< FINISH SUCESSO chegou (ponto sem mesa)
+
+===== RESUMO (211 s) =====
+  MESA2  OK           cubos: [10]
+  pegada MESA2 cubo 10: pegou
+  FINISH SUCESSO

@@ -1,0 +1,39 @@
+emissor	2026-11-23	2026-11-24	2026-11-25	2026-11-26	2026-11-27	2026-11-28	total	arquivo_exemplo	linha	mensagem_exemplo
+transformPoseInTargetFrame	0	8564	1530	19033	31896	5905	66928	logs/24-11_172956/nav2.log	1501	Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1795556754.891969 but the earliest data is at time 1795556760.566894, when looking up transform from frame [base_link] to frame [map]
+rviz2	157	16	80	71	42	1171	1537	logs/completo_20261123_165723/rviz.log	4	"Could not load resource [package://garra_final_description/meshes/Configura_o_1/Base.dae]: Unable to open file ""package://garra_final_description/meshes/Configura_o_1/Base.dae""."
+DWBLocalPlanner	0	90	194	458	126	294	1162	logs/24-11_130847/nav2.log	222	No valid trajectories out of 352!
+planner_server	0	0	0	302	1	3	306	logs/painel/nav_20261127_104311/nav2.log	260	Failed to finish transition 3. Current state is now: inactive (Could not publish transition: publisher's context is invalid, at ./src/rcl/publisher.c:423, at ./src/rcl_lifecycle.c:368)
+bt_navigator	0	16	42	130	30	32	250	logs/24-11_130847/nav2.log	239	Goal failed
+bt_navigator_navigate_to_pose_rclcpp_node	0	15	10	48	13	16	102	logs/24-11_171205/nav2.log	277	Failed to get result for follow_path in node halt!
+move_group.moveit.moveit.ros.occupancy_map_monitor	2	0	1	16	21	22	62	logs/garra/garra_real_102826.log	43	No 3D sensor plugin(s) defined for octomap updates
+alinhador_passagem	0	8	7	6	17	21	59	logs/24-11_172956/nav2.log	293	Preparo 1 falhou. Parei fora da passagem; mande o goal de novo.
+controller_server	0	5	3	16	4	29	57	logs/24-11_130847/nav2.log	236	Resulting plan has 0 poses in it.
+controller_manager	2	0	0	31	12	8	53	logs/garra_20261123_164629/garra.log	183	A controller named 'joint_state_broadcaster' was already loaded inside the controller manager
+controller_manager.pal_statistics	0	0	0	15	2	33	50	logs/garra/garra_real_102826.log	641	Exception in publisher thread: context cannot be slept with because it's invalid!. Aborting!
+plataforma_y	0	0	0	33	5	2	40	logs/garra_teste_20261126_001240/plataforma.log	25	erro: camera nao ve o tag da plataforma (ultimo y=-0.0540)
+robo_hardware	2	4	6	8	4	7	31	logs/24-11_185135/ponte.log	9	Serial write failed on /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: Input/output error
+tf_help	0	0	0	0	2	24	26	logs/painel/nav_20261127_114146/nav2.log	333	Transform data too old when converting from odom to map
+lifecycle_manager_navigation	4	8	2	0	4	2	20	logs/24-11_171205/nav2.log	366	CRITICAL FAILURE: SERVER planner_server IS DOWN after not receiving a heartbeat for 4000 ms. Shutting down related nodes.
+GoalDistCritic	0	10	0	0	0	8	18	logs/24-11_130847/nav2.log	214	None of the points of the global plan were in the local costmap.
+PathDistCritic	0	10	0	0	0	8	18	logs/24-11_130847/nav2.log	216	None of the 57 first of 57 (57) points of the global plan were in the local costmap and free
+m2m2_bridge	0	1	6	8	0	0	15	logs/fusion_20261125_165523/base.log	171	Falha de comunicacao, reconectando: : RequestTimeOutException: request timeout
+GarraServoSystem	0	0	0	10	3	2	15	logs/garra_teste_20261126_001240/garra.log	1285	Falha ao escrever na serial: No such device
+getTransform	0	2	2	2	0	1	7	logs/24-11_172956/nav2.log	1088	"Failed to get ""laser_raw""->""base_link"" frame transform: Lookup would require extrapolation into the future.  Requested time 1795556019.702131 but the latest data is at time 1795556019.327087, when looking up transform from frame [odom] to frame [base_link]"
+global_costmap.global_costmap	0	1	0	0	3	3	7	logs/24-11_185135/nav2.log	3823	Failed to activate global_costmap because transform from base_link to map did not become available before timeout
+missao_ws	0	0	0	6	0	0	6	logs/missao_mesa2_090129.txt	4	Missao interrompida em MESA2.
+slam_toolbox	1	0	4	1	0	0	6	logs/subida_20261123_192719/base.log	135	Unable to start transition 3 from current state active: Transition is not registered., at ./src/rcl_lifecycle.c:355
+joint_trajectory_controller	0	0	0	5	0	0	5	logs/garra_treino_20261126_090045/garra_1.log	915	Can't accept new action goals. Controller is not running.
+resource_manager	0	0	0	3	0	0	3	logs/garra_treino_20261126_090045/garra_1.log	1008	Failed to 'configure' hardware 'garra_final_system'
+behavior_server	0	0	0	0	3	0	3	logs/painel/nav_20261127_100835/nav2.log	180	Caught exception in callback for transition 10
+spawner_joint_state_broadcaster	1	0	0	1	0	0	2	logs/garra_20261123_164629/garra.log	184	Failed loading controller joint_state_broadcaster
+spawner_garra_dedos_controller	1	0	0	1	0	0	2	logs/garra_20261123_165746/garra.log	178	Failed loading controller garra_dedos_controller
+smoother_server	0	0	0	0	0	2	2	logs/painel/nav_20261128_144237/nav2.log	421	Unable to start transition 1 from current state inactive: Transition is not registered., at ./src/rcl_lifecycle.c:355
+lifecycle_manager_localizacao	0	1	0	0	0	0	1	logs/24-11_185135/amcl.log	67	CRITICAL FAILURE: SERVER map_server IS DOWN after not receiving a heartbeat for 4000 ms. Shutting down related nodes.
+spawner_joint_trajectory_controller	0	0	0	1	0	0	1	logs/garra_treino_20261126_181018/garra.log	104	Failed to configure controller
+ros2_control_controller_spawner_joint_state_broadcaster	0	0	0	1	0	0	1	logs/garra_treino_20261126_233954/garra.log	164	Failed to acquire lock after multiple attempts.
+ros2_control_controller_spawner_garra_dedos_controller	0	0	0	1	0	0	1	logs/garra_treino_20261126_233954/garra.log	166	Failed to acquire lock after multiple attempts.
+rclpy.signals	0	0	0	0	0	1	1	logs/garra_treino_20261128_085330/alcance.log	3	rcl_trigger_guard_condition() failed: guard condition implementation is invalid, at ./src/rcl/guard_condition.c:172
+virtual_wall	1	0	0	0	0	0	1	logs/resumido_20261123_164607/base.log	113	CAMERA_MEXEU: camera deslocada desde a calibracao {'state': 'moved', 'shift_px': [24.0, 11.0], 'scores': [0.9, 0.87]}; medidas em metros SUSPENSAS ate recalibrar ou voltar a posicao
+destravar	0	0	0	1	0	0	1	logs/subida_20261126_034814/nav2.log	766	DESTRAVAR: erro interno: InvalidHandle('cannot use Destroyable because destruction was requested')
+destravar.action_server	0	0	0	1	0	0	1	logs/subida_20261126_034814/nav2.log	768	Error raised in execute callback: cannot use Destroyable because destruction was requested
+map_saver	0	0	0	1	0	0	1	logs/subida_20261126_131337/base.log	216	Failed to spin map subscription

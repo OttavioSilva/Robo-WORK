@@ -1,0 +1,230 @@
+[INFO] [launch]: All log files can be found below /home/marcos/.ros/log/2026-11-23-16-46-09-479636-marcos-ThinkPad-E14-Gen-2-6937
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [hardware_bridge_node-1]: process started with pid [6954]
+[INFO] [static_transform_publisher-2]: process started with pid [6955]
+[INFO] [scan_filter_node-3]: process started with pid [6956]
+[INFO] [scan_filter_node-4]: process started with pid [6957]
+[INFO] [command_imu_odometry_node-5]: process started with pid [6958]
+[INFO] [localization_slam_toolbox_node-6]: process started with pid [6959]
+[INFO] [parede_virtual-7]: process started with pid [6960]
+[INFO] [mesas-8]: process started with pid [6961]
+[INFO] [cadastro-9]: process started with pid [6962]
+[INFO] [mapa_limpo-10]: process started with pid [6963]
+[INFO] [mapa-11]: process started with pid [6970]
+[static_transform_publisher-2] [INFO] [1795463170.092287660] [base_to_laser_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-2] translation: ('0.330000', '0.005000', '0.000000')
+[static_transform_publisher-2] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-2] from 'base_link' to 'laser_raw'
+[hardware_bridge_node-1] [INFO] [1795463170.114105578] [robo_hardware]: Mecanum+BNO055 bridge ready: port=/dev/serial/by-id/usb-1a86_USB_Serial-if00-port0 baud=500000 heading_hold=on
+[hardware_bridge_node-1] [INFO] [1795463170.118485913] [robo_hardware]: Serial connected: /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0; command TX starts after 5.0 s
+[cadastro-9] WS_1   face (2.95, 1.68)    1 graus | aproximacao (2.35, 1.67) | altura 10 cm
+[cadastro-9] WS_2   face (1.27, 3.75) -180 graus | aproximacao (1.87, 3.75) | altura 10 cm
+[localization_slam_toolbox_node-6] [INFO] [1795463170.248513792] [slam_toolbox]: Node using stack size 40000000
+[INFO] [cadastro-9]: process has finished cleanly [pid 6962]
+[localization_slam_toolbox_node-6] [INFO] [1795463170.522132520] [slam_toolbox]: Configuring
+[localization_slam_toolbox_node-6] [INFO] [1795463170.571426612] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[localization_slam_toolbox_node-6] [INFO] [1795463170.572726693] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[localization_slam_toolbox_node-6] Load From File /home/marcos/mapas/arena_21-11_1727.posegraph 
+[localization_slam_toolbox_node-6] Mapper <- Module
+[localization_slam_toolbox_node-6] Mapper <- m_pSequentialScanMatcher
+[localization_slam_toolbox_node-6] Mapper <- m_pGraph
+[localization_slam_toolbox_node-6] MapperGraph <- Graph; Graph <- m_Edges; Graph <- m_Vertices
+[localization_slam_toolbox_node-6] MapperGraph <- m_pMapper; MapperGraph <- m_pLoopScanMatcher; MapperGraph <- m_pTraversal
+[localization_slam_toolbox_node-6] Mapper <- m_pMapperSensorManager
+[localization_slam_toolbox_node-6] MapperSensorManager <- m_ScanManagers; MapperSensorManager <- m_Scans
+[localization_slam_toolbox_node-6] Mapper <- m_Listeners
+[localization_slam_toolbox_node-6] **Finished serializing Mapper**
+[localization_slam_toolbox_node-6] Load From File
+[localization_slam_toolbox_node-6] **Serializing Dataset**
+[localization_slam_toolbox_node-6] Dataset <- m_SensorNameLookup
+[localization_slam_toolbox_node-6] Dataset <- m_Data
+[localization_slam_toolbox_node-6] Dataset <- m_Lasers
+[localization_slam_toolbox_node-6] Dataset <- m_pDatasetInfo
+[localization_slam_toolbox_node-6] **Finished serializing Dataset**
+[localization_slam_toolbox_node-6] Registering sensor: [Custom Described Lidar]
+[localization_slam_toolbox_node-6] WARNING: Logging before InitGoogleLogging() is written to STDERR
+[localization_slam_toolbox_node-6] W20261123 16:46:10.847237  6959 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 8.  Bounding to maximum number available.
+[INFO] [launch.user]: [LifecycleLaunch] Slamtoolbox node is activating.
+[localization_slam_toolbox_node-6] [INFO] [1795463170.889620881] [slam_toolbox]: Activating
+[mapa_limpo-10] [INFO] [1795463171.301854204] [mapa_limpo]: MAPA_LIMPO: 1 zona(s) de /home/marcos/mapas/arena_21-11_1727_limpar.yaml: ['start_robo_e_atras']
+[command_imu_odometry_node-5] [INFO] [1795463171.586038379] [command_imu_odometry]: ODOM_TABELA: velocidade pela tabela medida; comando [0.02, 0.03, 0.05, 0.08, 0.12, 0.16, 0.2, 0.31] -> frente [0.1035, 0.1103, 0.1239, 0.1444, 0.1717, 0.1991, 0.2264, 0.3015] / lado [0.0621, 0.0662, 0.0743, 0.0866, 0.103, 0.1195, 0.1358, 0.1809] m/s, zona morta 0.005
+[command_imu_odometry_node-5] [INFO] [1795463171.588371960] [command_imu_odometry]: Odometria comando+BNO055 pronta: /cmd_vel + /imu/data -> /odom; TF odom -> base_link
+[command_imu_odometry_node-5] [WARN] [1795463171.590350375] [command_imu_odometry]: Aguardando a primeira mensagem da IMU
+[scan_filter_node-4] [INFO] [1795463171.605080783] [scan_filter]: Filtro LiDAR pronto: /scan_raw -> /scan_front; inversao angular=ativa; intervalos bloqueados=0
+[scan_filter_node-4] [INFO] [1795463171.606702983] [scan_filter]: CHAO_TRASEIRO: |angulo| >= 130 graus, retorno >= 1.05 m vira NaN (chao)
+[scan_filter_node-4] [INFO] [1795463171.608282727] [scan_filter]: CHAO_LADOS: 60 <= |angulo| < 130 graus, retorno >= 1.50 m vira NaN (chao)
+[scan_filter_node-3] [INFO] [1795463171.616742545] [scan_filter_temporal]: Filtro LiDAR pronto: /scan_raw_temporal -> /scan_temporal_front; inversao angular=ativa; intervalos bloqueados=0
+[hardware_bridge_node-1] [INFO] [1795463171.618228677] [robo_hardware]: First serial RX after 1.500 s (32 bytes)
+[scan_filter_node-3] [INFO] [1795463171.618366810] [scan_filter_temporal]: CHAO_TRASEIRO: |angulo| >= 130 graus, retorno >= 1.05 m vira NaN (chao)
+[scan_filter_node-3] [INFO] [1795463171.619977186] [scan_filter_temporal]: CHAO_LADOS: 60 <= |angulo| < 130 graus, retorno >= 1.50 m vira NaN (chao)
+[mapa-11] waiting for service to become available...
+[mesas-8] Publicando em /marcar_mesa/marcadores (frame map). Ctrl+C para sair.
+[mesas-8] Arquivo: 2 mesa(s): WS_1, WS_2
+[parede_virtual-7] [INFO] [launch]: All log files can be found below /home/marcos/.ros/log/2026-11-23-16-46-12-132417-marcos-ThinkPad-E14-Gen-2-6960
+[parede_virtual-7] [INFO] [launch]: Default logging verbosity is set to INFO
+[parede_virtual-7] [INFO] [virtual_wall-1]: process started with pid [7130]
+[parede_virtual-7] [INFO] [tape_keepout-2]: process started with pid [7131]
+[mapa-11] requester: making request: slam_toolbox.srv.DeserializePoseGraph_Request(filename='/home/marcos/mapas/arena_21-11_1727', match_type=3, initial_pose=geometry_msgs.msg.Pose2D(x=0.082, y=-0.123, theta=-0.0547))
+[mapa-11] 
+[localization_slam_toolbox_node-6] Load From File /home/marcos/mapas/arena_21-11_1727.posegraph 
+[localization_slam_toolbox_node-6] Mapper <- Module
+[localization_slam_toolbox_node-6] Mapper <- m_pSequentialScanMatcher
+[localization_slam_toolbox_node-6] Mapper <- m_pGraph
+[localization_slam_toolbox_node-6] MapperGraph <- Graph; Graph <- m_Edges; Graph <- m_Vertices
+[localization_slam_toolbox_node-6] MapperGraph <- m_pMapper; MapperGraph <- m_pLoopScanMatcher; MapperGraph <- m_pTraversal
+[localization_slam_toolbox_node-6] Mapper <- m_pMapperSensorManager
+[localization_slam_toolbox_node-6] MapperSensorManager <- m_ScanManagers; MapperSensorManager <- m_Scans
+[localization_slam_toolbox_node-6] Mapper <- m_Listeners
+[localization_slam_toolbox_node-6] **Finished serializing Mapper**
+[localization_slam_toolbox_node-6] Load From File
+[localization_slam_toolbox_node-6] **Serializing Dataset**
+[localization_slam_toolbox_node-6] Dataset <- m_SensorNameLookup
+[localization_slam_toolbox_node-6] Dataset <- m_Data
+[localization_slam_toolbox_node-6] Dataset <- m_Lasers
+[localization_slam_toolbox_node-6] Dataset <- m_pDatasetInfo
+[localization_slam_toolbox_node-6] **Finished serializing Dataset**
+[localization_slam_toolbox_node-6] Unregistering sensor: Custom Described Lidar
+[localization_slam_toolbox_node-6] Registering sensor: [Custom Described Lidar]
+[localization_slam_toolbox_node-6] W20261123 16:46:13.545463  6959 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 8.  Bounding to maximum number available.
+[mapa-11] response:
+[mapa-11] slam_toolbox.srv.DeserializePoseGraph_Response()
+[mapa-11] 
+[localization_slam_toolbox_node-6] [INFO] [1795463173.579446471] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795463173.424 for reason 'discarding message because the queue is full'
+[command_imu_odometry_node-5] [INFO] [1795463173.743611073] [command_imu_odometry]: Referencia inicial de yaw capturada
+[INFO] [mapa-11]: process has finished cleanly [pid 6970]
+[localization_slam_toolbox_node-6] Info: clipped range threshold to be within minimum and maximum range!
+[localization_slam_toolbox_node-6] Registering sensor: [Custom Described Lidar]
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463174.158077547] [virtual_wall]: CAMERA_MEXEU: verificacao da montagem ativa
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463174.526645641] [virtual_wall]: Clique: medir ponto. M: informar trena. Botao direito: limpar.
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463174.685354253] [virtual_wall]: Negotiated camera: 640x480 30.0 FPS
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463174.687547220] [virtual_wall]: Observation only; metric projection: True
+[parede_virtual-7] [tape_keepout-2] [INFO] [1795463174.750711798] [tape_keepout]: Keepout waiting for /map and validated base_link observations. Visible missing tape retirement: False.
+[mapa_limpo-10] [INFO] [1795463174.962816965] [mapa_limpo]: MAPA_LIMPO: 89 celula(s) apagadas nas zonas
+[localization_slam_toolbox_node-6] [INFO] [1795463177.375360488] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795463176.500 for reason 'discarding message because the queue is full'
+[parede_virtual-7] [tape_keepout-2] [INFO] [1795463177.456782931] [tape_keepout]: PAREDES_SALVAS: 4 paredes carregadas de /home/marcos/mapas/arena_21-11_1727_fitas.json (nao sera alterado nesta subida)
+[parede_virtual-7] [tape_keepout-2] [INFO] [1795463177.896695915] [tape_keepout]: Tape walls confirmed in map: 5
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463179.954625773] [tape_keepout]: Waiting for image-time TF: Lookup would require extrapolation into the future.  Requested time 1795463179.733230 but the latest data is at time 1795463179.680938, when looking up transform from frame [base_link] to frame [map]
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463184.811558127] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 26 ms p90 28 ms; processamento mediana 97 ms p90 151 ms; 84 quadros em 10 s
+[localization_slam_toolbox_node-6] [INFO] [1795463191.887622383] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795463191.814 for reason 'discarding message because the queue is full'
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463194.704346431] [tape_keepout]: Waiting for image-time TF: Lookup would require extrapolation into the future.  Requested time 1795463194.413827 but the latest data is at time 1795463194.368948, when looking up transform from frame [base_link] to frame [map]
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463195.054102929] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 31 ms p90 57 ms; processamento mediana 160 ms p90 367 ms; 48 quadros em 10 s
+[localization_slam_toolbox_node-6] [INFO] [1795463195.702474415] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795463195.562 for reason 'discarding message because the queue is full'
+[scan_filter_node-4] [WARN] [1795463197.631617009] [scan_filter]: New subscription discovered on topic '/scan_front', requesting incompatible QoS. No messages will be sent to it. Last incompatible policy: RELIABILITY
+[parede_virtual-7] [virtual_wall-1] [ERROR] [1795463201.262121053] [virtual_wall]: CAMERA_MEXEU: camera deslocada desde a calibracao {'state': 'moved', 'shift_px': [24.0, 11.0], 'scores': [0.9, 0.87]}; medidas em metros SUSPENSAS ate recalibrar ou voltar a posicao
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463201.380966390] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[localization_slam_toolbox_node-6] [INFO] [1795463204.494959668] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795463204.187 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463204.827990991] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 30 ms p90 44 ms; processamento mediana 195 ms p90 331 ms; 44 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463211.424840307] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463214.875996693] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 33 ms p90 41 ms; processamento mediana 139 ms p90 183 ms; 70 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463221.631074451] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463224.938861723] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 32 ms p90 44 ms; processamento mediana 144 ms p90 202 ms; 66 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463231.786642732] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[localization_slam_toolbox_node-6] [INFO] [1795463234.349842226] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795463234.231 for reason 'discarding message because the queue is full'
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463235.818944820] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 36 ms p90 45 ms; processamento mediana 200 ms p90 331 ms; 48 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463241.805983698] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[localization_slam_toolbox_node-6] [INFO] [1795463241.928359468] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795463241.764 for reason 'discarding message because the queue is full'
+[localization_slam_toolbox_node-6] [INFO] [1795463244.454604021] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795463244.208 for reason 'discarding message because the queue is full'
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463245.506997631] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 45 ms p90 133 ms; processamento mediana 191 ms p90 431 ms; 42 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463251.893949131] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463255.814815152] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 39 ms p90 61 ms; processamento mediana 314 ms p90 424 ms; 33 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463261.915716710] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[localization_slam_toolbox_node-6] [INFO] [1795463262.950747178] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795463262.683 for reason 'discarding message because the queue is full'
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463265.793184263] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 39 ms p90 59 ms; processamento mediana 270 ms p90 455 ms; 34 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463271.952177056] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463275.797889695] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 36 ms p90 59 ms; processamento mediana 266 ms p90 452 ms; 33 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463282.085770193] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463286.037438840] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 35 ms p90 53 ms; processamento mediana 251 ms p90 337 ms; 39 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463292.227576981] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[localization_slam_toolbox_node-6] [INFO] [1795463294.744077519] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795463294.729 for reason 'discarding message because the queue is full'
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463296.082764908] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 45 ms p90 60 ms; processamento mediana 229 ms p90 340 ms; 41 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463302.256617645] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463306.254726144] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 40 ms p90 55 ms; processamento mediana 223 ms p90 286 ms; 45 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463312.294937687] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463316.512182277] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 35 ms p90 52 ms; processamento mediana 262 ms p90 388 ms; 37 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463322.362179214] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463326.720600015] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 35 ms p90 43 ms; processamento mediana 268 ms p90 376 ms; 36 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463332.483857115] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463336.639364502] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 31 ms p90 40 ms; processamento mediana 255 ms p90 312 ms; 38 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463342.620139798] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463346.796321103] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 33 ms p90 43 ms; processamento mediana 279 ms p90 375 ms; 35 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463352.708746010] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463356.936486283] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 32 ms p90 43 ms; processamento mediana 234 ms p90 304 ms; 44 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463362.787713491] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463367.022755099] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 33 ms p90 40 ms; processamento mediana 221 ms p90 279 ms; 47 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463372.835742889] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463377.155615567] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 32 ms p90 41 ms; processamento mediana 204 ms p90 262 ms; 49 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463382.949905497] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463387.290548818] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 32 ms p90 39 ms; processamento mediana 209 ms p90 269 ms; 48 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463393.117897668] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463397.462104126] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 32 ms p90 39 ms; processamento mediana 204 ms p90 264 ms; 48 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463403.280938315] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463407.673777359] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 33 ms p90 37 ms; processamento mediana 274 ms p90 325 ms; 37 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463413.331816053] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463417.778073916] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 32 ms p90 38 ms; processamento mediana 211 ms p90 273 ms; 45 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463423.450765046] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463427.904214405] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 34 ms p90 41 ms; processamento mediana 217 ms p90 264 ms; 46 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463433.594805965] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463437.859413305] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 30 ms p90 39 ms; processamento mediana 174 ms p90 249 ms; 54 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463443.643423991] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463448.238714342] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 30 ms p90 36 ms; processamento mediana 200 ms p90 282 ms; 52 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463453.655626600] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463458.430164384] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 34 ms p90 40 ms; processamento mediana 240 ms p90 336 ms; 41 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463463.754851331] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [WARN] [1795463468.345316707] [virtual_wall]: CAMERA_MEXEU: verificacao inconclusiva ha mais de 60 s (cantos inferiores cobertos?) {'state': 'inconclusive', 'shift_px': None, 'scores': [0.49, 0.25]}
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463468.842053854] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 33 ms p90 37 ms; processamento mediana 210 ms p90 278 ms; 47 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463473.998765859] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463478.596210001] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 35 ms p90 41 ms; processamento mediana 227 ms p90 489 ms; 36 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463484.175340552] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463488.732126280] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 33 ms p90 39 ms; processamento mediana 287 ms p90 369 ms; 34 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463494.401325358] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463498.772797102] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 34 ms p90 39 ms; processamento mediana 221 ms p90 278 ms; 44 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463504.547438527] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463508.890064022] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 35 ms p90 40 ms; processamento mediana 203 ms p90 287 ms; 47 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463514.679462810] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463519.019587384] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 35 ms p90 41 ms; processamento mediana 181 ms p90 235 ms; 55 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463524.797210963] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463529.080090635] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 37 ms p90 46 ms; processamento mediana 154 ms p90 224 ms; 60 quadros em 10 s
+[parede_virtual-7] [virtual_wall-1] [WARN] [1795463529.253164165] [virtual_wall]: CAMERA_MEXEU: verificacao inconclusiva ha mais de 60 s (cantos inferiores cobertos?) {'state': 'inconclusive', 'shift_px': None, 'scores': [0.24, 0.18]}
+[localization_slam_toolbox_node-6] [INFO] [1795463533.084008500] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795463532.898 for reason 'discarding message because the queue is full'
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463534.864573864] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463539.154933664] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 35 ms p90 41 ms; processamento mediana 181 ms p90 243 ms; 53 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463544.998776507] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463549.183329208] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 35 ms p90 41 ms; processamento mediana 177 ms p90 253 ms; 53 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463555.071825586] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463559.128863775] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 33 ms p90 42 ms; processamento mediana 173 ms p90 238 ms; 61 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463565.133631380] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463569.178370843] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 27 ms p90 29 ms; processamento mediana 90 ms p90 181 ms; 88 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463575.178005181] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463579.201900059] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 25 ms p90 26 ms; processamento mediana 86 ms p90 108 ms; 115 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463585.239699133] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463589.208678766] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 26 ms p90 27 ms; processamento mediana 88 ms p90 114 ms; 110 quadros em 10 s
+[parede_virtual-7] [virtual_wall-1] [WARN] [1795463589.670916982] [virtual_wall]: CAMERA_MEXEU: verificacao inconclusiva ha mais de 60 s (cantos inferiores cobertos?) {'state': 'inconclusive', 'shift_px': None, 'scores': [0.22, 0.18]}
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463595.274462594] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463599.218617896] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 26 ms p90 27 ms; processamento mediana 74 ms p90 117 ms; 121 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463605.292073067] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463609.245783639] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 27 ms p90 28 ms; processamento mediana 62 ms p90 79 ms; 150 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463615.313993845] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463619.278469951] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 26 ms p90 27 ms; processamento mediana 64 ms p90 85 ms; 142 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463625.338824078] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463629.327777644] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 26 ms p90 27 ms; processamento mediana 68 ms p90 87 ms; 141 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463635.412179868] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463639.369348419] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 26 ms p90 27 ms; processamento mediana 76 ms p90 107 ms; 125 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463645.463033994] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463649.379685092] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 26 ms p90 27 ms; processamento mediana 70 ms p90 90 ms; 139 quadros em 10 s
+[parede_virtual-7] [virtual_wall-1] [WARN] [1795463650.796304654] [virtual_wall]: CAMERA_MEXEU: verificacao inconclusiva ha mais de 60 s (cantos inferiores cobertos?) {'state': 'inconclusive', 'shift_px': None, 'scores': [0.23, 0.18]}
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463655.516089280] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463659.467584803] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 26 ms p90 27 ms; processamento mediana 70 ms p90 92 ms; 139 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463665.521685612] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463669.605705159] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 25 ms p90 27 ms; processamento mediana 82 ms p90 100 ms; 123 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463675.530317672] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463679.548563492] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 26 ms p90 27 ms; processamento mediana 59 ms p90 81 ms; 141 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463685.543136255] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463689.644977677] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 26 ms p90 27 ms; processamento mediana 61 ms p90 70 ms; 151 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463695.568216225] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463699.638076130] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 26 ms p90 27 ms; processamento mediana 61 ms p90 75 ms; 150 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463705.606377131] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463709.709408704] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 27 ms p90 28 ms; processamento mediana 79 ms p90 94 ms; 124 quadros em 10 s
+[parede_virtual-7] [virtual_wall-1] [WARN] [1795463712.157288618] [virtual_wall]: CAMERA_MEXEU: verificacao inconclusiva ha mais de 60 s (cantos inferiores cobertos?) {'state': 'inconclusive', 'shift_px': None, 'scores': [0.18, 0.26]}
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463715.687758237] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged
+[parede_virtual-7] [virtual_wall-1] [INFO] [1795463719.793199647] [virtual_wall]: CAMERA_LATENCIA: idade no driver mediana 27 ms p90 29 ms; processamento mediana 82 ms p90 105 ms; 120 quadros em 10 s
+[parede_virtual-7] [tape_keepout-2] [WARN] [1795463725.765339838] [tape_keepout]: No validated base_link calibration; tape mask remains unchanged

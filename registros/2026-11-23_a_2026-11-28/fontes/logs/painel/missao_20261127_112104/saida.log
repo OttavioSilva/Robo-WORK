@@ -1,0 +1,65 @@
+Tarefa TESTE_10_9_6: WS_10->WS10, WS_9->WS09, WS_6->WS06
+ 1. ir ate WS10
+ 2. pegar [6] em WS10
+ 3. ir ate WS09
+ 4. soltar [6] em WS09
+ 5. pegar [17] em WS09
+ 6. ir ate WS06
+ 7. soltar [17] em WS06
+ 8. ir ate FINISH
+Alturas: {'WS06': 0.1, 'WS09': 0.1, 'WS10': 0.1} | folga na mesa: 7 cm
+[INICIO] tarefa TESTE_10_9_6, 8 passos, limite 480 s
+
+>>> indo para WS10 ...
+<<< WS10 SUCESSO folga=10.0cm ang=+1.3 centro=+2.6cm
+[NAV] cheguei em WS10
+[ALINHAR] alinhar: face a -0 graus, folga 9.1 cm (496 pontos)
+[ALINHAR] avanco: folga 9.1 cm, alvo 7.0 cm
+[ALINHAR] avanco: pulso 1 -> folga 7.1 cm
+[ALINHAR] avanco: fim com folga 7.1 cm (andou 1.9 cm)
+[CUBO] cubo 6 IDENTIFICADO na WS10
+[GARRA] pegando cubo 6 (2 tentativas, max 40 s)
+[GARRA] pegada 1 de 2 do cubo 6 (ate 25 s)...
+[GARRA] coleta: falhou: cubo fora do alcance lateral (y=+18.7 cm; a garra vai de -14.7 a +11.7 cm): ponha o cubo mais para o meio ou mova o robo de lado
+[GARRA] pegada 2 de 2 do cubo 6 (ate 25 s)...
+[GARRA] coleta: falhou: cubo fora do alcance lateral (y=+18.7 cm; a garra vai de -14.7 a +11.7 cm): ponha o cubo mais para o meio ou mova o robo de lado
+[PULADO] cubo 6: pegada pulada (falhou), sigo
+
+>>> indo para WS09 ...
+<<< WS09 FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+[ERRO] nao cheguei em WS09 (WS09 FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)): pulo esta mesa
+[PULADO] entrega do cubo 6 em WS09 simulada
+[WARN] [1795789548.768939996] [rcl.logging_rosout]: Publisher already registered for node name: 'missao_apoio'. If this is due to multiple nodes with the same name then all logs for the logger named 'missao_apoio' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[AVISO] cubo 17 NAO visto na WS09
+[PULADO] cubo 17: pegada pulada (nao_visto), sigo
+
+>>> indo para WS06 ...
+<<< WS06 FALHOU encosto: obstaculo antes da face WS no corredor de avanco
+[AVISO] encosto do alinhador falhou, mas a mesa esta a 16 cm: alinho simples
+[NAV] cheguei em WS06
+[ALINHAR] alinhar: face a 1 graus, folga 16.0 cm (400 pontos)
+[ALINHAR] avanco: folga 15.9 cm, alvo 7.0 cm
+[ALINHAR] avanco: pulso 1 -> folga 14.2 cm
+[ALINHAR] avanco: pulso 2 -> folga 12.2 cm
+[ALINHAR] avanco: pulso 3 -> folga 9.9 cm
+[ALINHAR] avanco: pulso 4 -> folga 8.0 cm
+[ALINHAR] avanco: fim com folga 8.0 cm (andou 7.9 cm)
+[RELOGIO] restam 86 s: vou direto ao FINISH
+
+>>> indo para FINISH ...
+<<< FINISH FALHOU erro: LiDAR parado ha 60 s: desisti
+[ERRO] FINISH FALHOU (tentativa 1)
+
+>>> indo para FINISH ...
+<<< FINISH FALHOU erro: LiDAR parado ha 60 s: desisti
+[ERRO] FINISH FALHOU (tentativa 2)
+
+===== RESUMO (551 s, limite da prova 480 s) =====
+  ir     WS10   SUCESSO
+  pegar  WS10   6: PULADO (falhou)
+  ir     WS09   FALHOU
+  soltar WS09   6: SIMULADO
+  pegar  WS09   17: PULADO (nao_visto)
+  ir     WS06   PERTO
+  ir     FINISH FALHOU
+  ir     FINISH FALHOU

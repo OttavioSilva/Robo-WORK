@@ -1,0 +1,47 @@
+Tarefa TESTE_CORES_WS07_WS08: WS_7->WS07, WS_8->WS08
+ 1. ir ate WS07
+ 2. pegar [0] em WS07
+ 3. ir ate WS08
+ 4. pegar [0] em WS08
+ 5. ir ate FINISH
+Alturas: {'WS07': 0.05, 'WS08': 0.1} | folga na mesa: 7 cm
+[INICIO] tarefa TESTE_CORES_WS07_WS08, 5 passos, limite 600 s
+[GARRA] garra: coleta antiga (varredura fora: tela :8092 fora do ar (URLError))
+[AVISO] LOCALIZAR: pose atual (0.52, 5.38, 7 g) encaixe 0.62
+[OK] LOCALIZAR: OK ja esta encaixado
+
+>>> indo para WS07 ...
+<<< WS07 SUCESSO folga=8.0cm ang=+0.1 centro=+1.0cm
+[NAV] cheguei em WS07
+[ALINHAR] alinhar: face a -1 graus, folga 7.0 cm (376 pontos)
+[ALINHAR] avanco: folga 7.0 cm, alvo 7.0 cm
+[ALINHAR] avanco: fim com folga 7.0 cm (andou 0.0 cm)
+[AVISO] nenhum cubo visto na WS07
+[AVISO] nenhuma caixa vista na WS07
+[ESPERA] pegar em WS07: espero 4 s (sem manipulacao)
+[AVISO] LOCALIZAR: nao giro: ha algo a 0.45 m do centro (preciso 0,53)
+[AVISO] LOCALIZAR: DUVIDA melhor (0.33, 1.65, 92 g) encaixe 0.66; 2o lugar (0.39, 7.92, 94 g). Nao mudei o AMCL.
+
+>>> indo para WS08 ...
+<<< WS08 SUCESSO folga=10.1cm ang=+0.1 centro=+1.8cm
+[NAV] cheguei em WS08
+[ALINHAR] alinhar: face a -1 graus, folga 9.1 cm (488 pontos)
+[ALINHAR] avanco: folga 9.0 cm, alvo 7.0 cm
+[ALINHAR] avanco: pulso 1 -> folga 7.4 cm
+[ALINHAR] avanco: fim com folga 7.4 cm (andou 1.6 cm)
+[CUBO] cubo 14 cor? IDENTIFICADO na WS08 (cor: nao lida)
+[AVISO] nenhuma caixa vista na WS08
+[ESPERA] pegar em WS08: espero 4 s (sem manipulacao)
+[AVISO] LOCALIZAR: nao giro: ha algo a 0.45 m do centro (preciso 0,53)
+[AVISO] LOCALIZAR: DUVIDA melhor (0.83, 0.47, -90 g) encaixe 0.65; 2o lugar (6.34, 4.20, 91 g). Nao mudei o AMCL.
+
+>>> indo para FINISH ...
+<<< FINISH SUCESSO chegou (ponto sem mesa)
+[FIM] FINISH SUCESSO
+
+===== RESUMO (200 s, limite da prova 600 s) =====
+  ir     WS07   SUCESSO
+  pegar  WS07   -1: so navegacao
+  ir     WS08   SUCESSO
+  pegar  WS08   -1: so navegacao
+  ir     FINISH SUCESSO

@@ -1,0 +1,15 @@
+Tarefa TRANSPORTE_22_19_24: MESA2->MESA2, MESA1->MESA1
+ 1. ir ate MESA2
+ 2. pegar [19] em MESA2
+ 3. ir ate MESA1
+ 4. soltar [19] em MESA1
+ 5. ir ate MESA2
+ 6. pegar [22] em MESA2
+ 7. ir ate MESA1
+ 8. soltar [22] em MESA1
+ 9. ir ate MESA2
+10. pegar [24] em MESA2
+11. ir ate MESA1
+12. soltar [24] em MESA1
+13. ir ate FINISH
+!!! mesas fora do mapa: ['MESA1', 'MESA2']

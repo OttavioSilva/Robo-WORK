@@ -1,0 +1,226 @@
+[0.000000] (-) TimerEvent: {}
+[0.000117] (-) JobUnselected: {'identifier': 'asyncapi_gencpp'}
+[0.000360] (-) JobUnselected: {'identifier': 'hatchbed_common'}
+[0.000389] (-) JobUnselected: {'identifier': 'opensw'}
+[0.000405] (-) JobUnselected: {'identifier': 'opensw_ros'}
+[0.000423] (m2m2_bridge) JobQueued: {'identifier': 'm2m2_bridge', 'dependencies': OrderedDict()}
+[0.001007] (m2m2_bridge) JobStarted: {'identifier': 'm2m2_bridge'}
+[0.010466] (m2m2_bridge) JobProgress: {'identifier': 'm2m2_bridge', 'progress': 'cmake'}
+[0.011979] (m2m2_bridge) JobProgress: {'identifier': 'm2m2_bridge', 'progress': 'build'}
+[0.014262] (m2m2_bridge) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/marcos/m2m2_ws/build/m2m2_bridge', '--', '-j8', '-l8'], 'cwd': '/home/marcos/m2m2_ws/build/m2m2_bridge', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'AI_AGENT': 'claude-code_2-1-332_agent', 'LANGUAGE': 'en_US', 'USER': 'marcos', 'CLAUDE_CODE_ENTRYPOINT': 'claude-vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SEAT': 'seat0', 'GIT_EDITOR': 'true', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'CLAUDE_AGENT_SDK_VERSION': '0.3.332', 'CLAUDE_CODE_SESSION_ATTENDED': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'CLAUDE_CODE_MESSAGING_TOKEN': '9bb579244240326386e500490466a9dd', 'HOME': '/home/marcos', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/marcos/m2m2_ws/src/m2m2_bridge/src', 'DESKTOP_SESSION': 'cinnamon', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-198aba08-1.11-main.sock', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'CLAUDE_CODE_CHILD_SESSION': '1', 'LC_MONETARY': 'pt_BR.UTF-8', 'CINNAMON_VERSION': '6.4.8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '2273', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'marcos', 'CLAUDE_CODE_EMIT_STARTUP_TIMING': '1', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'CLAUDE_CODE_QUESTION_PREVIEW_FORMAT': 'markdown', 'CLAUDE_CODE_CHILD_NOTES_DIR': '/tmp/claude-1000/-home-marcos/4ee6ca48-9746-496a-a9f1-130f266db6fd/started', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': 'c2', 'BUN_ENABLE_CRASH_REPORTING': '0', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'MCP_CONNECTION_NONBLOCKING': 'true', 'PATH': '/home/marcos/.local/bin:/home/marcos/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/marcos/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/marcos-ThinkPad-E14-Gen-2:@/tmp/.ICE-unix/1465,unix/marcos-ThinkPad-E14-Gen-2:/tmp/.ICE-unix/1465', 'GDM_LANG': 'en_US', 'GTK3_MODULES': 'xapp-gtk3-module', 'COREPACK_ENABLE_AUTO_PIN': '0', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'LC_ADDRESS': 'pt_BR.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'CLAUDE_EFFORT': 'low', 'DISPLAY': ':0', 'CLAUDE_PID': '2898', 'NoDefaultCurrentDirectoryInExePath': '1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'X-Cinnamon', 'LC_TELEPHONE': 'pt_BR.UTF-8', 'XDG_SESSION_DESKTOP': 'cinnamon', 'XAUTHORITY': '/home/marcos/.Xauthority', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '0', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/marcos', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'pt_BR.UTF-8', 'CLAUDE_CODE_STARTUP_FAILURE_RESULTS': '1', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'cinnamon', 'CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING': 'true', 'CLAUDE_CODE_SESSION_ID': '4ee6ca48-9746-496a-a9f1-130f266db6fd', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CLAUDECODE': '1', 'LC_MEASUREMENT': 'pt_BR.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'pt_BR.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'LOCALHOST', 'XDG_VTNR': '7', 'PWD': '/home/marcos/m2m2_ws/build/m2m2_bridge', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-cinnamon:/etc/xdg', 'VSCODE_CODE_CACHE_PATH': '/home/marcos/.config/Code/CachedData/cfbea10c5ffb233ea9177d34726e6056e89913dc', 'XDG_DATA_DIRS': '/usr/share/cinnamon:/usr/share/gnome:/home/marcos/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share', 'CLAUDE_CODE_EXECPATH': '/home/marcos/.vscode/extensions/anthropic.claude-code-2.1.332-linux-x64/resources/native-binary/claude', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'en_US.UTF-8', 'CLAUDE_CODE_ENABLE_TASKS': '0', 'LC_PAPER': 'pt_BR.UTF-8', 'COLCON': '1', 'CLAUDE_CODE_MESSAGING_SOCKET': '/run/user/1000/cc-socks/2898.sock', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'VSCODE_PID': '2273'}), 'shell': False}
+[0.099697] (-) TimerEvent: {}
+[0.120720] (m2m2_bridge) StdoutLine: {'line': b'[ 50%] Built target m2m2_sdk\n'}
+[0.181729] (m2m2_bridge) StdoutLine: {'line': b'[ 75%] Building CXX object CMakeFiles/m2m2_bridge.dir/src/m2m2_bridge.cpp.o\n'}
+[0.200286] (-) TimerEvent: {}
+[0.300673] (-) TimerEvent: {}
+[0.401100] (-) TimerEvent: {}
+[0.501256] (-) TimerEvent: {}
+[0.601384] (-) TimerEvent: {}
+[0.701535] (-) TimerEvent: {}
+[0.801669] (-) TimerEvent: {}
+[0.901926] (-) TimerEvent: {}
+[1.002096] (-) TimerEvent: {}
+[1.102256] (-) TimerEvent: {}
+[1.202401] (-) TimerEvent: {}
+[1.302546] (-) TimerEvent: {}
+[1.402688] (-) TimerEvent: {}
+[1.502826] (-) TimerEvent: {}
+[1.602999] (-) TimerEvent: {}
+[1.703192] (-) TimerEvent: {}
+[1.803702] (-) TimerEvent: {}
+[1.904683] (-) TimerEvent: {}
+[2.004823] (-) TimerEvent: {}
+[2.104982] (-) TimerEvent: {}
+[2.205134] (-) TimerEvent: {}
+[2.305306] (-) TimerEvent: {}
+[2.405622] (-) TimerEvent: {}
+[2.505869] (-) TimerEvent: {}
+[2.606012] (-) TimerEvent: {}
+[2.706439] (-) TimerEvent: {}
+[2.806718] (-) TimerEvent: {}
+[2.907032] (-) TimerEvent: {}
+[3.007433] (-) TimerEvent: {}
+[3.107625] (-) TimerEvent: {}
+[3.207846] (-) TimerEvent: {}
+[3.308001] (-) TimerEvent: {}
+[3.408158] (-) TimerEvent: {}
+[3.508355] (-) TimerEvent: {}
+[3.608655] (-) TimerEvent: {}
+[3.709030] (-) TimerEvent: {}
+[3.809285] (-) TimerEvent: {}
+[3.909596] (-) TimerEvent: {}
+[4.010024] (-) TimerEvent: {}
+[4.110270] (-) TimerEvent: {}
+[4.211007] (-) TimerEvent: {}
+[4.311985] (-) TimerEvent: {}
+[4.412775] (-) TimerEvent: {}
+[4.513507] (-) TimerEvent: {}
+[4.614036] (-) TimerEvent: {}
+[4.714540] (-) TimerEvent: {}
+[4.814700] (-) TimerEvent: {}
+[4.914859] (-) TimerEvent: {}
+[5.014998] (-) TimerEvent: {}
+[5.115152] (-) TimerEvent: {}
+[5.215312] (-) TimerEvent: {}
+[5.315466] (-) TimerEvent: {}
+[5.415644] (-) TimerEvent: {}
+[5.515848] (-) TimerEvent: {}
+[5.616114] (-) TimerEvent: {}
+[5.716248] (-) TimerEvent: {}
+[5.816392] (-) TimerEvent: {}
+[5.916539] (-) TimerEvent: {}
+[6.016801] (-) TimerEvent: {}
+[6.117095] (-) TimerEvent: {}
+[6.217378] (-) TimerEvent: {}
+[6.317559] (-) TimerEvent: {}
+[6.417758] (-) TimerEvent: {}
+[6.517924] (-) TimerEvent: {}
+[6.618061] (-) TimerEvent: {}
+[6.718191] (-) TimerEvent: {}
+[6.818345] (-) TimerEvent: {}
+[6.918481] (-) TimerEvent: {}
+[7.018660] (-) TimerEvent: {}
+[7.118815] (-) TimerEvent: {}
+[7.218949] (-) TimerEvent: {}
+[7.319083] (-) TimerEvent: {}
+[7.419231] (-) TimerEvent: {}
+[7.519369] (-) TimerEvent: {}
+[7.619535] (-) TimerEvent: {}
+[7.719727] (-) TimerEvent: {}
+[7.819879] (-) TimerEvent: {}
+[7.920012] (-) TimerEvent: {}
+[8.020238] (-) TimerEvent: {}
+[8.120400] (-) TimerEvent: {}
+[8.220532] (-) TimerEvent: {}
+[8.320664] (-) TimerEvent: {}
+[8.420807] (-) TimerEvent: {}
+[8.520969] (-) TimerEvent: {}
+[8.621119] (-) TimerEvent: {}
+[8.721265] (-) TimerEvent: {}
+[8.821429] (-) TimerEvent: {}
+[8.921627] (-) TimerEvent: {}
+[9.021789] (-) TimerEvent: {}
+[9.121965] (-) TimerEvent: {}
+[9.222123] (-) TimerEvent: {}
+[9.322313] (-) TimerEvent: {}
+[9.422623] (-) TimerEvent: {}
+[9.522928] (-) TimerEvent: {}
+[9.623367] (-) TimerEvent: {}
+[9.723685] (-) TimerEvent: {}
+[9.823855] (-) TimerEvent: {}
+[9.924008] (-) TimerEvent: {}
+[10.024171] (-) TimerEvent: {}
+[10.124332] (-) TimerEvent: {}
+[10.224492] (-) TimerEvent: {}
+[10.324642] (-) TimerEvent: {}
+[10.424779] (-) TimerEvent: {}
+[10.524921] (-) TimerEvent: {}
+[10.625109] (-) TimerEvent: {}
+[10.725305] (-) TimerEvent: {}
+[10.825588] (-) TimerEvent: {}
+[10.925799] (-) TimerEvent: {}
+[11.026017] (-) TimerEvent: {}
+[11.126295] (-) TimerEvent: {}
+[11.226509] (-) TimerEvent: {}
+[11.326676] (-) TimerEvent: {}
+[11.426868] (-) TimerEvent: {}
+[11.527117] (-) TimerEvent: {}
+[11.627354] (-) TimerEvent: {}
+[11.728156] (-) TimerEvent: {}
+[11.828790] (-) TimerEvent: {}
+[11.929325] (-) TimerEvent: {}
+[12.029825] (-) TimerEvent: {}
+[12.130188] (-) TimerEvent: {}
+[12.230657] (-) TimerEvent: {}
+[12.331261] (-) TimerEvent: {}
+[12.433023] (-) TimerEvent: {}
+[12.533179] (-) TimerEvent: {}
+[12.633309] (-) TimerEvent: {}
+[12.733471] (-) TimerEvent: {}
+[12.833603] (-) TimerEvent: {}
+[12.933754] (-) TimerEvent: {}
+[13.033889] (-) TimerEvent: {}
+[13.134021] (-) TimerEvent: {}
+[13.234230] (-) TimerEvent: {}
+[13.334410] (-) TimerEvent: {}
+[13.434565] (-) TimerEvent: {}
+[13.534702] (-) TimerEvent: {}
+[13.634840] (-) TimerEvent: {}
+[13.734991] (-) TimerEvent: {}
+[13.835129] (-) TimerEvent: {}
+[13.935274] (-) TimerEvent: {}
+[14.035442] (-) TimerEvent: {}
+[14.135595] (-) TimerEvent: {}
+[14.235732] (-) TimerEvent: {}
+[14.335905] (-) TimerEvent: {}
+[14.436019] (-) TimerEvent: {}
+[14.536167] (-) TimerEvent: {}
+[14.636306] (-) TimerEvent: {}
+[14.736440] (-) TimerEvent: {}
+[14.836581] (-) TimerEvent: {}
+[14.936706] (-) TimerEvent: {}
+[15.036837] (-) TimerEvent: {}
+[15.136997] (-) TimerEvent: {}
+[15.237175] (-) TimerEvent: {}
+[15.337410] (-) TimerEvent: {}
+[15.437609] (-) TimerEvent: {}
+[15.537833] (-) TimerEvent: {}
+[15.638003] (-) TimerEvent: {}
+[15.738172] (-) TimerEvent: {}
+[15.838303] (-) TimerEvent: {}
+[15.938463] (-) TimerEvent: {}
+[16.038829] (-) TimerEvent: {}
+[16.139009] (-) TimerEvent: {}
+[16.239214] (-) TimerEvent: {}
+[16.339583] (-) TimerEvent: {}
+[16.439867] (-) TimerEvent: {}
+[16.540043] (-) TimerEvent: {}
+[16.640263] (-) TimerEvent: {}
+[16.687113] (m2m2_bridge) StdoutLine: {'line': b'[100%] Linking CXX executable m2m2_bridge\n'}
+[16.740382] (-) TimerEvent: {}
+[16.840579] (-) TimerEvent: {}
+[16.941150] (-) TimerEvent: {}
+[17.041311] (-) TimerEvent: {}
+[17.141815] (-) TimerEvent: {}
+[17.242147] (-) TimerEvent: {}
+[17.342452] (-) TimerEvent: {}
+[17.442877] (-) TimerEvent: {}
+[17.543451] (-) TimerEvent: {}
+[17.643920] (-) TimerEvent: {}
+[17.744497] (-) TimerEvent: {}
+[17.844860] (-) TimerEvent: {}
+[17.945485] (-) TimerEvent: {}
+[18.046193] (-) TimerEvent: {}
+[18.146672] (-) TimerEvent: {}
+[18.246895] (-) TimerEvent: {}
+[18.347770] (-) TimerEvent: {}
+[18.447946] (-) TimerEvent: {}
+[18.548135] (-) TimerEvent: {}
+[18.648319] (-) TimerEvent: {}
+[18.726075] (m2m2_bridge) StdoutLine: {'line': b'[100%] Built target m2m2_bridge\n'}
+[18.737863] (m2m2_bridge) CommandEnded: {'returncode': 0}
+[18.739177] (m2m2_bridge) JobProgress: {'identifier': 'm2m2_bridge', 'progress': 'install'}
+[18.748420] (-) TimerEvent: {}
+[18.753884] (m2m2_bridge) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/marcos/m2m2_ws/build/m2m2_bridge'], 'cwd': '/home/marcos/m2m2_ws/build/m2m2_bridge', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'AI_AGENT': 'claude-code_2-1-332_agent', 'LANGUAGE': 'en_US', 'USER': 'marcos', 'CLAUDE_CODE_ENTRYPOINT': 'claude-vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SEAT': 'seat0', 'GIT_EDITOR': 'true', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'CLAUDE_AGENT_SDK_VERSION': '0.3.332', 'CLAUDE_CODE_SESSION_ATTENDED': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'CLAUDE_CODE_MESSAGING_TOKEN': '9bb579244240326386e500490466a9dd', 'HOME': '/home/marcos', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/marcos/m2m2_ws/src/m2m2_bridge/src', 'DESKTOP_SESSION': 'cinnamon', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-198aba08-1.11-main.sock', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'CLAUDE_CODE_CHILD_SESSION': '1', 'LC_MONETARY': 'pt_BR.UTF-8', 'CINNAMON_VERSION': '6.4.8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '2273', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'marcos', 'CLAUDE_CODE_EMIT_STARTUP_TIMING': '1', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'CLAUDE_CODE_QUESTION_PREVIEW_FORMAT': 'markdown', 'CLAUDE_CODE_CHILD_NOTES_DIR': '/tmp/claude-1000/-home-marcos/4ee6ca48-9746-496a-a9f1-130f266db6fd/started', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': 'c2', 'BUN_ENABLE_CRASH_REPORTING': '0', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'MCP_CONNECTION_NONBLOCKING': 'true', 'PATH': '/home/marcos/.local/bin:/home/marcos/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/marcos/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/marcos-ThinkPad-E14-Gen-2:@/tmp/.ICE-unix/1465,unix/marcos-ThinkPad-E14-Gen-2:/tmp/.ICE-unix/1465', 'GDM_LANG': 'en_US', 'GTK3_MODULES': 'xapp-gtk3-module', 'COREPACK_ENABLE_AUTO_PIN': '0', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'LC_ADDRESS': 'pt_BR.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'CLAUDE_EFFORT': 'low', 'DISPLAY': ':0', 'CLAUDE_PID': '2898', 'NoDefaultCurrentDirectoryInExePath': '1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'X-Cinnamon', 'LC_TELEPHONE': 'pt_BR.UTF-8', 'XDG_SESSION_DESKTOP': 'cinnamon', 'XAUTHORITY': '/home/marcos/.Xauthority', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '0', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/marcos', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'pt_BR.UTF-8', 'CLAUDE_CODE_STARTUP_FAILURE_RESULTS': '1', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'cinnamon', 'CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING': 'true', 'CLAUDE_CODE_SESSION_ID': '4ee6ca48-9746-496a-a9f1-130f266db6fd', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CLAUDECODE': '1', 'LC_MEASUREMENT': 'pt_BR.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'pt_BR.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'LOCALHOST', 'XDG_VTNR': '7', 'PWD': '/home/marcos/m2m2_ws/build/m2m2_bridge', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-cinnamon:/etc/xdg', 'VSCODE_CODE_CACHE_PATH': '/home/marcos/.config/Code/CachedData/cfbea10c5ffb233ea9177d34726e6056e89913dc', 'XDG_DATA_DIRS': '/usr/share/cinnamon:/usr/share/gnome:/home/marcos/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share', 'CLAUDE_CODE_EXECPATH': '/home/marcos/.vscode/extensions/anthropic.claude-code-2.1.332-linux-x64/resources/native-binary/claude', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'en_US.UTF-8', 'CLAUDE_CODE_ENABLE_TASKS': '0', 'LC_PAPER': 'pt_BR.UTF-8', 'COLCON': '1', 'CLAUDE_CODE_MESSAGING_SOCKET': '/run/user/1000/cc-socks/2898.sock', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'VSCODE_PID': '2273'}), 'shell': False}
+[18.767274] (m2m2_bridge) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[18.768126] (m2m2_bridge) StdoutLine: {'line': b'-- Installing: /home/marcos/m2m2_ws/install/m2m2_bridge/lib/m2m2_bridge/m2m2_bridge\n'}
+[18.783825] (m2m2_bridge) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/marcos/m2m2_ws/install/m2m2_bridge/lib/m2m2_bridge/m2m2_bridge" to ""\n'}
+[18.784206] (m2m2_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/marcos/m2m2_ws/install/m2m2_bridge/share/m2m2_bridge/launch\n'}
+[18.784308] (m2m2_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/marcos/m2m2_ws/install/m2m2_bridge/share/ament_index/resource_index/package_run_dependencies/m2m2_bridge\n'}
+[18.784460] (m2m2_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/marcos/m2m2_ws/install/m2m2_bridge/share/ament_index/resource_index/parent_prefix_path/m2m2_bridge\n'}
+[18.784595] (m2m2_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/marcos/m2m2_ws/install/m2m2_bridge/share/m2m2_bridge/environment/ament_prefix_path.sh\n'}
+[18.784675] (m2m2_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/marcos/m2m2_ws/install/m2m2_bridge/share/m2m2_bridge/environment/ament_prefix_path.dsv\n'}
+[18.784751] (m2m2_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/marcos/m2m2_ws/install/m2m2_bridge/share/m2m2_bridge/environment/path.sh\n'}
+[18.784823] (m2m2_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/marcos/m2m2_ws/install/m2m2_bridge/share/m2m2_bridge/environment/path.dsv\n'}
+[18.784895] (m2m2_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/marcos/m2m2_ws/install/m2m2_bridge/share/m2m2_bridge/local_setup.bash\n'}
+[18.784971] (m2m2_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/marcos/m2m2_ws/install/m2m2_bridge/share/m2m2_bridge/local_setup.sh\n'}
+[18.785043] (m2m2_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/marcos/m2m2_ws/install/m2m2_bridge/share/m2m2_bridge/local_setup.zsh\n'}
+[18.785113] (m2m2_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/marcos/m2m2_ws/install/m2m2_bridge/share/m2m2_bridge/local_setup.dsv\n'}
+[18.785183] (m2m2_bridge) StdoutLine: {'line': b'-- Installing: /home/marcos/m2m2_ws/install/m2m2_bridge/share/m2m2_bridge/package.dsv\n'}
+[18.785256] (m2m2_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/marcos/m2m2_ws/install/m2m2_bridge/share/ament_index/resource_index/packages/m2m2_bridge\n'}
+[18.785330] (m2m2_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/marcos/m2m2_ws/install/m2m2_bridge/share/m2m2_bridge/cmake/m2m2_bridgeConfig.cmake\n'}
+[18.785402] (m2m2_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/marcos/m2m2_ws/install/m2m2_bridge/share/m2m2_bridge/cmake/m2m2_bridgeConfig-version.cmake\n'}
+[18.785475] (m2m2_bridge) StdoutLine: {'line': b'-- Up-to-date: /home/marcos/m2m2_ws/install/m2m2_bridge/share/m2m2_bridge/package.xml\n'}
+[18.786036] (m2m2_bridge) CommandEnded: {'returncode': 0}
+[18.801061] (m2m2_bridge) JobEnded: {'identifier': 'm2m2_bridge', 'rc': 0}
+[18.801697] (-) EventReactorShutdown: {}

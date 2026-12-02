@@ -1,0 +1,344 @@
+[INFO] [launch]: All log files can be found below /home/marcos/.ros/log/2026-11-25-16-55-24-870180-marcos-ThinkPad-E14-Gen-2-12372
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [hardware_bridge_node-1]: process started with pid [12376]
+[INFO] [static_transform_publisher-2]: process started with pid [12377]
+[INFO] [scan_filter_node-3]: process started with pid [12378]
+[INFO] [scan_filter_node-4]: process started with pid [12379]
+[INFO] [command_imu_odometry_node-5]: process started with pid [12380]
+[INFO] [m2m2_bridge-6]: process started with pid [12381]
+[INFO] [mapa_limpo-7]: process started with pid [12382]
+[static_transform_publisher-2] [INFO] [1795636525.005348404] [base_to_laser_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-2] translation: ('0.330000', '0.005000', '0.000000')
+[static_transform_publisher-2] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-2] from 'base_link' to 'laser_raw'
+[hardware_bridge_node-1] [INFO] [1795636525.018508657] [robo_hardware]: Mecanum+BNO055 bridge ready: port=/dev/serial/by-path/pci-0000:00:14.0-usb-0:3.4:1.0-port0 baud=500000 heading_hold=on
+[hardware_bridge_node-1] [INFO] [1795636525.021661533] [robo_hardware]: Serial connected: /dev/serial/by-path/pci-0000:00:14.0-usb-0:3.4:1.0-port0; command TX starts after 5.0 s
+[m2m2_bridge-6] [INFO] [1795636525.095740798] [m2m2_bridge]: M2M2 conectado 192.168.11.1:1445 fw=release-2.7.4-rc2-MAPPER-M2M1-20201207
+[m2m2_bridge-6] [INFO] [1795636525.276612200] [m2m2_bridge]: limpar mapa: ok
+[m2m2_bridge-6] [INFO] [1795636525.278367060] [m2m2_bridge]: mapeamento LIGADO
+[scan_filter_node-3] [INFO] [1795636525.435023955] [scan_filter_temporal]: Filtro LiDAR pronto: /scan_raw_temporal -> /scan_temporal_front; inversao angular=inativa; intervalos bloqueados=0
+[scan_filter_node-4] [INFO] [1795636525.443405716] [scan_filter]: Filtro LiDAR pronto: /scan_raw -> /scan_front; inversao angular=inativa; intervalos bloqueados=0
+[mapa_limpo-7] [INFO] [1795636525.485856682] [mapa_limpo]: MAPA_LIMPO: sem zonas (nenhum arquivo); /map_nav = /map
+[command_imu_odometry_node-5] [INFO] [1795636525.568230872] [command_imu_odometry]: ODOM_TABELA: velocidade pela tabela medida; comando [0.02, 0.03, 0.05, 0.08, 0.12, 0.16, 0.2, 0.31] -> frente [0.1035, 0.1103, 0.1239, 0.1444, 0.1717, 0.1991, 0.2264, 0.3015] / lado [0.0621, 0.0662, 0.0743, 0.0866, 0.103, 0.1195, 0.1358, 0.1809] m/s, zona morta 0.005
+[command_imu_odometry_node-5] [INFO] [1795636525.568765220] [command_imu_odometry]: Odometria comando+BNO055 pronta: /cmd_vel + /imu/data -> /odom; TF odom -> base_link
+[command_imu_odometry_node-5] [WARN] [1795636525.576682420] [command_imu_odometry]: Aguardando a primeira mensagem da IMU
+[hardware_bridge_node-1] [INFO] [1795636526.526594599] [robo_hardware]: First serial RX after 1.505 s (32 bytes)
+[command_imu_odometry_node-5] [INFO] [1795636526.571606695] [command_imu_odometry]: Referencia inicial de yaw capturada
+[mapa_limpo-7] [INFO] [1795636535.878800075] [mapa_limpo]: MAPA_LIMPO: 0 celula(s) apagadas nas zonas
+[m2m2_bridge-6] [INFO] [1795636539.661910095] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636544.737960344] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[scan_filter_node-4] [WARN] [1795636544.770043575] [scan_filter]: New subscription discovered on topic '/scan_front', requesting incompatible QoS. No messages will be sent to it. Last incompatible policy: RELIABILITY
+[m2m2_bridge-6] [INFO] [1795636549.800603906] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636554.862213903] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636559.912924420] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636564.966589684] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636570.028891550] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636575.081031354] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636580.148735051] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636585.227723452] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636590.288914691] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636595.345884123] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636600.409993656] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636605.465163646] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636610.561560996] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636615.607986873] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636620.615875095] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636625.686856839] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636630.746392280] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636635.807077614] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636640.870158153] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636645.938429835] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636651.003989573] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636656.070151792] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636661.122626141] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636666.181552664] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636671.242266648] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636676.311563428] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636681.384206666] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636686.394804132] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636691.463158064] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636696.520589946] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636701.581418423] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636706.650384747] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636711.734491496] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636716.795727441] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636721.864362578] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636726.946020948] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636732.001866905] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636737.058597471] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636742.117839346] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636747.173974198] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636752.231601929] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636757.304183061] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636762.367654093] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636767.439006394] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636772.502379305] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636777.567417744] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636782.635770093] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636787.698388016] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636792.769121585] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636797.825845892] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636802.886755483] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636807.943991970] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636813.013209826] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636818.084105147] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636823.167016949] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636828.169900254] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636833.444790918] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636838.458460279] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636843.525693320] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636848.604473505] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636853.682191714] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636858.754783995] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636863.813990170] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636868.880747474] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636873.947235344] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636879.009944532] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636884.083379755] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636889.143581997] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636894.212993453] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636899.289748719] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636904.387638168] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636909.488134297] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636914.550033928] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636919.608821893] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636924.679181960] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636929.731002558] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636934.822929409] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636939.825207052] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636944.912312003] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636949.960415978] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636955.054233079] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636960.055526378] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636965.142093989] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636970.211310097] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636975.257254532] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636980.329915667] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636985.387596355] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636990.453560520] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795636995.508362917] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637000.587650210] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637005.651476250] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637010.710644640] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637015.765081717] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637020.851291601] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637025.921840475] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637030.981613305] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637036.047365773] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637041.110948659] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637046.198734976] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637051.265411715] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637056.342782908] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637061.400559513] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637066.470598563] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637071.531511384] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637076.595744342] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637081.606576274] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637086.666003705] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637091.738194478] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637096.802847192] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637101.883083789] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637106.942348570] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637111.999526907] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637117.067555917] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637122.151400432] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637127.208492955] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637132.291091651] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637137.365514262] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637142.432820758] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637147.494368924] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637152.552503004] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637157.630285444] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637162.705589331] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637167.771018642] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637172.840887337] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637177.913724823] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637182.970510645] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637188.043085198] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637193.102726860] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637198.159424975] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637203.214604404] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637208.274414328] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637213.356359568] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637218.431806592] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637223.495099028] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637228.565691396] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637233.565972083] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637238.569204904] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637243.636993037] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637248.706966136] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [INFO] [1795637253.714592445] [m2m2_bridge]: initialpose sensor x=2.590 y=0.595 yaw=90.0 graus: ok
+[m2m2_bridge-6] [ERROR] [1795637284.003993191] [m2m2_bridge]: Falha de comunicacao, reconectando: : RequestTimeOutException: request timeout
+[m2m2_bridge-6] [WARN] [1795637294.007105606] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionTimeOutException: connection timeout
+[m2m2_bridge-6] [WARN] [1795637303.209185722] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:113, message: No route to host
+[m2m2_bridge-6] [WARN] [1795637308.795040779] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637313.804095607] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637318.811837348] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637323.821138291] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637328.829874886] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637333.843274233] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637338.849150054] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637343.854776393] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637348.863819797] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637353.869613045] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637358.875956076] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637363.882750023] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637368.889848676] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637373.894940100] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637378.901160816] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637383.906844454] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637388.912394055] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637393.919546943] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637398.926632037] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637403.933273301] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637408.939479155] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637413.946013184] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637418.952014798] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637423.958847123] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637428.965230376] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637433.971156412] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637438.978275056] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637443.985915428] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637448.991926293] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637453.997598301] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637459.003443902] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637464.010669068] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637469.016426492] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637474.025835559] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637479.031676490] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637484.042068371] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637489.047803456] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637494.054051262] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637499.061503509] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637504.067003705] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637509.073824551] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637514.082033588] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637519.087738607] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637524.095805168] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637529.103141298] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637534.111313039] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637539.118534435] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637544.124359533] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637549.132531063] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637554.138768572] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637559.146094207] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637564.152180039] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637569.158409101] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637574.163956284] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637579.169440932] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637584.175223866] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637589.182892205] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637594.189591480] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637599.195348204] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637604.202330674] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637609.207881775] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637614.214335445] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637619.221574032] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637624.226971630] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637629.232727411] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637634.238951964] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637639.244986768] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637644.252116087] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637649.259234295] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637654.265021096] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637659.270256781] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[m2m2_bridge-6] [WARN] [1795637664.277900697] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[m2m2_bridge-6] [WARN] [1795637669.283707549] [m2m2_bridge]: Sem conexao com M2M2 192.168.11.1: : ConnectionFailException: Unknown error code:111, message: Connection refused
+[ERROR] [mapa_limpo-7]: process[mapa_limpo-7] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[ERROR] [m2m2_bridge-6]: process[m2m2_bridge-6] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[ERROR] [command_imu_odometry_node-5]: process[command_imu_odometry_node-5] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[ERROR] [scan_filter_node-4]: process[scan_filter_node-4] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[ERROR] [scan_filter_node-3]: process[scan_filter_node-3] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[ERROR] [static_transform_publisher-2]: process[static_transform_publisher-2] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[ERROR] [hardware_bridge_node-1]: process[hardware_bridge_node-1] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [mapa_limpo-7]: sending signal 'SIGTERM' to process[mapa_limpo-7]
+[INFO] [m2m2_bridge-6]: sending signal 'SIGTERM' to process[m2m2_bridge-6]
+[INFO] [command_imu_odometry_node-5]: sending signal 'SIGTERM' to process[command_imu_odometry_node-5]
+[INFO] [scan_filter_node-4]: sending signal 'SIGTERM' to process[scan_filter_node-4]
+[INFO] [scan_filter_node-3]: sending signal 'SIGTERM' to process[scan_filter_node-3]
+[INFO] [static_transform_publisher-2]: sending signal 'SIGTERM' to process[static_transform_publisher-2]
+[INFO] [hardware_bridge_node-1]: sending signal 'SIGTERM' to process[hardware_bridge_node-1]
+[m2m2_bridge-6] [INFO] [1795637672.332926596] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[hardware_bridge_node-1] [INFO] [1795637672.337662163] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-2] [INFO] [1795637672.339538976] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mapa_limpo-7] Traceback (most recent call last):
+[mapa_limpo-7]   File "/home/marcos/robo_jazzy_ws/ferramentas/subida_unica/mapa_limpo.py", line 105, in <module>
+[mapa_limpo-7]     sys.exit(main())
+[mapa_limpo-7]              ^^^^^^
+[mapa_limpo-7]   File "/home/marcos/robo_jazzy_ws/ferramentas/subida_unica/mapa_limpo.py", line 96, in main
+[mapa_limpo-7]     rclpy.spin(no)
+[mapa_limpo-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[mapa_limpo-7]     executor.spin_once()
+[mapa_limpo-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+[mapa_limpo-7]     self._spin_once_impl(timeout_sec)
+[mapa_limpo-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 907, in _spin_once_impl
+[mapa_limpo-7]     handler, entity, node = self.wait_for_ready_callbacks(
+[mapa_limpo-7]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[mapa_limpo-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 877, in wait_for_ready_callbacks
+[mapa_limpo-7]     return next(self._cb_iter)
+[mapa_limpo-7]            ^^^^^^^^^^^^^^^^^^^
+[mapa_limpo-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 785, in _wait_for_ready_callbacks
+[mapa_limpo-7]     raise ExternalShutdownException()
+[mapa_limpo-7] rclpy.executors.ExternalShutdownException
+[command_imu_odometry_node-5] Traceback (most recent call last):
+[command_imu_odometry_node-5]   File "/home/marcos/robo_jazzy_ws/install/robo_localization/lib/robo_localization/command_imu_odometry_node", line 332, in <module>
+[command_imu_odometry_node-5]     main()
+[command_imu_odometry_node-5]   File "/home/marcos/robo_jazzy_ws/install/robo_localization/lib/robo_localization/command_imu_odometry_node", line 322, in main
+[command_imu_odometry_node-5]     rclpy.spin(node)
+[command_imu_odometry_node-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[command_imu_odometry_node-5]     executor.spin_once()
+[command_imu_odometry_node-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+[command_imu_odometry_node-5]     self._spin_once_impl(timeout_sec)
+[command_imu_odometry_node-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 907, in _spin_once_impl
+[command_imu_odometry_node-5]     handler, entity, node = self.wait_for_ready_callbacks(
+[command_imu_odometry_node-5]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[command_imu_odometry_node-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 877, in wait_for_ready_callbacks
+[command_imu_odometry_node-5]     return next(self._cb_iter)
+[command_imu_odometry_node-5]            ^^^^^^^^^^^^^^^^^^^
+[command_imu_odometry_node-5]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 785, in _wait_for_ready_callbacks
+[command_imu_odometry_node-5]     raise ExternalShutdownException()
+[command_imu_odometry_node-5] rclpy.executors.ExternalShutdownException
+[INFO] [static_transform_publisher-2]: process has finished cleanly [pid 12377]
+[INFO] [hardware_bridge_node-1]: process has finished cleanly [pid 12376]
+[scan_filter_node-3] Traceback (most recent call last):
+[scan_filter_node-3]   File "/home/marcos/robo_jazzy_ws/install/robo_lidar/lib/robo_lidar/scan_filter_node", line 198, in <module>
+[scan_filter_node-3]     main()
+[scan_filter_node-3]   File "/home/marcos/robo_jazzy_ws/install/robo_lidar/lib/robo_lidar/scan_filter_node", line 188, in main
+[scan_filter_node-3]     rclpy.spin(node)
+[scan_filter_node-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[scan_filter_node-3]     executor.spin_once()
+[scan_filter_node-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+[scan_filter_node-3]     self._spin_once_impl(timeout_sec)
+[scan_filter_node-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 907, in _spin_once_impl
+[scan_filter_node-3]     handler, entity, node = self.wait_for_ready_callbacks(
+[scan_filter_node-3]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[scan_filter_node-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 877, in wait_for_ready_callbacks
+[scan_filter_node-3]     return next(self._cb_iter)
+[scan_filter_node-3]            ^^^^^^^^^^^^^^^^^^^
+[scan_filter_node-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 785, in _wait_for_ready_callbacks
+[scan_filter_node-3]     raise ExternalShutdownException()
+[scan_filter_node-3] rclpy.executors.ExternalShutdownException
+[ERROR] [command_imu_odometry_node-5]: process has died [pid 12380, exit code 1, cmd '/home/marcos/robo_jazzy_ws/install/robo_localization/lib/robo_localization/command_imu_odometry_node --ros-args -r __node:=command_imu_odometry --params-file /home/marcos/robo_jazzy_ws/install/robo_localization/share/robo_localization/config/localization.yaml'].
+[scan_filter_node-4] Traceback (most recent call last):
+[scan_filter_node-4]   File "/home/marcos/robo_jazzy_ws/install/robo_lidar/lib/robo_lidar/scan_filter_node", line 198, in <module>
+[scan_filter_node-4]     main()
+[scan_filter_node-4]   File "/home/marcos/robo_jazzy_ws/install/robo_lidar/lib/robo_lidar/scan_filter_node", line 188, in main
+[scan_filter_node-4]     rclpy.spin(node)
+[scan_filter_node-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[scan_filter_node-4]     executor.spin_once()
+[scan_filter_node-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+[scan_filter_node-4]     self._spin_once_impl(timeout_sec)
+[scan_filter_node-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 907, in _spin_once_impl
+[scan_filter_node-4]     handler, entity, node = self.wait_for_ready_callbacks(
+[scan_filter_node-4]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[scan_filter_node-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 877, in wait_for_ready_callbacks
+[scan_filter_node-4]     return next(self._cb_iter)
+[scan_filter_node-4]            ^^^^^^^^^^^^^^^^^^^
+[scan_filter_node-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 785, in _wait_for_ready_callbacks
+[scan_filter_node-4]     raise ExternalShutdownException()
+[scan_filter_node-4] rclpy.executors.ExternalShutdownException
+[ERROR] [mapa_limpo-7]: process has died [pid 12382, exit code 1, cmd 'python3 -u /home/marcos/robo_jazzy_ws/ferramentas/subida_unica/mapa_limpo.py'].
+[ERROR] [scan_filter_node-3]: process has died [pid 12378, exit code 1, cmd '/home/marcos/robo_jazzy_ws/install/robo_lidar/lib/robo_lidar/scan_filter_node --ros-args -r __node:=scan_filter_temporal --params-file /tmp/launch_params_jwtlcq7k --params-file /tmp/launch_params_yy15ogpd'].
+[ERROR] [scan_filter_node-4]: process has died [pid 12379, exit code 1, cmd '/home/marcos/robo_jazzy_ws/install/robo_lidar/lib/robo_lidar/scan_filter_node --ros-args -r __node:=scan_filter --params-file /home/marcos/robo_jazzy_ws/install/robo_lidar/share/robo_lidar/config/lidar_m2m2.yaml --params-file /tmp/launch_params_u3p75a4t'].
+[INFO] [m2m2_bridge-6]: process has finished cleanly [pid 12381]

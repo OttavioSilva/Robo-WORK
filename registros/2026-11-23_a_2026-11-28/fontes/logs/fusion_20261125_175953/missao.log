@@ -1,0 +1,10 @@
+Rota: MESA1 -> FINISH
+>>> MESA1 ...
+    MESA1 FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou) (83 s)
+    falhou: sigo para o FINISH
+>>> FINISH ...
+    FINISH FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou) (43 s)
+
+Total 126 s
+  MESA1      83 s  MESA1 FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)
+  FINISH     43 s  FINISH FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)

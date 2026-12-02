@@ -1,0 +1,1111 @@
+[INFO] [launch]: All log files can be found below /home/marcos/.ros/log/2026-11-24-13-19-54-793320-marcos-ThinkPad-E14-Gen-2-58000
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [hardware_bridge_node-1]: process started with pid [58039]
+[INFO] [static_transform_publisher-2]: process started with pid [58040]
+[INFO] [scan_filter_node-3]: process started with pid [58041]
+[INFO] [scan_filter_node-4]: process started with pid [58042]
+[INFO] [command_imu_odometry_node-5]: process started with pid [58043]
+[INFO] [async_slam_toolbox_node-6]: process started with pid [58044]
+[INFO] [mapa_limpo-7]: process started with pid [58045]
+[INFO] [scan_sem_giro-8]: process started with pid [58046]
+[static_transform_publisher-2] [INFO] [1795537195.562867315] [base_to_laser_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-2] translation: ('0.330000', '0.005000', '0.000000')
+[static_transform_publisher-2] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-2] from 'base_link' to 'laser_raw'
+[hardware_bridge_node-1] [INFO] [1795537195.638477617] [robo_hardware]: Mecanum+BNO055 bridge ready: port=/dev/serial/by-id/usb-1a86_USB_Serial-if00-port0 baud=500000 heading_hold=on
+[hardware_bridge_node-1] [INFO] [1795537195.641771767] [robo_hardware]: Serial connected: /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0; command TX starts after 5.0 s
+[async_slam_toolbox_node-6] [INFO] [1795537195.665514488] [slam_toolbox]: Node using stack size 40000000
+[async_slam_toolbox_node-6] [INFO] [1795537196.204429246] [slam_toolbox]: Configuring
+[async_slam_toolbox_node-6] [INFO] [1795537196.242142530] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[async_slam_toolbox_node-6] [INFO] [1795537196.243805751] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[INFO] [launch.user]: [LifecycleLaunch] Slamtoolbox node is activating.
+[async_slam_toolbox_node-6] [INFO] [1795537196.336095868] [slam_toolbox]: Activating
+[mapa_limpo-7] [INFO] [1795537196.914331907] [mapa_limpo]: MAPA_LIMPO: sem zonas (nenhum arquivo); /map_nav = /map
+[hardware_bridge_node-1] [INFO] [1795537197.142577647] [robo_hardware]: First serial RX after 1.501 s (32 bytes)
+[scan_filter_node-3] [INFO] [1795537197.192554925] [scan_filter_temporal]: Filtro LiDAR pronto: /scan_raw_temporal -> /scan_temporal_front; inversao angular=ativa; intervalos bloqueados=0
+[scan_filter_node-3] [INFO] [1795537197.194449990] [scan_filter_temporal]: CHAO_TRASEIRO: |angulo| >= 130 graus, retorno >= 1.05 m vira NaN (chao)
+[scan_filter_node-3] [INFO] [1795537197.196066095] [scan_filter_temporal]: CHAO_LADOS: 60 <= |angulo| < 130 graus, retorno >= 1.15 m vira NaN (chao)
+[command_imu_odometry_node-5] [INFO] [1795537197.565849168] [command_imu_odometry]: ODOM_TABELA: velocidade pela tabela medida; comando [0.02, 0.03, 0.05, 0.08, 0.12, 0.16, 0.2, 0.31] -> frente [0.1035, 0.1103, 0.1239, 0.1444, 0.1717, 0.1991, 0.2264, 0.3015] / lado [0.0621, 0.0662, 0.0743, 0.0866, 0.103, 0.1195, 0.1358, 0.1809] m/s, zona morta 0.005
+[command_imu_odometry_node-5] [INFO] [1795537197.568544268] [command_imu_odometry]: Odometria comando+BNO055 pronta: /cmd_vel + /imu/data -> /odom; TF odom -> base_link
+[command_imu_odometry_node-5] [WARN] [1795537197.570167925] [command_imu_odometry]: Aguardando a primeira mensagem da IMU
+[scan_sem_giro-8] [INFO] [1795537197.652521729] [scan_sem_giro]: SEM_MAPA_NO_GIRO: /scan_front -> /scan_slam sem giro (|wz| > 0.05 rad/s, espera 0.5 s)
+[scan_filter_node-4] [INFO] [1795537198.250275535] [scan_filter]: Filtro LiDAR pronto: /scan_raw -> /scan_front; inversao angular=ativa; intervalos bloqueados=0
+[scan_filter_node-4] [INFO] [1795537198.251474559] [scan_filter]: CHAO_TRASEIRO: |angulo| >= 130 graus, retorno >= 1.05 m vira NaN (chao)
+[scan_filter_node-4] [INFO] [1795537198.252895715] [scan_filter]: CHAO_LADOS: 60 <= |angulo| < 130 graus, retorno >= 1.15 m vira NaN (chao)
+[async_slam_toolbox_node-6] [INFO] [1795537198.382432235] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795537198.259 for reason 'discarding message because the queue is full'
+[command_imu_odometry_node-5] [INFO] [1795537199.282347110] [command_imu_odometry]: Referencia inicial de yaw capturada
+[async_slam_toolbox_node-6] Info: clipped range threshold to be within minimum and maximum range!
+[async_slam_toolbox_node-6] Registering sensor: [Custom Described Lidar]
+[mapa_limpo-7] [INFO] [1795537200.383107582] [mapa_limpo]: MAPA_LIMPO: 0 celula(s) apagadas nas zonas
+[async_slam_toolbox_node-6] [INFO] [1795537206.875940517] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795537206.645 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1795537209.819804561] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795537209.799 for reason 'discarding message because the queue is full'
+[scan_filter_node-4] [WARN] [1795537222.224046558] [scan_filter]: New subscription discovered on topic '/scan_front', requesting incompatible QoS. No messages will be sent to it. Last incompatible policy: RELIABILITY
+[scan_sem_giro-8] [INFO] [1795537227.622443618] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 189 scans para o SLAM, 0 cortados no giro, 0 sem IMU (passaram)
+[async_slam_toolbox_node-6] [INFO] [1795537250.514492305] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795537250.495 for reason 'discarding message because the queue is full'
+[scan_sem_giro-8] [INFO] [1795537257.623366389] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 382 scans para o SLAM, 0 cortados no giro, 0 sem IMU (passaram)
+[async_slam_toolbox_node-6] [INFO] [1795537263.895599166] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795537263.637 for reason 'discarding message because the queue is full'
+[scan_sem_giro-8] [INFO] [1795537287.622509829] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 575 scans para o SLAM, 0 cortados no giro, 0 sem IMU (passaram)
+[scan_sem_giro-8] [INFO] [1795537317.621922695] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 769 scans para o SLAM, 0 cortados no giro, 0 sem IMU (passaram)
+[scan_sem_giro-8] [INFO] [1795537347.622297717] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 963 scans para o SLAM, 0 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795537370.794661708] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795537370.828842696] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795537371.527684985] [robo_hardware]: Velocity command source timestamp invalid/stale
+[scan_sem_giro-8] [INFO] [1795537377.624519549] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 1157 scans para o SLAM, 0 cortados no giro, 0 sem IMU (passaram)
+[scan_sem_giro-8] [INFO] [1795537407.621868607] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 1351 scans para o SLAM, 0 cortados no giro, 0 sem IMU (passaram)
+[scan_sem_giro-8] [INFO] [1795537437.621838170] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 1546 scans para o SLAM, 0 cortados no giro, 0 sem IMU (passaram)
+[scan_sem_giro-8] [INFO] [1795537467.621606288] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 1741 scans para o SLAM, 0 cortados no giro, 0 sem IMU (passaram)
+[scan_sem_giro-8] [INFO] [1795537497.621440228] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 1936 scans para o SLAM, 0 cortados no giro, 0 sem IMU (passaram)
+[scan_sem_giro-8] [INFO] [1795537527.621518113] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 2127 scans para o SLAM, 3 cortados no giro, 0 sem IMU (passaram)
+[command_imu_odometry_node-5] [INFO] [1795537532.330899506] [command_imu_odometry]: Odometria zerada na pose atual
+[scan_sem_giro-8] [INFO] [1795537557.621990676] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 2303 scans para o SLAM, 21 cortados no giro, 0 sem IMU (passaram)
+[scan_sem_giro-8] [INFO] [1795537587.622464107] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 2444 scans para o SLAM, 75 cortados no giro, 0 sem IMU (passaram)
+[command_imu_odometry_node-5] [INFO] [1795537605.659745056] [command_imu_odometry]: Odometria zerada na pose atual
+[hardware_bridge_node-1] [WARN] [1795537605.891202633] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795537605.938264705] [robo_hardware]: Velocity command source timestamp invalid/stale
+[scan_sem_giro-8] [INFO] [1795537617.621436883] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 2554 scans para o SLAM, 158 cortados no giro, 0 sem IMU (passaram)
+[scan_sem_giro-8] [INFO] [1795537647.623603158] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 2719 scans para o SLAM, 187 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795537648.038456057] [robo_hardware]: Velocity command source timestamp invalid/stale
+[scan_sem_giro-8] [INFO] [1795537677.623450182] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 2915 scans para o SLAM, 187 cortados no giro, 0 sem IMU (passaram)
+[scan_sem_giro-8] [INFO] [1795537707.621731797] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 3048 scans para o SLAM, 187 cortados no giro, 0 sem IMU (passaram)
+[scan_sem_giro-8] [INFO] [1795537737.622859083] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 3145 scans para o SLAM, 187 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795537753.590509786] [robo_hardware]: Velocity command source timestamp invalid/stale
+[scan_sem_giro-8] [INFO] [1795537767.621554042] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 3291 scans para o SLAM, 234 cortados no giro, 0 sem IMU (passaram)
+[scan_sem_giro-8] [INFO] [1795537797.621702992] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 3487 scans para o SLAM, 234 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795537827.029376499] [robo_hardware]: Velocity command source timestamp invalid/stale
+[scan_sem_giro-8] [INFO] [1795537827.622819300] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 3640 scans para o SLAM, 276 cortados no giro, 0 sem IMU (passaram)
+[scan_sem_giro-8] [INFO] [1795537857.622108861] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 3835 scans para o SLAM, 276 cortados no giro, 0 sem IMU (passaram)
+[scan_sem_giro-8] [INFO] [1795537887.621860979] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4006 scans para o SLAM, 301 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795537894.528825253] [robo_hardware]: Velocity command source timestamp invalid/stale
+[scan_sem_giro-8] [INFO] [1795537917.622506801] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4118 scans para o SLAM, 383 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795537932.838471476] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795537941.631540546] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795537941.699558616] [robo_hardware]: Velocity command source timestamp invalid/stale
+[scan_sem_giro-8] [INFO] [1795537947.621533418] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4268 scans para o SLAM, 429 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795537967.828292155] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795537968.631427264] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795537974.635529284] [robo_hardware]: Velocity command source timestamp invalid/stale
+[scan_sem_giro-8] [INFO] [1795537977.622220033] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4392 scans para o SLAM, 499 cortados no giro, 0 sem IMU (passaram)
+[async_slam_toolbox_node-6] [INFO] [1795537996.352500993] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795537996.199 for reason 'discarding message because the queue is full'
+[hardware_bridge_node-1] [WARN] [1795537996.428925525] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795537997.641517003] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795537997.641670439] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795537997.641727669] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795537998.032399151] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795537998.126006163] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795538001.093996375] [robo_hardware]: Velocity command source timestamp invalid/stale
+[async_slam_toolbox_node-6] [INFO] [1795538001.555001965] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795538001.399 for reason 'discarding message because the queue is full'
+[hardware_bridge_node-1] [WARN] [1795538001.651259566] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795538001.655736129] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795538002.045915981] [robo_hardware]: Velocity command source timestamp invalid/stale
+[scan_sem_giro-8] [INFO] [1795538007.621896423] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4523 scans para o SLAM, 564 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538011.144624696] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795538011.406999754] [robo_hardware]: Velocity command source timestamp invalid/stale
+[async_slam_toolbox_node-6] [INFO] [1795538016.082282903] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795538016.075 for reason 'discarding message because the queue is full'
+[hardware_bridge_node-1] [WARN] [1795538016.154684355] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795538016.394502139] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795538016.615481359] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795538016.853658493] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795538016.876972031] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795538017.092359364] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795538017.928555265] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795538017.990540730] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795538018.040777554] [robo_hardware]: Velocity command source timestamp invalid/stale
+[hardware_bridge_node-1] [WARN] [1795538019.729424971] [robo_hardware]: Velocity command source timestamp invalid/stale
+[async_slam_toolbox_node-6] [INFO] [1795538025.974697505] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795538025.417 for reason 'discarding message because the queue is full'
+[command_imu_odometry_node-5] [WARN] [1795538035.633844045] [command_imu_odometry]: IMU voltou depois de 1.4 s: yaw da odom mantido
+[async_slam_toolbox_node-6] [INFO] [1795538036.319989321] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795538035.811 for reason 'discarding message because the queue is full'
+[command_imu_odometry_node-5] [WARN] [1795538037.198875551] [command_imu_odometry]: IMU voltou depois de 1.1 s: yaw da odom mantido
+[scan_sem_giro-8] [INFO] [1795538037.621559255] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4692 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[command_imu_odometry_node-5] [WARN] [1795538039.387495592] [command_imu_odometry]: IMU voltou depois de 1.1 s: yaw da odom mantido
+[async_slam_toolbox_node-6] [INFO] [1795538040.459946992] [slam_toolbox]: Message Filter dropping message: frame 'laser_raw' at time 1795538040.454 for reason 'discarding message because the queue is full'
+[scan_sem_giro-8] [INFO] [1795538067.621416901] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[scan_sem_giro-8] [INFO] [1795538097.621421315] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [ERROR] [1795538102.538861361] [robo_hardware]: Serial write failed on /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: Input/output error
+[hardware_bridge_node-1] [WARN] [1795538103.540596611] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538108.549528447] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538113.556609777] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538118.564636248] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538123.574582922] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538127.621631271] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538128.582623241] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538133.590627718] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538138.600601757] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538143.607419448] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538148.616594723] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538153.624606315] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538157.621397079] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538158.632598470] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538163.642591792] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538168.650630132] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538173.660593352] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538178.670607445] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538183.680591319] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538187.621415539] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538188.687569834] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538193.692612398] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538198.702570766] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538203.710707314] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538208.720586006] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538213.728801587] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538217.621432617] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538218.738634413] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538223.748864723] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538228.758592367] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538233.764573254] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538238.772623871] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538243.780602442] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538247.621556473] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538248.788668049] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538253.796591546] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538258.807351328] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538263.814626950] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538268.822602994] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538273.828617151] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538277.621466120] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538278.838665148] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538283.846943665] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538288.854602325] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538293.862572508] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538298.870624921] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538303.880588935] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538307.621371116] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538308.889377122] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538313.898572790] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538318.904571382] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538323.910617049] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538328.918584255] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538333.928216719] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538337.621442475] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538338.936607300] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538343.944572122] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538348.952602341] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538353.962615871] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538358.968819341] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538363.978591625] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538367.621418661] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538368.989808055] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538373.996620307] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538379.006601581] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538384.014617412] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538389.022573447] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538394.032629266] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538397.621415678] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538399.042694029] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538404.050619627] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538409.060587923] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538414.067810437] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538419.074765733] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538424.084590838] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538427.621829128] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538429.094607696] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538434.102622212] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538439.110598754] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538444.116580919] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538449.124594481] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538454.130588704] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538457.621455905] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538459.472608127] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538464.482606783] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538469.490621181] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538474.498607949] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538479.506709883] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538484.512649471] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538487.621658350] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538489.520603522] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538494.530618986] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538499.538619657] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538504.546714652] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538509.552636500] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538514.562605510] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538517.621435161] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538519.570627844] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538524.580607349] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538529.589599790] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538534.598607560] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538539.608675031] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538544.618611479] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538547.621515631] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538549.628619124] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538554.638639527] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538559.644650562] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538564.650633353] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538569.658564642] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538574.669543632] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538577.621510281] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538579.678594093] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538584.687286836] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538589.694608288] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538594.702592130] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538599.710658852] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538604.720589296] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538607.621769163] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538609.728830443] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538614.738622199] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538619.746618333] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538624.754626164] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538629.764585495] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538634.770632135] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538637.621450952] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538639.778647499] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538644.790212590] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538649.796658225] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538654.806946413] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538659.816680017] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538664.824577600] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538667.621515829] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538669.834689914] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538674.844567902] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538679.852620619] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538684.862578520] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538689.874583035] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538694.884624270] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538697.621371538] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538699.893252353] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538704.902595097] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538709.909292723] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538714.918610155] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538719.928378755] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538724.936584958] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538727.621563744] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538729.946681636] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538734.954751917] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538739.964606422] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538744.972616256] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538749.982578375] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538754.992611353] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538757.621399277] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538759.998570132] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538765.006634235] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538770.014603538] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538775.024570841] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538780.034598068] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538785.044571006] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538787.621730666] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538790.054608127] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538795.064603205] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538800.072645339] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538805.080682924] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538810.088669637] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538815.098582709] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538817.621412631] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538820.106615032] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538825.116601545] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538830.124583280] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538835.130648929] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538840.140628474] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538845.151301202] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538847.621504973] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538850.160589614] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538855.170635879] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538860.178614439] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538865.187295088] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538870.196594448] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538875.204597109] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538877.622404215] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538880.210610403] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538885.218615763] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538890.228079474] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538895.232607800] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538900.242564506] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538905.250627954] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538907.621559329] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538910.258587775] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538915.270001884] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538920.276621470] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538925.286597988] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538930.296580751] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538935.306615002] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538937.621449440] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538940.314664183] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538945.324596388] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538950.328826369] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538955.336590975] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538960.346586923] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538965.354604007] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538967.621558694] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795538970.364599246] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538975.374624809] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538980.384579973] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538985.392713446] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538990.402584570] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795538995.410672124] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795538997.621856284] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539000.420768924] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539005.428798673] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539010.438666983] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539015.447111033] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539020.456676367] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539025.466644065] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539027.621538756] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539030.473177357] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539035.482586093] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539040.494028885] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539045.502609771] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539050.509524793] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539055.518599357] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539057.621358980] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539060.527259529] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539065.536593552] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539070.544563326] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539075.552625849] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539080.562562791] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539085.568705598] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539087.621450180] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539090.576589115] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539095.584648832] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539100.594612048] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539105.602600321] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539110.610667425] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539115.620608943] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539117.621426586] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539120.630570420] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539125.640679095] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539130.649201771] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539135.654594509] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539140.664571892] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539145.672995823] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539147.621677472] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539150.682616132] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539155.690621296] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539160.700586412] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539165.710628890] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539170.720601907] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539175.728905489] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539177.621390674] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539180.736590479] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539185.744574715] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539190.750636233] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539195.760619707] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539200.766941156] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539205.774598539] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539207.621516658] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539210.784700366] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539215.794607770] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539220.802615218] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539225.812629551] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539230.820642371] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539235.830583718] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539237.621413864] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539240.838640150] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539245.848702654] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539250.858590541] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539255.866726213] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539260.872692015] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539265.882612552] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539267.621688489] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539270.890754004] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539275.898627922] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539280.906839625] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539285.914633355] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539290.924588137] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539295.932616103] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539297.621876497] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539300.942594050] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539305.949430103] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539310.958614460] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539315.968612626] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539320.976575578] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539325.984749838] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539327.621503796] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539330.994604776] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539336.002572122] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539341.009713484] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539346.016625291] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539351.026664671] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539356.034607111] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539357.622031824] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539361.042599130] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539366.050608757] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539371.060599259] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539376.067743186] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539381.076590171] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539386.084616511] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539387.621545883] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539391.092782499] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539396.100630965] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539401.110834940] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539406.120642946] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539411.127472358] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539416.132622704] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539417.621415708] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539421.140578428] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539426.148908871] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539431.152591139] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539436.162580461] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539441.170753745] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539446.180601579] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539447.621739633] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539451.188731045] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539456.196600449] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539461.204562088] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539466.214601228] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539471.224595763] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539476.230577226] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539477.621429475] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539481.240572816] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539486.250668707] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539491.258591269] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539496.266736555] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539501.274587626] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539506.284588307] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539507.621453490] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539511.292602643] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539516.298569526] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539521.306682890] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539526.312623198] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539531.320594084] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539536.330624943] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539537.621497179] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539541.340572150] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539546.348873911] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539551.354601520] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539556.364562210] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539561.370596793] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539566.380603630] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539567.621507729] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539571.392605318] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539576.402608616] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539581.408890658] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539586.416779210] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539591.424635808] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539596.432709810] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539597.621396891] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539601.442582281] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539606.449412931] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539611.458618857] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539616.468619046] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539621.476648044] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539626.486817876] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539627.621914029] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539631.496599620] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539636.504646901] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539641.512613836] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539646.520602850] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539651.529024620] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539656.536574920] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539657.622123302] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539661.544597230] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539666.552589620] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539671.562576046] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539676.572623672] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539681.582650961] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539686.590652012] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539687.621509416] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539691.600574157] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539696.608624133] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539701.616601374] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539706.626837310] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539711.632611055] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539716.642573989] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539717.621386931] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539721.650619154] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539726.660653106] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539731.670592126] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539736.678729362] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539741.688644608] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539746.698592482] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539747.621560514] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539751.704607776] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539756.712632208] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539761.722577473] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539766.729741033] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539771.738650170] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539776.746624163] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539777.621405336] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539781.752677834] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539786.762600510] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539791.770642081] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539796.780596261] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539801.789050248] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539806.796584312] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539807.621548273] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539811.806696729] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539816.814734300] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539821.824600690] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539826.834612160] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539831.844570044] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539836.848776207] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539837.621519415] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539841.856577545] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539846.866653416] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539851.874582887] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539856.884590735] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539861.894652234] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539866.904597072] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539867.622013671] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539871.914606042] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539876.924653076] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539881.930625231] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539886.940593578] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539891.948981845] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539896.954611446] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539897.621414091] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539901.964601234] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539906.970634614] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539911.976592515] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539916.986632858] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539921.994612913] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539927.004644999] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539927.621735832] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539932.012635118] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539937.020601842] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539942.028745623] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539947.034600276] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539952.042678154] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539957.050631553] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539957.621515718] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539962.060607124] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539967.069303052] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539972.078591953] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539977.088420441] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539982.098593575] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539987.106810208] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795539987.621538701] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795539992.112621856] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795539997.122598271] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540002.132623962] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540007.142600484] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540012.152625954] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540017.162599229] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540017.621422873] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540022.172590772] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540027.182579217] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540032.194625579] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540037.204645126] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540042.214624637] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540047.224578773] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540047.621692678] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540052.236615933] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540057.244596912] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540062.254602237] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540067.264646561] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540072.270608252] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540077.278568996] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540077.621400401] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540082.288036171] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540087.296576769] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540092.306991263] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540097.312576800] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540102.322594892] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540107.329603803] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540107.621741427] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540112.336672111] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540117.346676494] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540122.352711848] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540127.360601944] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540132.369144019] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540137.378599544] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540137.621353870] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540142.389575704] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540147.398689203] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540152.406711573] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540157.414609158] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540162.424589875] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540167.430581351] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540167.621427381] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540172.440577053] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540177.449351312] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540182.458592265] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540187.466706369] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540192.470612798] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540197.476638444] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540197.621526268] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540202.484596436] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540207.492785603] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540212.502568470] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540217.510621293] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540222.520571607] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540227.526723739] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540227.621716320] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540232.534643902] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540237.544584047] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540242.554612806] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540247.564578094] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540252.572622973] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540257.582642342] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540257.621469272] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540262.592634996] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540267.602571759] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540272.609070134] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540277.618577633] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540282.626616319] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540287.621556750] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540287.629022965] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540292.634622515] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540297.644568196] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540302.652622587] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540307.662567782] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540312.672621422] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540317.621395930] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540317.680585768] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540322.688984796] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540327.696603988] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540332.704648998] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540337.712628921] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540342.722631275] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540347.622183767] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540347.729940293] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540352.738573759] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540357.748617767] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540362.756593482] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540367.766984338] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540372.774602511] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540377.621557703] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540377.784590110] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540382.790751563] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540387.798733022] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540392.806661316] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540397.816619584] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540402.822574261] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540407.621479464] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540407.832619479] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540412.840604582] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540417.850612691] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540422.860646596] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540427.869082119] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540432.878569109] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540437.621405004] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540437.889435354] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540442.898570947] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540447.906682525] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540452.914612660] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540457.924622876] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540462.930629212] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540467.621834949] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540467.940603905] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540472.949420283] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540477.956586987] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540482.964567322] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540487.974623800] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540492.982589825] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540497.621390750] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540497.990638162] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540503.000569728] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540508.008599030] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540513.014707371] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540518.024598448] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540523.030639489] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540527.621947613] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540528.038660706] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540533.048923111] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540538.058685503] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540543.066663007] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540548.072905303] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540553.080618382] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540557.621992389] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540558.090082601] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540563.098582531] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540568.108899193] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540573.114595910] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540578.124619689] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540583.134599091] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540587.622019837] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540588.142573204] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540593.152630704] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540598.162598879] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540603.170274500] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540608.178638915] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540613.184964040] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540617.621494747] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540618.192634556] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540623.202590380] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540628.210601854] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540633.218590165] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540638.229598344] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540643.236606429] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540647.621603957] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540648.244613610] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540653.252603938] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540658.260605638] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540663.269388569] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540668.276710335] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540673.284621315] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540677.621381091] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540678.292754460] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540683.300583902] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540688.308773672] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540693.314597192] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540698.322699668] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540703.330655795] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540707.621472172] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540708.340578260] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540713.348260050] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540718.356611093] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540723.366633906] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540728.372606087] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540733.380632421] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540737.621501924] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540738.388650730] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540743.396596219] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540748.404628055] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540753.410695342] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540758.418579923] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540763.426752281] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540767.621584497] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540768.434597037] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540773.442604103] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540778.448627270] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540783.458602647] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540788.467987797] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540793.474625978] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540797.621450339] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540798.484583517] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540803.494611679] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540808.504601241] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540813.514707966] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540818.522570539] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540823.532642442] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540827.622094428] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540828.542566486] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540833.550616309] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540838.560592466] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540843.568820705] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540848.576588657] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540853.582634447] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540857.621500617] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540858.590610620] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540863.598594942] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540868.606632241] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540873.614597303] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540878.622646089] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540883.630568345] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540887.621546524] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540888.640578969] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540893.650714445] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540898.658595632] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540903.669476183] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540908.676602877] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540913.686644984] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540917.621405793] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540918.694783523] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540923.700644997] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540928.711388207] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540933.720572074] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540938.730618057] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540943.738625693] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540947.621651548] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540948.748647256] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540953.758593606] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540958.766799802] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540963.774595595] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540968.784586246] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540973.792629965] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795540977.621539666] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795540978.802687869] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540983.812620790] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540988.820594398] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540993.827731831] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795540998.832622734] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541003.840575858] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541007.621481178] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541008.852631585] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541013.860661363] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541018.868618759] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541023.876586043] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541028.882595190] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541033.888920649] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541037.621416296] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541038.896712839] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541043.904593830] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541048.909189522] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541053.918574876] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541058.926648654] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541063.934629568] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541067.621506212] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541068.942595558] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541073.952615192] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541078.962577327] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541083.972612244] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541088.980592025] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541093.990824972] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541097.621995500] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541098.998641463] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541104.006909463] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541109.012618065] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541114.020709615] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541119.029479926] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541124.038654327] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541127.621629852] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541129.044666848] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541134.052613878] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541139.062574002] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541144.070673939] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541149.080590932] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541154.087362998] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541157.621464830] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541159.090690885] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541164.098609688] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541169.108630691] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541174.114573728] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541179.124602651] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541184.132621393] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541187.621513422] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541189.142698955] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541194.152677667] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541199.160606929] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541204.168853207] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541209.178568353] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541214.184632780] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541217.621444358] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541219.192602892] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541224.202601228] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541229.210846795] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541234.220691263] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541239.228965494] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541244.238624935] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541247.621779843] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541249.246714639] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541254.252606973] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541259.260594628] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541264.267472420] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541269.272672547] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541274.280602148] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541277.621566246] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541279.290630239] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541284.300570934] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541289.309063246] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541294.316659982] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541299.327744368] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541304.332627999] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541307.621512063] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541309.340598732] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541314.348627682] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541319.360595774] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541324.366611105] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541329.376579150] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541334.388076247] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541337.621515676] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541339.392808568] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541344.400605590] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541349.409790464] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541354.416605702] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541359.424608199] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541364.432602810] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541367.621877781] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541369.442593402] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541374.451091109] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541379.460622237] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541384.466692802] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541389.472598238] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541394.482635547] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541397.621536893] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541399.489545931] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541404.496616043] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541409.504602442] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541414.512623875] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541419.522596659] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541424.529375490] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541427.621444433] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541429.538619530] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541434.548602292] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541439.556653727] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541444.566827058] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541449.574623473] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541454.584582307] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541457.621439380] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541459.593736936] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541464.600593190] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541469.606748216] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541474.618575611] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541479.628735158] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541484.638631561] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541487.621564986] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541489.646719423] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541494.654627221] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541499.664595555] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541504.668620911] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541509.676598596] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541514.686622755] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541517.621459883] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541519.696593052] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541524.704609194] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541529.714604101] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541534.724627999] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541539.734620475] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541544.742596565] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541547.621521581] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541549.751364251] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541554.760590788] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541559.768621996] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541564.778586250] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541569.786814328] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541574.796593379] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541577.621389180] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541579.804570742] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541584.809514961] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541589.818596993] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541594.828626043] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541599.838621640] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541604.846604089] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541607.621598904] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541609.856567907] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541614.864572816] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541619.870614423] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541624.878577750] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541629.887778819] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541634.896586665] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541637.621616824] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541639.906634945] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541644.914602468] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541649.922605144] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541654.930624117] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541659.938654749] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541664.950625258] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541667.621658793] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541669.958586824] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541674.968633310] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541679.978572757] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541684.988936238] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541689.996586971] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541695.004610029] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541697.621397906] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541700.012676944] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541705.020572934] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541710.029808930] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541715.038613493] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541720.046593166] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541725.056606792] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541727.621475267] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541730.064576373] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541735.070639112] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541740.078564461] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541745.086818315] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541750.094610274] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541755.104569112] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541757.621446544] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541760.110677158] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541765.120575032] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541770.130179184] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541775.138631593] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541780.146606292] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541785.149960700] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541787.622147862] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541790.158582673] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541795.168625339] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541800.176598069] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541805.186638055] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541810.196603730] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541815.206891064] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541817.621477916] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541820.216594621] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541825.224664054] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541830.230559783] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541835.240574787] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541840.250778519] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541845.258580596] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541847.621414096] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541850.264645608] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541855.274621287] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541860.284709074] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541865.294605598] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541870.304570901] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541875.314593673] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541877.621415976] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541880.324605944] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541885.332600754] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541890.340625235] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541895.349049047] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541900.354629446] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541905.364612182] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541907.621715139] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541910.374604143] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541915.384605858] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541920.390633945] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541925.398594194] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541930.408773884] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541935.416610148] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541937.621486711] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541940.424612562] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541945.432616236] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541950.442603995] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541955.450611393] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541960.460585629] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541965.467639718] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541967.621843281] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795541970.472723006] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541975.480617869] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541980.490626181] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541985.500568626] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541990.508633304] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795541995.518574121] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795541997.621440599] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795542000.526660987] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542005.532624673] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542010.542657577] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542015.552666925] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542020.562586388] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542025.570613681] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795542027.621456162] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795542030.578649666] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542035.588253445] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542040.596728506] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542045.602613474] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542050.610967009] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542055.620605272] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795542057.621433033] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795542060.630574194] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542065.640567706] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542070.650134290] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542075.658736333] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542080.668690603] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542085.678598755] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795542087.621592048] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795542090.686686702] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542095.694611855] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542100.704570238] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542105.714605949] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542110.722603990] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542115.728626920] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795542117.621521750] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795542120.738642666] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542125.746865734] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542130.756629146] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542135.767117105] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542140.774600687] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542145.782583651] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795542147.621452064] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795542150.792646344] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542155.802570633] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542160.810622505] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542165.820573328] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542170.830565818] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542175.838611877] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795542177.621424098] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795542180.849108823] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542185.856591225] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542190.866774722] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542195.874612211] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542200.882587347] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542205.890621698] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795542207.621702389] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795542210.900578545] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542215.906725687] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542220.916610035] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542225.924575806] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542230.934598317] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542235.944615035] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795542237.621442681] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795542240.950229376] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542245.954613255] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542250.962576081] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542255.970610897] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542260.980592491] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542265.989328091] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795542267.621481748] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795542270.998580451] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542276.004597824] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542281.014576412] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542286.024597067] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542291.032620267] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542296.042576974] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795542297.621375736] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795542301.051901401] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542306.060581827] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542311.067763935] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542316.074608151] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542321.084587214] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542326.094601820] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[scan_sem_giro-8] [INFO] [1795542327.621597688] [scan_sem_giro]: SEM_MAPA_NO_GIRO: 4827 scans para o SLAM, 586 cortados no giro, 0 sem IMU (passaram)
+[hardware_bridge_node-1] [WARN] [1795542331.102651859] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542336.110654337] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory
+[hardware_bridge_node-1] [WARN] [1795542341.120576752] [robo_hardware]: Unable to open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: No such file or directory

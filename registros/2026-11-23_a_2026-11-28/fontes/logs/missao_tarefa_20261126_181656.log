@@ -1,0 +1,29 @@
+Tarefa BMT: WS_9->WS09, WS_10->WS10
+ 1. ir ate WS10
+ 2. pegar [6] em WS10
+ 3. ir ate WS09
+ 4. soltar [6] em WS09
+ 5. ir ate WS10
+ 6. pegar [25] em WS10
+ 7. ir ate WS09
+ 8. soltar [25] em WS09
+ 9. ir ate WS10
+10. pegar [27] em WS10
+11. ir ate WS09
+12. soltar [27] em WS09
+13. ir ate FINISH
+Alturas: {'WS09': 0.1, 'WS10': 0.1} | folga na mesa: 7 cm
+
+>>> indo para WS10 ...
+<<< WS10 SUCESSO folga=9.1cm ang=+0.5 centro=+1.8cm
+    avanco: folga 8.2 cm, alvo 7.0 cm
+    avanco: pulso 1 -> folga 7.1 cm
+    avanco: fim com folga 7.1 cm (andou 1.2 cm)
+    camera: cubo 6 IDENTIFICADO
+    pegada 1 de 2 do cubo 6...
+    sem resposta da coleta em 150 s
+!!! garra sem resposta: braco em estado desconhecido, paro a tarefa aqui
+
+===== RESUMO (227 s, limite da prova 360 s) =====
+  ir     WS10   SUCESSO
+  pegar  WS10   6: garra sem resposta

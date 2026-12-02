@@ -1,0 +1,66 @@
+data_da_execucao	execucao	origem	arquivo	linha_inicial	tentativas_com_resultado	falhas_de_trajeto	falhas_com_lidar_parado	ultimo_resultado_FINISH	fora_do_mapa	coleta_falhou	visao_sem_alvo	varredura_indisponivel	localizar_sem_scan_odom	localizacao_ambigua	interrupcao_explicita
+2026-11-25	fusion_20261125_175953	console de missão	logs/fusion_20261125_175953/missao.log	1	2	2	0	falha	0	0	0	0	0	0	0
+2026-11-26	missao_bmt_125113	console de missão	logs/missao_bmt_125113.txt	1	1	0	0	sem resultado FINISH	0	1	0	0	0	0	0
+2026-11-26	missao_bmt_125632	console de missão	logs/missao_bmt_125632.txt	1	2	1	0	sem resultado FINISH	0	1	0	0	0	0	0
+2026-11-26	missao_cubo10_101237	console de missão	logs/missao_cubo10_101237.txt	1	2	0	0	sucesso	0	0	0	0	0	0	0
+2026-11-26	missao_direita_121015	console de missão	logs/missao_direita_121015.txt	1	1	0	0	sem resultado FINISH	0	0	0	0	0	0	1
+2026-11-28	eventos_20261128_090238	eventos avulsos	logs/missao_eventos.jsonl	1	0	0	0	sem resultado FINISH	0	0	0	1	0	0	1
+2026-11-28	eventos_20261128_090502	eventos avulsos	logs/missao_eventos.jsonl	8	0	0	0	sem resultado FINISH	0	0	0	1	1	0	1
+2026-11-28	eventos_20261128_090841	eventos avulsos	logs/missao_eventos.jsonl	12	0	0	0	sem resultado FINISH	0	0	0	1	1	0	1
+2026-11-26	missao_ilha_122458	console de missão	logs/missao_ilha_122458.txt	1	1	1	0	sem resultado FINISH	0	0	0	0	0	0	0
+2026-11-26	missao_mesa2_090129	console de missão	logs/missao_mesa2_090129.txt	1	1	1	0	sem resultado FINISH	0	0	0	0	0	0	0
+2026-11-26	missao_mesa2_091110	console de missão	logs/missao_mesa2_091110.txt	1	2	1	0	falha	0	0	0	0	0	0	0
+2026-11-26	missao_mesa2_092627	console de missão	logs/missao_mesa2_092627.txt	1	2	0	0	sucesso	0	0	0	0	0	0	0
+2026-11-26	missao_pegar10_102235	console de missão	logs/missao_pegar10_102235.txt	1	2	0	0	sucesso	0	1	0	0	0	0	0
+2026-11-26	missao_pegar10_103008	console de missão	logs/missao_pegar10_103008.txt	1	2	1	1	falha	0	1	0	0	0	0	0
+2026-11-26	missao_pegar10_110128	console de missão	logs/missao_pegar10_110128.txt	1	2	0	0	sucesso	0	0	0	0	0	0	0
+2026-11-26	missao_seq_042259	console de missão	logs/missao_seq_042259.txt	1	0	0	0	sem resultado FINISH	0	0	0	0	0	0	0
+2026-11-26	missao_seq_043330	console de missão	logs/missao_seq_043330.txt	1	2	2	0	sem resultado FINISH	0	0	0	0	0	0	0
+2026-11-26	missao_seq_044059	console de missão	logs/missao_seq_044059.txt	1	2	2	0	sem resultado FINISH	0	0	0	0	0	0	0
+2026-11-26	missao_seq_044417	console de missão	logs/missao_seq_044417.txt	1	2	0	0	sem resultado FINISH	0	0	0	0	0	0	0
+2026-11-26	missao_tarefa_20261126_181413	console de missão	logs/missao_tarefa_20261126_181413.log	1	0	0	0	sem resultado FINISH	0	0	0	0	0	0	0
+2026-11-26	missao_tarefa_20261126_181656	console de missão	logs/missao_tarefa_20261126_181656.log	1	1	0	0	sem resultado FINISH	0	1	0	0	0	0	0
+2026-11-26	missao_treino_113059	console de missão	logs/missao_treino_113059.txt	1	1	0	0	sem resultado FINISH	0	0	0	0	0	0	0
+2026-11-26	missao_ws03_122925	console de missão	logs/missao_ws03_122925.txt	1	2	1	0	falha	0	0	0	0	0	0	0
+2026-11-26	missao_ws04_121956	console de missão	logs/missao_ws04_121956.txt	1	2	0	0	sucesso	0	0	0	0	0	0	0
+2026-11-26	missao_ws05_093501	console de missão	logs/missao_ws05_093501.txt	1	0	0	0	sem resultado FINISH	0	0	0	0	0	0	1
+2026-11-26	missao_ws05_094059	console de missão	logs/missao_ws05_094059.txt	1	2	1	0	falha	0	0	0	0	0	0	0
+2026-11-26	missao_ws05_095042	console de missão	logs/missao_ws05_095042.txt	1	2	0	0	sucesso	0	0	0	0	0	0	0
+2026-11-26	missao_ws2_042018	console de missão	logs/missao_ws2_042018.txt	1	2	2	0	sem resultado FINISH	0	0	0	0	0	0	0
+2026-11-26	missao_ws_041634	console de missão	logs/missao_ws_041634.txt	1	1	1	0	sem resultado FINISH	0	0	0	0	0	0	1
+2026-11-26	missao_20261126_220648	simulação explícita	logs/painel/missao_20261126_220648/saida.log	1	7	3	0	sucesso	0	0	0	0	0	0	0
+2026-11-26	missao_20261126_230959	painel	logs/painel/missao_20261126_230959/saida.log	1	3	3	0	falha	0	0	0	0	0	0	0
+2026-11-26	missao_20261126_234404	painel	logs/painel/missao_20261126_234404/saida.log	1	3	3	0	falha	0	0	1	0	0	0	0
+2026-11-26	missao_20261126_234838	painel	logs/painel/missao_20261126_234838/saida.log	1	2	1	0	sucesso	0	1	0	0	0	0	0
+2026-11-26	missao_20261126_235737	painel	logs/painel/missao_20261126_235737/saida.log	1	2	1	0	sucesso	0	0	1	0	0	0	0
+2026-11-27	missao_20261127_000025	painel	logs/painel/missao_20261127_000025/saida.log	1	3	3	0	falha	0	0	1	0	0	0	0
+2026-11-27	missao_20261127_101100	painel	logs/painel/missao_20261127_101100/saida.log	1	0	0	0	sem resultado FINISH	1	0	0	0	0	0	0
+2026-11-27	missao_20261127_102250	painel	logs/painel/missao_20261127_102250/saida.log	1	5	4	2	falha	0	0	1	0	0	0	0
+2026-11-27	missao_20261127_111440	painel	logs/painel/missao_20261127_111440/saida.log	1	1	0	0	sem resultado FINISH	0	0	1	0	0	0	0
+2026-11-27	missao_20261127_112104	painel	logs/painel/missao_20261127_112104/saida.log	1	5	4	2	falha	0	1	1	0	0	0	0
+2026-11-27	missao_20261127_114310	painel	logs/painel/missao_20261127_114310/saida.log	1	3	2	2	sem resultado FINISH	0	1	1	0	1	1	0
+2026-11-27	missao_20261127_132227	painel	logs/painel/missao_20261127_132227/saida.log	1	4	0	0	sucesso	0	0	1	0	0	1	0
+2026-11-27	missao_20261127_134004	painel	logs/painel/missao_20261127_134004/saida.log	1	6	2	2	falha	0	1	0	0	1	1	0
+2026-11-27	missao_20261127_145814	painel	logs/painel/missao_20261127_145814/saida.log	1	0	0	0	sem resultado FINISH	1	0	0	0	0	0	0
+2026-11-27	missao_20261127_180832	painel	logs/painel/missao_20261127_180832/saida.log	1	6	4	4	falha	0	0	1	0	1	1	0
+2026-11-28	missao_20261128_112832	painel	logs/painel/missao_20261128_112832/saida.log	1	0	0	0	sem resultado FINISH	1	0	0	0	0	0	0
+2026-11-28	missao_20261128_112849	painel	logs/painel/missao_20261128_112849/saida.log	1	0	0	0	sem resultado FINISH	1	0	0	0	0	0	0
+2026-11-28	missao_20261128_112937	painel	logs/painel/missao_20261128_112937/saida.log	1	0	0	0	sem resultado FINISH	1	0	0	0	0	0	0
+2026-11-28	missao_20261128_113019	painel	logs/painel/missao_20261128_113019/saida.log	1	0	0	0	sem resultado FINISH	1	0	0	0	0	0	0
+2026-11-28	missao_20261128_113042	painel	logs/painel/missao_20261128_113042/saida.log	1	0	0	0	sem resultado FINISH	1	0	0	0	0	0	0
+2026-11-28	missao_20261128_113048	painel	logs/painel/missao_20261128_113048/saida.log	1	0	0	0	sem resultado FINISH	1	0	0	0	0	0	0
+2026-11-28	missao_20261128_113210	painel	logs/painel/missao_20261128_113210/saida.log	1	0	0	0	sem resultado FINISH	1	0	0	0	0	0	0
+2026-11-28	missao_20261128_113221	painel	logs/painel/missao_20261128_113221/saida.log	1	0	0	0	sem resultado FINISH	1	0	0	0	0	0	0
+2026-11-28	missao_20261128_113244	painel	logs/painel/missao_20261128_113244/saida.log	1	0	0	0	sem resultado FINISH	1	0	0	0	0	0	0
+2026-11-28	missao_20261128_132752	painel	logs/painel/missao_20261128_132752/saida.log	1	1	1	1	sem resultado FINISH	0	0	1	1	0	1	0
+2026-11-28	missao_20261128_133200	painel	logs/painel/missao_20261128_133200/saida.log	1	4	1	0	sucesso	0	1	0	1	0	1	0
+2026-11-28	missao_20261128_134955	painel	logs/painel/missao_20261128_134955/saida.log	1	0	0	0	sem resultado FINISH	0	0	0	0	0	1	0
+2026-11-28	missao_20261128_135327	painel	logs/painel/missao_20261128_135327/saida.log	1	2	2	1	sem resultado FINISH	0	0	1	0	1	1	0
+2026-11-28	missao_20261128_141329	painel	logs/painel/missao_20261128_141329/saida.log	1	0	0	0	sem resultado FINISH	0	0	0	1	0	1	0
+2026-11-28	missao_20261128_141810	painel	logs/painel/missao_20261128_141810/saida.log	1	4	4	3	falha	0	0	1	1	1	1	0
+2026-11-28	missao_20261128_151448	painel	logs/painel/missao_20261128_151448/saida.log	1	4	4	2	falha	0	0	1	1	1	1	0
+2026-11-28	missao_20261128_153258	painel	logs/painel/missao_20261128_153258/saida.log	1	4	2	1	falha	0	0	0	1	1	1	0
+2026-11-28	missao_20261128_154750	painel	logs/painel/missao_20261128_154750/saida.log	1	2	0	0	sucesso	0	0	1	1	0	1	0
+2026-11-28	missao_20261128_160009	painel	logs/painel/missao_20261128_160009/saida.log	1	3	0	0	sucesso	0	0	1	1	0	1	0
+2026-11-28	missao_20261128_184922	painel	logs/painel/missao_20261128_184922/saida.log	1	0	0	0	sem resultado FINISH	0	0	0	1	0	1	0
+2026-11-28	missao_20261128_185348	painel	logs/painel/missao_20261128_185348/saida.log	1	11	6	3	falha	0	0	1	1	1	1	0
