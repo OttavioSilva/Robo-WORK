@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>robo_localization</name>
+  <version>0.1.0</version>
+  <description>Filtro EKF da odometria mecanum; IMU apenas diagnostica.</description>
+  <maintainer email="otavio@example.com">Otavio</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>robot_localization</exec_depend>
+  <exec_depend>robo_odometry</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

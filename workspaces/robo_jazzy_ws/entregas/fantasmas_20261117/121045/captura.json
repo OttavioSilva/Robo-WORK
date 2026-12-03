@@ -1,0 +1,89 @@
+{
+  "counts": {
+    "/scan_front": 62,
+    "/scan_nav": 62,
+    "/map": 6,
+    "/scan_raw": 50,
+    "/global_costmap/costmap_raw": 7,
+    "/global_costmap/static_layer_raw": 7,
+    "/global_costmap/obstacle_layer_raw": 7,
+    "/local_costmap/costmap_raw": 11
+  },
+  "/scan_front": {
+    "frame": "laser_raw",
+    "age_s": 0.03433041236120604
+  },
+  "/scan_nav": {
+    "frame": "laser_raw",
+    "age_s": 0.04461507460791014
+  },
+  "/map": {
+    "frame": "map",
+    "age_s": 0.36415318700048827,
+    "size": [
+      250,
+      267
+    ],
+    "nonzero": 3948,
+    "lethal": 3948
+  },
+  "/scan_raw": {
+    "frame": "laser_raw",
+    "age_s": 0.05407242438513182
+  },
+  "/global_costmap/costmap_raw": {
+    "frame": "map",
+    "age_s": 0.2599899484443359,
+    "size": [
+      250,
+      267
+    ],
+    "nonzero": 62965,
+    "lethal": 4242
+  },
+  "/global_costmap/static_layer_raw": {
+    "frame": "map",
+    "age_s": 0.26653273557385254,
+    "size": [
+      250,
+      267
+    ],
+    "nonzero": 47266,
+    "lethal": 3948
+  },
+  "/global_costmap/obstacle_layer_raw": {
+    "frame": "map",
+    "age_s": 0.2710462228060303,
+    "size": [
+      250,
+      267
+    ],
+    "nonzero": 48027,
+    "lethal": 476
+  },
+  "/local_costmap/costmap_raw": {
+    "frame": "odom",
+    "age_s": 0.12653836764404297,
+    "size": [
+      60,
+      60
+    ],
+    "nonzero": 3040,
+    "lethal": 180
+  },
+  "map_base_link": {
+    "x": 0.24055083889498213,
+    "y": 0.17948197278316674,
+    "yaw": 0.04566643193257445
+  },
+  "map_odom": {
+    "x": -0.06821701706544823,
+    "y": -0.27029830579011,
+    "yaw": 0.02058605058141467
+  },
+  "base_link_laser_raw": {
+    "x": 0.33,
+    "y": 0.005,
+    "yaw": 0.0
+  }
+}

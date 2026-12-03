@@ -1,0 +1,13 @@
+# BMT (Basic Manipulation Test): START -> mesa de origem -> mesa de destino -> FINISH, sem obstaculos.
+# Mesas perto do START/FINISH. start: cima (0,30 / 5,391) ou baixo (0,30 / 4,137), robo virado para +x.
+cenarios:
+  - {nome: b01_cima_ws07_ws06, start: cima,  rota: [WS07, WS06, FINISH], descricao: "parede oeste norte -> mesa central (lado norte)"}
+  - {nome: b02_cima_ws06_ws07, start: cima,  rota: [WS06, WS07, FINISH], descricao: "inverso do b01"}
+  - {nome: b03_cima_ws07_ws08, start: cima,  rota: [WS07, WS08, FINISH], descricao: "duas mesas na parede oeste norte"}
+  - {nome: b04_cima_ws06_ws10, start: cima,  rota: [WS06, WS10, FINISH], descricao: "mesa central -> ilha norte (lado oeste)"}
+  - {nome: b05_cima_ws05_ws06, start: cima,  rota: [WS05, WS06, FINISH], descricao: "dois lados da mesa central: contorna a mesa"}
+  - {nome: b06_baixo_ws01_ws05, start: baixo, rota: [WS01, WS05, FINISH], descricao: "parede oeste sul -> mesa central (lado sul)"}
+  - {nome: b07_baixo_ws05_ws01, start: baixo, rota: [WS05, WS01, FINISH], descricao: "inverso do b06"}
+  - {nome: b08_baixo_ws01_ws02, start: baixo, rota: [WS01, WS02, FINISH], descricao: "duas mesas na parede oeste sul"}
+  - {nome: b09_baixo_ws05_ws03, start: baixo, rota: [WS05, WS03, FINISH], descricao: "mesa central -> ilha sul (lado oeste)"}
+  - {nome: b10_baixo_ws06_ws01, start: baixo, rota: [WS06, WS01, FINISH], descricao: "atravessa a parede do meio duas vezes"}

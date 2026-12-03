@@ -26,10 +26,8 @@ def generate_launch_description():
     prefix = LaunchConfiguration('prefix')
 
     robot_description = ParameterValue(
-    Command([
-        'xacro ', xacro_file, ' prefix:=', prefix,
-    ]),
-    value_type=str
+        Command(['xacro ', xacro_file, ' prefix:=', prefix]),
+        value_type=str,
     )
 
     return LaunchDescription([
@@ -53,14 +51,6 @@ def generate_launch_description():
                 parameters=[{'robot_description': robot_description}],
                 output='screen',
             ),
-            # Interface gráfica para movimentar as juntas manualmente
-            Node(
-                package='joint_state_publisher_gui',
-                executable='joint_state_publisher_gui',
-                name='joint_state_publisher_gui',
-                parameters=[{'robot_description': robot_description}],
-                output='screen',
-            ),
 
             # ros2_control controller manager using generated mock hardware
             Node(
@@ -71,7 +61,13 @@ def generate_launch_description():
                 output='screen',
             ),
 
-   
+            Node(
+                package='controller_manager',
+                executable='spawner',
+                name='spawn_joint_state_broadcaster',
+                arguments=['joint_state_broadcaster', '--controller-manager', 'controller_manager'],
+                output='screen',
+            ),
 
             Node(
                 package='controller_manager',

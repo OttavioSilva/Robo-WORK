@@ -1,0 +1,5 @@
+# Arena pequena: ir a MESA2, identificar o cubo 10, avisar e voltar ao START
+mesas: [MESA2]
+cubos: [10]
+pausa_s: 8
+voltar: true

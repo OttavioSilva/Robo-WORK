@@ -1,0 +1,30 @@
+11:41:26.044 robo (2.08, 5.07) yaw +90 | caminho +162 graus | planner sem | LOG: giro +40 (caminho +162)
+    antes -> giro      gira +40 graus para o caminho (+162); area 59% observada
+    agora -> giro      gira +40 graus para o caminho (+162); area 59% observada
+             recusas giro/orientar: orientar: planner sem caminho agora: nao giro por direcao antiga
+11:41:41.904 robo (2.04, 5.02) yaw +110 | caminho -157 graus | planner sem | LOG: re 30 cm
+    antes -> giro      gira -40 graus para o caminho (-157); area 63% observada
+    agora -> giro      gira -40 graus para o caminho (-157); area 63% observada
+             recusas giro/orientar: orientar: planner sem caminho agora: nao giro por direcao antiga
+11:41:52.954 robo (2.00, 4.76) yaw +107 | caminho +157 graus | planner ok | LOG: giro +40 (caminho +157)
+    antes -> giro      gira +40 graus para o caminho (+157); area 59% observada
+    agora -> orientar  gira +157 graus pelo lado curto para ficar de frente para o caminho (+157); area 64% observada
+11:42:34.478 robo (1.95, 3.33) yaw -107 | caminho -53 graus | planner ok | LOG: giro -40 (caminho -53)
+    antes -> giro      gira -40 graus para o caminho (-53); area 63% observada
+    agora -> giro      gira -40 graus para o caminho (-53); area 63% observada
+             recusas giro/orientar: orientar: -53 graus pelo lado curto: 11 ponto(s) do LiDAR na area varrida; +307 graus pelo outro lado: 17 ponto(s) do LiDAR na area varrida
+11:43:50.516 robo (2.24, 2.42) yaw -83 | caminho -9 graus | planner sem | LOG: lateral 40 cm dir
+    antes -> lateral   40 cm para dir; depois o corpo anda 50 cm no caminho (area 63% observada)
+    agora -> lateral   40 cm para dir; depois o corpo anda 50 cm no caminho (area 63% observada)
+11:44:20.280 robo (2.05, 1.03) yaw -87 | caminho -27 graus | planner ok | LOG: re 30 cm
+    antes -> re        re 30 cm para abrir espaco (area 78% observada); depois reavalia
+    agora -> re        re 30 cm para abrir espaco (area 78% observada); depois reavalia
+             recusas giro/orientar: giro: caminho a menos de 45 graus: giro nao ajuda
+11:47:24.024 robo (0.06, -0.03) yaw +103 | caminho -53 graus | planner ok | LOG: re 30 cm
+    antes -> re        re 30 cm para abrir espaco (area 80% observada); depois reavalia
+    agora -> re        re 30 cm para abrir espaco (area 80% observada); depois reavalia
+             recusas giro/orientar: orientar: -53 graus pelo lado curto: 23 ponto(s) do LiDAR na area varrida; +307 graus pelo outro lado: 24 ponto(s) do LiDAR na area varrida; giro: 23 ponto(s) do LiDAR na area varrida
+11:47:56.427 robo (0.24, -0.02) yaw +106 | caminho -20 graus | planner ok | LOG: re 30 cm
+    antes -> re        re 30 cm para abrir espaco (area 81% observada); depois reavalia
+    agora -> re        re 30 cm para abrir espaco (area 81% observada); depois reavalia
+             recusas giro/orientar: giro: caminho a menos de 45 graus: giro nao ajuda

@@ -1,0 +1,16 @@
+task_id: TRANSPORTE_22_19_24
+name: Transporte arena pequena
+duration_min: 15
+active_service_areas: [MESA2, MESA1]
+objects:
+- {id: 22}
+- {id: 19}
+- {id: 24}
+start_state:
+  MESA2:
+    obj_ids: [19, 22, 24]
+    table: [22, 19, 24]
+finish_state:
+  MESA1:
+    obj_ids: [19, 22, 24]
+    table: [22, 19, 24]

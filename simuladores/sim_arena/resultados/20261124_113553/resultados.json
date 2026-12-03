@@ -1,0 +1,116 @@
+[
+ {
+  "cenario": "s04_precision",
+  "descricao": "PP02 e PP01: atravessa o vao do meio (1,36-5,64) e contorna a parede leste do meio",
+  "rota": [
+   "PP02",
+   "PP01",
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "PP02",
+    "disse": "PP02 FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)",
+    "sucesso": false,
+    "colisao": false,
+    "tempo_s": 21.2,
+    "percurso_m": 4.04,
+    "folga_min_cena_cm": 18.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 190.8,
+    "erro_final_graus": 0.3,
+    "erro_amcl_max_cm": 9.1
+   },
+   {
+    "area": "PP01",
+    "disse": "PP01 SUCESSO folga=10.9cm ang=+1.6 centro=+0.2cm",
+    "sucesso": true,
+    "colisao": false,
+    "tempo_s": 66.1,
+    "percurso_m": 3.63,
+    "folga_min_cena_cm": 2.9,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 3.0,
+    "erro_final_graus": 1.6,
+    "erro_amcl_max_cm": 25.8
+   },
+   {
+    "area": "FINISH",
+    "disse": "FINISH FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)",
+    "sucesso": false,
+    "colisao": true,
+    "tempo_s": 75.0,
+    "percurso_m": 5.54,
+    "folga_min_cena_cm": 0.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 121.4,
+    "erro_final_graus": 120.8,
+    "erro_amcl_max_cm": 300.9
+   }
+  ],
+  "tempo_total_s": 162.3,
+  "destravar": 0,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 2,
+  "ok": false
+ },
+ {
+  "cenario": "s05_diagonais",
+  "descricao": "SH04 e SH02 a 45 graus nos cantos leste: aproximacao diagonal",
+  "rota": [
+   "SH04",
+   "SH02",
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "SH04",
+    "disse": "SH04 FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)",
+    "sucesso": false,
+    "colisao": true,
+    "tempo_s": 85.6,
+    "percurso_m": 7.19,
+    "folga_min_cena_cm": 0.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 126.0,
+    "erro_final_graus": 72.5,
+    "erro_amcl_max_cm": 302.8
+   },
+   {
+    "area": "SH02",
+    "disse": "SH02 FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)",
+    "sucesso": false,
+    "colisao": true,
+    "tempo_s": 52.6,
+    "percurso_m": 5.54,
+    "folga_min_cena_cm": 0.3,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 176.7,
+    "erro_final_graus": 70.0,
+    "erro_amcl_max_cm": 477.3
+   },
+   {
+    "area": "FINISH",
+    "disse": "FINISH FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)",
+    "sucesso": false,
+    "colisao": false,
+    "tempo_s": 135.3,
+    "percurso_m": 6.67,
+    "folga_min_cena_cm": 2.7,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 188.8,
+    "erro_final_graus": 144.5,
+    "erro_amcl_max_cm": 20.8
+   }
+  ],
+  "tempo_total_s": 273.5,
+  "destravar": 35,
+  "anti_ciscado": 4,
+  "recuperacoes": 2,
+  "aborts": 2,
+  "ok": false
+ }
+]

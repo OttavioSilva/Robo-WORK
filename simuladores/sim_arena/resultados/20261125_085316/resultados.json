@@ -1,0 +1,167 @@
+[
+ {
+  "cenario": "f_ws07",
+  "descricao": "nasce em (0.96, 7.04) a -90 graus e volta ao FINISH",
+  "rota": [
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ponto sem mesa, entrada transladando)",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 94.7,
+    "percurso_m": 4.85,
+    "folga_min_cena_cm": 2.1,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 23.5,
+    "erro_final_graus": 175.5,
+    "erro_amcl_max_cm": 61.3
+   }
+  ],
+  "tempo_total_s": 94.7,
+  "destravar": 8,
+  "anti_ciscado": 2,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ },
+ {
+  "cenario": "f_sh03",
+  "descricao": "nasce em (3.45, 9.01) a 0 graus e volta ao FINISH",
+  "rota": [
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ponto sem mesa, entrada transladando)",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 51.0,
+    "percurso_m": 4.61,
+    "folga_min_cena_cm": 7.5,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 11.8,
+    "erro_final_graus": 178.6,
+    "erro_amcl_max_cm": 12.0
+   }
+  ],
+  "tempo_total_s": 51.0,
+  "destravar": 0,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ },
+ {
+  "cenario": "f_ws09",
+  "descricao": "nasce em (4.60, 6.93) a 135 graus e volta ao FINISH",
+  "rota": [
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ponto sem mesa, entrada transladando)",
+    "sucesso": true,
+    "colisao": true,
+    "visitas_obst": 0,
+    "tempo_s": 164.7,
+    "percurso_m": 7.46,
+    "folga_min_cena_cm": 0.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 6.6,
+    "erro_final_graus": 178.0,
+    "erro_amcl_max_cm": 19.7
+   }
+  ],
+  "tempo_total_s": 164.7,
+  "destravar": 37,
+  "anti_ciscado": 2,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": false
+ },
+ {
+  "cenario": "f_norte_aberto",
+  "descricao": "nasce em (5.20, 7.60) a 180 graus e volta ao FINISH",
+  "rota": [
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "FINISH",
+    "disse": "FINISH FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)",
+    "sucesso": false,
+    "colisao": true,
+    "visitas_obst": 0,
+    "tempo_s": 69.6,
+    "percurso_m": 4.43,
+    "folga_min_cena_cm": 0.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 247.7,
+    "erro_final_graus": 119.0,
+    "erro_amcl_max_cm": 22.4
+   }
+  ],
+  "tempo_total_s": 69.6,
+  "destravar": 16,
+  "anti_ciscado": 2,
+  "recuperacoes": 2,
+  "aborts": 1,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": false
+ },
+ {
+  "cenario": "f_pp02",
+  "descricao": "nasce em (5.90, 5.63) a -45 graus e volta ao FINISH",
+  "rota": [
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ponto sem mesa, entrada transladando)",
+    "sucesso": true,
+    "colisao": true,
+    "visitas_obst": 0,
+    "tempo_s": 52.0,
+    "percurso_m": 5.81,
+    "folga_min_cena_cm": 0.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 18.4,
+    "erro_final_graus": 175.6,
+    "erro_amcl_max_cm": 20.9
+   }
+  ],
+  "tempo_total_s": 52.0,
+  "destravar": 0,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": false
+ }
+]

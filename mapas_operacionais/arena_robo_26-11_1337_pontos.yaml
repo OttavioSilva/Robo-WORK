@@ -1,0 +1,10 @@
+# Pontos marcados (teleop) copiados de ~/mapas/pontos.yaml pelo salvar_mapa.sh em 26/11 13:37
+pontos:
+  FINISH:
+    x: 0.0
+    y: 0.0
+    yaw: 0.0
+  START:
+    x: 0.0
+    y: 0.0
+    yaw: 0.0

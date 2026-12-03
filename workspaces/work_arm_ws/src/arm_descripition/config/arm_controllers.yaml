@@ -1,0 +1,26 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 50  # 50Hz é ideal para servos como o MG995
+    
+    # Responsável por publicar o estado das juntas (TF Tree)
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    # O "cérebro" que move o braço
+    arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+arm_controller:
+  ros__parameters:
+    joints:
+      - joint_1
+      - joint_2
+      - joint_3
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+    # Tolerâncias para garantir que o movimento foi concluído
+    state_publish_rate: 50.0
+    action_monitor_rate: 20.0
+    allow_partial_joints_goal: false

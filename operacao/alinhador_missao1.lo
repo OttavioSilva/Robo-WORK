@@ -1,0 +1,69 @@
+[INFO] [1793284978.294897913] [alinhador_passagem]: Alinhador pronto. Envie goals em /goal_pose_alinhado.
+[INFO] [1793284979.217395179] [alinhador_passagem]: Laser em base_link: x=0.330 y=0.005 yaw=0.0 graus
+[INFO] [1793285024.892560122] [alinhador_passagem]: Indo para WS_2: aproximacao em x=2.17 y=1.73 yaw=1 graus
+[INFO] [1793285024.894529060] [alinhador_passagem]: Analise: sem mapa ou sem caminho.
+[INFO] [1793285024.895254418] [alinhador_passagem]: GOAL FINAL: x=2.17 y=1.73 yaw=1 graus
+[INFO] [1793285025.958247553] [alinhador_passagem]: GOAL FINAL: interrompido para alinhar
+[INFO] [1793285025.958617557] [alinhador_passagem]: Passagem 1: entrada (0.88, -0.31), eixo -1 graus, largura no mapa 0.73 m, preparo a 0.60 m da entrada
+[INFO] [1793285025.959064042] [alinhador_passagem]: PREPARO 1 (alinhar fora da passagem): x=0.28 y=-0.31 yaw=-1 graus
+[INFO] [1793285025.963630428] [alinhador_passagem]: PREPARO 1 (alinhar fora da passagem) (posicao): x=0.28 y=-0.31 yaw=-69 graus
+[INFO] [1793285032.347527593] [alinhador_passagem]: PREPARO 1 (alinhar fora da passagem) (posicao): SUCESSO
+[INFO] [1793285037.097201773] [alinhador_passagem]: PREPARO 1 (alinhar fora da passagem): angulo -1 graus (erro 0.6)
+[INFO] [1793285037.348684534] [alinhador_passagem]: PREPARO 1 (alinhar fora da passagem): SUCESSO (2 cm e 2 graus do preparo)
+[INFO] [1793285037.371558381] [alinhador_passagem]: Passagem 1 termina num cruzamento em (1.56, -0.32) com curva para a ESQUERDA: paro no cruzamento e saio de lado (sem girar)
+[INFO] [1793285037.372429137] [alinhador_passagem]: TRAVESSIA 1: travessia pelo LiDAR ate (1.48, -0.32) + 0.00 m
+[INFO] [1793285037.727540667] [alinhador_passagem]: TRAVESSIA 1: Paredes vistas (largura 0.81 m): parando na boca para alinhar
+[INFO] [1793285038.849077795] [alinhador_passagem]: TRAVESSIA 1: Medicao 1: girar -0.1 graus, centro a +4.9 cm, largura 0.81 m
+[INFO] [1793285041.436921431] [alinhador_passagem]: TRAVESSIA 1: Medicao 2: girar -0.6 graus, centro a -0.6 cm, largura 0.81 m
+[INFO] [1793285041.437237389] [alinhador_passagem]: TRAVESSIA 1: Alinhado: atravessando
+[INFO] [1793285047.613932494] [alinhador_passagem]: TRAVESSIA 1: Parei no cruzamento pelo LiDAR: parede a 15 cm do para-choque (alvo 12 cm; pelo mapa faltavam -2 cm)
+[INFO] [1793285047.866515117] [alinhador_passagem]: TRAVESSIA 1 (LiDAR): SUCESSO
+[INFO] [1793285047.867136228] [alinhador_passagem]: CURVA 1: saindo de lado para a ESQUERDA ate (1.72, 0.08) + 0.60 m
+[INFO] [1793285047.867581022] [alinhador_passagem]: CURVA 1: Cruzamento: saindo de lado para a ESQUERDA
+[INFO] [1793285048.739623499] [alinhador_passagem]: CURVA 1: Medicao: girar -0.6 graus, centro -3.5 cm a frente (1 parede(s)), folga frente 8 / tras - cm
+[INFO] [1793285053.419673067] [alinhador_passagem]: CURVA 1: Corrigindo parado: +1.9 graus, centro +7.2 cm
+[INFO] [1793285054.335462622] [alinhador_passagem]: CURVA 1: Medicao: girar +2.3 graus, centro +7.9 cm a frente (1 parede(s)), folga frente 18 / tras 5 cm
+[INFO] [1793285055.498324352] [alinhador_passagem]: CURVA 1: Medicao: girar +2.4 graus, centro +4.7 cm a frente (1 parede(s)), folga frente 15 / tras 8 cm
+[INFO] [1793285056.258391762] [alinhador_passagem]: CURVA 1: Rumo saiu -5.2 graus (IMU): corrigindo parado
+[INFO] [1793285057.369367851] [alinhador_passagem]: CURVA 1: Medicao: girar +3.2 graus, centro +1.3 cm a frente (folgas), folga frente 12 / tras 10 cm
+[INFO] [1793285058.482689242] [alinhador_passagem]: CURVA 1: Medicao: girar +2.1 graus, centro +1.8 cm a frente (folgas), folga frente 13 / tras 10 cm
+[INFO] [1793285059.498668023] [alinhador_passagem]: CURVA 1: Rumo saiu -5.2 graus (IMU): corrigindo parado
+[INFO] [1793285060.716210406] [alinhador_passagem]: CURVA 1: Medicao: girar -0.4 graus, centro +5.2 cm a frente (folgas), folga frente 17 / tras 7 cm
+[INFO] [1793285061.846144085] [alinhador_passagem]: CURVA 1: Medicao: girar +0.0 graus, centro +0.6 cm a frente (folgas), folga frente 12 / tras 11 cm
+[INFO] [1793285063.993674046] [alinhador_passagem]: CURVA 1: Corrigindo parado: +5.8 graus, centro +4.0 cm
+[INFO] [1793285064.903370764] [alinhador_passagem]: CURVA 1: Medicao: girar +5.2 graus, centro +4.3 cm a frente (folgas), folga frente 15 / tras 6 cm
+[INFO] [1793285066.177600165] [alinhador_passagem]: CURVA 1: Medicao: girar +1.2 graus, centro +4.6 cm a frente (folgas), folga frente 16 / tras 7 cm
+[INFO] [1793285067.249858407] [alinhador_passagem]: CURVA 1: Medicao: girar +1.7 graus, centro -0.2 cm a frente (folgas), folga frente 11 / tras 11 cm
+[INFO] [1793285068.423453244] [alinhador_passagem]: CURVA 1: Rumo saiu -5.5 graus (IMU): corrigindo parado
+[INFO] [1793285069.592863986] [alinhador_passagem]: CURVA 1: Medicao: girar +1.5 graus, centro +2.2 cm a frente (folgas), folga frente 14 / tras 9 cm
+[INFO] [1793285070.352026576] [alinhador_passagem]: CURVA 1: Corrigindo parado: +0.9 graus, centro +5.0 cm
+[INFO] [1793285071.428375193] [alinhador_passagem]: CURVA 1: Medicao: girar +1.8 graus, centro +9.0 cm a frente (folgas), folga frente 21 / tras 3 cm
+[INFO] [1793285071.428692407] [alinhador_passagem]: CURVA 1: Perto da parede: afastando +9.0 cm
+[INFO] [1793285072.539745263] [alinhador_passagem]: CURVA 1: Medicao: girar +1.6 graus, centro +4.9 cm a frente (folgas), folga frente 16 / tras 7 cm
+[INFO] [1793285073.603496708] [alinhador_passagem]: CURVA 1: Medicao: girar +2.8 graus, centro -0.1 cm a frente (folgas), folga frente 11 / tras 11 cm
+[INFO] [1793285074.715206329] [alinhador_passagem]: CURVA 1: Corrigindo parado: +4.1 graus, centro +5.2 cm
+[INFO] [1793285075.589703884] [alinhador_passagem]: CURVA 1: Medicao: girar +4.1 graus, centro +7.1 cm a frente (folgas), folga frente 19 / tras 4 cm
+[INFO] [1793285075.589993648] [alinhador_passagem]: CURVA 1: Perto da parede: afastando +7.1 cm
+[INFO] [1793285076.706684090] [alinhador_passagem]: CURVA 1: Medicao: girar +4.0 graus, centro +2.7 cm a frente (folgas), folga frente 14 / tras 9 cm
+[INFO] [1793285077.767416492] [alinhador_passagem]: CURVA 1: Medicao: girar +3.1 graus, centro +2.2 cm a frente (folgas), folga frente 14 / tras 9 cm
+[INFO] [1793285078.828179318] [alinhador_passagem]: CURVA 1: Medicao: girar +2.7 graus, centro +2.2 cm a frente (folgas), folga frente 14 / tras 9 cm
+[INFO] [1793285079.842171846] [alinhador_passagem]: CURVA 1: Rumo saiu -5.2 graus (IMU): corrigindo parado
+[INFO] [1793285081.008602829] [alinhador_passagem]: CURVA 1: Medicao: girar +4.5 graus, centro +6.5 cm a frente (folgas), folga frente 18 / tras 5 cm
+[INFO] [1793285082.119836732] [alinhador_passagem]: CURVA 1: Medicao: girar +1.8 graus, centro +6.0 cm a frente (folgas), folga frente 18 / tras 6 cm
+[INFO] [1793285083.232519537] [alinhador_passagem]: CURVA 1: Medicao: girar +1.7 graus, centro +2.0 cm a frente (folgas), folga frente 13 / tras 9 cm
+[INFO] [1793285083.939480170] [alinhador_passagem]: CURVA 1: Corrigindo parado: +3.7 graus, centro +7.0 cm
+[INFO] [1793285084.853082211] [alinhador_passagem]: CURVA 1: Medicao: girar +2.2 graus, centro +10.1 cm a frente (folgas), folga frente 22 / tras 2 cm
+[INFO] [1793285084.853367750] [alinhador_passagem]: CURVA 1: Perto da parede: afastando +10.1 cm
+[INFO] [1793285087.586200205] [alinhador_passagem]: CURVA 1: Medicao: girar +1.8 graus, centro +7.4 cm a frente (folgas), folga frente 19 / tras 4 cm
+[INFO] [1793285087.586690757] [alinhador_passagem]: CURVA 1: Perto da parede: afastando +7.4 cm
+[INFO] [1793285090.312451428] [alinhador_passagem]: CURVA 1: Medicao: girar +2.2 graus, centro +4.0 cm a frente (folgas), folga frente 16 / tras 8 cm
+[INFO] [1793285093.247400458] [alinhador_passagem]: CURVA 1: Collision Monitor segurando em "deslizar": parando para medir de novo
+[INFO] [1793285095.663937232] [alinhador_passagem]: CURVA 1: Paredes acabaram perto da saida: terminando de sair
+[INFO] [1793285097.226461309] [alinhador_passagem]: CURVA 1: Collision Monitor segurando em "deslizar": parando para medir de novo
+[INFO] [1793285099.654089810] [alinhador_passagem]: CURVA 1: Paredes acabaram perto da saida: terminando de sair
+[INFO] [1793285101.232239188] [alinhador_passagem]: CURVA 1: Collision Monitor segurando em "deslizar": parando para medir de novo
+[INFO] [1793285103.648249341] [alinhador_passagem]: CURVA 1: Paredes acabaram perto da saida: terminando de sair
+[INFO] [1793285105.222463162] [alinhador_passagem]: CURVA 1: Saida lateral abortada: Collision Monitor bloqueou 4 vezes
+[INFO] [1793285105.476513179] [alinhador_passagem]: CURVA 1: FALHOU - Collision Monitor bloqueou 4 vezes
+[ERROR] [1793285105.477014215] [alinhador_passagem]: Nao consegui sair de lado pelo corredor novo (curva 1). Parei; ajude o robo e mande o goal de novo.
+[INFO] [1793285105.477322079] [alinhador_passagem]: RESULTADO: WS_2 FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)

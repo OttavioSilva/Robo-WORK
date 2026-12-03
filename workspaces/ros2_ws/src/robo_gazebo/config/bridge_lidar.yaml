@@ -1,0 +1,45 @@
+# Gate 2: ponte isolada do Gazebo. Nenhuma entrada aponta para /cmd_vel.
+- ros_topic_name: /sim/cmd_vel
+  gz_topic_name: /sim/cmd_vel
+  ros_type_name: geometry_msgs/msg/Twist
+  gz_type_name: gz.msgs.Twist
+  direction: ROS_TO_GZ
+  subscriber_queue: 10
+  publisher_queue: 10
+  lazy: false
+
+- ros_topic_name: /ground_truth/odom
+  gz_topic_name: /gz/ground_truth/odom
+  ros_type_name: nav_msgs/msg/Odometry
+  gz_type_name: gz.msgs.Odometry
+  direction: GZ_TO_ROS
+  subscriber_queue: 10
+  publisher_queue: 10
+  lazy: false
+
+- ros_topic_name: /joint_states
+  gz_topic_name: /gz/joint_states
+  ros_type_name: sensor_msgs/msg/JointState
+  gz_type_name: gz.msgs.Model
+  direction: GZ_TO_ROS
+  subscriber_queue: 10
+  publisher_queue: 10
+  lazy: false
+
+- ros_topic_name: /scan_raw
+  gz_topic_name: /scan_raw
+  ros_type_name: sensor_msgs/msg/LaserScan
+  gz_type_name: gz.msgs.LaserScan
+  direction: GZ_TO_ROS
+  subscriber_queue: 10
+  publisher_queue: 10
+  lazy: false
+
+- ros_topic_name: /clock
+  gz_topic_name: /clock
+  ros_type_name: rosgraph_msgs/msg/Clock
+  gz_type_name: gz.msgs.Clock
+  direction: GZ_TO_ROS
+  subscriber_queue: 10
+  publisher_queue: 10
+  lazy: false

@@ -1,0 +1,11 @@
+===== RESULTADO pwm=rot65 modo=giro =====
+giro +0.02 rad/s     real 0.19 rad/s (11 graus/s) giro total 18 graus                  
+giro -0.02 rad/s     real 0.20 rad/s (11 graus/s) giro total 18 graus                  
+giro +0.03 rad/s     real 0.20 rad/s (12 graus/s) giro total 18 graus                  
+giro -0.03 rad/s     real 0.20 rad/s (12 graus/s) giro total 19 graus                  
+giro +0.05 rad/s     real 0.22 rad/s (12 graus/s) giro total 20 graus                  
+giro -0.05 rad/s     real 0.22 rad/s (13 graus/s) giro total 20 graus                  
+giro +0.10 rad/s     real 0.25 rad/s (15 graus/s) giro total 23 graus                  
+giro -0.10 rad/s     real 0.25 rad/s (14 graus/s) giro total 23 graus                  
+giro +0.20 rad/s     real 0.32 rad/s (19 graus/s) giro total 29 graus                  
+giro -0.20 rad/s     real 0.33 rad/s (19 graus/s) giro total 29 graus                  

@@ -1,0 +1,16 @@
+active_service_areas:
+- WS05
+- WS07
+duration_min: 12
+finish_state:
+  WS07:
+    obj_ids:
+    - 1
+name: rota longa
+objects:
+- id: 1
+start_state:
+  WS05:
+    obj_ids:
+    - 1
+task_id: P1

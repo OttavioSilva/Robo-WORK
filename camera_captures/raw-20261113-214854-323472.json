@@ -1,0 +1,52 @@
+{
+  "hsv": {
+    "h_min": 170,
+    "h_max": 10,
+    "s_min": 45,
+    "s_max": 255,
+    "v_min": 40,
+    "v_max": 255
+  },
+  "clicked_point": {
+    "pixel": [
+      307.0,
+      46.0
+    ],
+    "predicted_m": [
+      1.029831460140011,
+      -0.020786234443713244
+    ],
+    "fitting_reference": false
+  },
+  "image_size": [
+    640,
+    480
+  ],
+  "self_mask_mode": "dynamic",
+  "self_mask_file": "/home/marcos/Robo-WORK/src/robo_virtual_wall/config/dynamic_gripper_20261113.json",
+  "tracking": {
+    "mode": "dynamic",
+    "valid": false,
+    "reason": "rastreio insuficiente: deteccoes suspensas",
+    "parts": [
+      {
+        "name": "dedo_esquerdo",
+        "inliers": 0,
+        "tracked": false
+      },
+      {
+        "name": "dedo_direito",
+        "inliers": 0,
+        "tracked": false
+      },
+      {
+        "name": "corpo_braco",
+        "inliers": 0,
+        "tracked": false
+      }
+    ]
+  },
+  "fourcc": "MJPG",
+  "roi_top": 0.0,
+  "roi_bottom": 0.85
+}

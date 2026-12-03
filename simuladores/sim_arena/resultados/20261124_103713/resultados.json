@@ -1,0 +1,141 @@
+[
+ {
+  "cenario": "p1_rota_longa",
+  "descricao": "vao oeste da parede do meio fechado por 4 postes: WS05 so pela volta leste",
+  "rota": [],
+  "obstaculos": [
+   [
+    1.7,
+    4.76
+   ],
+   [
+    2.05,
+    4.76
+   ],
+   [
+    2.4,
+    4.76
+   ]
+  ],
+  "trechos": [
+   {
+    "area": "MISSAO",
+    "disse": "executor terminou",
+    "sucesso": true,
+    "colisao": true,
+    "tempo_s": 732.4,
+    "percurso_m": 31.3,
+    "folga_min_cena_cm": 0.0,
+    "folga_min_obst_cm": 35.9,
+    "erro_final_cm": 29.7,
+    "erro_final_graus": 0.0,
+    "erro_amcl_max_cm": 42.9
+   }
+  ],
+  "executor": {
+   "sucessos": 0,
+   "adiadas": 4,
+   "niveis": [
+    "area=WS05 nivel=0 tempo_area=0s resta=720s",
+    "area=WS05 nivel=0 FALHOU: nao chegou na pose de aproximacao (navegacao, preparo ou passage",
+    "area=WS05 nivel=1 tempo_area=50s resta=669s",
+    "area=WS05 nivel=1 SEM_PROGRESSO: menos de 20 cm em 20 s",
+    "nivel 2: 1 ponto(s) novo(s), 1 na memoria; replanejando",
+    "area=WS05 nivel=2 tempo_area=113s resta=607s",
+    "area=WS05 nivel=2 FALHOU: encosto: nao vejo a face da mesa a frente",
+    "nivel 3: nao cheguei no ponto seguro (4.02, 5.19)",
+    "area=WS05 nivel=3 tempo_area=202s resta=518s",
+    "area=WS07 nivel=0 tempo_area=0s resta=514s",
+    "area=WS07 nivel=0 FALHOU: nao chegou na pose de aproximacao (navegacao, preparo ou passage",
+    "area=WS07 nivel=1 tempo_area=105s resta=409s",
+    "area=WS07 nivel=1 FALHOU: encosto: nao vejo a face da mesa a frente",
+    "nivel 2: 0 ponto(s) novo(s), 0 na memoria; replanejando",
+    "area=WS07 nivel=2 tempo_area=121s resta=393s",
+    "area=WS07 nivel=2 FALHOU: encosto: nao vejo a face da mesa a frente",
+    "nivel 3: no ponto seguro (1.75, 6.17)",
+    "area=WS07 nivel=3 tempo_area=136s resta=377s",
+    "area=WS07 nivel=3 FALHOU: encosto: nao vejo a face da mesa a frente",
+    "area=WS05 nivel=0 tempo_area=0s resta=372s",
+    "area=WS05 nivel=0 SEM_PROGRESSO: menos de 20 cm em 20 s",
+    "area=WS05 nivel=1 tempo_area=20s resta=351s",
+    "area=WS05 nivel=1 FALHOU: nao chegou na pose de aproximacao (navegacao, preparo ou passage",
+    "nivel 2: 0 ponto(s) novo(s), 0 na memoria; replanejando",
+    "area=WS05 nivel=2 tempo_area=65s resta=307s",
+    "area=WS05 nivel=2 FALHOU: nao chegou na pose de aproximacao (navegacao, preparo ou passage",
+    "nivel 3: no ponto seguro (4.16, 4.82)",
+    "area=WS05 nivel=3 tempo_area=89s resta=283s",
+    "area=WS05 nivel=3 FALHOU: encosto: nao vejo a face da mesa a frente",
+    "area=WS07 nivel=0 tempo_area=0s resta=218s",
+    "area=WS07 nivel=0 FALHOU: nao chegou na pose de aproximacao (navegacao, preparo ou passage",
+    "area=WS07 nivel=1 tempo_area=23s resta=195s",
+    "area=WS07 nivel=1 FALHOU: encosto: nao vejo a face da mesa a frente",
+    "nivel 2: 0 ponto(s) novo(s), 0 na memoria; replanejando",
+    "area=WS07 nivel=2 tempo_area=144s resta=74s",
+    "area=WS07 nivel=2 FALHOU: encosto: nao vejo a face da mesa a frente",
+    "nivel 3: no ponto seguro (1.75, 6.17)",
+    "area=WS07 nivel=3 tempo_area=191s resta=27s",
+    "area=FINISH nivel=0 tempo_area=0s resta=23s"
+   ],
+   "sem_tempo": 1
+  },
+  "ok": false
+ },
+ {
+  "cenario": "p2_mesa_inacessivel",
+  "descricao": "poste no ponto de aproximacao da WS01: deve adiar, fazer WS07->WS08 e chegar no FINISH no tempo",
+  "rota": [],
+  "obstaculos": [
+   [
+    0.96,
+    2.49
+   ]
+  ],
+  "trechos": [
+   {
+    "area": "MISSAO",
+    "disse": "executor terminou",
+    "sucesso": true,
+    "colisao": false,
+    "tempo_s": 444.3,
+    "percurso_m": 20.19,
+    "folga_min_cena_cm": 3.3,
+    "folga_min_obst_cm": 94.8,
+    "erro_final_cm": 9.5,
+    "erro_final_graus": 0.0,
+    "erro_amcl_max_cm": 206.2
+   }
+  ],
+  "executor": {
+   "sucessos": 4,
+   "adiadas": 1,
+   "niveis": [
+    "area=WS07 nivel=0 tempo_area=0s resta=478s",
+    "area=WS07 nivel=0 SEM_PROGRESSO: menos de 20 cm em 20 s",
+    "area=WS07 nivel=1 tempo_area=60s resta=418s",
+    "area=WS08 nivel=0 tempo_area=0s resta=395s",
+    "area=WS01 nivel=0 tempo_area=0s resta=347s",
+    "area=WS01 nivel=0 FALHOU: nao chegou na pose de aproximacao (navegacao, preparo ou passage",
+    "area=WS01 nivel=1 tempo_area=55s resta=293s",
+    "area=WS01 nivel=1 PERDIDO: localizacao perdida",
+    "area=WS01 nivel=1 tempo_area=104s resta=243s",
+    "area=WS01 nivel=1 PERDIDO: localizacao perdida",
+    "area=WS01 nivel=1 tempo_area=146s resta=202s",
+    "area=WS01 nivel=1 PERDIDO: localizacao perdida",
+    "area=WS01 nivel=1 tempo_area=190s resta=158s",
+    "area=WS01 nivel=1 PERDIDO: localizacao perdida",
+    "area=WS01 nivel=1 tempo_area=198s resta=150s",
+    "area=WS01 nivel=1 FALHOU: cancelado por outro goal",
+    "nivel 2: 1 ponto(s) novo(s), 1 na memoria; replanejando",
+    "area=WS01 nivel=2 tempo_area=198s resta=149s",
+    "area=WS01 nivel=2 FALHOU: cancelado por outro goal",
+    "nivel 3: no ponto seguro (1.60, 5.32)",
+    "area=WS01 nivel=3 tempo_area=198s resta=149s",
+    "area=WS01 nivel=3 FALHOU: cancelado por outro goal",
+    "area=WS06 nivel=0 tempo_area=0s resta=149s",
+    "area=FINISH nivel=0 tempo_area=0s resta=71s"
+   ],
+   "sem_tempo": 1
+  },
+  "ok": true
+ }
+]

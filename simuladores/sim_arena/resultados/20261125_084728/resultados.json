@@ -1,0 +1,37 @@
+[
+ {
+  "cenario": "s01_oeste_sul",
+  "descricao": "corredor oeste: WS01 e WS02 colados na parede, volta pela quina do toco sul do START",
+  "rota": [
+   "WS01",
+   "WS02",
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "WS01",
+    "disse": "SEM RESPOSTA (timeout 240 s)",
+    "sucesso": false,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 242.5,
+    "percurso_m": 6.07,
+    "folga_min_cena_cm": 10.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 82.9,
+    "erro_final_graus": 91.4,
+    "erro_amcl_max_cm": 48.9
+   }
+  ],
+  "tempo_total_s": 242.5,
+  "destravar": 16,
+  "anti_ciscado": 4,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": false
+ }
+]

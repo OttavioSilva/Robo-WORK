@@ -1,0 +1,27 @@
+# CAIXAS_30x16 (28/11): caixa 30x16 em pe, lado de 30 cm atravessado no corredor (vias em y: yaw 90 g)
+cenarios:
+  - nome: c01_meio_ws10
+    start: baixo
+    descricao: "caixa no meio da via para a WS10"
+    rota: [WS10]
+    caixas: [[2.04, 5.70, 90]]
+  - nome: c02_encostada_oeste_ws10
+    start: baixo
+    descricao: "caixa saindo da parede de baixo da mureta, fecha parte do corredor"
+    rota: [WS10]
+    caixas: [[2.67, 5.70, 90]]
+  - nome: c03_meio_ws03
+    start: baixo
+    descricao: "caixa no meio da via para a WS03"
+    rota: [WS03]
+    caixas: [[1.80, 3.40, 90]]
+  - nome: c04_parcial_ws07
+    start: baixo
+    descricao: "caixa fechando o lado direito da via para a WS07, e volta"
+    rota: [WS07, FINISH]
+    caixas: [[2.30, 5.90, 90]]
+  - nome: c05_duas_alternadas
+    start: baixo
+    descricao: "duas caixas em lados alternados ate a WS10"
+    rota: [WS10, FINISH]
+    caixas: [[2.55, 5.20, 90], [1.55, 6.20, 90]]

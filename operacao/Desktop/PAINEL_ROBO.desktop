@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=PAINEL ROBO
+Comment=Sobe Nav2 + garra, roda a missao e mostra tudo
+Exec=/home/marcos/MISSAO_TAREFA/abrir_painel.sh
+Icon=applications-science
+Terminal=false

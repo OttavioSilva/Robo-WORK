@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=MISSAO (abrir tudo)
+Exec=gnome-terminal --title=ABRIR_TUDO -- bash -c "$HOME/MISSAO_TAREFA/ABRIR_TUDO.sh; exec bash"
+Icon=utilities-terminal
+Terminal=false

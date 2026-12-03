@@ -1,0 +1,104 @@
+[
+ {
+  "cenario": "b01_oeste_fechado",
+  "descricao": "WS05 (sul da mesa central) com o vao OESTE fechado: tem que dar a volta pelo leste",
+  "rota": [
+   "WS05",
+   "FINISH"
+  ],
+  "obstaculos": [
+   [
+    2.06,
+    4.4,
+    0,
+    "M"
+   ],
+   [
+    2.06,
+    5.1,
+    0,
+    "M"
+   ]
+  ],
+  "trechos": [
+   {
+    "area": "WS05",
+    "disse": "SEM RESPOSTA (timeout 240 s)",
+    "sucesso": false,
+    "colisao": true,
+    "visitas_obst": 3,
+    "tempo_s": 244.6,
+    "percurso_m": 9.06,
+    "folga_min_cena_cm": 9.2,
+    "folga_min_obst_cm": 0.0,
+    "erro_final_cm": 140.2,
+    "erro_final_graus": 124.0,
+    "erro_amcl_max_cm": 609.6
+   }
+  ],
+  "tempo_total_s": 244.6,
+  "destravar": 49,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 7,
+  "passagem_impossivel": 25,
+  "reinsistir": 7,
+  "memoria_barreira": 0,
+  "ok": false
+ },
+ {
+  "cenario": "b02_leste_fechado",
+  "descricao": "PP01 com o vao LESTE fechado (1 barreira G de 3,55 a 5,55): tem que ir pelo oeste",
+  "rota": [
+   "PP01",
+   "FINISH"
+  ],
+  "obstaculos": [
+   [
+    4.585,
+    4.35,
+    0,
+    "G"
+   ]
+  ],
+  "trechos": [
+   {
+    "area": "PP01",
+    "disse": "PP01 FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)",
+    "sucesso": false,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 121.1,
+    "percurso_m": 7.47,
+    "folga_min_cena_cm": 1.1,
+    "folga_min_obst_cm": 61.6,
+    "erro_final_cm": 219.8,
+    "erro_final_graus": 74.8,
+    "erro_amcl_max_cm": 12.9
+   },
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ponto sem mesa, entrada transladando)",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 53.8,
+    "percurso_m": 5.34,
+    "folga_min_cena_cm": 12.4,
+    "folga_min_obst_cm": 61.7,
+    "erro_final_cm": 12.4,
+    "erro_final_graus": 3.6,
+    "erro_amcl_max_cm": 10.5
+   }
+  ],
+  "tempo_total_s": 174.8,
+  "destravar": 0,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 6,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": false
+ }
+]

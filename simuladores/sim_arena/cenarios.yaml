@@ -1,0 +1,38 @@
+# Cenarios da simulacao da arena (frame map do arena.yaml manual; START caixa de cima 0,30 / 5,391).
+#   rota: areas pedidas em sequencia pelo /ir_para_area (como o executor_prova faz)
+#   obstaculos: [x, y] de caixas 5x5x40 cm (fora do mapa, como na prova)
+cenarios:
+  - nome: s01_oeste_sul
+    descricao: "corredor oeste: WS01 e WS02 colados na parede, volta pela quina do toco sul do START"
+    rota: [WS01, WS02, FINISH]
+  - nome: s02_quina_norte
+    descricao: "WS07 e SH03 (shelf entre parede norte e toco de 0,98 m: quina apertada)"
+    rota: [WS07, SH03, FINISH]
+  - nome: s03_mesa_central
+    descricao: "WS06 e WS05: contorna a ponta da parede do meio (x 1,36) e a mesa central"
+    rota: [WS06, WS05, FINISH]
+  - nome: s04_precision
+    descricao: "PP02 e PP01: atravessa o vao do meio (1,36-5,64) e contorna a parede leste do meio"
+    rota: [PP02, PP01, FINISH]
+  - nome: s05_diagonais
+    descricao: "SH04 e SH02 a 45 graus nos cantos leste: aproximacao diagonal"
+    rota: [SH04, SH02, FINISH]
+  - nome: s06_ilhas
+    descricao: "WS10/WS09 e WS04/WS03: dar a volta nas ilhas de mesa + parede"
+    rota: [WS10, WS09, WS04, WS03, FINISH]
+  - nome: s07_obst_corredor_oeste
+    descricao: "WS02 com 2 obstaculos no corredor oeste (um no caminho direto, um perto da WS01)"
+    rota: [WS02, WS01, FINISH]
+    obstaculos: [[1.10, 3.20], [1.45, 2.05]]
+  - nome: s08_obst_vao_meio
+    descricao: "PP02 -> WS10 com obstaculos no vao do meio e na saida da PP"
+    rota: [PP02, WS10, FINISH]
+    obstaculos: [[2.30, 5.30], [5.40, 5.65], [4.20, 7.10]]
+  - nome: s09_obst_quina
+    descricao: "SH03 com obstaculo na quina do toco norte e no caminho da aproximacao"
+    rota: [SH03, WS08, FINISH]
+    obstaculos: [[2.45, 8.35], [1.70, 8.10]]
+  - nome: s10_missao_completa
+    descricao: "missao longa com 3 obstaculos: WS08 -> PP01 -> SH02 -> WS05 -> FINISH"
+    rota: [WS08, PP01, SH02, WS05, FINISH]
+    obstaculos: [[1.80, 6.20], [5.00, 3.60], [4.80, 1.60]]

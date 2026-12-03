@@ -1,0 +1,29 @@
+# Poses do sistema de slots, em juntas (q1, q2, q3) em radianos (ordem de JUNTAS do cliente_garra).
+# null = ainda nao calibrado. O sequenciador recusa rodar enquanto faltar alguma pose.
+# Para calibrar: levar o braco a mao/teleop ate a pose e copiar /joint_states.
+
+# Os 3 pontos comuns a todos os slots.
+pontos:
+  # Espera da coleta (= PRONTA do cliente_garra.py).
+  pronta: [0.12, -0.95, 0.87]
+  # Cubo preso nos dedos com o AprilTag virado para a camera, de perto e de frente.
+  mostrar_apriltag: null
+  # Transito acima da fileira de slots, alto o bastante para nao bater nos cubos guardados.
+  acima_slots: null
+  # 24/11: entrega dos cubos tirados dos slots, em cima de uma base de 10 cm (y da plataforma = o do slot).
+  entrega: [1.4538, -1.3579, -1.5656]
+
+# Distancia (m) da reta vertical de entrada/saida em cada slot: o braco vai por juntas ate
+# 'subida_m' acima do slot e so entao desce reto (e sobe reto ao sair).
+subida_m: 0.04
+
+# Uma pose por slot: o cubo assentado no slot, dedos ainda fechados.
+# y_plataforma (m, robo_base): y da plataforma Y para alcancar o slot; null = nao mexe na plataforma.
+slots:
+  # 24/11: mesma pose de braco para os 3 slots (1,1 / 101,5 / -49,8 graus), calibrada com cubo na mao.
+  # O que separa os slots e a plataforma Y (eixo linear). Curso medido 24/11: -0.103 (direita, lado
+  # da camera) a ~0.095 (esquerda, travou; o padrao 0.117 do plataforma_y passa do fim); slots 3 mm para dentro das bordas para nao forcar o fim de curso.
+  # Conferido com a plataforma: -0.100 e 0.007 ok; esquerda travou em 0.095.
+  0: {juntas: [0.0190, 1.7709, -0.8684], y_plataforma: 0.129}   # esquerda maxima (28/11, curso calibrado -0.1127 a 0.1322)
+  1: {juntas: [0.0190, 1.7709, -0.8684], y_plataforma: 0.010}   # meio do curso (28/11, curso calibrado -0.1127 a 0.1322)
+  2: {juntas: [0.0190, 1.7709, -0.8684], y_plataforma: -0.110}   # direita (28/11, curso calibrado -0.1127 a 0.1322)

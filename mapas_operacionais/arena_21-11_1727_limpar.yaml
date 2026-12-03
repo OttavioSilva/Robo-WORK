@@ -1,0 +1,6 @@
+# MAPA_LIMPO (21/11): zonas apagadas no /map_nav (costmap global do Nav2). Falha de mapeamento no START:
+# pontos de "obstaculo" embaixo e logo atras do robo. Medido ao vivo pelo LiDAR com o robo no START (17:50):
+# parede real atras a ~0,51 m do centro, obstaculo a esquerda a ~0,44 m. Zona: 0,40 atras, 0,40 dos lados,
+# 0,45 na frente (cobre os 8 cm entre o START gravado e a pose localizada). O LiDAR ao vivo continua valendo.
+limpar:
+  - {nome: start_robo_e_atras, x: 0.082, y: -0.123, yaw: -0.0547, frente: 0.45, tras: 0.40, lado: 0.40}

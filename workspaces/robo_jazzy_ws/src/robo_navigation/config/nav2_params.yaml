@@ -22,7 +22,7 @@ controller_server:
       plugin: nav2_controller::SimpleGoalChecker
       stateful: true
       xy_goal_tolerance: 0.06
-      yaw_goal_tolerance: 0.17  # CHEGADA_10G (05/11): era 0.035; o encosto acerta o angulo
+      yaw_goal_tolerance: 3.14  # GIRO_SO_ALINHADOR (25/11): era 0.17 (CHEGADA_10G); o giro final e do alinhador
     FollowPath:
       plugin: "dwb_core::DWBLocalPlanner"  # NAV_INTEGRADA (10/11): DWB direto; era RotationShim (backup .bak_navintegrada_*)
       debug_trajectory_details: true
@@ -62,7 +62,7 @@ controller_server:
       - "Twirling"
       Twirling.class: "dwb_critics::TwirlingCritic"
       Twirling.scale: 5.0
-      ObstacleFootprint.scale: 0.1
+      ObstacleFootprint.scale: 0.6  # DWB_FOLGA (25/11): era 0.1
       PathAlign.scale: 24.0
       PathAlign.forward_point_distance: 0.1
       GoalAlign.scale: 18.0
@@ -100,7 +100,7 @@ local_costmap:
           clearing: true
           marking: true
           obstacle_min_range: 0.08
-          obstacle_max_range: 5.0
+          obstacle_max_range: 1.7  # LIMITE_17 (26/11): era 5.0
           raytrace_min_range: 0.08
           raytrace_max_range: 5.5
           max_obstacle_height: 2.0
@@ -118,7 +118,7 @@ local_costmap:
         plugin: nav2_costmap_2d::InflationLayer
         enabled: true
         inflation_radius: 0.55
-        cost_scaling_factor: 5.0
+        cost_scaling_factor: 3.0  # DWB_FOLGA (25/11): era 5.0
       always_send_full_costmap: true
 global_costmap:
   global_costmap:
@@ -135,12 +135,19 @@ global_costmap:
       footprint_padding: 0.01
       plugins:  # GLOBAL_OBSTACULOS
       - static_layer
+      - bloqueio_layer  # BLOQUEIO_ROTA (24/11)
       - obstacle_layer
       - inflation_layer
       static_layer:
         plugin: nav2_costmap_2d::StaticLayer
         map_subscribe_transient_local: true
         subscribe_to_updates: true
+      bloqueio_layer:  # BLOQUEIO_ROTA (24/11): memoria de obstaculos que barraram (bloqueios_rota.py)
+        plugin: nav2_costmap_2d::StaticLayer
+        map_topic: /bloqueios_mapa
+        map_subscribe_transient_local: true
+        subscribe_to_updates: false
+        use_maximum: true
       # NAV_INTEGRADA (10/11): tirado o 1o bloco obstacle_layer duplicado (5,0/5,5 m); valia o ultimo
       obstacle_layer:  # GLOBAL_OBSTACULOS (29/10): obstaculos novos pelo LiDAR
         plugin: nav2_costmap_2d::ObstacleLayer
@@ -152,9 +159,9 @@ global_costmap:
           clearing: true
           marking: true
           obstacle_min_range: 0.08
-          obstacle_max_range: 3.5
+          obstacle_max_range: 1.7  # LIMITE_17 (26/11): era 5.5
           raytrace_min_range: 0.08
-          raytrace_max_range: 4.0
+          raytrace_max_range: 6.0  # LIDAR_ANTEVER (25/11): era 4.0
           max_obstacle_height: 2.0
           inf_is_valid: true  # INF_VALIDO: raio sem retorno limpa o costmap
         bloqueio:  # BLOQUEIO_VIRTUAL: faixa onde o robo empacou (destravar v2)
@@ -169,8 +176,8 @@ global_costmap:
       inflation_layer:
         plugin: nav2_costmap_2d::InflationLayer
         enabled: true
-        inflation_radius: 0.55
-        cost_scaling_factor: 5.0
+        inflation_radius: 0.70  # INFLACAO_MEIO (26/11): era 0.80 (INFLACAO_SUAVE 25/11; antes 0.55)
+        cost_scaling_factor: 5.0  # INFLACAO_MEIO: era 2.5
       always_send_full_costmap: true
 planner_server:
   ros__parameters:

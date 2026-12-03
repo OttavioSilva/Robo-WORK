@@ -74,7 +74,7 @@ Replay offline (alinhador real → smoother → ponte), esquerda:
   - replay: vx chega antes; desaceleração e parada com PWM idênticos;
   - baseline reproduz o atraso medido (passo 7);
   - patch: aplicar / recusar a 2ª vez / desfazer byte a byte numa cópia.
-- Suíte completa (`python3 -m pytest -q --ignore=test/sondas_nav2 test`, `ROS_DOMAIN_ID=87`, stack desligada): baseline **413 aprovados / 0 falhas** (`pytest_baseline.log`); depois do patch, ver `pytest_final.log`.
+- Suíte completa (`python3 -m pytest -q --ignore=test/sondas_nav2 test`, `ROS_DOMAIN_ID=87`, stack desligada): baseline **413 aprovados / 0 falhas** (`pytest_baseline.log`); depois do patch **426 aprovados / 0 falhas** (413 + 13 novos; `pytest_final.log`).
 
 ## 6. Ativação (só em janela autorizada, um bag por mudança)
 O alinhador roda do src: a mudança vale ao reiniciar o `~/subir_robo.sh`. Com os padrões, nada muda.

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1040" viewBox="0 0 720 1040">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/>
+    </marker>
+    <style>
+      .wall { stroke: #111827; stroke-width: 12; stroke-linejoin: round; fill: none; }
+      .solid { fill: #4b5563; stroke: #111827; stroke-width: 3; }
+      .dim { stroke: #dc2626; stroke-width: 2; marker-start: url(#tick); marker-end: url(#tick); }
+      .label { font: 700 19px sans-serif; fill: #b91c1c; }
+      .note { font: 16px sans-serif; fill: #374151; }
+      .title { font: 700 25px sans-serif; fill: #111827; }
+    </style>
+  </defs>
+
+  <rect width="720" height="1040" fill="#f8fafc"/>
+  <text x="360" y="38" text-anchor="middle" class="title">Ambiente físico — geometria virtual</text>
+  <text x="360" y="62" text-anchor="middle" class="note">Vista como no desenho; no RViz o cenário aparece girado 90°</text>
+
+  <!-- Piso livre: corredor de 2,38 m e área inferior alargada. -->
+  <path d="M253 80 H467 V782 H536 V926 H185 V782 H253 Z" fill="#ffffff" class="wall"/>
+
+  <!-- Estreitamento simétrico: 0,23 m de cada lado, abertura 1,92 m. -->
+  <rect x="253" y="262" width="21" height="77" class="solid"/>
+  <rect x="446" y="262" width="21" height="77" class="solid"/>
+
+  <!-- Móvel lateral: 0,98 m de profundidade, passagem 1,40 m. -->
+  <rect x="379" y="539" width="88" height="167" class="solid"/>
+
+  <!-- Dimensões horizontais. -->
+  <line x1="253" y1="125" x2="467" y2="125" stroke="#dc2626" stroke-width="2"/>
+  <line x1="253" y1="116" x2="253" y2="134" stroke="#dc2626" stroke-width="2"/>
+  <line x1="467" y1="116" x2="467" y2="134" stroke="#dc2626" stroke-width="2"/>
+  <text x="360" y="113" text-anchor="middle" class="label">2,38 m</text>
+
+  <line x1="274" y1="300" x2="446" y2="300" stroke="#dc2626" stroke-width="2"/>
+  <line x1="274" y1="291" x2="274" y2="309" stroke="#dc2626" stroke-width="2"/>
+  <line x1="446" y1="291" x2="446" y2="309" stroke="#dc2626" stroke-width="2"/>
+  <text x="360" y="288" text-anchor="middle" class="label">1,92 m</text>
+
+  <line x1="253" y1="621" x2="379" y2="621" stroke="#dc2626" stroke-width="2"/>
+  <line x1="253" y1="612" x2="253" y2="630" stroke="#dc2626" stroke-width="2"/>
+  <line x1="379" y1="612" x2="379" y2="630" stroke="#dc2626" stroke-width="2"/>
+  <text x="316" y="609" text-anchor="middle" class="label">1,40 m</text>
+
+  <!-- Pose inicial no centro da área alargada. -->
+  <rect x="333" y="833" width="54" height="61" rx="5" fill="#facc15" stroke="#854d0e" stroke-width="3"/>
+  <line x1="360" y1="853" x2="360" y2="806" stroke="#2563eb" stroke-width="5" marker-end="url(#arrow)"/>
+  <text x="360" y="917" text-anchor="middle" class="note">início (0, 0, 0)</text>
+
+  <text x="25" y="980" class="note">Proporções assumidas onde o desenho não informa medidas:</text>
+  <text x="25" y="1005" class="note">corredor 7,80 m; área alargada 3,90 × 1,60 m; móvel 1,85 m de comprimento.</text>
+</svg>

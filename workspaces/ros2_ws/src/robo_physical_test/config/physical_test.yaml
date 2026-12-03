@@ -1,0 +1,61 @@
+physical_nav_test:
+  ros__parameters:
+    action_name: /navigate_to_pose
+    global_frame: map
+    base_frame: base_link
+    odom_topic: /odom
+    scan_topic: /scan_front
+    map_topic: /map
+    base_status_topic: /base_status
+    motor_pwm_topic: /motor_pwm
+    lidar_odometry_valid_topic: /lidar_odometry/valid
+
+    # 259 foi medido com o firmware aberto PWM180 + LiDAR em 02/09/2026.
+    # Parado: 0x0100 assinatura + 0x0002 LiDAR + 0x0001 watchdog = 259.
+    required_idle_base_status: 259
+    # Em movimento o watchdog fica limpo e o status normal passa a 258.
+    required_runtime_status_mask: 258
+    required_runtime_status_value: 258
+    sensor_timeout_s: 0.80
+    # Permite ao scan matching trocar a referencia e recuperar um scan ruim.
+    # Se o alinhamento nao voltar em 2 s, o gate ainda cancela a meta.
+    lidar_odometry_invalid_grace_s: 2.0
+    base_timeout_s: 0.80
+    # O SLAM pode ficar ate cerca de 1,8 s sem scan durante a troca de
+    # referencia da odometria LiDAR. O gate aceita 2,5 s e cancela se o TF
+    # global realmente deixar de atualizar.
+    tf_timeout_s: 2.50
+    map_timeout_s: 5.0
+    minimum_valid_scan_points: 20
+    minimum_known_map_cells: 20
+
+    # ARM nunca movimenta o robo e expira automaticamente.
+    arm_timeout_s: 60.0
+    maximum_motion_after_arm_m: 0.03
+    maximum_rotation_after_arm_rad: 0.05
+
+    # Ensaio curto opcional, mantido apenas para diagnostico.
+    short_forward_m: 0.50
+    short_left_m: 0.0
+    short_yaw_offset_rad: 0.0
+    short_goal_timeout_s: 90.0
+
+    # Percurso direto: alvo do mundo virtual ambiente_fisico_final.
+    full_forward_m: 5.0
+    full_left_m: 0.0
+    full_yaw_offset_rad: 0.0
+    full_goal_timeout_s: 240.0
+    pause_at_target_s: 2.0
+    require_short_before_full: false
+    direct_start_without_arm: true
+
+    lifecycle_nodes:
+      - controller_server
+      - planner_server
+      - bt_navigator
+      - velocity_smoother
+      - collision_monitor
+    forbidden_nodes:
+      - kinematic_simulator
+      - kinematic_simulator_node
+      - robo_gazebo_bridge

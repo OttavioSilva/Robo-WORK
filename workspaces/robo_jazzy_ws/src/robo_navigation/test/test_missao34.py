@@ -86,7 +86,7 @@ def test_curva_seguranca_condicoes_reais():
 def test_curva_resultado_nao_rearma_falhas_de_seguranca():
     from types import SimpleNamespace
     tree=ast.parse((NAV/'scripts/alinhador_passagem.py').read_text())
-    method=next(n for n in ast.walk(tree) if isinstance(n,ast.FunctionDef) and n.name=='_travessia_lateral')
+    method=next(n for n in ast.walk(tree) if isinstance(n,ast.FunctionDef) and n.name=='_percorrer_de_lado')
     result=next(n for n in ast.walk(method) if isinstance(n,ast.Return))
     expr=compile(ast.Expression(result.value),'<resultado>','eval')
     for motivo in ('Collision Monitor bloqueou 4 vezes','sem /odom recente',

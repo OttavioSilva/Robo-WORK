@@ -1,0 +1,13 @@
+# ARENA_FUSION (25/11): arena de teste (simular.py --arena fusion). Poucos cenarios: missao + 2 voltas ao FINISH.
+cenarios:
+- nome: z_missao
+  descricao: START -> MESA2 -> SHELF -> MESA1 -> FINISH
+  rota: [MESA2, SHELF, MESA1, FINISH]
+- nome: z_shelf_fin
+  descricao: nasce na aproximacao da SHELF e volta ao FINISH
+  inicio: [2.15, 2.66, 45]
+  rota: [FINISH]
+- nome: z_mesa1_fin
+  descricao: nasce na aproximacao da MESA1 e volta ao FINISH
+  inicio: [0.70, 2.34, 180]
+  rota: [FINISH]

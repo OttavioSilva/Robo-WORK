@@ -1,0 +1,157 @@
+controller_server:
+  ros__parameters:
+    controller_frequency: 10.0
+    min_x_velocity_threshold: 0.001
+    min_y_velocity_threshold: 0.001
+    min_theta_velocity_threshold: 0.001
+    # A partir do Iron/Jazzy, o Nav2 aceita uma lista de progress checkers.
+    progress_checker_plugins: [progress_checker]
+    goal_checker_plugins: [general_goal_checker]
+    controller_plugins: [FollowPath]
+    # Jazzy ainda usa Twist por padrao. Declaramos explicitamente para manter
+    # a ponte serial e o velocity_smoother no mesmo tipo de mensagem.
+    enable_stamped_cmd_vel: false
+
+    progress_checker:
+      # PoseProgressChecker considera tanto translacao quanto rotacao. Isso
+      # evita abortar um alinhamento valido no proprio eixo como "sem
+      # progresso", sem esconder por 30 s um robo realmente bloqueado.
+      plugin: nav2_controller::PoseProgressChecker
+      required_movement_radius: 0.05
+      required_movement_angle: 0.05
+      movement_time_allowance: 10.0
+
+    general_goal_checker:
+      plugin: nav2_controller::SimpleGoalChecker
+      xy_goal_tolerance: 0.05
+      yaw_goal_tolerance: 0.10
+      stateful: true
+
+    FollowPath:
+      # Para caminhos muito desalinhados, aponta primeiro a frente fisica do
+      # robo para a rota. Depois entrega o controle ao DWB omnidirecional.
+      plugin: nav2_rotation_shim_controller::RotationShimController
+      primary_controller: dwb_core::DWBLocalPlanner
+      angular_dist_threshold: 0.70
+      angular_disengage_threshold: 0.35
+      forward_sampling_distance: 0.30
+      rotate_to_heading_angular_vel: 0.15
+      max_angular_accel: 0.30
+      simulate_ahead_time: 1.5
+      # O NavFn e recalculado a 1 Hz. Alinhar somente uma vez impede que cada
+      # caminho novo reative o shim perto da meta, quando a direcao de um
+      # segmento quase nulo fica numericamente instavel.
+      rotate_to_heading_once: true
+      # Dentro da tolerancia XY, o shim usa diretamente o yaw da meta. Assim
+      # ele nao disputa com o DWB nem tenta seguir a direcao residual da rota.
+      rotate_to_goal_heading: true
+      closed_loop: true
+
+      # No ROS 2 Jazzy, os parametros do DWB permanecem neste namespace.
+      debug_trajectory_details: false
+      # Em operacao normal nao guardamos as 175 avaliacoes de cada ciclo.
+      # O perfil navigation_debug habilita tudo apenas durante diagnosticos.
+      publish_evaluation: false
+      publish_global_plan: false
+      publish_transformed_plan: false
+      publish_local_plan: false
+      publish_trajectories: false
+      publish_cost_grid_pc: false
+      min_vel_x: 0.0
+      min_vel_y: -0.06
+      max_vel_x: 0.08
+      max_vel_y: 0.06
+      max_vel_theta: 0.15
+      min_speed_xy: 0.0
+      max_speed_xy: 0.10
+      min_speed_theta: 0.0
+      acc_lim_x: 0.10
+      acc_lim_y: 0.10
+      acc_lim_theta: 0.30
+      decel_lim_x: -0.10
+      decel_lim_y: -0.10
+      decel_lim_theta: -0.30
+      # Conjunto DWB de referencia: concluiu ida e retorno em espaco aberto.
+      # O perfil MPPI experimental fica em nav2_mppi.yaml e nunca altera
+      # estes parametros quando o controlador padrao e usado.
+      vx_samples: 5
+      vy_samples: 5
+      vtheta_samples: 7
+      sim_time: 1.2
+      linear_granularity: 0.03
+      angular_granularity: 0.025
+      transform_tolerance: 0.5
+      xy_goal_tolerance: 0.05
+      trans_stopped_velocity: 0.02
+      short_circuit_trajectory_evaluation: true
+      stateful: true
+      critics:
+        - RotateToGoal
+        - Oscillation
+        - ObstacleFootprint
+        - GoalAlign
+        - PathAlign
+        - PathDist
+        - GoalDist
+        - Twirling
+      ObstacleFootprint.scale: 1.0
+      PathAlign.scale: 12.0
+      PathAlign.forward_point_distance: 0.10
+      GoalAlign.scale: 8.0
+      GoalAlign.forward_point_distance: 0.10
+      PathDist.scale: 24.0
+      GoalDist.scale: 18.0
+      RotateToGoal.scale: 8.0
+      RotateToGoal.slowing_factor: 5.0
+      RotateToGoal.lookahead_time: -1.0
+      Twirling.scale: 5.0
+
+planner_server:
+  ros__parameters:
+    expected_planner_frequency: 5.0
+    planner_plugins: [GridBased]
+    GridBased:
+      plugin: nav2_navfn_planner::NavfnPlanner
+      tolerance: 0.05
+      use_astar: true
+      allow_unknown: true
+
+bt_navigator:
+  ros__parameters:
+    bt_loop_duration: 100
+    default_server_timeout: 1000
+    robot_base_frame: base_link
+    odom_topic: /odom
+    transform_tolerance: 0.5
+
+velocity_smoother:
+  ros__parameters:
+    enable_stamped_cmd_vel: false
+    smoothing_frequency: 20.0
+    feedback: OPEN_LOOP
+    scale_velocities: true
+    max_velocity: [0.08, 0.06, 0.15]
+    min_velocity: [0.0, -0.06, -0.15]
+    max_accel: [0.10, 0.10, 0.30]
+    max_decel: [-0.10, -0.10, -0.30]
+    odom_topic: /odom
+    odom_duration: 0.2
+    deadband_velocity: [0.0, 0.0, 0.0]
+    velocity_timeout: 0.5
+
+behavior_server:
+  ros__parameters:
+    enable_stamped_cmd_vel: false
+
+collision_monitor:
+  ros__parameters:
+    enable_stamped_cmd_vel: false
+    base_frame_id: base_link
+    source_timeout: 1.0
+    observation_sources: [scan_front]
+    scan_front:
+      type: scan
+      topic: /scan_front
+      min_height: -0.10
+      max_height: 1.0
+      enabled: true

@@ -1,0 +1,11 @@
+{
+  "device": "/dev/video2",
+  "controls": "\nUser Controls\n\n                     brightness 0x00980900 (int)    : min=0 max=10 step=1 default=5 value=5\n                       contrast 0x00980901 (int)    : min=0 max=20 step=1 default=10 value=10\n                     saturation 0x00980902 (int)    : min=0 max=20 step=1 default=10 value=10\n        white_balance_automatic 0x0098090c (bool)   : default=1 value=1\n                           gain 0x00980913 (int)    : min=0 max=255 step=1 default=0 value=0\n           power_line_frequency 0x00980918 (menu)   : min=0 max=2 default=1 value=1 (50 Hz)\n      white_balance_temperature 0x0098091a (int)    : min=1 max=5 step=1 default=4 value=4 flags=inactive\n                      sharpness 0x0098091b (int)    : min=0 max=20 step=1 default=0 value=0\n\nCamera Controls\n\n                  auto_exposure 0x009a0901 (menu)   : min=0 max=3 default=0 value=0\n         exposure_time_absolute 0x009a0902 (int)    : min=1 max=12287 step=1 default=78 value=78 flags=inactive\n                 focus_absolute 0x009a090a (int)    : min=0 max=1023 step=1 default=512 value=0 flags=inactive\n     focus_automatic_continuous 0x009a090c (bool)   : default=1 value=1\n",
+  "change": "focus_automatic_continuous: 1 -> 0; no manual focus position requested",
+  "rollback": [
+    "v4l2-ctl",
+    "-d",
+    "/dev/video2",
+    "--set-ctrl=focus_automatic_continuous=1"
+  ]
+}

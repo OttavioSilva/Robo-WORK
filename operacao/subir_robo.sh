@@ -17,6 +17,7 @@
 #   ~/subir_robo.sh                 # mapa mais recente (~/mapas/arena_*.posegraph)
 #   ~/subir_robo.sh arena_04-11_1235   # um mapa especifico (nome sem extensao)
 #   ~/subir_robo.sh --novo          # sem mapa: SLAM do zero (para mapear)
+#   ~/subir_robo.sh --manual        # MAPA_MANUAL (24/11): mapa desenhado (~/mapas/arena_manual) + AMCL
 set +u
 WS=~/robo_jazzy_ws
 source /opt/ros/jazzy/setup.bash
@@ -69,6 +70,7 @@ for a in "$@"; do
   case "$a" in
     --mapeando) MAPEANDO=1 ;;
     --localization) MAPEANDO=0 ;;
+    --manual) MANUAL=1 ;;  # MAPA_MANUAL
     --legado) NAV_LEGADO=1 ;;
     --supervisor|--supervisor-observar) NAV_LEGADO=0; SUPERVISOR_MODO=observar ;;
     --supervisor-aplicar) NAV_LEGADO=0; SUPERVISOR_MODO=aplicar ;;
@@ -82,7 +84,13 @@ if [ "$NAV_LEGADO" = 0 ]; then
   bash "$WS/ferramentas/iniciar_supervisor_validado.sh" "$SUPERVISOR_MODO" --validar || exit 1
 fi
 MAPA=""
-if [ "${1:-}" != "--novo" ]; then
+if [ "${MANUAL:-0}" = 1 ]; then  # MAPA_MANUAL
+  MAPA=~/mapas/arena_manual/arena_manual
+  for f in ~/mapas/arena_manual/arena.yaml "${MAPA}_pontos.yaml" "${MAPA}_service_areas.yaml"; do
+    [ -f "$f" ] || { echo "!!! Nao achei $f"; exit 1; }
+  done
+  echo ">>> Mapa MANUAL: ~/mapas/arena_manual (AMCL)"
+elif [ "${1:-}" != "--novo" ]; then
   if [ -n "${1:-}" ]; then MAPA=~/mapas/$1; else MAPA=$(ls -t ~/mapas/arena_*.posegraph 2>/dev/null | head -1 | sed 's/\.posegraph$//'); fi
   [ -f "$MAPA.posegraph" ] || { echo "!!! Nao achei $MAPA.posegraph"; exit 1; }
   [ -f "${MAPA}_pontos.yaml" ] || { echo "!!! Nao achei ${MAPA}_pontos.yaml (START do mapa)"; exit 1; }
@@ -90,7 +98,7 @@ if [ "${1:-}" != "--novo" ]; then
 fi
 
 # Validar o par e o START antes de iniciar qualquer hardware.
-if [ "$MAPEANDO" = 0 ]; then
+if [ "$MAPEANDO" = 0 ] && [ "${MANUAL:-0}" != 1 ]; then
   [ -n "$MAPA" ] || { echo "!!! localization exige mapa e START"; exit 1; }
   python3 "$WS/ferramentas/preparar_localization.py" --mapa "$MAPA" --saida "$LOG/slam_localization.yaml" || exit 1
 fi
@@ -100,6 +108,12 @@ sobe lidar ros2 launch robo_lidar lidar_filter.launch.py
 espera_topico /scan_front 30 lidar || exit 1
 sobe localizacao ros2 launch robo_localization localization.launch.py
 espera_topico /odom 30 localizacao || exit 1
+if [ "${MANUAL:-0}" = 1 ]; then  # MAPA_MANUAL: map_server + AMCL no START
+  cp "${MAPA}_service_areas.yaml" ~/mapas/service_areas.yaml; cp "${MAPA}_pontos.yaml" ~/mapas/pontos.yaml
+  read X Y TH < <(python3 -c "import yaml;p=yaml.safe_load(open('${MAPA}_pontos.yaml'))['pontos']['START'];print(p['x'],p['y'],p['yaw'])")
+  echo ">>> AMCL no START ($X, $Y, $TH rad)"
+  sobe amcl ros2 launch robo_navigation localizacao_amcl.launch.py mapa:=$HOME/mapas/arena_manual/arena.yaml x:=$X y:=$Y yaw:=$TH
+else
 # SLAM: se a localizacao ja sobe o slam_toolbox, usa ele; senao sobe o mapping.launch.py
 if espera_servico /slam_toolbox/deserialize_map 8 localizacao >/dev/null 2>&1; then
   echo "!!! Ja existe slam_toolbox; recusando assumir modo/TF de outra instancia"; exit 1
@@ -116,7 +130,8 @@ else
   espera_servico /slam_toolbox/deserialize_map 40 slam || exit 1
 fi
 
-if [ -n "$MAPA" ]; then
+fi  # MAPA_MANUAL
+if [ -n "$MAPA" ] && [ "${MANUAL:-0}" != 1 ]; then
   cp "${MAPA}_service_areas.yaml" ~/mapas/service_areas.yaml 2>/dev/null && echo "    mesas: ${MAPA}_service_areas.yaml"
   cp "${MAPA}_pontos.yaml" ~/mapas/pontos.yaml
   read X Y TH < <(python3 -c "import yaml;p=yaml.safe_load(open('${MAPA}_pontos.yaml'))['pontos']['START'];print(p['x'],p['y'],p['yaw'])")
@@ -127,7 +142,7 @@ if [ -n "$MAPA" ]; then
     || { echo "!!! Falhou carregar o mapa (veja $LOG/mapa.log)"; exit 1; }
   sleep 3
 fi
-espera_topico /map 30 slam || exit 1
+espera_topico /map 30 slam || exit 1  # MAPA_MANUAL: com --manual o log e amcl.log
 # TF deve existir antes de iniciar Nav2; nao aceitar somente /map latched.
 timeout 8 ros2 run tf2_ros tf2_echo map odom > "$LOG/map_odom.log" 2>&1 || true
 grep -q 'Translation:' "$LOG/map_odom.log" || { echo "!!! Sem map -> odom; Nav2 nao sera iniciado"; exit 1; }

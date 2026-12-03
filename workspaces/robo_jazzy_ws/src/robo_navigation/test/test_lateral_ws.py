@@ -19,7 +19,8 @@ ROOT=Path(__file__).resolve().parents[3]
 sys.path.insert(0,str(ROOT/'src/robo_navigation/scripts'))
 from face_ws import (selecionar_face, referencia_ws, RastreioFaceWS, transformar_ponto,
                      pose_mapa_no_scan, obstaculo_antes_da_face)
-from alinhador_passagem import Encosto, TravessiaLateral
+from alinhador_passagem import Encosto, TravessiaLateral, FOOTPRINT
+from saida_curva import SaidaCurva
 ZERO=(0.,0.,0.)
 FACE=dict(x=.8,y=0.,yaw=0.,largura_medida=.8)
 
@@ -192,19 +193,19 @@ class TestLateralSeguro(unittest.TestCase):
 class TestAdaptadorLateral(unittest.TestCase):
     def test_tf_perdida_na_rotina_real_para_sem_comando(self):
         tree=ast.parse((ROOT/'src/robo_navigation/scripts/alinhador_passagem.py').read_text())
-        func=next(n for n in ast.walk(tree) if isinstance(n,ast.FunctionDef) and n.name=='_travessia_lateral')
-        ns=dict(TravessiaLateral=TravessiaLateral,time=time,rclpy=NS(ok=lambda:True))
+        func=next(n for n in ast.walk(tree) if isinstance(n,ast.FunctionDef) and n.name=='_percorrer_de_lado')
+        ns=dict(TravessiaLateral=TravessiaLateral,SaidaCurva=SaidaCurva,FOOTPRINT=FOOTPRINT,time=time,rclpy=NS(ok=lambda:True))
         exec(compile(ast.Module(body=[func],type_ignores=[]),'adaptador_lateral','exec'),ns)
         comandos=[];paradas=[]
-        node=NS(p=lambda key:dict(margem_saida_lateral=.6,angulo_fundido=False,fundido_k_ff=.2,
-            vel_lateral=.08,largura_passagem=.9)[key],lock=threading.Lock(),
+        node=NS(fator_corredor=.5,p=lambda key:dict(margem_saida_lateral=.6,angulo_fundido=False,fundido_k_ff=.2,
+            abertura_saida_curva=.70,vel_lateral=.08,largura_passagem=.9)[key],lock=threading.Lock(),
             odom=(time.monotonic(),0,0,0),scan=None,scan_seq=0,cmd_final=(time.monotonic(),True),
             _pose_mapa=lambda:None,_pose_mapa_yaw=lambda **_:None,
             get_logger=lambda:NS(info=lambda _:None),_esperar_sensores=lambda _:0,
             _conferir_evidencia_passagem=lambda:None,
             _novo_goal_chegou=lambda:False,_publicar_vel=lambda *c:comandos.append(c),
             _parar=lambda:paradas.append(ZERO))
-        self.assertEqual(ns['_travessia_lateral'](node,dict(eixo_b=(0,1),saida_b=(0,1),lado=1),'T'),'falha')
+        self.assertEqual(ns['_percorrer_de_lado'](node,dict(eixo_b=(0,1),saida_b=(0,1),lado=1),'T'),'falha')
         # TF_TOLERA (09/11): espera ate 1 s parada, publicando so velocidade zero
         self.assertTrue(all(c==ZERO for c in comandos));self.assertEqual(paradas,[ZERO])
 

@@ -1,0 +1,29 @@
+HOTFIX CUMULATIVO: ENCERRAMENTO + GEOMETRIA NAV2
+Data: 2026-08-27
+
+Objetivo
+--------
+Impedir que o NavFn produza rotas que o footprint retangular do controlador
+local nao consegue executar perto de obstaculos.
+
+Alteracoes principais
+--------------------
+- costmap global: circulo conservador de 0,49 m;
+- costmaps: inflacao ampliada para 0,60 m;
+- costmap local: mantido o footprint real de 0,60 x 0,68 m com padding;
+- simulador: colisao com retangulo orientado de 0,64 x 0,72 m;
+- geracao de parametros: remove geometrias herdadas conflitantes;
+- encerramento: mantida a protecao contra rclpy.shutdown duplicado.
+
+Instalacao
+----------
+Com todos os terminais ROS encerrados:
+
+  tar -xzf /home/marcos/Downloads/robo_simulacao_hotfix_geometria_2026-08-27.tar.gz -C /home/marcos/ros2_ws
+  source /opt/ros/jazzy/setup.bash
+  cd /home/marcos/ros2_ws
+  colcon build --symlink-install --packages-select robo_base_bridge robo_lidar robo_odometry robo_navigation robo_simulation --executor sequential
+
+O primeiro teste deve usar profile:=odom, hardware desconectado e a mesma meta
+virtual que anteriormente deixou o robo rente ao obstaculo. O resultado correto
+e uma rota com maior folga ou a recusa de uma passagem geometricamente estreita.

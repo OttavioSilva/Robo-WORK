@@ -1,0 +1,11 @@
+# START e FINISH (frame map do mapa arena_23-11_1926). Gravado em 23/11 19:27 pelo salvar_mapa.sh:
+# origem do grafo do SLAM = pose do robo quando o subir_tudo subiu (robo no START).
+pontos:
+  START:
+    x: 0.0
+    y: 0.0
+    yaw: 0.0
+  FINISH:
+    x: 0.0
+    y: 0.0
+    yaw: 0.0

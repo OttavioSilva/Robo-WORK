@@ -7,11 +7,15 @@ Geometria (CLAUDE.md, medida):
 O robo e um corpo cinematico (VelocityControl, sem gravidade, 1 cm acima do chao): o movimento real
 e decidido pela ponte_sim (modelo do motor), nao pela fisica de roletes mecanum.
 """
+import os
 import math
 
 FOOT = (-0.215, 0.375, -0.325, 0.325)
 LIDAR = (0.33, 0.005)
-Z_LIDAR = 0.12   # acima do corpo: o gpu_lidar tem uma pequena abertura vertical
+Z_LIDAR = 0.12
+# SIM_M2M2 (25/11): SIM_LIDAR=m2m2 -> 920 amostras (0,39 graus), 10 Hz, 12 m; padrao = Delta-2D (180, 5,9 Hz, 8 m)
+_M2M2 = os.environ.get('SIM_LIDAR', 'delta') == 'm2m2'
+LIDAR_HZ, LIDAR_AMOSTRAS, LIDAR_MAX = (10.0, 920, 12.0) if _M2M2 else (5.9, 180, 8.0)   # acima do corpo: o gpu_lidar tem uma pequena abertura vertical
 ALTURA_CORPO = 0.04       # corpo abaixo do feixe: o LiDAR do Gazebo nao enxerga o proprio robo
 ESTACIONAMENTO = (-20.0, -20.0)   # onde ficam os obstaculos fora de uso
 
@@ -71,11 +75,11 @@ def robo_sdf(x=0.0, y=0.0, yaw=0.0):
           <material><ambient>1 0.2 0.2 1</ambient><diffuse>1 0.2 0.2 1</diffuse></material></visual>
         <sensor name="lidar" type="gpu_lidar">
           <pose>{LIDAR[0]} {LIDAR[1]} {Z_LIDAR - 0.01:.3f} 0 0 0</pose>
-          <update_rate>5.9</update_rate>
+          <update_rate>{LIDAR_HZ}</update_rate>
           <topic>/sim/scan</topic>
-          <lidar><scan><horizontal><samples>180</samples><resolution>1</resolution>
+          <lidar><scan><horizontal><samples>{LIDAR_AMOSTRAS}</samples><resolution>1</resolution>
             <min_angle>-3.141592653589793</min_angle><max_angle>3.106686068549907</max_angle></horizontal></scan>
-            <range><min>0.02</min><max>8.0</max><resolution>0.001</resolution></range></lidar>
+            <range><min>0.02</min><max>{LIDAR_MAX}</max><resolution>0.001</resolution></range></lidar>
         </sensor>
       </link>
       <plugin filename="gz-sim-velocity-control-system" name="gz::sim::systems::VelocityControl">

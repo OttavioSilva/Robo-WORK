@@ -1,0 +1,203 @@
+[
+ {
+  "cenario": "c01_meio_ws10",
+  "descricao": "caixa no meio da via para a WS10",
+  "rota": [
+   "WS10"
+  ],
+  "obstaculos": [
+   [
+    2.04,
+    5.7,
+    90
+   ]
+  ],
+  "trechos": [
+   {
+    "area": "WS10",
+    "disse": "WS10 SUCESSO folga=10.4cm ang=-2.1 centro=-3.3cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 1,
+    "tempo_s": 179.7,
+    "percurso_m": 7.88,
+    "folga_min_cena_cm": 0.9,
+    "folga_min_obst_cm": 2.8,
+    "erro_final_cm": 3.6,
+    "erro_final_graus": 2.0,
+    "erro_amcl_max_cm": 26.0,
+    "onde_folga": {
+     "x": 1.84,
+     "y": 4.99,
+     "yaw": 154,
+     "frac": 0.53
+    }
+   }
+  ],
+  "tempo_total_s": 179.7,
+  "destravar": 7,
+  "anti_ciscado": 2,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ },
+ {
+  "cenario": "c02_encostada_oeste_ws10",
+  "descricao": "caixa saindo da parede de baixo da mureta, fecha parte do corredor",
+  "rota": [
+   "WS10"
+  ],
+  "obstaculos": [
+   [
+    2.67,
+    5.7,
+    90
+   ]
+  ],
+  "trechos": [
+   {
+    "area": "WS10",
+    "disse": "WS10 SUCESSO folga=10.7cm ang=+0.5 centro=-1.5cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 1,
+    "tempo_s": 97.3,
+    "percurso_m": 5.64,
+    "folga_min_cena_cm": 6.6,
+    "folga_min_obst_cm": 21.6,
+    "erro_final_cm": 2.4,
+    "erro_final_graus": 0.7,
+    "erro_amcl_max_cm": 10.1,
+    "onde_folga": {
+     "x": 2.88,
+     "y": 6.94,
+     "yaw": -1,
+     "frac": 0.89
+    }
+   }
+  ],
+  "tempo_total_s": 97.3,
+  "destravar": 0,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ },
+ {
+  "cenario": "c03_meio_ws03",
+  "descricao": "caixa no meio da via para a WS03",
+  "rota": [
+   "WS03"
+  ],
+  "obstaculos": [
+   [
+    1.8,
+    3.4,
+    90
+   ]
+  ],
+  "trechos": [
+   {
+    "area": "WS03",
+    "disse": "WS03 SUCESSO folga=10.6cm ang=+0.7 centro=+3.3cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 2,
+    "tempo_s": 98.3,
+    "percurso_m": 4.47,
+    "folga_min_cena_cm": 6.8,
+    "folga_min_obst_cm": 12.0,
+    "erro_final_cm": 4.0,
+    "erro_final_graus": 0.6,
+    "erro_amcl_max_cm": 17.4,
+    "onde_folga": {
+     "x": 2.88,
+     "y": 2.56,
+     "yaw": 0,
+     "frac": 0.87
+    }
+   }
+  ],
+  "tempo_total_s": 98.3,
+  "destravar": 0,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ },
+ {
+  "cenario": "c04_parcial_ws07",
+  "descricao": "caixa fechando o lado direito da via para a WS07, e volta",
+  "rota": [
+   "WS07",
+   "FINISH"
+  ],
+  "obstaculos": [
+   [
+    2.3,
+    5.9,
+    90
+   ]
+  ],
+  "trechos": [
+   {
+    "area": "WS07",
+    "disse": "WS07 SUCESSO folga=10.9cm ang=+0.2 centro=+0.3cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 1,
+    "tempo_s": 101.8,
+    "percurso_m": 5.53,
+    "folga_min_cena_cm": 7.5,
+    "folga_min_obst_cm": 19.6,
+    "erro_final_cm": 1.9,
+    "erro_final_graus": 0.1,
+    "erro_amcl_max_cm": 22.8,
+    "onde_folga": {
+     "x": 0.96,
+     "y": 7.04,
+     "yaw": 180,
+     "frac": 0.89
+    }
+   },
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ponto sem mesa, entrada transladando)",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 1,
+    "tempo_s": 171.7,
+    "percurso_m": 6.68,
+    "folga_min_cena_cm": 3.6,
+    "folga_min_obst_cm": 7.6,
+    "erro_final_cm": 10.9,
+    "erro_final_graus": 175.2,
+    "erro_amcl_max_cm": 30.7,
+    "onde_folga": {
+     "x": 1.68,
+     "y": 5.27,
+     "yaw": -84,
+     "frac": 0.72
+    }
+   }
+  ],
+  "tempo_total_s": 273.5,
+  "destravar": 7,
+  "anti_ciscado": 2,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ }
+]

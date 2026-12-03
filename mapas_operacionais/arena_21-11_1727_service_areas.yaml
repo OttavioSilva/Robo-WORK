@@ -1,0 +1,34 @@
+# Mesas marcadas com marcar_mesa.py (pose do robo + LiDAR). Frame map.
+frame: map
+service_areas:
+  WS_1:
+    type: workstation
+    table:
+      width: 0.8
+      depth: 0.5
+      height: 0.1
+    face:
+      x: 2.947
+      y: 1.675
+      yaw: 0.0164
+      largura_medida: 0.9
+    aproximacao:
+      x: 2.347
+      y: 1.665
+      yaw: 0.0164
+  WS_2:
+    type: workstation
+    table:
+      width: 0.8
+      depth: 0.5
+      height: 0.1
+    face:
+      x: 1.273
+      y: 3.747
+      yaw: -3.1414
+      largura_medida: 0.92
+    aproximacao:
+      x: 1.873
+      y: 3.747
+      yaw: -3.1414
+gerado_em: '2026-11-21 17:27:28'

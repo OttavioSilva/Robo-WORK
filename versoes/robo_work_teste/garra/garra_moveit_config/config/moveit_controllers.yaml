@@ -5,12 +5,20 @@ moveit_controller_manager: moveit_simple_controller_manager/MoveItSimpleControll
 moveit_simple_controller_manager:
   controller_names:
     - joint_trajectory_controller
+    - garra_dedos_controller
 
   joint_trajectory_controller:
     type: FollowJointTrajectory
     joints:
       - Revolucionar_46
       - Revolucionar_49
-      - Revolucionar_52
+      - Revolucionar_72
     action_ns: follow_joint_trajectory
+    default: true
+
+  garra_dedos_controller:
+    type: GripperCommand
+    joints:
+      - dedos
+    action_ns: gripper_cmd
     default: true

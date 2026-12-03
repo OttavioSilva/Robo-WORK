@@ -1,0 +1,98 @@
+PATCH MPPI OPCIONAL PARA SIMULACAO 2D - 2026-08-28
+==================================================
+
+OBJETIVO
+--------
+
+1. Restaurar como padrao o DWB que concluiu ida e retorno em espaco aberto.
+2. Preservar a correcao que impede o obstaculo de sumir por uma leitura
+   esparsa do LiDAR.
+3. Acrescentar um MPPI 1.3.12 omnidirecional, selecionado somente por
+   controller:=mppi na simulacao.
+
+O modo fisico nao e alterado para MPPI. O Arduino nao precisa estar conectado
+e deve permanecer desconectado durante estes gates.
+
+INSTALACAO
+----------
+
+Com todos os terminais ROS fechados, extraia o arquivo na raiz do workspace:
+
+  tar -xzf /home/marcos/Downloads/robo_simulacao_mppi_opcional_2026-08-28.tar.gz \
+    -C /home/marcos/ros2_ws
+
+Abra um terminal novo e compile sem carregar o install antigo antes do build:
+
+  source /opt/ros/jazzy/setup.bash
+  cd /home/marcos/ros2_ws
+
+  colcon build --symlink-install \
+    --packages-select robo_lidar robo_navigation robo_simulation \
+    --executor sequential
+
+Esperado:
+
+  Summary: 3 packages finished
+
+PRIMEIRO LAUNCH - AINDA SEM META
+--------------------------------
+
+  source /opt/ros/jazzy/setup.bash
+  source /home/marcos/ros2_ws/install/setup.bash
+  export ROS_DOMAIN_ID=42
+
+  ros2 launch robo_simulation simulation.launch.py \
+    profile:=odom \
+    controller:=mppi \
+    rviz:=true \
+    diagnostics:=true \
+    navigation_debug:=false
+
+Em outro terminal:
+
+  source /opt/ros/jazzy/setup.bash
+  source /home/marcos/ros2_ws/install/setup.bash
+  export ROS_DOMAIN_ID=42
+
+  for no in controller_server planner_server bt_navigator velocity_smoother collision_monitor; do
+    printf '%-22s ' "$no"
+    ros2 lifecycle get "/$no"
+  done
+
+  ros2 param get /controller_server FollowPath.primary_controller
+  ros2 param get /controller_server FollowPath.motion_model
+  ros2 param get /controller_server FollowPath.time_steps
+  ros2 param get /controller_server FollowPath.model_dt
+  ros2 topic info /cmd_vel
+  ros2 topic info /sim/cmd_vel -v
+
+Esperado:
+
+- os cinco lifecycle nodes em active [3];
+- primary_controller = nav2_mppi_controller::MPPIController;
+- motion_model = Omni;
+- time_steps = 80 e model_dt = 0.1;
+- nenhum publisher em /cmd_vel;
+- collision_monitor como unico publisher de /sim/cmd_vel.
+
+SEQUENCIA DOS GATES
+-------------------
+
+1. Meta curta de 30 cm em area livre.
+2. Meta diagonal em area livre e retorno a origem.
+3. Somente apos dois SUCCEEDED, repetir a meta que exige desvio lateral.
+4. Aguardar o resultado de cada meta antes de enviar a proxima.
+
+Se controller_server nao ficar active, nao envie meta. Copie o erro do Terminal
+1. Se o robo virtual parar, oscilar ou receber ABORTED, encerre a sessao e
+execute ros2 run robo_diagnostics latest_report.
+
+RETORNO IMEDIATO AO DWB
+-----------------------
+
+Encerre o launch com Ctrl+C e reinicie trocando apenas:
+
+  controller:=dwb
+
+O valor padrao tambem e DWB; portanto omitir controller produz o mesmo retorno
+seguro. navigation_debug:=true continua reservado ao diagnostico DWB.

@@ -1,0 +1,21 @@
+# RETAS_DESVIO (28/11): poste 5x5x40 sobre a rota em retas (obstaculos fora do mapa)
+cenarios:
+  - nome: d00_sem_obstaculo
+    start: baixo
+    descricao: "controle: WS10 sem obstaculo"
+    rota: [WS10]
+  - nome: d01_poste_ws10
+    start: baixo
+    descricao: "poste no meio da reta para a WS10"
+    rota: [WS10]
+    obstaculos: [[2.04, 5.70]]
+  - nome: d02_poste_ws03
+    start: baixo
+    descricao: "poste no meio da reta para a WS03"
+    rota: [WS03]
+    obstaculos: [[1.69, 3.40]]
+  - nome: d03_poste_parcial_ws07
+    start: baixo
+    descricao: "poste pegando so o lado direito da reta para a WS07"
+    rota: [WS07]
+    obstaculos: [[2.30, 5.90]]

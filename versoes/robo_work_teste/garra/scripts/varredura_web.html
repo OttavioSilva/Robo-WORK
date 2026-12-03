@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-br"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Garra — Varredura</title>
+<style>
+:root{--bg:#111418;--card:#1b2027;--tx:#e8eaed;--mut:#8a939e}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.4 system-ui,sans-serif}
+header{display:flex;gap:14px;align-items:center;padding:10px 16px;background:#0b0d10}h1{font-size:19px;margin:0}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:12px;padding:12px}
+section{background:var(--card);border-radius:10px;padding:12px}h2{font-size:13px;color:var(--mut);text-transform:uppercase;margin:0 0 8px}
+button{font:600 15px system-ui;border:0;border-radius:8px;padding:10px;background:#2d3640;color:#fff;cursor:pointer}
+button:hover{filter:brightness(1.25)}.g{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0}
+.verde{background:#1e8e4e}.azul{background:#1565c0}.am{background:#a66c00}.sel{outline:3px solid #4aa3ff}
+#parar{margin-left:auto;background:#d32f2f;font-size:20px;padding:12px 36px}
+input,select{font:15px system-ui;background:#2d3640;color:#fff;border:0;border-radius:6px;padding:6px;width:70px}
+#pose{font:600 17px ui-monospace,monospace}pre{white-space:pre-wrap;font:12px ui-monospace,monospace;max-height:46vh;overflow:auto;margin:0}
+svg{width:100%;background:#0d1013;border-radius:8px}small{color:var(--mut)}
+</style></head><body>
+<header><h1>🦾 Garra — Varredura</h1><span id="st"></span><button id="parar" onclick="post('parar')">■ PARAR</button></header>
+<main>
+<section><h2>Ponta da garra (linha reta)</h2>
+ <div id="pose">—</div><small id="jt"></small>
+ <svg id="lado" viewBox="0 0 400 240"></svg>
+ <div>Passo: <select id="ps"><option value="5">5 mm</option><option value="10" selected>10 mm</option><option value="20">20 mm</option></select></div>
+ <div class="g"><span></span><button onclick="passo(0,1,0)">▲ sobe</button><button onclick="passo(0,0,1)">⤴ levanta bico</button>
+  <button onclick="passo(-1,0,0)">◀ recua</button><button onclick="post('pronta')">Pronta</button><button onclick="passo(1,0,0)">avança ▶</button>
+  <span></span><button onclick="passo(0,-1,0)">▼ desce</button><button onclick="passo(0,0,-1)">⤵ abaixa bico</button></div>
+ <small>Junta por junta (5°), se a reta não der</small><div class="g" id="jg"></div>
+ <div class="g"><button onclick="post('pinca',{v:'abrir'})">Abrir pinça</button><button onclick="post('pinca',{v:'fechar'})">Fechar pinça</button><span></span></div>
+ <div>aberta <input id="pinca_aberta" type="number" onchange="aj(this)">° fechada <input id="pinca_fechada" type="number" onchange="aj(this)">° reta <input id="vel_reta" type="number" step="0.01" onchange="aj(this)"> m/s</div>
+</section>
+<section><h2>Mesa e varredura</h2>
+ <div class="g" id="mesas"></div><div id="var"></div><div id="cubo" style="font:600 16px ui-monospace,monospace;color:#2ecc71"></div>
+ <div class="g"><button class="azul" onclick="post('calcular')">Calcular varredura</button><button onclick="post('gravar',{qual:'ini'})">Gravar INÍCIO aqui</button><button onclick="post('gravar',{qual:'fim'})">Gravar FIM aqui</button>
+  <button onclick="post('ir_inicio')">Ir ao início</button><button onclick="post('ir_fim')">Varrer até o fim</button><button class="am" onclick="post('ensaio')">Ensaio (não fecha)</button></div>
+ <h2>Lado (plataforma + câmera)</h2>
+ <div id="pl"></div>
+ <div class="g"><button onclick="plat(0.01)">◀ esquerda 1 cm</button><button class="azul" onclick="post('alinhar')">Alinhar no cubo</button><button onclick="plat(-0.01)">direita 1 cm ▶</button></div>
+ <div>ir para y <input id="y" type="number" step="0.5" value="-3"> cm <button onclick="post('plat',{y:+$('y').value/100})">Ir</button></div>
+</section>
+<section><h2>Calibrar o lado (plataforma)</h2>
+ <div id="tag" style="font:600 17px ui-monospace,monospace"></div>
+ <div class="g"><button onclick="post('pulso',{cmd:-2,s:1})">◀ devagar</button><span></span><button onclick="post('pulso',{cmd:2,s:1})">devagar ▶</button>
+  <button onclick="post('pulso',{cmd:-1,s:0.4})">◀◀ rápido</button><span></span><button onclick="post('pulso',{cmd:1,s:0.4})">rápido ▶▶</button>
+  <button class="am" onclick="post('limite',{lado:'esq'})">Gravar limite ESQUERDO</button><button class="azul" onclick="post('usar_camera')">Usar a câmera</button><button class="am" onclick="post('limite',{lado:'dir'})">Gravar limite DIREITO</button></div>
+ <div id="lim"></div></section>
+<section><h2>Missão da garra</h2>
+ <div class="g"><button class="verde" onclick="post('pegar')">PEGAR</button><button class="verde" onclick="post('guardar')">GUARDAR no slot</button><button class="verde" onclick="post('pegar_guardar')">PEGAR + GUARDAR</button></div>
+ <div id="slots"></div>
+ <div class="g" id="sl"></div>
+ <h2 style="margin-top:12px">Deixar na mesa selecionada</h2>
+ <div id="dx"></div><div class="g" id="td"></div>
+ <div class="g"><button class="verde" onclick="post('deixar')">DEIXAR o que está na mão</button><span></span><button onclick="post('gravar_deixar')">Gravar ponto DEIXAR aqui</button></div>
+ <button onclick="if(confirm('Os slots estão mesmo vazios?'))post('esvaziar')">Marcar slots vazios</button>
+ <h2 style="margin-top:12px">O que aconteceu</h2><div id="msg"></div><pre id="log"></pre>
+</section>
+</main>
+<script>
+const $=i=>document.getElementById(i);const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+let S={};
+async function post(a,d={}){const r=await fetch('/'+a,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});$('msg').textContent=(await r.json()).msg;tick()}
+function passo(x,z,i){const p=+$('ps').value/1000;post('passo',{dx:x*p,dz:z*p,di:i*5})}
+function plat(d){const y=S.plat??-0.029;post('plat',{y:Math.round((y+d)*1000)/1000})}
+function aj(e){post('ajuste',{chave:e.id,valor:+e.value})}
+$('jg').innerHTML=[0,1,2].map(j=>`<button onclick="post('junta',{j:${j},d:-5})">J${j+1} −</button>`).join('')+[0,1,2].map(j=>`<button onclick="post('junta',{j:${j},d:5})">J${j+1} +</button>`).join('');
+$('mesas').innerHTML=[5,10,15,0].map(m=>`<button id="m${m}" onclick="post('mesa',{cm:${m}})">${m?'Mesa '+m+' cm':'Chão (só medir)'}</button>`).join('');
+$('sl').innerHTML=[0,1,2].map(n=>`<button onclick="post('guardar',{n:${n}})">Guardar no ${n} (${['esquerda','meio','direita'][n]})</button>`).join('');
+$('td').innerHTML=[0,1,2].map(n=>`<button class="verde" onclick="post('tirar_deixar',{n:${n}})">Slot ${n} → mesa</button>`).join('');
+const px=x=>(x-0.0)*600, pz=z=>230-z*450;
+async function tick(){
+ try{S=await (await fetch('/estado')).json()}catch(e){$('st').textContent='servidor fora do ar';return}
+ const c=S.cfg;
+ $('st').textContent=(S.simulado?'SIMULADO · ':'')+(S.sem_garra||('garra ok · câmera '+S.fps.toFixed(0)+' fps'))+(S.fazendo?' · fazendo: '+S.fazendo:'');
+ $('st').style.color=S.sem_garra?'#ff5252':'';
+ if(S.pose){$('pose').textContent=`frente ${(S.pose[0]*100).toFixed(1)} cm · altura ${(S.pose[1]*100).toFixed(1)} cm · bico ${S.pose[2].toFixed(0)}°`;$('jt').textContent='juntas '+S.juntas.join(' / ')}
+ [5,10,15,0].forEach(m=>$('m'+m).className=c.mesa==m?'sel':'');
+ const v=c.mesas[c.mesa];const f=p=>p?`x ${(p[0]*100).toFixed(1)} cm, altura ${(p[1]*100).toFixed(1)}, bico ${p[2].toFixed(0)}°`:'—';
+ $('var').innerHTML=`Início: ${f(v&&v.ini)}<br>Fim: ${f(v&&v.fim)}`;
+ $('pl').textContent='posição da plataforma: '+(S.plat==null?'desconhecida':(S.plat*100).toFixed(1)+' cm');
+ $('slots').textContent=c.ocupados.map((o,i)=>`slot ${i}: ${o?'ocupado ('+o+')':'livre'}`).join(' · ');
+ ['pinca_aberta','pinca_fechada','vel_reta'].forEach(k=>{if(document.activeElement!=$(k))$(k).value=c[k]});
+ let g=`<rect x="0" y="${pz(0.22)}" width="${px(0.28)}" height="${230-pz(0.22)}" fill="#263040"/><text x="8" y="${pz(0.22)+16}" fill="#8a939e" font-size="12">robô</text>
+ <rect x="${px(0.40)}" y="${pz(c.mesa/100)}" width="${400-px(0.40)}" height="${230-pz(c.mesa/100)}" fill="#5a4632"/><line x1="0" y1="230" x2="400" y2="230" stroke="#555"/>`;
+ if(v&&v.ini&&v.fim)g+=`<line x1="${px(v.ini[0])}" y1="${pz(v.ini[1])}" x2="${px(v.fim[0])}" y2="${pz(v.fim[1])}" stroke="#f5a623" stroke-width="4"/><circle cx="${px(v.ini[0])}" cy="${pz(v.ini[1])}" r="4" fill="#fff"/>`;
+ if(S.pose){const[x,z,i]=S.pose,a=i*Math.PI/180;g+=`<line x1="${px(x)-40*Math.cos(a)}" y1="${pz(z)+40*Math.sin(a)}" x2="${px(x)}" y2="${pz(z)}" stroke="#4aa3ff" stroke-width="6"/><circle cx="${px(x)}" cy="${pz(z)}" r="5" fill="#2ecc71"/>`}
+ $('lado').innerHTML=g;$('tag').textContent=S.tag==null?'câmera NÃO vê a etiqueta':'etiqueta: '+(S.tag*100).toFixed(1)+' cm (esquerda +)';
+ const k=c.calibrado||{};$('lim').textContent=`limites: direito ${(c.plat_min*100).toFixed(1)} ${k.dir?'✔':'(não calibrado)'} · esquerdo ${(c.plat_max*100).toFixed(1)} ${k.esq?'✔':'(não calibrado)'}`;
+ const d=c.deixar&&c.deixar[c.mesa];$('dx').textContent=d?`mesa ${c.mesa} cm: frente ${(d[0]*100).toFixed(1)}, altura ${(d[1]*100).toFixed(1)}, bico ${d[2]}°`:'sem ponto';
+ $('cubo').textContent=S.cubo?`cubo: ${((S.cubo[0]-0.275)*100).toFixed(1)} cm à frente, lado ${(S.cubo[1]*100).toFixed(1)} cm (contando apoio de ${c.mesa} cm)`:'cubo: não visto';
+ $('log').textContent=S.log.join('\n')}
+tick();setInterval(tick,500);
+</script></body></html>

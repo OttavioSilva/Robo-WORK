@@ -1,0 +1,3 @@
+===== RESULTADO pwm=100 modo=giro =====
+giro +0.05 rad/s     real 0.25 rad/s (14 graus/s) giro total 23 graus                  
+giro -0.05 rad/s     real 0.26 rad/s (15 graus/s) giro total 23 graus                  

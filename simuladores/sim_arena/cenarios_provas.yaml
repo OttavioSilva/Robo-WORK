@@ -1,0 +1,87 @@
+# PROVAS (28/11): BTT2, AMT e ATT I pelo regulamento CBR 2026
+cenarios:
+- nome: btt2_1
+  start: baixo
+  descricao: 'BTT2 sorteio 1: 5 cubos, 4 mesas, bloqueio total (5 caixas y 4,65) + parcial (WS10)'
+  rota:
+  - WS10
+  - WS01
+  - WS01
+  - WS03
+  - WS10
+  - WS03
+  - WS07
+  - WS10
+  - WS01
+  - WS03
+  - FINISH
+  caixas:
+  - &id001
+    - 1.55
+    - 4.65
+    - 90
+  - &id002
+    - 1.83
+    - 4.65
+    - 90
+  - &id003
+    - 2.11
+    - 4.65
+    - 90
+  - &id004
+    - 2.39
+    - 4.65
+    - 90
+  - &id005
+    - 2.6
+    - 4.65
+    - 90
+  - &id006
+    - 2.04
+    - 5.7
+    - 90
+- nome: btt2_2
+  start: baixo
+  descricao: 'BTT2 sorteio 2: 5 cubos, 4 mesas, bloqueio total (5 caixas y 4,65) + parcial (WS10)'
+  rota:
+  - WS07
+  - WS01
+  - WS10
+  - WS01
+  - WS10
+  - WS03
+  - WS07
+  - WS10
+  - WS01
+  - WS10
+  - FINISH
+  caixas:
+  - *id001
+  - *id002
+  - *id003
+  - *id004
+  - *id005
+  - *id006
+- nome: amt
+  start: baixo
+  descricao: 'AMT: START -> PP02 -> FINISH'
+  rota:
+  - PP02
+  - FINISH
+- nome: att1
+  start: baixo
+  descricao: 'ATT I: 6 cubos, 6 areas (3 por lado, com SH04)'
+  rota:
+  - WS01
+  - WS10
+  - SH04
+  - WS04
+  - WS04
+  - WS09
+  - WS09
+  - WS10
+  - WS07
+  - WS01
+  - SH04
+  - WS10
+  - FINISH

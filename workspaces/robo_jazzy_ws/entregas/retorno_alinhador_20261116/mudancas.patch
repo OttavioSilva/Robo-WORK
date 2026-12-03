@@ -1,0 +1,77 @@
+--- antes/alinhador_passagem.py
++++ depois/alinhador_passagem.py
+@@ -581,7 +581,7 @@
+     return (inv >= n_inv and d < desloc_max and g < giro_max_graus), inv, d, g
+ 
+ 
+-def pose_livre(mapa, x, y, yaw, footprint=FOOTPRINT, margem=0.03):
++def pose_livre(mapa, x, y, yaw, footprint=FOOTPRINT, margem=0.03, exigir_conhecido=False):
+     """Contorno (com margem) e seu interior sem celulas ocupadas."""
+     c, s = math.cos(yaw), math.sin(yaw)
+     xs = [p[0] for p in footprint]
+@@ -593,7 +593,10 @@
+     while u <= x1 + 1e-9:
+         v = y0
+         while v <= y1 + 1e-9:
+-            if mapa.ocupado_firme(x + c * u - s * v, y + s * u + c * v):
++            wx, wy = x + c * u - s * v, y + s * u + c * v
++            if exigir_conhecido and mapa.estado(wx, wy) < 0:
++                return False
++            if mapa.ocupado_firme(wx, wy):
+                 return False
+             v += passo
+         u += passo
+@@ -651,6 +654,28 @@
+     return None
+ 
+ 
++def _preparo_no_caminho(mapa, pontos, i0, g, distancia_preparo, desvio_max=0.20):
++    """PREPARO_RETORNO_20261116: alternativa na rota existente, com corpo conhecido e livre."""
++    ax, ay = g['eixo']
++    ex, ey = g['entrada']
++    yaw = math.atan2(ay, ax)
++    dmin, dmax = distancia_preparo - 0.15, distancia_preparo + 0.40
++    opcoes = []
++    for (x, y), (tx, ty) in zip(pontos[:i0], _tangentes(pontos)[:i0]):
++        d = (ex - x) * ax + (ey - y) * ay
++        lateral = abs(-(x - ex) * ay + (y - ey) * ax)
++        if not (max(0.15, dmin) <= d <= dmax) or lateral > desvio_max:
++            continue
++        if tx * ax + ty * ay < math.cos(math.radians(30)):
++            continue
++        if pose_livre(mapa, x, y, yaw, margem=0.03, exigir_conhecido=True):
++            opcoes.append((abs(d - distancia_preparo), lateral, x, y, d))
++    if not opcoes:
++        return None
++    _, _, x, y, d = min(opcoes)
++    return (x, y, yaw, d)
++
++
+ def planejar_etapas(mapa, pontos, goal_xy, largura_estreita=0.90, distancia_preparo=0.60,
+                     distancia_saida=0.45, ignorar_inicio=0.30, ja_tratadas=()):
+     """Primeira passagem estreita a frente: devolve (etapas, info) ou ([], motivo).
+@@ -691,9 +716,15 @@
+                     break
+             if preparo is not None:
+                 break
++        preparo_no_caminho = False
++        if preparo is None:
++            preparo = _preparo_no_caminho(mapa, pontos, i0, g, distancia_preparo)
++            preparo_no_caminho = preparo is not None
+         if preparo is None:
+             return [], 'passagem em (%.2f, %.2f) sem espaco livre para a pose de preparo' % g['entrada']
+         etapas = [dict(tipo='preparo', x=preparo[0], y=preparo[1], yaw=yaw)]
++        if preparo_no_caminho:
++            etapas[0]['preparo_no_caminho'] = True
+         # Pose de saida no eixo da passagem. Se a distancia padrao nao estiver livre no mapa,
+         # tenta mais perto da saida: sem ela, o robo seguiria direto para o goal final e
+         # poderia sair do centro da passagem (aconteceu no teste de 21/10 08:43).
+@@ -3720,6 +3751,8 @@
+             Antes (missao5) o Nav2 girava com a quina na parede, o Collision Monitor travava, a
+             recuperacao dava re e o DWB voltava ao mesmo canto (1 min 15 s, 2 tentativas).
+             """
++            if e.get('preparo_no_caminho'):
++                self.get_logger().info('PREPARO_RETORNO: preparo na rota existente; eixo prolongado sem pose livre')
+             pm = self._pose_mapa_yaw()
+             if pm is None:
+                 return 'falha'

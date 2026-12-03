@@ -1,13 +1,19 @@
-
-# Arquivos gerados pelo ROS 2 / Colcon
 build/
 install/
 log/
-
-# Arquivos temporários
-*.pyc
 __pycache__/
+*.pyc
+*.log
+*.bak
 
-# Configurações de editores
-.vscode/
-.idea/
+# backups dos patches/calibracao (ex.: slots.yaml.bak_calib_20261124)
+*.bak_*
+*.original_*
+# saidas de teste
+.pytest_cache/
+test_logs/
+test_results/
+.coverage
+htmlcov/
+# saida dos launchers da garra/coleta
+logs/

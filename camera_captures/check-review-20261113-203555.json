@@ -1,0 +1,28 @@
+{
+  "source_image": "raw-20261113-203555-971375.png",
+  "source_calibration": "front_preview_20261113_203159.json",
+  "user_reported_front_xy_m": [
+    0.5,
+    0.1
+  ],
+  "clicked_pixel": [
+    210.0,
+    182.0
+  ],
+  "projected_front_xy_m": [
+    0.5075774253915522,
+    0.1289824494879361
+  ],
+  "difference_m": [
+    0.0075774253915521506,
+    0.0289824494879361
+  ],
+  "status": "unresolved_reference_and_cube_ground_point",
+  "notes": "User measured centre of cube. Click is near visible bottom/front edge, not demonstrated ground footprint centre. Do not use as validated ground correspondence or refit until physical reference clarified.",
+  "previous_reported_front_xy_m": [
+    0.5,
+    0.05
+  ],
+  "error_norm_m": 0.029956631217233135,
+  "measurement_clarification": "User corrected lateral measurement to 10 cm left from robot centre; forward remains 50 cm from front reference."
+}

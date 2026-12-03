@@ -1,0 +1,27 @@
+VALIDACAO DO AMBIENTE VIRTUAL 2D
+Data: 2026-08-27
+
+APROVADO NESTE AMBIENTE
+- Sintaxe de 46 arquivos Python.
+- Leitura de todos os arquivos YAML e XML.
+- Correspondencia das versoes entre setup.py e package.xml.
+- Construcao e instalacao local do pacote Python robo_simulation 0.1.0.
+- Oito testes funcionais explicitos do nucleo matematico.
+- 1.000 combinacoes aleatorias da cinematica mecanum.
+- Integracao de uma trajetoria combinando vx, vy e wz.
+- Conversao inversa das escalas FL, FR, RL e RR atuais.
+- Injecao reconstruida em 0,600 m/s, acima do limite de 0,350 m/s.
+- Separacao estatica: hardware em /cmd_vel e simulacao em /sim/cmd_vel.
+- Dominio DDS da simulacao definido por padrao como ROS_DOMAIN_ID=42.
+
+VALIDACAO PENDENTE NO NOTEBOOK ROS 2
+- colcon build com ROS 2 Jazzy instalado;
+- inicializacao real dos lifecycle nodes do Nav2;
+- frequencias observadas dos topicos;
+- TF odom -> base_link;
+- meta virtual de 30 cm;
+- mapeamento no RViz;
+- acionamento real do bloqueio MAPA PROTEGIDO.
+
+O executor usado para preparar o pacote nao possui /opt/ros nem colcon. Por isso
+nenhum resultado de runtime ROS foi presumido ou declarado como aprovado.

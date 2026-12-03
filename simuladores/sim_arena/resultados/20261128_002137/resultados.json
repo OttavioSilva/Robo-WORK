@@ -1,0 +1,119 @@
+[
+ {
+  "cenario": "fr_c1_ws07",
+  "descricao": "caixa 1, vindo da WS07",
+  "rota": [
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ROTA_RETAS)",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 29.5,
+    "percurso_m": 1.75,
+    "folga_min_cena_cm": 11.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 12.9,
+    "erro_final_graus": 176.4,
+    "erro_amcl_max_cm": 12.9,
+    "onde_folga": {
+     "x": 0.94,
+     "y": 5.52,
+     "yaw": -178,
+     "frac": 0.78
+    }
+   }
+  ],
+  "tempo_total_s": 29.5,
+  "destravar": 0,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ },
+ {
+  "cenario": "fr_c1_norte",
+  "descricao": "caixa 1, vindo do norte aberto",
+  "rota": [
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ROTA_RETAS)",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 87.0,
+    "percurso_m": 6.99,
+    "folga_min_cena_cm": 13.8,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 11.0,
+    "erro_final_graus": 179.4,
+    "erro_amcl_max_cm": 33.0,
+    "onde_folga": {
+     "x": 1.12,
+     "y": 5.33,
+     "yaw": -176,
+     "frac": 0.87
+    }
+   }
+  ],
+  "tempo_total_s": 87.0,
+  "destravar": 0,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ },
+ {
+  "cenario": "fr_c2_ws01",
+  "descricao": "caixa 2, vindo da WS01",
+  "rota": [
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ROTA_RETAS)",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 54.5,
+    "percurso_m": 2.46,
+    "folga_min_cena_cm": 2.6,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 7.7,
+    "erro_final_graus": 174.1,
+    "erro_amcl_max_cm": 23.4,
+    "onde_folga": {
+     "x": 0.96,
+     "y": 3.85,
+     "yaw": 172,
+     "frac": 0.71
+    }
+   }
+  ],
+  "tempo_total_s": 54.5,
+  "destravar": 0,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ }
+]

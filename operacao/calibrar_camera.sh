@@ -1,0 +1,1 @@
+/home/marcos/Robo-WORK/ferramentas/calibracao/calibrar_camera.sh

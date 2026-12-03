@@ -1,0 +1,14 @@
+pontos:
+  FINISH:
+    x: 1.0
+    y: 1.5
+    yaw: 0.0
+  FINISH_2: &id001
+    x: 1.0
+    y: 1.5
+    yaw: 0.0
+  START:
+    x: 1.0
+    y: 1.5
+    yaw: 0.0
+  START_2: *id001

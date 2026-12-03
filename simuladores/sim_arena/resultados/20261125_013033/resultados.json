@@ -1,0 +1,68 @@
+[
+ {
+  "cenario": "s07_obst_corredor_oeste",
+  "descricao": "WS02 com 2 obstaculos no corredor oeste (um no caminho direto, um perto da WS01)",
+  "rota": [
+   "WS02",
+   "WS01",
+   "FINISH"
+  ],
+  "obstaculos": [
+   [
+    1.1,
+    3.2
+   ],
+   [
+    1.45,
+    2.05
+   ]
+  ],
+  "trechos": [
+   {
+    "area": "WS02",
+    "disse": "WS02 SUCESSO folga=10.5cm ang=-0.1 centro=+1.2cm",
+    "sucesso": true,
+    "colisao": true,
+    "tempo_s": 89.7,
+    "percurso_m": 6.59,
+    "folga_min_cena_cm": 0.5,
+    "folga_min_obst_cm": 4.9,
+    "erro_final_cm": 2.0,
+    "erro_final_graus": 0.2,
+    "erro_amcl_max_cm": 42.9
+   },
+   {
+    "area": "WS01",
+    "disse": "WS01 SUCESSO folga=10.8cm ang=+0.9 centro=+0.1cm",
+    "sucesso": true,
+    "colisao": false,
+    "tempo_s": 61.7,
+    "percurso_m": 2.48,
+    "folga_min_cena_cm": 3.2,
+    "folga_min_obst_cm": 6.2,
+    "erro_final_cm": 2.7,
+    "erro_final_graus": 0.8,
+    "erro_amcl_max_cm": 17.5
+   },
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ponto sem mesa, entrada transladando)",
+    "sucesso": true,
+    "colisao": true,
+    "tempo_s": 193.1,
+    "percurso_m": 9.03,
+    "folga_min_cena_cm": 0.0,
+    "folga_min_obst_cm": 8.1,
+    "erro_final_cm": 542.3,
+    "erro_final_graus": 16.1,
+    "erro_amcl_max_cm": 532.8
+   }
+  ],
+  "tempo_total_s": 344.5,
+  "destravar": 33,
+  "anti_ciscado": 4,
+  "recuperacoes": 2,
+  "aborts": 2,
+  "ok": false
+ }
+]

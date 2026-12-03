@@ -158,7 +158,8 @@ def test_destravar_v4_compila_e_le_a_decisao_do_modulo():
     py_compile.compile(str(NAV / 'scripts' / 'destravar_node.py'), doraise=True)
     txt = (NAV / 'scripts' / 'destravar_node.py').read_text()
     assert "ActionServer(self, DriveOnHeading, 'destravar'" in txt
-    assert "'permitir_re', False" in txt
+    # RE_LIBERADA (12/11): padrao do no passou a True a pedido do usuario (era False)
+    assert "'permitir_re', True" in txt and 'RE_LIBERADA' in txt
     assert 'ra.Recuperador(' in txt and "'smart_spin'" in txt
     assert "'/cmd_vel_nav'" in txt and 'cmd_vel_hardware' not in txt and "'/cmd_vel'," not in txt
 

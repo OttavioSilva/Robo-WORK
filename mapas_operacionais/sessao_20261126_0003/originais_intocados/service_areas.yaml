@@ -1,0 +1,44 @@
+frame: map
+service_areas:
+  MESA1:
+    type: workstation
+    table:
+      width: 0.4
+      depth: 0.25
+      height: 0.1
+    face:
+      x: 0.25
+      y: 2.34
+      yaw: 3.142
+    aproximacao:
+      x: 0.705
+      y: 2.34
+      yaw: 3.142
+  MESA2:
+    type: workstation
+    table:
+      width: 0.5
+      depth: 0.4
+      height: 0.1
+    face:
+      x: 0.4
+      y: 0.81
+      yaw: 3.142
+    aproximacao:
+      x: 0.855
+      y: 0.81
+      yaw: 3.142
+  SHELF:
+    type: shelf
+    table:
+      width: 0.5
+      depth: 0.4
+      height: 0.05
+    face:
+      x: 2.47
+      y: 2.98
+      yaw: 0.785
+    aproximacao:
+      x: 2.149
+      y: 2.659
+      yaw: 0.785

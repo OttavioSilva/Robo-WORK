@@ -1,0 +1,22 @@
+{
+  "/controller_server": {
+    "FollowPath.sim_time": 1.5,
+    "FollowPath.max_vel_x": 0.2,
+    "FollowPath.plugin": "dwb_core::DWBLocalPlanner"
+  },
+  "/alinhador_passagem": {
+    "nav2_principal": false
+  },
+  "/destravar": {
+    "giro_abertura": true
+  },
+  "/local_costmap/local_costmap": {
+    "inflation_layer.inflation_radius": 0.55,
+    "footprint": "[[0.365, 0.315], [0.365, -0.315], [-0.205, -0.315], [-0.205, 0.315]]",
+    "footprint_padding": 0.01
+  },
+  "/global_costmap/global_costmap": {
+    "inflation_layer.inflation_radius": 0.55
+  },
+  "bt_navigator": "active"
+}

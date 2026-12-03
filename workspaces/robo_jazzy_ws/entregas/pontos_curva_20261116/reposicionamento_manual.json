@@ -1,0 +1,24 @@
+{
+  "observacao_em": "2026-11-16T11:28:28.090599",
+  "usuario_informou": "robo levado manualmente para a origem",
+  "pose_estimada_antes_reset": {
+    "x": 1.863235463525446,
+    "y": 0.024235947862759177,
+    "yaw": -1.4837483817514334
+  },
+  "start_salvo": {
+    "x": 0.018,
+    "y": -0.007,
+    "yaw": 0.043
+  },
+  "orientacao_fisica": "usuario confirmou direcao original do START",
+  "nota": "Nao usar discrepancia entre scan atual e mapa como prova de falso obstaculo enquanto a pose estiver divergente. A gravacao curta pode incluir esse intervalo.",
+  "reset_executado_em": "2026-11-16T11:45:23.594155",
+  "pose_apos_reset": {
+    "x": -0.018101645627714096,
+    "y": 0.2661363072803431,
+    "yaw_deg": -2.823296480660115,
+    "scan_count": 8,
+    "scan_age_s": 0.004189401
+  }
+}

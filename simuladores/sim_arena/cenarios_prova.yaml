@@ -1,0 +1,15 @@
+# MODO_PROVA (24/11): executor_prova real com --modo-prova. Obstaculos 5x5x40 (fora do mapa).
+cenarios:
+  - nome: p1_rota_longa
+    start: cima
+    descricao: "vao oeste da parede do meio fechado por 4 postes: WS05 so pela volta leste"
+    obstaculos: [[1.70, 4.76], [2.05, 4.76], [2.40, 4.76]]
+    tempo_prova: 12
+    tarefa:
+      task_id: P1
+      name: rota longa
+      duration_min: 12
+      active_service_areas: [WS05, WS07]
+      objects: [{id: 1}]
+      start_state: {WS05: {obj_ids: [1]}}
+      finish_state: {WS07: {obj_ids: [1]}}

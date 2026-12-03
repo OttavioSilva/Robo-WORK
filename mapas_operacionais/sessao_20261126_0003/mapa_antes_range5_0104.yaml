@@ -1,0 +1,7 @@
+image: mapa_antes_range5_0104.pgm
+mode: trinary
+resolution: 0.050
+origin: [-1.218, -5.256, 0]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.196

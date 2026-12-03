@@ -1,0 +1,10 @@
+# START e FINISH (frame map desta sessao). Gerado por executor_prova.py
+pontos:
+  START:
+    x: -0.218
+    y: -0.26
+    yaw: 0.0937
+  FINISH:
+    x: -0.218
+    y: -0.26
+    yaw: 0.0937

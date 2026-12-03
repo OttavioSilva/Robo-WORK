@@ -1,0 +1,21 @@
+# BARREIRAS (25/11): barreiras solidas fecham uma passagem e forcam outro caminho.
+#   barreiras: [[x, y, yaw_graus, P|M|G]]  P 0,80x0,05  M 1,20x0,05  G 2,00x0,05 (placas finas em pe) (tamanho real e surpresa)
+#   Linha do meio (y 4,76): vao OESTE x 1,36-2,77 (1,41 m) e vao LESTE x 3,53-5,64 (2,11 m).
+#   Sucesso = chegar pelo outro vao sem voltar ao fechado (visitas obst <= 1 por trecho).
+cenarios:
+  - nome: b01_oeste_fechado
+    descricao: "WS05 (sul da mesa central) com o vao OESTE fechado: tem que dar a volta pelo leste"
+    rota: [WS05, FINISH]
+    barreiras: [[2.06, 4.40, 0, M], [2.06, 5.10, 0, M]]
+  - nome: b02_leste_fechado
+    descricao: "PP01 com o vao LESTE fechado (1 barreira G de 3,55 a 5,55): tem que ir pelo oeste"
+    rota: [PP01, FINISH]
+    barreiras: [[4.585, 4.35, 0, G]]
+  - nome: b03_oeste_inclinada
+    descricao: "WS05 com barreira inclinada no vao oeste (como a foto): fecha na pratica, sobra fresta < robo"
+    rota: [WS05, WS01, FINISH]
+    barreiras: [[2.06, 4.40, 35, M], [1.75, 5.15, 0, P]]
+  - nome: b04_leste_fechado_volta
+    descricao: "WS04 e WS09: vai e volta pela linha do meio com o vao leste fechado (lembrar na volta)"
+    rota: [WS04, WS09, FINISH]
+    barreiras: [[4.585, 4.35, 0, G]]

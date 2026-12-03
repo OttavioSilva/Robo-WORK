@@ -1,0 +1,52 @@
+[
+ {
+  "cenario": "p1_rota_longa",
+  "descricao": "vao oeste da parede do meio fechado por 4 postes: WS05 so pela volta leste",
+  "rota": [],
+  "obstaculos": [
+   [
+    1.7,
+    4.76
+   ],
+   [
+    2.05,
+    4.76
+   ],
+   [
+    2.4,
+    4.76
+   ]
+  ],
+  "trechos": [
+   {
+    "area": "MISSAO",
+    "disse": "executor terminou",
+    "sucesso": true,
+    "colisao": false,
+    "tempo_s": 326.5,
+    "percurso_m": 18.78,
+    "folga_min_cena_cm": 2.0,
+    "folga_min_obst_cm": 37.3,
+    "erro_final_cm": 15.4,
+    "erro_final_graus": 0.0,
+    "erro_amcl_max_cm": 40.1
+   }
+  ],
+  "toques": [],
+  "executor": {
+   "sucessos": 3,
+   "adiadas": 0,
+   "niveis": [
+    "area=WS05 nivel=0 tempo_area=0s resta=719s",
+    "area=WS05 nivel=0 FALHOU: nao chegou na pose de aproximacao (navegacao, preparo ou passage",
+    "area=WS05 nivel=1 tempo_area=50s resta=668s",
+    "area=WS07 nivel=0 tempo_area=0s resta=587s",
+    "area=WS07 nivel=0 SEM_PROGRESSO: menos de 20 cm em 20 s",
+    "area=WS07 nivel=1 tempo_area=63s resta=524s",
+    "area=FINISH nivel=0 tempo_area=0s resta=427s"
+   ],
+   "sem_tempo": 0
+  },
+  "ok": true
+ }
+]

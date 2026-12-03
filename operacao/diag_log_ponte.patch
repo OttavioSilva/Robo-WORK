@@ -1,0 +1,251 @@
+--- a/src/robo_hardware/src/hardware_bridge_node.cpp	2026-11-27 01:45:06.781068614 -0300
++++ b/src/robo_hardware/src/hardware_bridge_node.cpp	2026-11-27 01:45:06.783954193 -0300
+@@ -7,6 +7,7 @@
+ #include <cstring>
+ #include <fcntl.h>
+ #include <limits>
++#include <map>
+ #include <sstream>
+ #include "robo_hardware/sensor_clock.hpp"
+ #include <poll.h>
+@@ -567,6 +568,12 @@
+     RCLCPP_INFO(
+       get_logger(), "Serial connected: %s; command TX starts after %.1f s",
+       serial_port_.c_str(), serial_startup_delay_s_);
++    if (log_serial_was_lost_) {  // DIAG_LOG
++      RCLCPP_WARN(
++        get_logger(), "SERIAL_RECUPERADA: porta voltou depois de %.1f s fora",
++        (steady_clock_.now() - log_serial_lost_time_).seconds());
++      log_serial_was_lost_ = false;
++    }
+     return true;
+   }
+ 
+@@ -583,13 +590,38 @@
+     pending_tx_offset_ = 0;
+     have_latest_imu_ = false;
+     reset_heading_hold();
++    // DIAG_LOG: a proxima conexao comeca uma comparacao nova.
++    log_have_previous_status_ = false;
++    log_telemetry_stale_ = false;
++    log_lidar_degraded_ = false;
++    log_pending_counters_.clear();
+   }
+ 
+   void handle_serial_error(const char * operation)
+   {
++    const int saved_errno = errno;
+     RCLCPP_ERROR(
+       get_logger(), "Serial %s failed on %s: %s",
+-      operation, serial_port_.c_str(), std::strerror(errno));
++      operation, serial_port_.c_str(), std::strerror(saved_errno));
++    // DIAG_LOG: contexto da queda (quanto tempo durou a conexao e o estado do Mega).
++    const rclcpp::Time steady_now = steady_clock_.now();
++    if (have_mega_status_) {
++      RCLCPP_WARN(
++        get_logger(),
++        "SERIAL_PERDIDA: conexao durou %.1f s; ultimo status do Mega ha %.2f s "
++        "(uptime %.1f s, PWM atual FL=%d FR=%d RL=%d RR=%d)",
++        (steady_now - serial_open_time_).seconds(),
++        (steady_now - last_status_time_).seconds(),
++        last_mega_status_.uptime_ms / 1000.0,
++        last_mega_status_.current_pwm[0], last_mega_status_.current_pwm[1],
++        last_mega_status_.current_pwm[2], last_mega_status_.current_pwm[3]);
++    } else {
++      RCLCPP_WARN(
++        get_logger(), "SERIAL_PERDIDA: conexao durou %.1f s; nenhum status do Mega recebido",
++        (steady_now - serial_open_time_).seconds());
++    }
++    log_serial_lost_time_ = steady_now;
++    log_serial_was_lost_ = true;
+     close_serial();
+     next_reconnect_time_ = steady_clock_.now() + rclcpp::Duration::from_seconds(1.0);
+   }
+@@ -902,12 +934,135 @@
+     status.lidar_max_serial2_available = read_u16_le(payload + 82);
+     status.max_loop_gap_us = read_u32_le(payload + 84);
+ 
++    log_status_changes(status);
+     last_mega_status_ = status;
+     have_mega_status_ = true;
+     last_status_time_ = steady_clock_.now();
+     publish_diagnostics(status);
+   }
+ 
++  // DIAG_LOG (27/11): o /diagnostics nao fica gravado em nenhum log. Aqui registramos
++  // so as MUDANCAS do status do Mega, com prefixos fixos (MEGA_*, SERIAL_*) para
++  // filtrar no lnav. Nada e registrado enquanto tudo esta normal.
++  void log_status_changes(const MegaStatus & status)
++  {
++    const rclcpp::Time steady_now = steady_clock_.now();
++
++    if (!log_have_previous_status_) {
++      RCLCPP_INFO(
++        get_logger(),
++        "MEGA_STATUS: primeiro status nesta conexao; uptime do Mega %.1f s, IMU %s, "
++        "lidar %.2f Hz (%u bins validos)",
++        status.uptime_ms / 1000.0, status.imu_present ? "ok" : "AUSENTE",
++        status.scan_frequency_x20 * 0.05, static_cast<unsigned>(status.valid_scan_bins));
++      log_previous_status_ = status;
++      log_have_previous_status_ = true;
++      log_last_counter_report_ = steady_now;
++      log_previous_host_bad_crc_ = host_bad_crc_frames_;
++      log_previous_host_invalid_ = host_invalid_frames_;
++      return;
++    }
++
++    const MegaStatus & previous = log_previous_status_;
++
++    // O uptime so diminui se o Mega reiniciou. Com a porta ainda aberta, isso indica
++    // reset do microcontrolador (brown-out, watchdog, ruido) sem o CH340 cair.
++    if (status.uptime_ms < previous.uptime_ms) {
++      RCLCPP_ERROR(
++        get_logger(),
++        "MEGA_REINICIOU: uptime caiu de %.1f s para %.1f s com a porta USB aberta",
++        previous.uptime_ms / 1000.0, status.uptime_ms / 1000.0);
++      log_pending_counters_.clear();
++      log_lidar_degraded_ = false;
++      log_previous_status_ = status;  // os contadores do Mega recomecaram do zero
++      return;
++    }
++
++    if (status.imu_present != previous.imu_present) {
++      if (status.imu_present) {
++        RCLCPP_INFO(get_logger(), "MEGA_IMU: BNO055 voltou a responder");
++      } else {
++        RCLCPP_ERROR(get_logger(), "MEGA_IMU: BNO055 deixou de responder; motores ficam parados");
++      }
++    }
++
++    // Ignora os primeiros segundos: o motor do LiDAR ainda esta acelerando.
++    if (status.uptime_ms > kLogLidarStartupMs) {
++      const bool lidar_degraded =
++        status.scan_frequency_x20 == 0U || status.valid_scan_bins < kLogMinValidScanBins;
++      if (lidar_degraded && !log_lidar_degraded_) {
++        RCLCPP_WARN(
++          get_logger(), "MEGA_LIDAR: scan degradado (%u bins validos, %.2f Hz)",
++          static_cast<unsigned>(status.valid_scan_bins), status.scan_frequency_x20 * 0.05);
++        log_lidar_degraded_since_ = steady_now;
++      } else if (!lidar_degraded && log_lidar_degraded_) {
++        RCLCPP_INFO(
++          get_logger(), "MEGA_LIDAR: scan normal de novo depois de %.1f s (%u bins validos, %.2f Hz)",
++          (steady_now - log_lidar_degraded_since_).seconds(),
++          static_cast<unsigned>(status.valid_scan_bins), status.scan_frequency_x20 * 0.05);
++      }
++      log_lidar_degraded_ = lidar_degraded;
++    }
++
++    // Os dois valores abaixo sao maximos desde o boot do Mega: so registramos quando sobem.
++    if (status.max_loop_gap_us > previous.max_loop_gap_us &&
++      status.max_loop_gap_us >= kLogSlowLoopUs)
++    {
++      RCLCPP_WARN(
++        get_logger(),
++        "MEGA_LOOP_LENTO: maior intervalo do loop subiu de %.1f ms para %.1f ms "
++        "(a Serial2 do LiDAR enche em ~5.5 ms)",
++        previous.max_loop_gap_us / 1000.0, status.max_loop_gap_us / 1000.0);
++    }
++    if (status.lidar_max_serial2_available > previous.lidar_max_serial2_available &&
++      status.lidar_max_serial2_available >= kLogSerial2NearFull)
++    {
++      RCLCPP_WARN(
++        get_logger(), "MEGA_LIDAR_BUFFER: Serial2 chegou a %u de 64 bytes",
++        static_cast<unsigned>(status.lidar_max_serial2_available));
++    }
++
++    // Contadores de erro: acumula e registra no maximo uma linha a cada 5 s.
++    const auto add = [this](const char * name, uint64_t current, uint64_t before) {
++        if (current > before) {
++          log_pending_counters_[name] += current - before;
++        }
++      };
++    add("lidar_checksum", status.bad_lidar_checksums, previous.bad_lidar_checksums);
++    add("lidar_frame", status.bad_lidar_frames, previous.bad_lidar_frames);
++    add("lidar_timeout", status.lidar_bad_timeout, previous.lidar_bad_timeout);
++    add("lidar_size", status.lidar_bad_size, previous.lidar_bad_size);
++    add("lidar_version", status.lidar_bad_version, previous.lidar_bad_version);
++    add("lidar_packet_type", status.lidar_bad_packet_type, previous.lidar_bad_packet_type);
++    add("lidar_measurement", status.lidar_bad_measurement, previous.lidar_bad_measurement);
++    add("lidar_unknown_type", status.lidar_bad_unknown_type, previous.lidar_bad_unknown_type);
++    add("lidar_overflow", status.lidar_bad_overflow, previous.lidar_bad_overflow);
++    add("mega_usb_rx", status.bad_usb_rx_frames, previous.bad_usb_rx_frames);
++    add("mega_usb_tx_descartado", status.dropped_usb_tx_frames, previous.dropped_usb_tx_frames);
++    add("ponte_crc", host_bad_crc_frames_, log_previous_host_bad_crc_);
++    add("ponte_frame_invalido", host_invalid_frames_, log_previous_host_invalid_);
++    log_previous_host_bad_crc_ = host_bad_crc_frames_;
++    log_previous_host_invalid_ = host_invalid_frames_;
++
++    if (!log_pending_counters_.empty() &&
++      (steady_now - log_last_counter_report_).seconds() >= kLogCounterReportS)
++    {
++      std::ostringstream text;
++      for (const auto & [name, count] : log_pending_counters_) {
++        text << ' ' << name << "+" << count;
++      }
++      RCLCPP_WARN(
++        get_logger(), "MEGA_ERROS_COM:%s (ultimos %.0f s)",
++        text.str().c_str(), (steady_now - log_last_counter_report_).seconds());
++      log_pending_counters_.clear();
++      log_last_counter_report_ = steady_now;
++    } else if (log_pending_counters_.empty()) {
++      log_last_counter_report_ = steady_now;
++    }
++
++    log_previous_status_ = status;
++  }
++
+   void publish_imu(const uint8_t * payload, bool timed = false)
+   {
+     const int32_t heading_mdeg = read_i32_le(payload + 6);
+@@ -1392,7 +1547,24 @@
+       return;
+     }
+ 
+-    if ((steady_clock_.now() - last_status_time_).seconds() > 2.0) {
++    // DIAG_LOG: porta aberta mas o Mega parou de mandar status = Mega travado ou
++    // reiniciando com o CH340 ainda conectado (diferente de a porta sumir).
++    const double status_age_s = (steady_clock_.now() - last_status_time_).seconds();
++    const bool telemetry_stale = status_age_s > 2.0;
++    if (telemetry_stale && !log_telemetry_stale_) {
++      RCLCPP_ERROR(
++        get_logger(),
++        "MEGA_SILENCIOSO: porta aberta, mas sem status do Mega ha %.1f s (rx total %llu bytes)",
++        status_age_s, static_cast<unsigned long long>(host_rx_bytes_));
++      log_telemetry_stale_since_ = last_status_time_;
++    } else if (!telemetry_stale && log_telemetry_stale_) {
++      RCLCPP_WARN(
++        get_logger(), "MEGA_SILENCIOSO: status do Mega voltou depois de %.1f s",
++        (last_status_time_ - log_telemetry_stale_since_).seconds());
++    }
++    log_telemetry_stale_ = telemetry_stale;
++
++    if (telemetry_stale) {
+       diagnostic_msgs::msg::DiagnosticArray array;
+       array.header.stamp = now();
+       diagnostic_msgs::msg::DiagnosticStatus item;
+@@ -1501,6 +1673,25 @@
+   bool have_mega_status_{false};
+   rclcpp::Time last_status_time_{0, 0, RCL_STEADY_TIME};
+ 
++  // DIAG_LOG (27/11): estado usado so para registrar mudancas no log.
++  static constexpr uint32_t kLogLidarStartupMs = 5000U;     // motor do LiDAR acelerando
++  static constexpr uint16_t kLogMinValidScanBins = 25U;     // = MIN_VALID_SCAN_BINS do firmware
++  static constexpr uint32_t kLogSlowLoopUs = 5000U;         // Serial2 (64 B a 115200) enche em ~5.5 ms
++  static constexpr uint16_t kLogSerial2NearFull = 56U;      // de 64 bytes
++  static constexpr double kLogCounterReportS = 5.0;
++  MegaStatus log_previous_status_{};
++  bool log_have_previous_status_{false};
++  bool log_lidar_degraded_{false};
++  rclcpp::Time log_lidar_degraded_since_{0, 0, RCL_STEADY_TIME};
++  bool log_telemetry_stale_{false};
++  rclcpp::Time log_telemetry_stale_since_{0, 0, RCL_STEADY_TIME};
++  bool log_serial_was_lost_{false};
++  rclcpp::Time log_serial_lost_time_{0, 0, RCL_STEADY_TIME};
++  rclcpp::Time log_last_counter_report_{0, 0, RCL_STEADY_TIME};
++  std::map<std::string, uint64_t> log_pending_counters_;
++  uint64_t log_previous_host_bad_crc_{0};
++  uint64_t log_previous_host_invalid_{0};
++
+   uint64_t host_bad_crc_frames_{0};
+   uint64_t host_invalid_frames_{0};
+   uint64_t published_scans_{0};

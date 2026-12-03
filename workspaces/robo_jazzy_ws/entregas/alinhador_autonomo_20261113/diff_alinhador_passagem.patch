@@ -1,0 +1,211 @@
+--- /home/marcos/robo_jazzy_ws/entregas/alinhador_autonomo_20261113/backup_antes/alinhador_passagem.py	2026-11-12 12:10:09.020655157 -0300
++++ src/robo_navigation/scripts/alinhador_passagem.py	2026-11-13 13:33:15.586941556 -0300
+@@ -1568,6 +1568,10 @@
+         self.p_correcao = None     # pose na ultima correcao (progresso desde ela)
+         self.recuo_curva = False   # RECUO_CURVA (12/11): ligado pelo no
+         self.n_recuo_curva = 0
++        self.pulso_adapta = False  # PULSO_GIRO_ADAPTA (13/11): ligado pelo no (parametro pulso_giro_adapta)
++        self.pulso_ganho = 1.0
++        self.pulsos_fracos = 0
++        self._giro_pend = None     # (yaw no inicio do pulso, giro pedido) ate medir depois do assentar
+ 
+     def nova_folga(self, t, frente, tras, parede_fr=True, parede_tr=True):
+         # v3.18: um scan que cai mais de 3 cm de uma vez vale so a partir do segundo (curva4
+@@ -1692,7 +1696,35 @@
+             vx = math.copysign(0.016, vx)   # o velocity_smoother zera abaixo de 0,015
+         return vx, vy, 0.0
+ 
++    def _avaliar_pulso(self, pose):
++        """PULSO_GIRO_ADAPTA (13/11): o pulso de giro girou de verdade (yaw da IMU)? Se nao, alonga o proximo."""
++        yaw0, pedido = self._giro_pend
++        self._giro_pend = None
++        if abs(pedido) < math.radians(1.5):
++            return
++        feito = _ang(pose[2] - yaw0)
++        if feito * pedido >= 0.35 * pedido * pedido:
++            self.pulsos_fracos = 0
++            return
++        self.pulsos_fracos += 1
++        if self.pulso_ganho < 3.0:
++            self.pulso_ganho = min(3.0, self.pulso_ganho * 1.6)
++            self.log('PULSO_GIRO_ADAPTA: o pulso girou %+.1f de %+.1f graus: proximo pulso %.1fx mais longo' % (
++                math.degrees(feito), math.degrees(pedido), self.pulso_ganho))
++        elif self.pulsos_fracos >= 5 and self.correcoes < self.correcoes_max:
++            self.correcoes = self.correcoes_max
++            self.log('PULSO_GIRO_ADAPTA: %d pulsos seguidos sem girar: paro as correcoes finas de rumo nesta '
++                     'saida (acima de 7 graus a seguranca continua)' % self.pulsos_fracos)
++
+     def _mudar(self, e, t, pose):
++        if self.pulso_adapta:   # PULSO_GIRO_ADAPTA (13/11)
++            if self.estado == 'girar' and e != 'girar' and self.inicio_estado is not None \
++                    and self.alvo is not None:
++                self._giro_pend = (self.inicio_estado[2], _ang(self.alvo - self.inicio_estado[2]))
++            elif self._giro_pend is not None and self.estado != 'girar':
++                self._avaliar_pulso(pose)   # mede depois do assentar (o motor ainda embala no fim do pulso)
++            if e == 'girar':
++                self.pulso = min(1.2, self.pulso * self.pulso_ganho)
+         if self.estado == 'deslizar' and e != 'deslizar' and self.p_desl is not None:
+             # deslizou antes de parar para corrigir: zera o contador de correcoes
+             # (v3.15: 6 cm; com 15 cm o curva4 abortou a 17 cm do fim depois de 88 cm)
+@@ -2502,6 +2534,8 @@
+             self.declare_parameter('distancia_preparo', 0.60)
+             self.declare_parameter('distancia_saida', 0.45)
+             self.declare_parameter('planner_id', 'GridBased')
++            # VIRAR_REPLANEJA (13/11): pre-giro tambem sem caminho do planner (replaneja / rota do mapa validada)
++            self.declare_parameter('virar_replaneja', True)
+             self.declare_parameter('max_passagens', 4)
+             self.declare_parameter('periodo_vigia', 1.0)
+             # v3: travessia pelo LiDAR ('lidar') ou pelo Nav2 como na v2 ('nav2')
+@@ -2521,6 +2555,8 @@
+             self.declare_parameter('freio_curva_tol', -1.0)   # FREIO_CURVA (12/11): -1 auto, 0 desligado
+             self.declare_parameter('entrada_rapida', True)      # ENTRADA_RAPIDA
+             self.declare_parameter('recuo_curva', True)   # RECUO_CURVA (12/11): false = como antes
++            # PULSO_GIRO_ADAPTA (13/11): pulso de giro que nao girou fica mais longo (padrao false: 1 mudanca/teste)
++            self.declare_parameter('pulso_giro_adapta', False)
+             self.declare_parameter('uma_parede', True)          # UMA_PAREDE
+             self.declare_parameter('manobra_margem', 0.06)   # MANOBRA_FOLGA (12/11): 0 = como antes
+             self.declare_parameter('rota_mapa', True)           # ROTA_MAPA
+@@ -2540,6 +2576,8 @@
+             self.declare_parameter('fallback_nav2', False)
+             self.declare_parameter('largura_passagem', 0.82)  # usada quando so uma parede aparece
+             self.declare_parameter('curto_max', 1.0)           # v3.23: trajeto curto sem Nav2 (m; 0 desliga)
++            # CURTO_SEM_PROGRESSO (13/11): tentativa que nao aproximou 2 cm nao se repete (padrao false: 1 mudanca/teste)
++            self.declare_parameter('curto_sem_progresso', False)
+             self.declare_parameter('desvio_lidar', False)     # v3.29: DESVIO da v3.27 (desligado: a arvore do Nav2 destrava)
+             self.declare_parameter('virar_caminho_graus', 45.0)  # v3.30 VIRAR_CAMINHO: vira antes do Nav2 (0 desliga)
+             # PRE_GIRO_UNICO (11/11): nao repete o pre-giro para o mesmo alvo por N s (0 = como antes)
+@@ -2582,6 +2620,9 @@
+             # v3.10: chegada em ponto sem mesa: aceita quando fica tempo_chegada s a menos de
+             # raio_chegada m do ponto, sem esperar o Nav2 acertar o angulo
+             self.declare_parameter('raio_chegada', 0.10)
++            # CHEGADA_PERTO (13/11): Nav2 falhou a <= chegada_perto_raio do goal -> o alinhador termina
++            self.declare_parameter('chegada_perto', True)
++            self.declare_parameter('chegada_perto_raio', 0.15)
+             self.declare_parameter('tempo_chegada', 1.5)
+             grupo = ReentrantCallbackGroup()
+             self.cm_stop = False
+@@ -3030,6 +3071,8 @@
+             if lim <= 0.0 or pm is None:
+                 return
+             caminho = self._caminho(alvo)
++            if (not caminho or len(caminho) < 3) and self.p('virar_replaneja'):   # VIRAR_REPLANEJA (13/11)
++                caminho = self._caminho_validado(alvo, nome)
+             if not caminho or len(caminho) < 3:
+                 return
+             comp = sum(math.hypot(caminho[k + 1][0] - caminho[k][0], caminho[k + 1][1] - caminho[k][1])
+@@ -3061,6 +3104,40 @@
+             else:
+                 self.get_logger().warn('%s: nao consegui virar; sigo pelo Nav2' % n)
+ 
++        def _caminho_validado(self, alvo, nome):
++            """VIRAR_REPLANEJA (13/11): planner sem caminho -> limpa costmaps e replaneja 1 vez; ainda sem caminho ->
++            rota do mapa SO se o 1o metro estiver livre no costmap de obstaculos atual. None = nao vira."""
++            self._limpar_costmaps()
++            time.sleep(1.5)
++            c = self._caminho(alvo)
++            if c and len(c) >= 3:
++                self.get_logger().info('%s: VIRAR_REPLANEJA: planner estava sem caminho; limpei os costmaps e ele '
++                                       'achou (%d pontos)' % (nome, len(c)))
++                return c
++            mapa, pm, obs = self._mapa(), self._pose_mapa(), self._obs_global()
++            if mapa is None or pm is None or obs is None:
++                self.get_logger().warn('%s: VIRAR_REPLANEJA: planner sem caminho e sem mapa/costmap para validar a '
++                                       'rota: nao viro' % nome)
++                return None
++            rota = rota_no_mapa(mapa, pm, (alvo.pose.position.x, alvo.pose.position.y))
++            if not rota or len(rota) < 3:
++                self.get_logger().warn('%s: VIRAR_REPLANEJA: planner e mapa sem rota: nao viro' % nome)
++                return None
++            ini, comp = [rota[0]], 0.0
++            for a, b in zip(rota, rota[1:]):
++                comp += math.hypot(b[0] - a[0], b[1] - a[1])
++                ini.append(b)
++                if comp >= 1.0:
++                    break
++            novos = obstaculo_novo_na_rota(mapa, obs, ini)
++            if novos:
++                self.get_logger().warn('%s: VIRAR_REPLANEJA: rota do mapa com objeto do momento a < 35 cm no 1o metro '
++                                       '(%.2f, %.2f): nao viro por ela' % (nome, novos[0][0], novos[0][1]))
++                return None
++            self.get_logger().info('%s: VIRAR_REPLANEJA: planner continua sem caminho; rota do mapa com o 1o metro '
++                                   'livre no costmap atual: viro por ela' % nome)
++            return rota
++
+         def _chamar_destravar(self, nome):
+             """v3.31: chama o servidor 'destravar' (o mesmo da arvore do Nav2) e espera."""
+             if not self.destravar_cli.wait_for_server(timeout_sec=1.0):
+@@ -3175,9 +3252,44 @@
+                 self.handle_ativo = None
+                 self._verificar_controlador_orfao(nome)   # CONTROLADOR_ORFAO_ALINHADOR (11/11)
+             ok = r.status == GoalStatus.STATUS_SUCCEEDED
++            # CHEGADA_PERTO (13/11): o Nav2 falhou ja no goal (DWB sem trajetoria perto de obstaculo)
++            if not ok and r.status != GoalStatus.STATUS_CANCELED and self.p('chegada_perto') \
++                    and self._chegada_perto(alvo, nome):
++                return 'ok'
+             self.get_logger().info('%s: %s' % (nome, 'SUCESSO' if ok else 'FALHOU'))
+             return 'ok' if ok else 'falha'
+ 
++        def _chegada_perto(self, alvo, nome):
++            """CHEGADA_PERTO (13/11): termina os ultimos cm com manobras guardadas pelo LiDAR. True = chegou."""
++            pm = self._pose_mapa_yaw()
++            if pm is None:
++                return False
++            gx, gy = alvo.pose.position.x, alvo.pose.position.y
++            gyaw = yaw_de(alvo.pose.orientation)
++            d = math.hypot(gx - pm[0], gy - pm[1])
++            if d > float(self.p('chegada_perto_raio')):
++                return False
++            n = nome + ' (CHEGADA_PERTO)'
++            self.get_logger().warn('%s: o Nav2 falhou a %.0f cm do ponto (%.0f graus do angulo): termino eu' % (
++                n, d * 100, math.degrees(abs(_ang(gyaw - pm[2])))))
++            self._esperar_sensores(n)
++            if d > 0.05:
++                self._deslocar_ate(gx, gy, n, tol=0.03, passo_max=0.20)
++            pm = self._pose_mapa_yaw()
++            if pm is None:
++                return False
++            if abs(_ang(gyaw - pm[2])) > math.radians(10.0):
++                self._girar_seguro(gyaw, n, tempo_max=20.0, movs_max=1)
++                pm = self._pose_mapa_yaw()
++                if pm is None:
++                    return False
++            d, e = math.hypot(gx - pm[0], gy - pm[1]), abs(_ang(gyaw - pm[2]))
++            if d <= 0.10 and e <= math.radians(10.0):
++                self.get_logger().info('%s: SUCESSO (%.0f cm e %.0f graus do goal)' % (n, d * 100, math.degrees(e)))
++                return True
++            self.get_logger().warn('%s: nao cheguei (%.0f cm e %.0f graus do goal)' % (n, d * 100, math.degrees(e)))
++            return False
++
+         def _publicar_vel(self, vx, vy, wz):
+             if self.p('nav2_principal'):
+                 if self._novo_goal_chegou() and any(abs(v) > 1e-6 for v in (vx, vy, wz)):
+@@ -3578,6 +3690,7 @@
+                     return None
+             err = 9.0
+             for _ in range(4):
++                ant = err   # CURTO_SEM_PROGRESSO (13/11)
+                 self._deslocar_ate(gx, gy, nome, tol=0.03, passo_max=1.0)
+                 pm = self._pose_mapa_yaw()
+                 if pm is None:
+@@ -3585,6 +3698,10 @@
+                 err = math.hypot(gx - pm[0], gy - pm[1])
+                 if err <= 0.05:
+                     break
++                if ant < 9.0 and ant - err < 0.02 and self.p('curto_sem_progresso'):
++                    self.get_logger().warn('%s: CURTO_SEM_PROGRESSO: a tentativa nao aproximou (%.0f -> %.0f cm): '
++                                           'paro de repetir' % (nome, ant * 100, err * 100))
++                    break
+             if err > 0.10:   # v3.24: mesa tambem 10 cm (o encosto acerta o centro pelo LiDAR)
+                 self.get_logger().warn('%s: fiquei a %.0f cm do ponto: sigo pelo Nav2' % (nome, err * 100))
+                 return None
+@@ -3976,6 +4093,10 @@
+                 tl.recuo_curva = bool(self.p('recuo_curva'))
+             except Exception:
+                 pass
++            try:   # PULSO_GIRO_ADAPTA (13/11)
++                tl.pulso_adapta = bool(self.p('pulso_giro_adapta'))
++            except Exception:
++                pass
+             self.get_logger().info('%s: saindo de lado para a %s ate (%.2f, %.2f) + %.2f m' % (
+                 nome, 'ESQUERDA' if curva['lado'] > 0 else 'DIREITA', sx, sy, margem))
+             seq = self.scan_seq

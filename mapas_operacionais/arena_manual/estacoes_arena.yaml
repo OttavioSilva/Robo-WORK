@@ -1,0 +1,18 @@
+# Estacoes (frame do arena.yaml, metros/radianos). aproximacao = [x, y, yaw], robo a 0.45 m da face, yaw aponta para a mesa.
+estacoes:
+  SH03: {centro: [4.150, 9.013], aproximacao: [3.450, 9.013, 0.000]}  # SH_COTAS (24/11, cotas Fusion): prateleira x 3,90-4,40 face oeste
+  SH01: {centro: [4.150, 0.515], aproximacao: [3.450, 0.515, 0.000]}  # SH_COTAS (24/11, cotas Fusion): simetrica a SH03
+  WS10: {centro: [3.580, 6.928], aproximacao: [2.880, 6.928, 0.000]}
+  WS09: {centro: [3.580, 6.928], aproximacao: [4.280, 6.928, 3.142]}
+  WS03: {centro: [3.580, 2.600], aproximacao: [2.880, 2.600, 0.000]}
+  WS04: {centro: [3.580, 2.600], aproximacao: [4.280, 2.600, 3.142]}
+  WS06: {centro: [3.150, 4.763], aproximacao: [3.150, 5.438, -1.571]}
+  WS05: {centro: [3.150, 4.763], aproximacao: [3.150, 4.088, 1.571]}
+  PP02: {centro: [6.910, 5.634], aproximacao: [6.210, 5.634, 0.000]}
+  PP01: {centro: [6.910, 3.894], aproximacao: [6.210, 3.894, 0.000]}
+  WS08: {centro: [0.250, 8.748], aproximacao: [0.950, 8.748, 3.142]}
+  WS07: {centro: [0.255, 7.038], aproximacao: [0.960, 7.038, 3.142]}
+  WS01: {centro: [0.255, 2.490], aproximacao: [0.960, 2.490, 3.142]}
+  WS02: {centro: [0.250, 0.780], aproximacao: [0.950, 0.780, 3.142]}
+  SH04: {centro: [6.711, 9.079], aproximacao: [6.216, 8.584, 0.785]}
+  SH02: {centro: [6.711, 0.449], aproximacao: [6.216, 0.944, -0.785]}

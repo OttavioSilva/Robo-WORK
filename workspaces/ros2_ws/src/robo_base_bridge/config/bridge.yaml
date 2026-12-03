@@ -1,0 +1,13 @@
+base_bridge:
+  ros__parameters:
+    port: /dev/ttyUSB0
+    # Firmware validado no Linux nativo em 115200 baud.
+    baud: 115200
+    frame_id: laser_raw
+    cmd_vel_topic: /cmd_vel
+    scan_topic: /scan_raw
+    imu_topic: /imu/data_raw
+    imu_temperature_topic: /imu/temperature
+    imu_frame_id: imu_link
+    reconnect_interval_s: 2.0
+    command_timeout_s: 0.25

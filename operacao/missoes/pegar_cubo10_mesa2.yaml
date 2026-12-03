@@ -1,0 +1,9 @@
+# Arena pequena: ir a MESA2, parar a 7 cm, identificar o cubo 10, PEGAR (ate 2 vezes) e voltar ao START
+mesas: [MESA2]
+cubos: [10]
+altura_mesa_cm: 15
+folga_cm: 7          # para a 7 cm da mesa (medido pelo LiDAR)
+pausa_s: 6
+pegar: true
+tentativas: 2
+voltar: true

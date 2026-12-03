@@ -1,0 +1,563 @@
+{
+  "collision_monitor": {
+    "use_sim_time": {
+      "type": 1,
+      "value": false
+    },
+    "base_frame_id": {
+      "type": 4,
+      "value": "base_link"
+    },
+    "odom_frame_id": {
+      "type": 4,
+      "value": "odom"
+    },
+    "cmd_vel_in_topic": {
+      "type": 4,
+      "value": "cmd_vel_smoothed"
+    },
+    "cmd_vel_out_topic": {
+      "type": 4,
+      "value": "cmd_vel"
+    },
+    "state_topic": {
+      "type": 4,
+      "value": "collision_monitor_state"
+    },
+    "transform_tolerance": {
+      "type": 3,
+      "value": 0.3
+    },
+    "source_timeout": {
+      "type": 3,
+      "value": 0.5
+    },
+    "base_shift_correction": {
+      "type": 1,
+      "value": true
+    },
+    "stop_pub_timeout": {
+      "type": 3,
+      "value": 2.0
+    },
+    "enable_stamped_cmd_vel": {
+      "type": 1,
+      "value": true
+    },
+    "polygons": {
+      "type": 9,
+      "value": [
+        "VelocityPolygonStop",
+        "SweptTurnStop"
+      ]
+    },
+    "VelocityPolygonStop.type": {
+      "type": 4,
+      "value": "velocity_polygon"
+    },
+    "VelocityPolygonStop.action_type": {
+      "type": 4,
+      "value": "stop"
+    },
+    "VelocityPolygonStop.min_points": {
+      "type": 2,
+      "value": 3
+    },
+    "VelocityPolygonStop.visualize": {
+      "type": 1,
+      "value": true
+    },
+    "VelocityPolygonStop.polygon_pub_topic": {
+      "type": 4,
+      "value": "collision_monitor_velocity_polygon"
+    },
+    "VelocityPolygonStop.enabled": {
+      "type": 1,
+      "value": true
+    },
+    "VelocityPolygonStop.holonomic": {
+      "type": 1,
+      "value": true
+    },
+    "VelocityPolygonStop.velocity_polygons": {
+      "type": 9,
+      "value": [
+        "forward",
+        "forward_rapido",
+        "forward_veloz",
+        "diag_esq",
+        "diag_dir",
+        "left",
+        "backward",
+        "right",
+        "stopped",
+        "giro_esq",
+        "giro_dir"
+      ]
+    },
+    "VelocityPolygonStop.forward.points": {
+      "type": 4,
+      "value": "[[0.425, 0.325], [0.425, -0.325], [-0.050, -0.325], [-0.050, 0.325]]"
+    },
+    "VelocityPolygonStop.forward.linear_min": {
+      "type": 3,
+      "value": 0.005
+    },
+    "VelocityPolygonStop.forward.linear_max": {
+      "type": 3,
+      "value": 0.05
+    },
+    "VelocityPolygonStop.forward.direction_start_angle": {
+      "type": 3,
+      "value": -0.785
+    },
+    "VelocityPolygonStop.forward.direction_end_angle": {
+      "type": 3,
+      "value": 0.785
+    },
+    "VelocityPolygonStop.forward.theta_min": {
+      "type": 3,
+      "value": -0.6
+    },
+    "VelocityPolygonStop.forward.theta_max": {
+      "type": 3,
+      "value": 0.6
+    },
+    "VelocityPolygonStop.forward_rapido.points": {
+      "type": 4,
+      "value": "[[0.485, 0.325], [0.485, -0.325], [-0.050, -0.325], [-0.050, 0.325]]"
+    },
+    "VelocityPolygonStop.forward_rapido.linear_min": {
+      "type": 3,
+      "value": 0.05
+    },
+    "VelocityPolygonStop.forward_rapido.linear_max": {
+      "type": 3,
+      "value": 0.12
+    },
+    "VelocityPolygonStop.forward_rapido.direction_start_angle": {
+      "type": 3,
+      "value": -0.785
+    },
+    "VelocityPolygonStop.forward_rapido.direction_end_angle": {
+      "type": 3,
+      "value": 0.785
+    },
+    "VelocityPolygonStop.forward_rapido.theta_min": {
+      "type": 3,
+      "value": -0.6
+    },
+    "VelocityPolygonStop.forward_rapido.theta_max": {
+      "type": 3,
+      "value": 0.6
+    },
+    "VelocityPolygonStop.forward_veloz.points": {
+      "type": 4,
+      "value": "[[0.545, 0.325], [0.545, -0.325], [-0.050, -0.325], [-0.050, 0.325]]"
+    },
+    "VelocityPolygonStop.forward_veloz.linear_min": {
+      "type": 3,
+      "value": 0.12
+    },
+    "VelocityPolygonStop.forward_veloz.linear_max": {
+      "type": 3,
+      "value": 0.35
+    },
+    "VelocityPolygonStop.forward_veloz.direction_start_angle": {
+      "type": 3,
+      "value": -0.785
+    },
+    "VelocityPolygonStop.forward_veloz.direction_end_angle": {
+      "type": 3,
+      "value": 0.785
+    },
+    "VelocityPolygonStop.forward_veloz.theta_min": {
+      "type": 3,
+      "value": -0.6
+    },
+    "VelocityPolygonStop.forward_veloz.theta_max": {
+      "type": 3,
+      "value": 0.6
+    },
+    "VelocityPolygonStop.diag_esq.points": {
+      "type": 4,
+      "value": "[[0.485, 0.375], [0.485, -0.050], [-0.225, -0.050], [-0.225, 0.375]]"
+    },
+    "VelocityPolygonStop.diag_esq.linear_min": {
+      "type": 3,
+      "value": 0.005
+    },
+    "VelocityPolygonStop.diag_esq.linear_max": {
+      "type": 3,
+      "value": 0.35
+    },
+    "VelocityPolygonStop.diag_esq.direction_start_angle": {
+      "type": 3,
+      "value": 0.785
+    },
+    "VelocityPolygonStop.diag_esq.direction_end_angle": {
+      "type": 3,
+      "value": 1.396
+    },
+    "VelocityPolygonStop.diag_esq.theta_min": {
+      "type": 3,
+      "value": -0.6
+    },
+    "VelocityPolygonStop.diag_esq.theta_max": {
+      "type": 3,
+      "value": 0.6
+    },
+    "VelocityPolygonStop.diag_dir.points": {
+      "type": 4,
+      "value": "[[0.485, 0.050], [0.485, -0.375], [-0.225, -0.375], [-0.225, 0.050]]"
+    },
+    "VelocityPolygonStop.diag_dir.linear_min": {
+      "type": 3,
+      "value": 0.005
+    },
+    "VelocityPolygonStop.diag_dir.linear_max": {
+      "type": 3,
+      "value": 0.35
+    },
+    "VelocityPolygonStop.diag_dir.direction_start_angle": {
+      "type": 3,
+      "value": -1.396
+    },
+    "VelocityPolygonStop.diag_dir.direction_end_angle": {
+      "type": 3,
+      "value": -0.785
+    },
+    "VelocityPolygonStop.diag_dir.theta_min": {
+      "type": 3,
+      "value": -0.6
+    },
+    "VelocityPolygonStop.diag_dir.theta_max": {
+      "type": 3,
+      "value": 0.6
+    },
+    "VelocityPolygonStop.left.points": {
+      "type": 4,
+      "value": "[[0.425, 0.375], [0.425, -0.050], [-0.225, -0.050], [-0.225, 0.375]]"
+    },
+    "VelocityPolygonStop.left.linear_min": {
+      "type": 3,
+      "value": 0.005
+    },
+    "VelocityPolygonStop.left.linear_max": {
+      "type": 3,
+      "value": 0.35
+    },
+    "VelocityPolygonStop.left.direction_start_angle": {
+      "type": 3,
+      "value": 1.396
+    },
+    "VelocityPolygonStop.left.direction_end_angle": {
+      "type": 3,
+      "value": 2.356
+    },
+    "VelocityPolygonStop.left.theta_min": {
+      "type": 3,
+      "value": -0.6
+    },
+    "VelocityPolygonStop.left.theta_max": {
+      "type": 3,
+      "value": 0.6
+    },
+    "VelocityPolygonStop.backward.points": {
+      "type": 4,
+      "value": "[[0.050, 0.325], [0.050, -0.325], [-0.265, -0.325], [-0.265, 0.325]]"
+    },
+    "VelocityPolygonStop.backward.linear_min": {
+      "type": 3,
+      "value": 0.005
+    },
+    "VelocityPolygonStop.backward.linear_max": {
+      "type": 3,
+      "value": 0.35
+    },
+    "VelocityPolygonStop.backward.direction_start_angle": {
+      "type": 3,
+      "value": 2.356
+    },
+    "VelocityPolygonStop.backward.direction_end_angle": {
+      "type": 3,
+      "value": -2.356
+    },
+    "VelocityPolygonStop.backward.theta_min": {
+      "type": 3,
+      "value": -0.6
+    },
+    "VelocityPolygonStop.backward.theta_max": {
+      "type": 3,
+      "value": 0.6
+    },
+    "VelocityPolygonStop.right.points": {
+      "type": 4,
+      "value": "[[0.425, 0.050], [0.425, -0.375], [-0.225, -0.375], [-0.225, 0.050]]"
+    },
+    "VelocityPolygonStop.right.linear_min": {
+      "type": 3,
+      "value": 0.005
+    },
+    "VelocityPolygonStop.right.linear_max": {
+      "type": 3,
+      "value": 0.35
+    },
+    "VelocityPolygonStop.right.direction_start_angle": {
+      "type": 3,
+      "value": -2.356
+    },
+    "VelocityPolygonStop.right.direction_end_angle": {
+      "type": 3,
+      "value": -1.396
+    },
+    "VelocityPolygonStop.right.theta_min": {
+      "type": 3,
+      "value": -0.6
+    },
+    "VelocityPolygonStop.right.theta_max": {
+      "type": 3,
+      "value": 0.6
+    },
+    "VelocityPolygonStop.stopped.points": {
+      "type": 4,
+      "value": "[[0.405, 0.355], [0.405, -0.355], [-0.245, -0.355], [-0.245, 0.355]]"
+    },
+    "VelocityPolygonStop.stopped.linear_min": {
+      "type": 3,
+      "value": 0.0
+    },
+    "VelocityPolygonStop.stopped.linear_max": {
+      "type": 3,
+      "value": 0.005
+    },
+    "VelocityPolygonStop.stopped.direction_start_angle": {
+      "type": 3,
+      "value": -3.1415
+    },
+    "VelocityPolygonStop.stopped.direction_end_angle": {
+      "type": 3,
+      "value": 3.1415
+    },
+    "VelocityPolygonStop.stopped.theta_min": {
+      "type": 3,
+      "value": -0.2
+    },
+    "VelocityPolygonStop.stopped.theta_max": {
+      "type": 3,
+      "value": 0.2
+    },
+    "VelocityPolygonStop.giro_esq.points": {
+      "type": 4,
+      "value": "[[0.475, 0.425], [0.475, -0.425], [-0.315, -0.425], [-0.315, 0.425]]"
+    },
+    "VelocityPolygonStop.giro_esq.linear_min": {
+      "type": 3,
+      "value": 0.0
+    },
+    "VelocityPolygonStop.giro_esq.linear_max": {
+      "type": 3,
+      "value": 0.005
+    },
+    "VelocityPolygonStop.giro_esq.direction_start_angle": {
+      "type": 3,
+      "value": -3.1415
+    },
+    "VelocityPolygonStop.giro_esq.direction_end_angle": {
+      "type": 3,
+      "value": 3.1415
+    },
+    "VelocityPolygonStop.giro_esq.theta_min": {
+      "type": 3,
+      "value": 0.2
+    },
+    "VelocityPolygonStop.giro_esq.theta_max": {
+      "type": 3,
+      "value": 0.6
+    },
+    "VelocityPolygonStop.giro_dir.points": {
+      "type": 4,
+      "value": "[[0.475, 0.425], [0.475, -0.425], [-0.315, -0.425], [-0.315, 0.425]]"
+    },
+    "VelocityPolygonStop.giro_dir.linear_min": {
+      "type": 3,
+      "value": 0.0
+    },
+    "VelocityPolygonStop.giro_dir.linear_max": {
+      "type": 3,
+      "value": 0.005
+    },
+    "VelocityPolygonStop.giro_dir.direction_start_angle": {
+      "type": 3,
+      "value": -3.1415
+    },
+    "VelocityPolygonStop.giro_dir.direction_end_angle": {
+      "type": 3,
+      "value": 3.1415
+    },
+    "VelocityPolygonStop.giro_dir.theta_min": {
+      "type": 3,
+      "value": -0.6
+    },
+    "VelocityPolygonStop.giro_dir.theta_max": {
+      "type": 3,
+      "value": -0.2
+    },
+    "SweptTurnStop.type": {
+      "type": 4,
+      "value": "velocity_polygon"
+    },
+    "SweptTurnStop.action_type": {
+      "type": 4,
+      "value": "stop"
+    },
+    "SweptTurnStop.min_points": {
+      "type": 2,
+      "value": 1
+    },
+    "SweptTurnStop.visualize": {
+      "type": 1,
+      "value": true
+    },
+    "SweptTurnStop.polygon_pub_topic": {
+      "type": 4,
+      "value": "collision_monitor_swept_turn"
+    },
+    "SweptTurnStop.enabled": {
+      "type": 1,
+      "value": false
+    },
+    "SweptTurnStop.holonomic": {
+      "type": 1,
+      "value": true
+    },
+    "SweptTurnStop.velocity_polygons": {
+      "type": 9,
+      "value": [
+        "left_turn",
+        "right_turn",
+        "quiet"
+      ]
+    },
+    "SweptTurnStop.left_turn.points": {
+      "type": 4,
+      "value": "[[0.532131, 0.105847], [0.451119, 0.301428], [0.301428, 0.451119], [0.105847, 0.532131], [-0.105847, 0.532131], [-0.301428, 0.451119], [-0.451119, 0.301428], [-0.532131, 0.105847], [-0.532131, -0.105847], [-0.451119, -0.301428], [-0.301428, -0.451119], [-0.105847, -0.532131], [0.105847, -0.532131], [0.301428, -0.451119], [0.451119, -0.301428], [0.532131, -0.105847]]"
+    },
+    "SweptTurnStop.left_turn.linear_min": {
+      "type": 3,
+      "value": 0.0
+    },
+    "SweptTurnStop.left_turn.linear_max": {
+      "type": 3,
+      "value": 0.35
+    },
+    "SweptTurnStop.left_turn.direction_start_angle": {
+      "type": 3,
+      "value": -3.141592653589793
+    },
+    "SweptTurnStop.left_turn.direction_end_angle": {
+      "type": 3,
+      "value": 3.141592653589793
+    },
+    "SweptTurnStop.left_turn.theta_min": {
+      "type": 3,
+      "value": 0.015
+    },
+    "SweptTurnStop.left_turn.theta_max": {
+      "type": 3,
+      "value": 0.6
+    },
+    "SweptTurnStop.right_turn.points": {
+      "type": 4,
+      "value": "[[0.532131, 0.105847], [0.451119, 0.301428], [0.301428, 0.451119], [0.105847, 0.532131], [-0.105847, 0.532131], [-0.301428, 0.451119], [-0.451119, 0.301428], [-0.532131, 0.105847], [-0.532131, -0.105847], [-0.451119, -0.301428], [-0.301428, -0.451119], [-0.105847, -0.532131], [0.105847, -0.532131], [0.301428, -0.451119], [0.451119, -0.301428], [0.532131, -0.105847]]"
+    },
+    "SweptTurnStop.right_turn.linear_min": {
+      "type": 3,
+      "value": 0.0
+    },
+    "SweptTurnStop.right_turn.linear_max": {
+      "type": 3,
+      "value": 0.35
+    },
+    "SweptTurnStop.right_turn.direction_start_angle": {
+      "type": 3,
+      "value": -3.141592653589793
+    },
+    "SweptTurnStop.right_turn.direction_end_angle": {
+      "type": 3,
+      "value": 3.141592653589793
+    },
+    "SweptTurnStop.right_turn.theta_min": {
+      "type": 3,
+      "value": -0.6
+    },
+    "SweptTurnStop.right_turn.theta_max": {
+      "type": 3,
+      "value": -0.015
+    },
+    "SweptTurnStop.quiet.points": {
+      "type": 4,
+      "value": "[[0.375, 0.325], [0.375, -0.325], [-0.215, -0.325], [-0.215, 0.325]]"
+    },
+    "SweptTurnStop.quiet.linear_min": {
+      "type": 3,
+      "value": 0.0
+    },
+    "SweptTurnStop.quiet.linear_max": {
+      "type": 3,
+      "value": 0.35
+    },
+    "SweptTurnStop.quiet.direction_start_angle": {
+      "type": 3,
+      "value": -3.141592653589793
+    },
+    "SweptTurnStop.quiet.direction_end_angle": {
+      "type": 3,
+      "value": 3.141592653589793
+    },
+    "SweptTurnStop.quiet.theta_min": {
+      "type": 3,
+      "value": -0.6
+    },
+    "SweptTurnStop.quiet.theta_max": {
+      "type": 3,
+      "value": 0.6
+    },
+    "observation_sources": {
+      "type": 9,
+      "value": [
+        "scan"
+      ]
+    },
+    "scan.type": {
+      "type": 4,
+      "value": "scan"
+    },
+    "scan.topic": {
+      "type": 4,
+      "value": "/scan_nav"
+    },
+    "scan.enabled": {
+      "type": 1,
+      "value": true
+    }
+  },
+  "alinhador_passagem": {
+    "nav2_principal": {
+      "type": 1,
+      "value": false
+    }
+  },
+  "controller_server": {
+    "FollowPath.sim_time": {
+      "type": 3,
+      "value": 1.5
+    }
+  },
+  "destravar": {
+    "giro_abertura": {
+      "type": 1,
+      "value": true
+    }
+  }
+}

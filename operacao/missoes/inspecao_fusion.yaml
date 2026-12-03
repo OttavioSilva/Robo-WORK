@@ -1,0 +1,5 @@
+# Missao de inspecao - arena pequena (arena_fusion)
+mesas: [MESA2, MESA1]          # ordem de visita (MESA1, MESA2, SHELF)
+cubos: [8, 12, 17, 29]         # IDs AprilTag que interessam ([] = qualquer um, menos a plataforma 256)
+pausa_s: 8                     # robo parado em cada mesa (simula a garra pegando)
+voltar: true                   # termina no FINISH

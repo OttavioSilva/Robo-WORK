@@ -1,0 +1,20 @@
+# MAPA_MANUAL: caixa 1 = START de cima, caixa 2 = START de baixo (frame map do arena.yaml).
+# START/FINISH caixa 1: robo na caixa 24/11 16:57, pose achada pelo LiDAR (encaixe 76%, vigia ok). Era 0,30 pelo desenho: robo fica ~58 cm mais a frente.
+# Caixa 2: ainda pela medida do desenho (nao medida com o robo). Trocar: escolher_caixa.py arena_manual/arena_manual 1|2
+pontos:
+  FINISH:
+    x: 0.882
+    y: 5.326
+    yaw: 0.013
+  FINISH_2:
+    x: 0.3
+    y: 4.137
+    yaw: 0.0
+  START:
+    x: 0.882
+    y: 5.326
+    yaw: 0.013
+  START_2:
+    x: 0.3
+    y: 4.137
+    yaw: 0.0

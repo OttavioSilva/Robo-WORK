@@ -1,0 +1,3 @@
+pontos:
+  START: {x: 0.0, y: 0.0, yaw: 0.0}
+  FINISH: {x: 0.0, y: 0.0, yaw: 0.0}

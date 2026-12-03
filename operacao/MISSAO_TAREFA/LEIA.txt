@@ -1,0 +1,4 @@
+1) Robo na CAIXA 2 (de baixo), de frente para +x. Garra e base ligadas.
+2) Copie o .yaml da tarefa para esta pasta (usa o mais novo).
+3) Duplo clique em "MISSAO" na Area de Trabalho  (ou: ~/MISSAO_TAREFA/ABRIR_TUDO.sh)
+4) No terminal MISSAO confira o plano e aperte ENTER.

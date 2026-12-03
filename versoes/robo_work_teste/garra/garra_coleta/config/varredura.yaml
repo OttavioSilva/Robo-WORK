@@ -1,0 +1,62 @@
+# varredura (gravado pelo painel)
+pinca_aberta: 60.0
+pinca_fechada: 90.0
+vel_reta: 0.1
+vel_juntas: 1.0
+altura_cubo: 0.0225
+folga_mesa: 0.005
+z_min_atras: 0.22
+subida: 0.05
+plat_min: -0.05
+plat_max: 0.1303
+mesa: 5
+mesas:
+  5:
+    ini:
+    - 0.475
+    - 0.085
+    - -20
+    fim:
+    - 0.555
+    - 0.085
+    - -20
+  10:
+    ini:
+    - 0.5
+    - 0.1225
+    - -15
+    fim:
+    - 0.575
+    - 0.1225
+    - -20
+  15:
+    ini:
+    - 0.515
+    - 0.1725
+    - 0
+    fim:
+    - 0.585
+    - 0.1725
+    - 0
+ocupados:
+- null
+- null
+- null
+deixar:
+  5:
+  - 0.51
+  - 0.0745
+  - -10
+  10:
+  - 0.535
+  - 0.1245
+  - 0
+  15:
+  - 0.56
+  - 0.1745
+  - 0
+y_deixar: -0.029
+calibrado:
+  esq: true
+  dir: true
+folga_deixar: 0.02

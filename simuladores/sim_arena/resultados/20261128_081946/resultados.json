@@ -1,0 +1,62 @@
+[
+ {
+  "cenario": "amt",
+  "descricao": "AMT: START -> PP02 -> FINISH",
+  "rota": [
+   "PP02",
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "PP02",
+    "disse": "PP02 SUCESSO folga=10.8cm ang=-0.3 centro=-2.3cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 117.4,
+    "percurso_m": 7.83,
+    "folga_min_cena_cm": 6.8,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.8,
+    "erro_final_graus": 0.3,
+    "erro_amcl_max_cm": 39.4,
+    "onde_folga": {
+     "x": 6.22,
+     "y": 5.65,
+     "yaw": 0,
+     "frac": 0.91
+    }
+   },
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ROTA_RETAS)",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 141.7,
+    "percurso_m": 7.8,
+    "folga_min_cena_cm": 8.5,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 6.6,
+    "erro_final_graus": 178.1,
+    "erro_amcl_max_cm": 32.8,
+    "onde_folga": {
+     "x": 0.59,
+     "y": 4.03,
+     "yaw": -175,
+     "frac": 0.89
+    }
+   }
+  ],
+  "tempo_total_s": 259.2,
+  "destravar": 0,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ }
+]

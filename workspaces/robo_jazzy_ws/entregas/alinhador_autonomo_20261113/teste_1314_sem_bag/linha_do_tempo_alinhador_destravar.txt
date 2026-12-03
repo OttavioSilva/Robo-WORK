@@ -1,0 +1,248 @@
+13:06:34 INFO alinhador_passagem Alinhador pronto. Envie goals em /goal_pose_alinhado.
+13:06:34 INFO destravar Destravar v4 pronto (acao /destravar): diagnostica, devolve ao Nav2 se ainda contorna, desliza com continuacao, gira pelo smart_spin; re LIBERADA.
+13:06:36 INFO alinhador_passagem Laser em base_link: x=0.330 y=0.005 yaw=0.0 graus
+13:14:07 INFO alinhador_passagem Novo goal: x=2.09 y=2.56 yaw=90 graus
+13:14:07 INFO alinhador_passagem TRABALHADOR RECEBEU: goal sem area
+13:14:07 INFO alinhador_passagem Passagem 1: entrada (0.95, 0.00), eixo -0 graus, largura no mapa 0.73 m, preparo a 0.60 m da entrada
+13:14:07 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): x=0.35 y=0.01 yaw=-0 graus
+13:14:09 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): andei 6 cm para dir
+13:14:10 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): andei 11 cm para frente
+13:14:10 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): SUCESSO (3 cm e 3 graus do preparo)
+13:14:11 WARN alinhador_passagem ROTA_MAPA_OBSTACULO (recusar): 3 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (0.87, -0.01)
+13:14:11 WARN alinhador_passagem Planner: sem caminho; mapa: 4.0 m: sigo a rota do mapa
+13:14:11 INFO alinhador_passagem Passagem 1 termina num cruzamento em (1.88, -0.00) com curva para a ESQUERDA: modo de curva: lateral
+13:14:11 INFO alinhador_passagem TRAVESSIA 1: travessia pelo LiDAR ate (1.80, -0.00) + 0.00 m
+13:14:11 INFO alinhador_passagem TRAVESSIA 1: Paredes vistas: entrando sem parar (-0.1 graus, centro -2.7 cm)
+13:14:25 INFO alinhador_passagem TRAVESSIA 1: Parei no cruzamento pelo LiDAR: parede a 11 cm do para-choque (alvo 8 cm; pelo mapa faltavam -1 cm)
+13:14:26 INFO alinhador_passagem TRAVESSIA 1 (LiDAR): SUCESSO
+13:14:26 INFO alinhador_passagem CURVA 1: saindo de lado para a ESQUERDA ate (1.86, 0.92) + 0.60 m
+13:14:26 INFO alinhador_passagem CURVA 1: Cruzamento: saindo de lado para a ESQUERDA
+13:14:27 INFO alinhador_passagem CURVA 1: Medicao: girar +0.0 graus, centro -4.1 cm a frente (1 parede(s)), folga frente 34 / tras 2 cm
+13:14:27 INFO alinhador_passagem CURVA 1: Perto da parede: afastando +4.0 cm
+13:14:28 INFO alinhador_passagem CURVA 1: Medicao: girar +0.0 graus, centro -4.1 cm a frente (1 parede(s)), folga frente 31 / tras - cm
+13:14:28 INFO alinhador_passagem CURVA 1: PARADA DE SEGURANCA: folga frente 31 / tras 2 cm
+13:14:29 INFO alinhador_passagem CURVA 1: Medicao: girar +0.0 graus, centro -4.1 cm a frente (1 parede(s)), folga frente 31 / tras 1 cm
+13:14:29 INFO alinhador_passagem CURVA 1: Perto da parede: afastando +4.0 cm
+13:14:30 INFO alinhador_passagem CURVA 1: Medicao: girar +0.0 graus, centro -4.8 cm a frente (1 parede(s)), folga frente 27 / tras 1 cm
+13:14:30 INFO alinhador_passagem CURVA 1: Perto da parede: afastando +4.0 cm
+13:14:32 INFO alinhador_passagem CURVA 1: Medicao: girar +0.0 graus, centro -4.8 cm a frente (1 parede(s)), folga frente 24 / tras - cm
+13:14:32 INFO alinhador_passagem CURVA 1: PARADA DE SEGURANCA: folga frente 24 / tras 1 cm
+13:14:33 INFO alinhador_passagem CURVA 1: Medicao: girar +0.0 graus, centro -4.8 cm a frente (1 parede(s)), folga frente 24 / tras 1 cm
+13:14:33 INFO alinhador_passagem CURVA 1: Perto da parede: afastando +4.0 cm
+13:14:34 INFO alinhador_passagem CURVA 1: Medicao: girar +0.0 graus, centro -4.1 cm a frente (1 parede(s)), folga frente 20 / tras - cm
+13:14:35 INFO alinhador_passagem CURVA 1: PARADA DE SEGURANCA: folga frente 20 / tras 1 cm
+13:14:36 INFO alinhador_passagem CURVA 1: Medicao: girar +0.0 graus, centro -4.1 cm a frente (1 parede(s)), folga frente 20 / tras - cm
+13:14:36 INFO alinhador_passagem CURVA 1: PARADA DE SEGURANCA: folga frente 20 / tras 2 cm
+13:14:37 INFO alinhador_passagem CURVA 1: Medicao: girar +0.0 graus, centro -4.1 cm a frente (1 parede(s)), folga frente 20 / tras 2 cm
+13:14:37 INFO alinhador_passagem CURVA 1: Perto da parede: afastando +4.0 cm
+13:14:38 INFO alinhador_passagem CURVA 1: Medicao: girar +0.0 graus, centro -4.8 cm a frente (1 parede(s)), folga frente 16 / tras - cm
+13:14:39 INFO alinhador_passagem CURVA 1: PARADA DE SEGURANCA: folga frente 16 / tras 1 cm
+13:14:39 INFO alinhador_passagem CURVA 1: Medicao: girar +0.0 graus, centro -4.8 cm a frente (1 parede(s)), folga frente 16 / tras - cm
+13:14:40 INFO alinhador_passagem CURVA 1: PARADA DE SEGURANCA: folga frente 16 / tras 1 cm
+13:14:41 INFO alinhador_passagem CURVA 1: Medicao: girar +0.0 graus, centro -4.8 cm a frente (1 parede(s)), folga frente 16 / tras 1 cm
+13:14:41 INFO alinhador_passagem CURVA 1: Perto da parede: afastando +4.0 cm
+13:14:42 INFO alinhador_passagem CURVA 1: Medicao: girar +0.0 graus, centro -4.7 cm a frente (1 parede(s)), folga frente 13 / tras 1 cm
+13:14:42 INFO alinhador_passagem CURVA 1: Saida lateral abortada: encostando na parede (7 vezes)
+13:14:42 INFO alinhador_passagem CURVA 1: FALHOU - encostando na parede (7 vezes)
+13:14:42 ERROR alinhador_passagem Nao consegui sair de lado pelo corredor novo (curva 1). Parei; ajude o robo e mande o goal de novo.
+13:15:11 INFO alinhador_passagem Novo goal: x=0.35 y=-0.04 yaw=90 graus
+13:15:11 INFO alinhador_passagem TRABALHADOR RECEBEU: goal sem area
+13:15:12 WARN alinhador_passagem ROTA_MAPA_OBSTACULO (recusar): 6 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (1.22, -0.21)
+13:15:12 WARN alinhador_passagem Planner: sem caminho; mapa: 1.7 m: sigo a rota do mapa
+13:15:12 INFO alinhador_passagem Analise: passagem em (1.63, 0.00) sem espaco livre para a pose de preparo.
+13:15:12 INFO alinhador_passagem GOAL FINAL: x=0.35 y=-0.04 yaw=90 graus
+13:15:14 INFO destravar DESTRAVAR: caminho novo (112 pontos)
+13:15:14 INFO destravar DESTRAVAR: DIAGNOSTICO: caminho_invalido,dwb_sem_trajetoria,frente_barrada (planner ok, frente 14 cm, retornos 0)
+13:15:14 INFO destravar DESTRAVAR: DECISAO: falhar (sem alternativa segura) | recusadas: retomar: caminho para tras (+108 graus): o DWB nao da re | contornar: nao e objeto pequeno com lado livre | lateral: esq: o Collision Monitor barraria (obstaculo a < 5 cm 
+13:15:14 WARN destravar DESTRAVAR: FALHA: sem alternativa segura (retomar: caminho para tras (+108 graus): o DWB nao da re | contornar: nao e objeto pequeno com lado livre | lateral: esq: o Collision Monitor barraria (obstaculo a < 5 cm do corpo); dir: o Colli
+13:15:14 WARN destravar DESTRAVAR: sem alternativa segura (retomar: caminho para tras (+108 graus): o DWB nao da re | contornar: nao e objeto pequeno com lado livre | lateral: esq: o Collision Monitor barraria (obstaculo a < 5 cm do corpo); dir: o Collision Mo
+13:15:15 INFO alinhador_passagem GOAL FINAL: FALHOU
+13:15:20 INFO alinhador_passagem TRABALHADOR RECEBEU: goal sem area
+13:15:20 INFO alinhador_passagem Novo goal: x=0.24 y=0.07 yaw=90 graus
+13:15:20 WARN alinhador_passagem ROTA_MAPA_OBSTACULO (recusar): 6 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (1.22, -0.21)
+13:15:21 WARN alinhador_passagem Planner: sem caminho; mapa: 1.8 m: sigo a rota do mapa
+13:15:21 INFO alinhador_passagem Analise: passagem em (1.63, 0.00) sem espaco livre para a pose de preparo.
+13:15:21 INFO alinhador_passagem GOAL FINAL: x=0.24 y=0.07 yaw=90 graus
+13:15:22 INFO destravar DESTRAVAR: caminho novo (112 pontos)
+13:15:22 INFO alinhador_passagem GOAL FINAL: interrompido para alinhar
+13:15:23 INFO alinhador_passagem Passagem 1: entrada (1.89, 0.38), eixo 95 graus, largura no mapa 0.68 m, preparo a 0.45 m da entrada
+13:15:23 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): x=1.92 y=-0.07 yaw=95 graus
+13:15:23 INFO destravar DESTRAVAR: DIAGNOSTICO: caminho_invalido,dwb_sem_trajetoria,frente_barrada (planner ok, frente 14 cm, retornos 1)
+13:15:23 WARN destravar DESTRAVAR: FALHA: cancelado
+13:15:23 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): girando 95 graus a quina pegaria: primeiro 26 cm para tras
+13:15:23 WARN destravar DESTRAVAR: cancelado
+13:15:24 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): andei 5 cm para tras
+13:15:24 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): girando 95 graus a quina pegaria: primeiro 26 cm para tras
+13:15:25 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): andei 6 cm para tras
+13:15:26 WARN alinhador_passagem PREPARO 1 (alinhar fora da passagem): sem espaco para girar nem para me afastar
+13:15:26 WARN alinhador_passagem PREPARO 1 (alinhar fora da passagem): FALHOU (giro)
+13:15:26 ERROR alinhador_passagem Preparo 1 falhou. Parei fora da passagem; mande o goal de novo.
+13:15:47 INFO alinhador_passagem Novo goal: x=0.04 y=-0.03 yaw=90 graus
+13:15:47 INFO alinhador_passagem TRABALHADOR RECEBEU: goal sem area
+13:15:48 WARN alinhador_passagem ROTA_MAPA_OBSTACULO (recusar): 25 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (0.87, -0.21)
+13:15:49 WARN alinhador_passagem Planner: sem caminho; mapa: 1.9 m: sigo a rota do mapa
+13:15:49 INFO alinhador_passagem Analise: nenhuma passagem estreita no caminho.
+13:15:49 INFO alinhador_passagem GOAL FINAL: x=0.04 y=-0.03 yaw=90 graus
+13:15:50 INFO destravar DESTRAVAR: caminho novo (111 pontos)
+13:15:50 INFO destravar DESTRAVAR: DIAGNOSTICO: caminho_invalido,dwb_sem_trajetoria (planner ok, frente 23 cm, retornos 2)
+13:15:51 INFO alinhador_passagem GOAL FINAL: interrompido para alinhar
+13:15:51 INFO alinhador_passagem Passagem 1: entrada (1.89, 0.34), eixo 93 graus, largura no mapa 0.68 m, preparo a 0.45 m da entrada
+13:15:51 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): x=1.91 y=-0.11 yaw=93 graus
+13:15:51 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): girando 93 graus a quina pegaria: primeiro 20 cm para tras
+13:15:52 INFO destravar DESTRAVAR: DECISAO: re (re 30 cm para abrir espaco (area 78% observada); depois reavalia) | recusadas: retomar: caminho para tras (+95 graus): o DWB nao da re | lateral: esq: o Collision Monitor barraria (obstaculo a < 5 cm do corpo); d
+13:15:52 WARN destravar DESTRAVAR: FALHA: cancelado durante re
+13:15:52 WARN destravar DESTRAVAR: cancelado durante re
+13:15:53 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): andei 7 cm para tras
+13:15:53 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): girando 92 graus a quina pegaria: primeiro 13 cm para tras
+13:15:55 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): andei 13 cm para tras
+13:16:00 INFO alinhador_passagem Novo goal: x=1.67 y=2.34 yaw=90 graus
+13:16:01 INFO alinhador_passagem Goal substituido por um novo.
+13:16:01 INFO alinhador_passagem TRABALHADOR RECEBEU: goal sem area
+13:16:01 INFO alinhador_passagem Analise: passagem em (1.88, 0.32) sem espaco livre para a pose de preparo.
+13:16:01 INFO alinhador_passagem GOAL FINAL: x=1.67 y=2.34 yaw=90 graus
+13:16:02 INFO alinhador_passagem GOAL FINAL: interrompido para alinhar
+13:16:03 INFO alinhador_passagem Passagem 1: entrada (1.88, 0.35), eixo 93 graus, largura no mapa 0.68 m, preparo a 0.45 m da entrada
+13:16:03 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): x=1.90 y=-0.10 yaw=93 graus
+13:16:03 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): girando 22 graus a quina pegaria: primeiro 16 cm para tras
+13:16:04 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): andei 0 cm para tras
+13:16:04 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): girando 22 graus a quina pegaria: primeiro 5 cm para esq
+13:16:05 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): andei 4 cm para esq
+13:16:05 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): girando 21 graus a quina pegaria: primeiro 16 cm para tras
+13:16:06 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): andei 3 cm para tras
+13:16:07 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): girando 21 graus a quina pegaria: primeiro 16 cm para tras
+13:16:07 INFO alinhador_passagem PREPARO 1 (alinhar fora da passagem): andei 0 cm para tras
+13:16:07 WARN alinhador_passagem PREPARO 1 (alinhar fora da passagem): sem espaco para girar nem para me afastar
+13:16:08 WARN alinhador_passagem PREPARO 1 (alinhar fora da passagem): FALHOU (giro)
+13:16:08 ERROR alinhador_passagem Preparo 1 falhou. Parei fora da passagem; mande o goal de novo.
+13:16:21 INFO alinhador_passagem Novo goal: x=1.90 y=2.16 yaw=90 graus
+13:16:21 INFO alinhador_passagem TRABALHADOR RECEBEU: goal sem area
+13:16:22 INFO alinhador_passagem Analise: nenhuma passagem estreita no caminho.
+13:16:22 INFO alinhador_passagem GOAL FINAL: x=1.90 y=2.16 yaw=90 graus
+13:16:38 INFO alinhador_passagem GOAL FINAL: SUCESSO
+13:16:40 INFO alinhador_passagem Novo goal: x=2.13 y=4.92 yaw=90 graus
+13:16:40 INFO alinhador_passagem TRABALHADOR RECEBEU: goal sem area
+13:16:41 INFO alinhador_passagem Analise: nenhuma passagem estreita no caminho.
+13:16:41 INFO alinhador_passagem GOAL FINAL: x=2.13 y=4.92 yaw=90 graus
+13:16:59 INFO alinhador_passagem GOAL FINAL: SUCESSO
+13:17:04 INFO alinhador_passagem Novo goal: x=2.06 y=1.94 yaw=90 graus
+13:17:04 INFO alinhador_passagem TRABALHADOR RECEBEU: goal sem area
+13:17:04 WARN alinhador_passagem ROTA_MAPA_OBSTACULO (recusar): 50 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (1.97, 1.74)
+13:17:05 WARN alinhador_passagem Planner: sem caminho; mapa: 2.9 m: sigo a rota do mapa
+13:17:05 INFO alinhador_passagem Analise: nenhuma passagem estreita no caminho.
+13:17:05 INFO alinhador_passagem GOAL FINAL: x=2.06 y=1.94 yaw=90 graus
+13:17:11 WARN destravar DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)
+13:17:12 INFO destravar DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s
+13:17:14 INFO destravar BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo
+13:17:14 INFO destravar DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (1/2)
+13:17:18 INFO destravar BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo
+13:17:18 INFO destravar DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (2/2)
+13:17:20 INFO destravar DESTRAVAR: DIAGNOSTICO: caminho_invalido,sem_caminho_global,sem_progresso_fisico,oscilacao (planner sem_caminho, frente 140 cm, retornos 0)
+13:17:21 INFO destravar DESTRAVAR: DECISAO: giro (gira +40 graus para o caminho (+136); area 58% observada) | recusadas: retomar: planner sem caminho | lateral: esq 40 cm: depois o caminho so anda 0 cm; esq 30 cm: depois o caminho so anda 0 cm; esq 25 cm: depo
+13:17:23 INFO destravar DESTRAVAR: RESULTADO giro: ok | smart_spin: abertura frontal verificada após 7.9 graus; BT pode replanejar | IMU: girou +10 graus
+13:17:23 INFO destravar DESTRAVAR: OK: giro (gira +40 graus para o caminho (+136); area 58% observada; IMU: girou +10 graus)
+13:17:23 INFO destravar DESTRAVAR: giro (gira +40 graus para o caminho (+136); area 58% observada; IMU: girou +10 graus)
+13:17:27 WARN destravar DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)
+13:17:28 INFO destravar DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 1.0 s
+13:17:30 INFO destravar BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo
+13:17:30 INFO destravar DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (1/2)
+13:17:32 INFO destravar DESTRAVAR: caminho novo (129 pontos)
+13:17:32 INFO destravar DESTRAVAR: DIAGNOSTICO: caminho_invalido,dwb_sem_trajetoria,oscilacao (planner ok, frente 138 cm, retornos 1)
+13:17:33 INFO destravar DESTRAVAR: DECISAO: orientar (gira +164 graus pelo lado curto para ficar de frente para o caminho (+164); area 65% observada) | recusadas: retomar: causa oscilacao: o mesmo controle repetiria | lateral: esq 40 cm: depois o caminho so an
+13:17:34 WARN destravar DESTRAVAR: RESULTADO orientar: falhou | orientar: LiDAR: 1 ponto(s) do LiDAR na area varrida no arco seguinte | IMU: girou +6 de +164 graus (falta +158)
+13:17:35 INFO destravar DESTRAVAR: DECISAO: re (re 30 cm para abrir espaco (area 77% observada); depois reavalia) | recusadas: retomar: causa oscilacao: o mesmo controle repetiria | lateral: esq 40 cm: depois o caminho so anda 0 cm; esq 30 cm: depois o caminho
+13:17:38 WARN destravar DESTRAVAR: RESULTADO re: nao_verificado | LiDAR: obstaculo a menos de 4 cm na direcao | ICP: so 11 cm na direcao pedida
+13:17:38 WARN destravar DESTRAVAR: FALHA: nenhuma manobra confirmada (orientar=falhou; re=nao_verificado)
+13:17:38 WARN destravar DESTRAVAR: nenhuma manobra confirmada (orientar=falhou; re=nao_verificado)
+13:17:39 INFO alinhador_passagem GOAL FINAL: FALHOU
+13:17:50 INFO alinhador_passagem TRABALHADOR RECEBEU: goal sem area
+13:17:50 INFO alinhador_passagem Novo goal: x=2.25 y=2.75 yaw=90 graus
+13:17:51 WARN alinhador_passagem ROTA_MAPA_OBSTACULO (recusar): 16 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (2.22, 2.99)
+13:17:51 WARN alinhador_passagem Planner: sem caminho; mapa: 2.1 m: sigo a rota do mapa
+13:17:51 INFO alinhador_passagem Analise: nenhuma passagem estreita no caminho.
+13:17:51 INFO alinhador_passagem GOAL FINAL: x=2.25 y=2.75 yaw=90 graus
+13:17:54 INFO destravar BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo
+13:17:54 INFO destravar DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (1/2)
+13:17:57 INFO destravar BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo
+13:17:57 INFO destravar DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (2/2)
+13:18:00 INFO destravar DESTRAVAR: DIAGNOSTICO: caminho_invalido,sem_caminho_global (planner sem_caminho, frente 18 cm, retornos 1)
+13:18:00 INFO destravar DESTRAVAR: DECISAO: falhar (sem alternativa segura) | recusadas: retomar: planner sem caminho | lateral: esq 40 cm: 20 ponto(s) do LiDAR na area varrida; esq 30 cm: 14 ponto(s) do LiDAR na area varrida; esq 25 cm: 14 ponto(s) do LiDAR n
+13:18:00 WARN destravar DESTRAVAR: FALHA: sem alternativa segura (retomar: planner sem caminho | lateral: esq 40 cm: 20 ponto(s) do LiDAR na area varrida; esq 30 cm: 14 ponto(s) do LiDAR na area varrida; esq 25 cm: 14 ponto(s) do LiDAR na area varrida; esq 15 
+13:18:01 WARN destravar DESTRAVAR: sem alternativa segura (retomar: planner sem caminho | lateral: esq 40 cm: 20 ponto(s) do LiDAR na area varrida; esq 30 cm: 14 ponto(s) do LiDAR na area varrida; esq 25 cm: 14 ponto(s) do LiDAR na area varrida; esq 15 cm: 14 
+13:18:01 INFO alinhador_passagem GOAL FINAL: FALHOU
+13:18:15 INFO alinhador_passagem Novo goal: x=2.17 y=2.93 yaw=90 graus
+13:18:15 INFO alinhador_passagem TRABALHADOR RECEBEU: goal sem area
+13:18:15 WARN alinhador_passagem ROTA_MAPA_OBSTACULO (recusar): 10 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (2.17, 2.94)
+13:18:16 WARN alinhador_passagem Planner: sem caminho; mapa: 1.9 m: sigo a rota do mapa
+13:18:16 INFO alinhador_passagem Analise: nenhuma passagem estreita no caminho.
+13:18:16 INFO alinhador_passagem GOAL FINAL: x=2.17 y=2.93 yaw=90 graus
+13:18:18 INFO alinhador_passagem Novo goal: x=2.19 y=3.78 yaw=90 graus
+13:18:18 INFO alinhador_passagem GOAL FINAL: FALHOU
+13:18:18 INFO alinhador_passagem TRABALHADOR RECEBEU: goal sem area
+13:18:19 INFO destravar BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo
+13:18:19 INFO destravar DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (1/2)
+13:18:19 INFO alinhador_passagem Analise: nenhuma passagem estreita no caminho.
+13:18:19 INFO alinhador_passagem TRAJETO CURTO: 99 cm em linha reta, sem Nav2 (angulo 90 graus)
+13:18:21 INFO alinhador_passagem TRAJETO CURTO: angulo 90 graus (erro -2.2)
+13:18:21 INFO destravar DESTRAVAR: caminho novo (43 pontos)
+13:18:21 INFO destravar DESTRAVAR: DIAGNOSTICO: caminho_invalido,dwb_sem_trajetoria (planner ok, frente 149 cm, retornos 2)
+13:18:21 WARN destravar DESTRAVAR: FALHA: cancelado
+13:18:21 WARN destravar DESTRAVAR: cancelado
+13:18:22 INFO alinhador_passagem TRAJETO CURTO: andei 2 cm para tras
+13:18:23 INFO alinhador_passagem TRAJETO CURTO: andei 5 cm para esq
+13:18:24 INFO alinhador_passagem TRAJETO CURTO: andei 0 cm para tras
+13:18:24 INFO alinhador_passagem TRAJETO CURTO: andei -0 cm para tras
+13:18:25 INFO alinhador_passagem TRAJETO CURTO: andei 3 cm para tras
+13:18:25 WARN alinhador_passagem TRAJETO CURTO: fiquei a 96 cm do ponto: sigo pelo Nav2
+13:18:25 INFO alinhador_passagem GOAL FINAL (virar para o caminho): o caminho sai a +157 graus da frente: viro antes do Nav2
+13:18:34 INFO alinhador_passagem GOAL FINAL (virar para o caminho): angulo -108 graus (erro 3.0)
+13:18:34 INFO alinhador_passagem GOAL FINAL (virar para o caminho): SUCESSO
+13:18:34 INFO alinhador_passagem GOAL FINAL: x=2.19 y=3.78 yaw=90 graus
+13:18:57 INFO destravar DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.5 s
+13:18:58 INFO destravar DESTRAVAR: caminho novo (3 pontos)
+13:18:59 INFO destravar DESTRAVAR: DIAGNOSTICO: dwb_sem_trajetoria (planner ok, frente 49 cm, retornos 0)
+13:19:00 INFO destravar DESTRAVAR: DECISAO: re (re 30 cm para abrir espaco (area 81% observada); depois reavalia) | recusadas: retomar: planner sem caminho | lateral: esq 40 cm: depois o caminho so anda 0 cm; esq 30 cm: depois o caminho so anda 0 cm; esq 25 cm
+13:19:02 WARN destravar DESTRAVAR: RESULTADO re: nao_verificado | LiDAR: obstaculo a menos de 4 cm na direcao | ICP: so 6 cm na direcao pedida
+13:19:02 INFO destravar DESTRAVAR: DECISAO: falhar (sem alternativa segura) | recusadas: retomar: planner sem caminho | lateral: esq 40 cm: depois o caminho so anda 0 cm; esq 30 cm: depois o caminho so anda 0 cm; esq 25 cm: depois o caminho so anda 0 cm; esq 1
+13:19:02 WARN destravar DESTRAVAR: FALHA: sem alternativa segura (retomar: planner sem caminho | lateral: esq 40 cm: depois o caminho so anda 0 cm; esq 30 cm: depois o caminho so anda 0 cm; esq 25 cm: depois o caminho so anda 0 cm; esq 15 cm: depois o caminho 
+13:19:02 WARN destravar DESTRAVAR: sem alternativa segura (retomar: planner sem caminho | lateral: esq 40 cm: depois o caminho so anda 0 cm; esq 30 cm: depois o caminho so anda 0 cm; esq 25 cm: depois o caminho so anda 0 cm; esq 15 cm: depois o caminho so anda
+13:19:03 INFO alinhador_passagem GOAL FINAL: FALHOU
+13:19:40 INFO alinhador_passagem Novo goal: x=1.82 y=2.22 yaw=90 graus
+13:19:40 INFO alinhador_passagem TRABALHADOR RECEBEU: goal sem area
+13:19:40 INFO alinhador_passagem Analise: nenhuma passagem estreita no caminho.
+13:19:40 INFO alinhador_passagem GOAL FINAL: x=1.82 y=2.22 yaw=90 graus
+13:19:49 WARN destravar DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)
+13:19:50 INFO destravar DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s
+13:19:51 INFO destravar DESTRAVAR: caminho novo (62 pontos)
+13:19:51 INFO destravar DESTRAVAR: DIAGNOSTICO: caminho_invalido,dwb_sem_trajetoria,sem_progresso_fisico,frente_barrada (planner ok, frente 11 cm, retornos 0)
+13:19:51 INFO destravar DESTRAVAR: DECISAO: lateral (10 cm para esq; depois o corpo anda 16 cm no caminho (area 53% observada)) | recusadas: retomar: causa sem_progresso_fisico: o mesmo controle repetiria | contornar: nao e objeto pequeno com lado livre
+13:19:51 INFO destravar BLOQUEIO: marquei 30 cm a frente do robo por 10 s
+13:19:53 WARN destravar DESTRAVAR: RESULTADO lateral: nao_verificado | LiDAR: obstaculo a menos de 4 cm na direcao | ICP: so 0 cm na direcao pedida
+13:19:53 INFO destravar DESTRAVAR: DECISAO: falhar (sem alternativa segura) | recusadas: retomar: causa sem_progresso_fisico: o mesmo controle repetiria | contornar: nao e objeto pequeno com lado livre | lateral: ja tentado aqui sem resultado | mover: corpo na
+13:19:53 WARN destravar DESTRAVAR: FALHA: sem alternativa segura (retomar: causa sem_progresso_fisico: o mesmo controle repetiria | contornar: nao e objeto pequeno com lado livre | lateral: ja tentado aqui sem resultado | mover: corpo nao passa 10 cm + continu
+13:19:54 WARN destravar DESTRAVAR: sem alternativa segura (retomar: causa sem_progresso_fisico: o mesmo controle repetiria | contornar: nao e objeto pequeno com lado livre | lateral: ja tentado aqui sem resultado | mover: corpo nao passa 10 cm + continuacao na
+13:19:54 INFO alinhador_passagem GOAL FINAL: FALHOU
+13:20:30 INFO alinhador_passagem Novo goal: x=2.40 y=3.73 yaw=90 graus
+13:20:30 INFO alinhador_passagem TRABALHADOR RECEBEU: goal sem area
+13:20:30 INFO alinhador_passagem Analise: nenhuma passagem estreita no caminho.
+13:20:30 INFO alinhador_passagem TRAJETO CURTO: 56 cm em linha reta, sem Nav2 (angulo 90 graus)
+13:20:31 INFO alinhador_passagem TRAJETO CURTO: girando -152 graus a quina pegaria: primeiro 20 cm para tras
+13:20:31 INFO alinhador_passagem TRAJETO CURTO: andei 0 cm para tras
+13:20:31 INFO alinhador_passagem TRAJETO CURTO: girando -152 graus a quina pegaria: primeiro 20 cm para tras
+13:20:32 INFO alinhador_passagem TRAJETO CURTO: andei 0 cm para tras
+13:20:32 INFO alinhador_passagem TRAJETO CURTO: girando -152 graus a quina pegaria: primeiro 20 cm para tras
+13:20:33 INFO alinhador_passagem TRAJETO CURTO: andei 0 cm para tras
+13:20:33 INFO alinhador_passagem TRAJETO CURTO: girando -152 graus a quina pegaria: primeiro 26 cm para esq
+13:20:38 INFO alinhador_passagem TRAJETO CURTO: andei 26 cm para esq
+13:20:38 WARN alinhador_passagem TRAJETO CURTO: sem espaco para girar nem para me afastar
+13:20:38 INFO alinhador_passagem GOAL FINAL: x=2.40 y=3.73 yaw=90 graus
+13:20:40 INFO destravar BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo
+13:20:40 INFO destravar DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (1/2)
+13:20:44 INFO destravar BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo
+13:20:44 INFO destravar DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (2/2)
+13:20:46 INFO destravar DESTRAVAR: DIAGNOSTICO: caminho_invalido,sem_caminho_global,frente_barrada (planner sem_caminho, frente 11 cm, retornos 0)
+13:20:47 INFO destravar DESTRAVAR: DECISAO: giro (gira -40 graus para o caminho (-120); area 64% observada) | recusadas: retomar: planner sem caminho | contornar: nao e objeto pequeno com lado livre | lateral: dir 40 cm: 23 ponto(s) do LiDAR na area varrida; d
+13:20:50 WARN destravar DESTRAVAR: RESULTADO giro: falhou | smart_spin: spin nativo status=6 error_code=703 | IMU: girou -21 graus
+13:20:51 INFO destravar DESTRAVAR: DECISAO: falhar (sem alternativa segura) | recusadas: retomar: planner sem caminho | contornar: nao e objeto pequeno com lado livre | lateral: dir 40 cm: 16 ponto(s) do LiDAR na area varrida; dir 30 cm: 10 ponto(s) do LiDAR n
+13:20:51 WARN destravar DESTRAVAR: FALHA: sem alternativa segura (retomar: planner sem caminho | contornar: nao e objeto pequeno com lado livre | lateral: dir 40 cm: 16 ponto(s) do LiDAR na area varrida; dir 30 cm: 10 ponto(s) do LiDAR na area varrida; dir 25 
+13:20:51 WARN destravar DESTRAVAR: sem alternativa segura (retomar: planner sem caminho | contornar: nao e objeto pequeno com lado livre | lateral: dir 40 cm: 16 ponto(s) do LiDAR na area varrida; dir 30 cm: 10 ponto(s) do LiDAR na area varrida; dir 25 cm: 9 p
+13:20:52 INFO alinhador_passagem GOAL FINAL: FALHOU

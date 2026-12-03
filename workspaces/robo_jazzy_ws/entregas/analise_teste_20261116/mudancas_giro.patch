@@ -1,0 +1,118 @@
+--- antes/recuperacao_avancada.py
++++ depois/recuperacao_avancada.py
+@@ -19,7 +19,7 @@
+ """
+ import math
+ import time
+-from dataclasses import dataclass, field
++from dataclasses import dataclass, field, replace
+ 
+ try:
+     import numpy as np
+@@ -454,6 +454,7 @@
+     giro_orientar_wz: float = 0.20              # rad/s (o DWB usa ate 0,20; o motor gira parado no minimo ~0,15)
+     giro_orientar_tol: float = math.radians(20.0)   # sobra aceita no fim (o DWB acerta o resto andando)
+     giro_orientar_reavaliar: int = 0            # v2 ORIENTAR_ROBUSTO: paradas p/ reavaliar o arco (0 = v1: aborta)
++    giro_abertura: bool = False        # GIRO_ABERTURA_20261116: opt-in; caminho atual + continuacao comprovada
+ 
+ 
+ @dataclass
+@@ -484,6 +485,45 @@
+ 
+ def _lateral_movs(dy, k):
+     return [(0.0, dy, 0.0), (k * abs(dy), dy, 0.0)]
++
++
++def _giro_abertura(es, cfg):
++    """GIRO_ABERTURA_20261116: compara poses, sem aliviar margem ou cobertura."""
++    if (not es.planner_ok or es.ang_caminho is None or not es.cm_ativo or not es.exclusivo
++            or not cfg.permitir_giro or 'giro' in es.bloqueadas):
++        return None
++    pts, ang = es.raios.pontos(), es.ang_caminho
++    if cm_barraria(pts, 'stopped'):
++        return None
++    f0 = folga_direcao(pts, math.cos(ang), math.sin(ang), alcance=0.50)
++    opcoes = []
++    for graus in (-40, -30, -20, -10, 10, 20, 30, 40):
++        giro = math.radians(graus)
++        novo_ang = ang_norm(ang - giro)
++        if abs(giro) > cfg.giro_max + 1e-9 or abs(novo_ang) > DWB_DIRECAO_MAX:
++            continue
++        c, s = math.cos(giro), math.sin(giro)
++        lx, ly, lt = es.raios.laser
++        # A foto permanece a mesma; pontos e origem do laser mudam juntos de referencial.
++        foto = replace(es.raios, angle_min=es.raios.angle_min - giro,
++                       laser=(c * lx + s * ly, -s * lx + c * ly, lt))
++        f1 = folga_direcao(foto.pontos(), math.cos(novo_ang), math.sin(novo_ang), alcance=0.50)
++        if f1 < cfg.continuacao or f1 < f0 + 0.04:
++            continue
++        continuacao = avaliar(foto, [(cfg.continuacao * math.cos(novo_ang),
++                                     cfg.continuacao * math.sin(novo_ang), 0.0)],
++                              cobertura_min=cfg.cobertura_lateral)
++        if not continuacao.livre:
++            continue
++        varredura = avaliar(es.raios, [(0.0, 0.0, giro)], margem=0.045,
++                            cobertura_min=cfg.cobertura_giro)
++        if varredura.livre:
++            opcoes.append((f1, -abs(giro), giro, varredura.cobertura))
++    if not opcoes:
++        return None
++    f1, _, giro, cobertura = max(opcoes)
++    return {'giro_graus': math.degrees(giro), 'folga_antes_m': f0,
++            'folga_depois_m': f1, 'cobertura': cobertura}
+ 
+ 
+ def decidir(es, cfg=None, plano_contornar=None):
+@@ -600,6 +640,17 @@
+         rec.append(('mover', 'corpo nao passa 10 cm + continuacao na direcao do caminho'))
+     elif 'mover' in es.bloqueadas:
+         rec.append(('mover', 'ja tentado aqui sem resultado'))
++
++    # GIRO_ABERTURA_20261116: apos falharem as translacoes, antes da recusa dos 45 graus.
++    if cfg.giro_abertura:
++        abertura = _giro_abertura(es, cfg)
++        if abertura is not None:
++            g = math.radians(abertura['giro_graus'])
++            return Decisao('giro', (0.0, 0.0, g),
++                           'abertura %+.0f graus: continuacao no caminho de %.0f para %.0f cm; area %.0f%% observada' % (
++                               abertura['giro_graus'], 100 * abertura['folga_antes_m'],
++                               100 * abertura['folga_depois_m'], 100 * abertura['cobertura']),
++                           rec, {'abertura': abertura, 'ang_caminho': ang})
+ 
+     # ---- ORIENTAR_CAMINHO (13/11): giro de ORIENTACAO (ficar de frente para o caminho). A varredura do smart_spin
+     # (abaixo) para na 1a abertura frontal e no maximo 40 graus: no bag de 13/11 11:41 girou 7 de 162 graus.
+@@ -1122,6 +1173,16 @@
+                 dyaw = ang_norm(o1[3] - o0[3])
+                 ok = ok_mov and abs(dyaw) >= 0.08 and dyaw * dec.mov[2] > 0
+                 evid = 'IMU: girou %+.0f graus' % math.degrees(dyaw)
++                if 'abertura' in dec.extra:
++                    a1 = ang_norm(dec.extra['ang_caminho'] - dyaw)
++                    f1 = folga_direcao(foto1.pontos(), math.cos(a1), math.sin(a1), alcance=0.50)
++                    av1 = avaliar(foto1, [(cfg.continuacao * math.cos(a1),
++                                          cfg.continuacao * math.sin(a1), 0.0)],
++                                  cobertura_min=cfg.cobertura_lateral)
++                    ok = (ok and f1 >= cfg.continuacao and av1.livre and
++                          f1 >= dec.extra['abertura']['folga_antes_m'] + 0.04)
++                    evid += '; abertura medida: %.0f cm, continuacao %s' % (100 * f1, 'livre' if av1.livre else av1.motivo)
++
+             else:
+                 med = medir_deslocamento(pts0, foto1.pontos(), self._delta_odom(o0, o1))
+                 mov_real = dec.mov
+--- antes/destravar_node.py
++++ depois/destravar_node.py
+@@ -259,6 +259,7 @@
+                 self.declare_parameter(nome, valor)
+             self.pts = None
+             self.raios = None
++            self.declare_parameter('giro_abertura', False)  # GIRO_ABERTURA_20261116: opt-in
+             self.declare_parameter('sem_caminho_unico', False)   # SEM_CAMINHO_UNICO (13/11): opt-in
+             self.odom = None
+             self.plano = None      # (t, [(x, y)] no map)
+@@ -578,6 +579,7 @@
+                             deriva_lateral=float(self.get_parameter('deriva_lateral').value),
+                             re_max=max(0.10, min(0.40, float(self.get_parameter('re_max').value))))   # RE_LONGA
+             # ORIENTAR_CAMINHO (13/11): wz limitado a 0,15-0,20 (nunca mais rapido que o DWB)
++            cfg.giro_abertura = bool(self.get_parameter('giro_abertura').value)  # GIRO_ABERTURA_20261116
+             cfg.giro_orientar = bool(self.get_parameter('giro_orientar').value)
+             cfg.giro_orientar_max = math.radians(max(0.0, min(360.0, float(
+                 self.get_parameter('giro_orientar_max_graus').value))))

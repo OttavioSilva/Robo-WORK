@@ -1,0 +1,14 @@
+{
+  "map_lethal": 4518,
+  "components": 428,
+  "components_1or2cells": 306,
+  "cells_in_1or2cell_components": 374,
+  "cells_within55cm_smallcomponents": 27319,
+  "map_shape": [
+    267,
+    250
+  ],
+  "global_lethal": 4848,
+  "global_lethal_matching_static_map": 4518,
+  "global_lethal_in_static_free": 330
+}

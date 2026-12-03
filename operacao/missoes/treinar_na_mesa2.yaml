@@ -1,0 +1,8 @@
+# TREINO NA POSICAO DA MISSAO: vai a MESA2, alinha, para a 7 cm, identifica o cubo 10 e FICA PARADO (nao pega, nao volta)
+mesas: [MESA2]
+cubos: [10]
+altura_mesa_cm: 15
+folga_cm: 7          # para a 7 cm da mesa (medido pelo LiDAR)
+pausa_s: 6
+pegar: false
+voltar: false

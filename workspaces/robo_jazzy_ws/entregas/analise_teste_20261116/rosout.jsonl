@@ -1,0 +1,877 @@
+{"t": 1794831562.0917597, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794831562.076 for reason 'discarding message because the queue is full'"}
+{"t": 1794831613.476274, "node": "local_costmap.local_costmap", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794831613.158 for reason 'the timestamp on the message is earlier than all the data in the transform cache'"}
+{"t": 1794831681.7962513, "node": "alinhador_passagem", "text": "Novo goal: x=1.88 y=2.73 yaw=0 graus"}
+{"t": 1794831681.7964597, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794831682.7344494, "node": "alinhador_passagem", "text": "Passagem 1: entrada (0.95, 0.03), eixo -2 graus, largura no mapa 0.73 m, preparo a 0.60 m da entrada"}
+{"t": 1794831682.7599173, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): x=0.35 y=0.06 yaw=-2 graus"}
+{"t": 1794831686.4021835, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): andei 20 cm para dir"}
+{"t": 1794831688.3658388, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794831688.034 for reason 'discarding message because the queue is full'"}
+{"t": 1794831689.6583016, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): andei 28 cm para frente"}
+{"t": 1794831689.6585212, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): SUCESSO (7 cm e 0 graus do preparo)"}
+{"t": 1794831690.5790393, "node": "alinhador_passagem", "text": "ROTA_MAPA_OBSTACULO (recusar): 8 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (1.57, 0.29)"}
+{"t": 1794831691.8181937, "node": "alinhador_passagem", "text": "Planner: sem caminho; mapa: 4.1 m: sigo a rota do mapa"}
+{"t": 1794831691.9548626, "node": "alinhador_passagem", "text": "Passagem 1 termina num cruzamento em (1.90, -0.01) com curva para a ESQUERDA: modo de curva: lateral"}
+{"t": 1794831691.9551356, "node": "alinhador_passagem", "text": "TRAVESSIA 1: travessia pelo LiDAR ate (1.82, -0.01) + 0.00 m"}
+{"t": 1794831692.2086668, "node": "alinhador_passagem", "text": "TRAVESSIA 1: Paredes vistas: entrando sem parar (-2.2 graus, centro -4.7 cm)"}
+{"t": 1794831694.5840466, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794831694.274 for reason 'discarding message because the queue is full'"}
+{"t": 1794831700.5127523, "node": "local_costmap.local_costmap", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794831700.203 for reason 'the timestamp on the message is earlier than all the data in the transform cache'"}
+{"t": 1794831703.805032, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794831703.8367157, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794831711.1489277, "node": "alinhador_passagem", "text": "TRAVESSIA 1: Sem parede a frente: parei pelo mapa (35 cm alem do ponto)"}
+{"t": 1794831711.1967328, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794831711.4276042, "node": "alinhador_passagem", "text": "TRAVESSIA 1 (LiDAR): SUCESSO"}
+{"t": 1794831711.44534, "node": "alinhador_passagem", "text": "CURVA 1: saindo de lado para a ESQUERDA ate (1.85, 0.86) + 0.60 m"}
+{"t": 1794831711.4496613, "node": "alinhador_passagem", "text": "CURVA 1: Cruzamento: saindo de lado para a ESQUERDA"}
+{"t": 1794831713.8964658, "node": "alinhador_passagem", "text": "CURVA 1: Sem parede do corredor novo agora: deslizando com o rumo atual"}
+{"t": 1794831715.499482, "node": "alinhador_passagem", "text": "CURVA 1: RECUO_CURVA: Collision Monitor segurando em \"deslizar\" (folga frente - / tras - cm): recuo 5 cm e deslizo de novo (1/2)"}
+{"t": 1794831715.697113, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794831716.1356585, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794831718.5445251, "node": "alinhador_passagem", "text": "CURVA 1: Sem parede do corredor novo agora: deslizando com o rumo atual"}
+{"t": 1794831718.9666548, "node": "alinhador_passagem", "text": "CURVA 1: PARADA DE SEGURANCA: folga frente 17 / tras 1 cm"}
+{"t": 1794831721.4078062, "node": "alinhador_passagem", "text": "CURVA 1: Sem parede do corredor novo agora: deslizando com o rumo atual"}
+{"t": 1794831722.9936135, "node": "alinhador_passagem", "text": "CURVA 1: RECUO_CURVA: Collision Monitor segurando em \"deslizar\" (folga frente 17 / tras - cm): recuo 5 cm e deslizo de novo (2/2)"}
+{"t": 1794831723.2484844, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794831723.6005085, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794831723.7360075, "node": "alinhador_passagem", "text": "CURVA 1: TF_TOLERA: TF voltou apos 0.06 s parado"}
+{"t": 1794831724.4818406, "node": "alinhador_passagem", "text": "CURVA 1: TF_TOLERA: TF voltou apos 0.40 s parado"}
+{"t": 1794831726.9637861, "node": "alinhador_passagem", "text": "CURVA 1: Perto da parede (sem medicao): afastando -4.0 cm"}
+{"t": 1794831727.0956492, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794831727.4558609, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794831728.7802265, "node": "alinhador_passagem", "text": "CURVA 1: TF_TOLERA: TF voltou apos 0.49 s parado"}
+{"t": 1794831731.2014637, "node": "alinhador_passagem", "text": "CURVA 1: Sem parede do corredor novo agora: deslizando com o rumo atual"}
+{"t": 1794831732.7912343, "node": "alinhador_passagem", "text": "CURVA 1: Collision Monitor segurando em \"deslizar\": parando para medir de novo"}
+{"t": 1794831735.4188566, "node": "alinhador_passagem", "text": "CURVA 1: TF_TOLERA: TF voltou apos 0.39 s parado"}
+{"t": 1794831737.8242254, "node": "alinhador_passagem", "text": "CURVA 1: Sem parede do corredor novo agora: deslizando com o rumo atual"}
+{"t": 1794831739.4146714, "node": "alinhador_passagem", "text": "CURVA 1: Collision Monitor segurando em \"deslizar\": parando para medir de novo"}
+{"t": 1794831741.8805869, "node": "alinhador_passagem", "text": "CURVA 1: Sem parede do corredor novo agora: deslizando com o rumo atual"}
+{"t": 1794831743.4665148, "node": "alinhador_passagem", "text": "CURVA 1: Collision Monitor segurando em \"deslizar\": parando para medir de novo"}
+{"t": 1794831744.772991, "node": "global_costmap.global_costmap", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794831744.464 for reason 'the timestamp on the message is earlier than all the data in the transform cache'"}
+{"t": 1794831745.9456234, "node": "alinhador_passagem", "text": "CURVA 1: Sem parede do corredor novo agora: deslizando com o rumo atual"}
+{"t": 1794831747.541622, "node": "alinhador_passagem", "text": "CURVA 1: Saida lateral abortada: Collision Monitor bloqueou 4 vezes"}
+{"t": 1794831747.82724, "node": "alinhador_passagem", "text": "CURVA 1: FALHOU - Collision Monitor bloqueou 4 vezes"}
+{"t": 1794831747.8465104, "node": "alinhador_passagem", "text": "Nao consegui sair de lado pelo corredor novo (curva 1). Parei; ajude o robo e mande o goal de novo."}
+{"t": 1794831773.381959, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794831773.3842475, "node": "alinhador_passagem", "text": "Novo goal: x=0.63 y=0.06 yaw=0 graus"}
+{"t": 1794831773.8923738, "node": "alinhador_passagem", "text": "ROTA_MAPA_OBSTACULO (recusar): 8 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (1.37, -0.21)"}
+{"t": 1794831774.854117, "node": "alinhador_passagem", "text": "Planner: sem caminho; mapa: 1.6 m: sigo a rota do mapa"}
+{"t": 1794831774.881535, "node": "alinhador_passagem", "text": "Analise: passagem em (1.63, 0.00) sem espaco livre para a pose de preparo."}
+{"t": 1794831775.3636096, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794831775.4031463, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794831777.4230316, "node": "alinhador_passagem", "text": "GOAL FINAL: VIRAR_REPLANEJA: rota do mapa com objeto do momento a < 35 cm no 1o metro (0.92, 0.04): nao viro por ela"}
+{"t": 1794831777.4381402, "node": "alinhador_passagem", "text": "GOAL FINAL: x=0.63 y=0.06 yaw=0 graus"}
+{"t": 1794831777.4555285, "node": "bt_navigator", "text": "Begin navigating from current location (2.11, -0.09) to (0.63, 0.06)"}
+{"t": 1794831777.4765732, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794831779.3260741, "node": "destravar", "text": "DESTRAVAR: caminho novo (122 pontos)"}
+{"t": 1794831779.7714314, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling."}
+{"t": 1794831779.771535, "node": "bt_navigator", "text": "Goal canceled"}
+{"t": 1794831779.8127074, "node": "alinhador_passagem", "text": "GOAL FINAL: interrompido para alinhar"}
+{"t": 1794831779.878844, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: caminho_invalido,dwb_sem_trajetoria,frente_barrada (planner ok, frente 0 cm, retornos 0)"}
+{"t": 1794831779.9007092, "node": "destravar", "text": "DESTRAVAR: FALHA: cancelado"}
+{"t": 1794831780.164407, "node": "alinhador_passagem", "text": "Passagem 1: entrada (1.89, 0.39), eixo 95 graus, largura no mapa 0.68 m, preparo a 0.45 m da entrada"}
+{"t": 1794831780.1659253, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): x=1.93 y=-0.06 yaw=95 graus"}
+{"t": 1794831780.1793365, "node": "destravar", "text": "DESTRAVAR: cancelado"}
+{"t": 1794831780.4589727, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): girando 96 graus a quina pegaria: primeiro 34 cm para tras"}
+{"t": 1794831780.536295, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794831783.6964126, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794831783.7363322, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794831784.204649, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): andei 34 cm para tras"}
+{"t": 1794831784.4692538, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): girando 95 graus a quina pegaria: primeiro 10 cm para esq"}
+{"t": 1794831786.5622036, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): andei 10 cm para esq"}
+{"t": 1794831792.1376607, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794831793.2719557, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): Collision Monitor travou o giro"}
+{"t": 1794831793.5425835, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): girando 20 graus a quina pegaria: primeiro 16 cm para dir"}
+{"t": 1794831793.636756, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794831794.5964272, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794831794.6367857, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794831794.6967297, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794831794.7384405, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794831795.285895, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): andei 7 cm para dir"}
+{"t": 1794831795.566188, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): sem espaco para girar nem para me afastar"}
+{"t": 1794831795.8424118, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): FALHOU (giro)"}
+{"t": 1794831795.8638222, "node": "alinhador_passagem", "text": "Preparo 1 falhou. Parei fora da passagem; mande o goal de novo."}
+{"t": 1794831813.545535, "node": "alinhador_passagem", "text": "Novo goal: x=2.09 y=1.55 yaw=0 graus"}
+{"t": 1794831813.5461657, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794831814.1565802, "node": "alinhador_passagem", "text": "Passagem 1: entrada (1.88, 0.34), eixo 94 graus, largura no mapa 0.68 m, preparo a 0.45 m da entrada"}
+{"t": 1794831814.166516, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): x=1.91 y=-0.11 yaw=94 graus"}
+{"t": 1794831814.4378521, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): girando 16 graus a quina pegaria: primeiro 13 cm para tras"}
+{"t": 1794831816.2369535, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): andei 12 cm para tras"}
+{"t": 1794831818.140816, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): angulo 94 graus (erro 3.1)"}
+{"t": 1794831818.419613, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): SUCESSO (9 cm e 4 graus do preparo)"}
+{"t": 1794831818.9281266, "node": "alinhador_passagem", "text": "ROTA_MAPA_OBSTACULO (recusar): 16 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (1.72, 1.29)"}
+{"t": 1794831819.7718241, "node": "alinhador_passagem", "text": "Planner: sem caminho; mapa: 1.7 m: sigo a rota do mapa"}
+{"t": 1794831819.8200471, "node": "alinhador_passagem", "text": "TRAVESSIA 1: travessia pelo LiDAR ate (1.84, 0.84) + 0.30 m"}
+{"t": 1794831820.0622222, "node": "alinhador_passagem", "text": "TRAVESSIA 1: Paredes vistas (largura 0.77 m): parando na boca para alinhar"}
+{"t": 1794831821.0143056, "node": "alinhador_passagem", "text": "TRAVESSIA 1: Medicao 1: girar +1.8 graus, centro a -9.1 cm, largura 0.76 m"}
+{"t": 1794831825.1068535, "node": "alinhador_passagem", "text": "TRAVESSIA 1: Medicao 2: girar +2.9 graus, centro a +1.3 cm, largura 0.74 m"}
+{"t": 1794831826.5643308, "node": "alinhador_passagem", "text": "TRAVESSIA 1: Medicao 3: girar +1.1 graus, centro a +0.5 cm, largura 0.74 m"}
+{"t": 1794831826.5643492, "node": "alinhador_passagem", "text": "TRAVESSIA 1: Alinhado: atravessando"}
+{"t": 1794831834.2612162, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794831834.064 for reason 'discarding message because the queue is full'"}
+{"t": 1794831841.45586, "node": "alinhador_passagem", "text": "TRAVESSIA 1: Travessia LiDAR abortada: algo a 9 cm do para-choque"}
+{"t": 1794831841.7412057, "node": "alinhador_passagem", "text": "TRAVESSIA 1: saindo de re 1.42 m (odom) para tentar de novo"}
+{"t": 1794831844.2755008, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794831844.042 for reason 'discarding message because the queue is full'"}
+{"t": 1794831854.0769472, "node": "alinhador_passagem", "text": "TRAVESSIA 1 (LiDAR): FALHOU - algo a 9 cm do para-choque"}
+{"t": 1794831854.084151, "node": "alinhador_passagem", "text": "TRAVESSIA 1: PASSAGEM_BLOQUEADA: algo a 9 cm do para-choque, mas nada livre no mapa a frente (parede?): sigo como antes"}
+{"t": 1794831854.118296, "node": "alinhador_passagem", "text": "Travessia pelo LiDAR falhou: voltando ao preparo para tentar de novo."}
+{"t": 1794831854.1255112, "node": "alinhador_passagem", "text": "PREPARO 1 (2a tentativa): x=1.91 y=-0.11 yaw=94 graus"}
+{"t": 1794831856.1439822, "node": "alinhador_passagem", "text": "PREPARO 1 (2a tentativa): andei 9 cm para dir"}
+{"t": 1794831857.3192325, "node": "alinhador_passagem", "text": "PREPARO 1 (2a tentativa): andei 6 cm para tras"}
+{"t": 1794831857.3245065, "node": "alinhador_passagem", "text": "PREPARO 1 (2a tentativa): SUCESSO (2 cm e 4 graus do preparo)"}
+{"t": 1794831857.3260124, "node": "alinhador_passagem", "text": "TRAVESSIA 1 (2a tentativa): travessia pelo LiDAR ate (1.84, 0.84) + 0.30 m"}
+{"t": 1794831857.6659424, "node": "alinhador_passagem", "text": "TRAVESSIA 1 (2a tentativa): Paredes vistas: entrando sem parar (+0.3 graus, centro -2.1 cm)"}
+{"t": 1794831860.28663, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794831860.076 for reason 'discarding message because the queue is full'"}
+{"t": 1794831871.6250708, "node": "alinhador_passagem", "text": "TRAVESSIA 1 (2a tentativa): Travessia LiDAR concluida"}
+{"t": 1794831871.9060357, "node": "alinhador_passagem", "text": "TRAVESSIA 1 (2a tentativa) (LiDAR): SUCESSO"}
+{"t": 1794831872.4584384, "node": "alinhador_passagem", "text": "Analise: nenhuma passagem estreita no caminho."}
+{"t": 1794831872.5262737, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): o caminho sai a -52 graus da frente: viro antes do Nav2"}
+{"t": 1794831872.596785, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794831872.8036585, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): girando -54 graus a quina pegaria: primeiro 10 cm para tras"}
+{"t": 1794831872.8960428, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794831874.2915359, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): andei 9 cm para tras"}
+{"t": 1794831877.2192633, "node": "alinhador_passagem", "text": "Novo goal: x=1.90 y=2.27 yaw=0 graus"}
+{"t": 1794831877.4948392, "node": "alinhador_passagem", "text": "Goal substituido por um novo."}
+{"t": 1794831877.504715, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794831878.1341343, "node": "alinhador_passagem", "text": "Analise: nenhuma passagem estreita no caminho."}
+{"t": 1794831878.1990213, "node": "alinhador_passagem", "text": "GOAL FINAL: x=1.90 y=2.27 yaw=0 graus"}
+{"t": 1794831878.2005208, "node": "bt_navigator", "text": "Begin navigating from current location (1.78, 1.12) to (1.90, 2.27)"}
+{"t": 1794831878.2248232, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794831878.2256515, "node": "controller_server", "text": "No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once."}
+{"t": 1794831878.2256649, "node": "controller_server", "text": "No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once."}
+{"t": 1794831880.2692225, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794831879.991 for reason 'discarding message because the queue is full'"}
+{"t": 1794831884.2777472, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794831884.069 for reason 'discarding message because the queue is full'"}
+{"t": 1794831894.1268048, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794831897.3457046, "node": "controller_server", "text": "Reached the goal!"}
+{"t": 1794831897.3743153, "node": "bt_navigator", "text": "Goal succeeded"}
+{"t": 1794831897.7422125, "node": "alinhador_passagem", "text": "GOAL FINAL: SUCESSO"}
+{"t": 1794831904.8940365, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794831904.728 for reason 'discarding message because the queue is full'"}
+{"t": 1794831923.9420154, "node": "alinhador_passagem", "text": "Novo goal: x=2.11 y=4.35 yaw=0 graus"}
+{"t": 1794831923.9502196, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794831924.5735235, "node": "alinhador_passagem", "text": "Analise: nenhuma passagem estreita no caminho."}
+{"t": 1794831924.6284356, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): o caminho sai a +90 graus da frente: viro antes do Nav2"}
+{"t": 1794831930.2879937, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): angulo 95 graus (erro 2.3)"}
+{"t": 1794831930.554151, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): SUCESSO"}
+{"t": 1794831930.563175, "node": "alinhador_passagem", "text": "GOAL FINAL: x=2.11 y=4.35 yaw=0 graus"}
+{"t": 1794831930.5649743, "node": "bt_navigator", "text": "Begin navigating from current location (1.93, 2.25) to (2.11, 4.35)"}
+{"t": 1794831930.5939136, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794831931.2002342, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794831946.9961357, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794831948.415279, "node": "controller_server", "text": "Reached the goal!"}
+{"t": 1794831948.4432807, "node": "bt_navigator", "text": "Goal succeeded"}
+{"t": 1794831948.8119197, "node": "alinhador_passagem", "text": "GOAL FINAL: SUCESSO"}
+{"t": 1794831952.1175058, "node": "alinhador_passagem", "text": "Novo goal: x=1.77 y=2.22 yaw=0 graus"}
+{"t": 1794831952.1193843, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794831952.811434, "node": "alinhador_passagem", "text": "Analise: nenhuma passagem estreita no caminho."}
+{"t": 1794831952.877303, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): o caminho sai a -71 graus da frente: viro antes do Nav2"}
+{"t": 1794831957.4224234, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): angulo -64 graus (erro -3.9)"}
+{"t": 1794831957.7135525, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): SUCESSO"}
+{"t": 1794831957.7148218, "node": "alinhador_passagem", "text": "GOAL FINAL: x=1.77 y=2.22 yaw=0 graus"}
+{"t": 1794831957.718511, "node": "bt_navigator", "text": "Begin navigating from current location (2.15, 4.38) to (1.77, 2.22)"}
+{"t": 1794831957.7393408, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794831959.37743, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794831959.3985157, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794831960.0221548, "node": "destravar", "text": "BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo"}
+{"t": 1794831960.0257382, "node": "destravar", "text": "DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (1/2)"}
+{"t": 1794831962.6981344, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794831962.7180276, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794831963.3432403, "node": "destravar", "text": "BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo"}
+{"t": 1794831963.353375, "node": "destravar", "text": "DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (2/2)"}
+{"t": 1794831965.978224, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: caminho_invalido,sem_caminho_global (planner sem_caminho, frente 92 cm, retornos 0)"}
+{"t": 1794831966.370301, "node": "destravar", "text": "DESTRAVAR: DECISAO: lateral (40 cm para dir; depois o corpo anda 50 cm no caminho (area 65% observada)) | recusadas: retomar: planner sem caminho"}
+{"t": 1794831969.6131246, "node": "destravar", "text": "DESTRAVAR: RESULTADO lateral: nao_verificado | LiDAR: obstaculo a menos de 4 cm na direcao | ICP: so 6 cm na direcao pedida"}
+{"t": 1794831969.65496, "node": "destravar", "text": "DESTRAVAR: DECISAO: mover (15 cm na direcao do caminho (-1 graus)) | recusadas: retomar: planner sem caminho | lateral: ja tentado aqui sem resultado"}
+{"t": 1794831973.6059308, "node": "destravar", "text": "DESTRAVAR: RESULTADO mover: ok | chegou | ICP: 14 cm na direcao pedida (dx +14, dy -0 cm)"}
+{"t": 1794831973.611329, "node": "destravar", "text": "DESTRAVAR: OK: mover (15 cm na direcao do caminho (-1 graus); ICP: 14 cm na direcao pedida (dx +14, dy -0 cm))"}
+{"t": 1794831973.8811634, "node": "destravar", "text": "DESTRAVAR: mover (15 cm na direcao do caminho (-1 graus); ICP: 14 cm na direcao pedida (dx +14, dy -0 cm))"}
+{"t": 1794831973.9429765, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794831974.1543128, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794831974.6788712, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794831975.1656468, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794831975.7617648, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794831976.26234, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794831976.763219, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794831977.3624768, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794831977.8618467, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794831978.3634489, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794831978.964559, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794831979.4634538, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794831979.9643922, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794831980.5625565, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794831981.0617812, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794831981.1977105, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794831982.0620334, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794831987.1726818, "node": "controller_server", "text": "Failed to make progress"}
+{"t": 1794831987.1728344, "node": "controller_server", "text": "[follow_path] [ActionServer] Aborting handle."}
+{"t": 1794831987.2192957, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)"}
+{"t": 1794831987.3363187, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794831988.143733, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s"}
+{"t": 1794831989.8167977, "node": "destravar", "text": "DESTRAVAR: caminho novo (49 pontos)"}
+{"t": 1794831990.3602593, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: dwb_sem_trajetoria,sem_progresso_fisico,quina_esq,frente_barrada (planner ok, frente 6 cm, retornos 0)"}
+{"t": 1794831990.418522, "node": "destravar", "text": "DESTRAVAR: DECISAO: contornar (objeto de y +31 a +45 cm: deslizo 6 cm) | recusadas: retomar: causa sem_progresso_fisico: o mesmo controle repetiria"}
+{"t": 1794831992.3554182, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794831992.099 for reason 'discarding message because the queue is full'"}
+{"t": 1794831995.6650827, "node": "destravar", "text": "DESTRAVAR: RESULTADO contornar: ok | venci: 8 cm de lado (odom) e 24 cm para frente (chegou) | ICP: 12 cm na direcao pedida (dx +28, dy -12 cm)"}
+{"t": 1794831995.666268, "node": "destravar", "text": "DESTRAVAR: OK: contornar (objeto de y +31 a +45 cm: deslizo 6 cm; ICP: 12 cm na direcao pedida (dx +28, dy -12 cm))"}
+{"t": 1794831995.9434335, "node": "destravar", "text": "DESTRAVAR: contornar (objeto de y +31 a +45 cm: deslizo 6 cm; ICP: 12 cm na direcao pedida (dx +28, dy -12 cm))"}
+{"t": 1794831995.9784932, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794831997.025494, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794831996.817 for reason 'discarding message because the queue is full'"}
+{"t": 1794832000.7691765, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832000.566 for reason 'discarding message because the queue is full'"}
+{"t": 1794832003.8140223, "node": "global_costmap.global_costmap", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832003.504 for reason 'the timestamp on the message is earlier than all the data in the transform cache'"}
+{"t": 1794832003.996078, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794832004.0949802, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794832007.4973264, "node": "controller_server", "text": "Reached the goal!"}
+{"t": 1794832007.5231378, "node": "bt_navigator", "text": "Goal succeeded"}
+{"t": 1794832007.9384277, "node": "alinhador_passagem", "text": "GOAL FINAL: SUCESSO"}
+{"t": 1794832028.2556963, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794832028.2720423, "node": "alinhador_passagem", "text": "Novo goal: x=2.38 y=4.44 yaw=0 graus"}
+{"t": 1794832029.0027368, "node": "alinhador_passagem", "text": "Analise: nenhuma passagem estreita no caminho."}
+{"t": 1794832029.0525854, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): o caminho sai a +60 graus da frente: viro antes do Nav2"}
+{"t": 1794832033.2413864, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): angulo 53 graus (erro 1.8)"}
+{"t": 1794832033.5238101, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): SUCESSO"}
+{"t": 1794832033.5431974, "node": "alinhador_passagem", "text": "GOAL FINAL: x=2.38 y=4.44 yaw=0 graus"}
+{"t": 1794832033.5444105, "node": "bt_navigator", "text": "Begin navigating from current location (1.80, 2.25) to (2.38, 4.44)"}
+{"t": 1794832033.5689826, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794832034.9793851, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832034.790 for reason 'discarding message because the queue is full'"}
+{"t": 1794832035.1726954, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832035.671631, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832038.7715871, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832039.0388098, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832045.0707438, "node": "controller_server", "text": "Failed to make progress"}
+{"t": 1794832045.073498, "node": "controller_server", "text": "[follow_path] [ActionServer] Aborting handle."}
+{"t": 1794832045.1366508, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)"}
+{"t": 1794832045.1976051, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832046.0435193, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s"}
+{"t": 1794832048.041731, "node": "destravar", "text": "DESTRAVAR: caminho novo (61 pontos)"}
+{"t": 1794832048.3942528, "node": "local_costmap.local_costmap", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832048.088 for reason 'the timestamp on the message is earlier than all the data in the transform cache'"}
+{"t": 1794832048.6434512, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: dwb_sem_trajetoria,quina_dir,frente_barrada (planner ok, frente 8 cm, retornos 0)"}
+{"t": 1794832048.7218046, "node": "destravar", "text": "DESTRAVAR: DECISAO: contornar (objeto de y -33 a -25 cm: deslizo 11 cm) | recusadas: retomar: corpo so anda 8 cm na direcao do caminho (3 ponto(s) do LiDAR na area varrida)"}
+{"t": 1794832053.896511, "node": "destravar", "text": "DESTRAVAR: RESULTADO contornar: falhou | nao venci depois de 21 cm (lado fechou) | ICP: 11 cm na direcao pedida (dx +5, dy +11 cm)"}
+{"t": 1794832053.9694622, "node": "destravar", "text": "DESTRAVAR: DECISAO: retomar (caminho novo e corpo passa 50 cm na direcao dele) | recusadas: -"}
+{"t": 1794832053.985257, "node": "destravar", "text": "DESTRAVAR: OK: contorno normal: caminho novo e corpo passa 50 cm na direcao dele"}
+{"t": 1794832054.2655952, "node": "destravar", "text": "DESTRAVAR: contorno normal: caminho novo e corpo passa 50 cm na direcao dele"}
+{"t": 1794832054.3440173, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794832055.4504552, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832055.945448, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832065.8366246, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832071.7451375, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832071.944917, "node": "controller_server", "text": "Failed to make progress"}
+{"t": 1794832071.9452999, "node": "controller_server", "text": "[follow_path] [ActionServer] Aborting handle."}
+{"t": 1794832071.9949057, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832071.9972029, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)"}
+{"t": 1794832072.9041042, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s"}
+{"t": 1794832074.938901, "node": "destravar", "text": "DESTRAVAR: caminho novo (27 pontos)"}
+{"t": 1794832075.4432771, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: dwb_sem_trajetoria,sem_progresso_fisico,quina_dir,frente_barrada (planner ok, frente 8 cm, retornos 0)"}
+{"t": 1794832075.878633, "node": "destravar", "text": "DESTRAVAR: DECISAO: lateral (40 cm para esq; depois o corpo anda 50 cm no caminho (area 58% observada)) | recusadas: retomar: causa sem_progresso_fisico: o mesmo controle repetiria | contornar: nao e objeto pequeno com lado livre"}
+{"t": 1794832075.8843327, "node": "destravar", "text": "BLOQUEIO: marquei 30 cm a frente do robo por 10 s"}
+{"t": 1794832084.619767, "node": "destravar", "text": "DESTRAVAR: RESULTADO lateral: ok | chegou | ICP: 26 cm na direcao pedida (dx +10, dy +26 cm)"}
+{"t": 1794832084.6258957, "node": "destravar", "text": "DESTRAVAR: OK: lateral (40 cm para esq; depois o corpo anda 50 cm no caminho (area 58% observada); ICP: 26 cm na direcao pedida (dx +10, dy +26 cm))"}
+{"t": 1794832084.8882341, "node": "destravar", "text": "DESTRAVAR: lateral (40 cm para esq; depois o corpo anda 50 cm no caminho (area 58% observada); ICP: 26 cm na direcao pedida (dx +10, dy +26 cm))"}
+{"t": 1794832084.9392846, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794832086.5389304, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832086.7131257, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832086.854508, "node": "global_costmap.global_costmap", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832086.544 for reason 'the timestamp on the message is earlier than all the data in the transform cache'"}
+{"t": 1794832086.9972856, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832087.098562, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832087.30358, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832087.4371653, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832087.896988, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832091.7530715, "node": "controller_server", "text": "Reached the goal!"}
+{"t": 1794832091.777615, "node": "bt_navigator", "text": "Goal succeeded"}
+{"t": 1794832092.1838171, "node": "alinhador_passagem", "text": "GOAL FINAL: SUCESSO"}
+{"t": 1794832098.9574943, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794832098.9742575, "node": "alinhador_passagem", "text": "Novo goal: x=0.01 y=0.02 yaw=-0 graus"}
+{"t": 1794832099.6791697, "node": "alinhador_passagem", "text": "ROTA_MAPA_OBSTACULO (recusar): 24 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (1.32, -0.21)"}
+{"t": 1794832100.3559651, "node": "alinhador_passagem", "text": "Planner: sem caminho; mapa: 6.2 m: sigo a rota do mapa"}
+{"t": 1794832100.4874742, "node": "alinhador_passagem", "text": "Analise: passagem em (1.84, 0.86) sem espaco livre para a pose de preparo."}
+{"t": 1794832100.5301971, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832100.5388007, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832102.1958814, "node": "alinhador_passagem", "text": "GOAL FINAL: VIRAR_REPLANEJA: planner estava sem caminho; limpei os costmaps e ele achou (254 pontos)"}
+{"t": 1794832102.2183642, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): o caminho sai a -112 graus da frente: viro antes do Nav2"}
+{"t": 1794832111.09788, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): angulo -105 graus (erro -1.8)"}
+{"t": 1794832111.367456, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): SUCESSO"}
+{"t": 1794832111.3691623, "node": "alinhador_passagem", "text": "GOAL FINAL: x=0.01 y=0.02 yaw=-0 graus"}
+{"t": 1794832111.3725007, "node": "bt_navigator", "text": "Begin navigating from current location (2.36, 4.35) to (0.01, 0.02)"}
+{"t": 1794832111.4042144, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832111.6456645, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794832112.250499, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832112.7054195, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832113.148918, "node": "controller_server", "text": "Cancellation was successful. Stopping the robot."}
+{"t": 1794832113.150643, "node": "controller_server", "text": "[follow_path] [ActionServer] Client requested to cancel the goal. Cancelling."}
+{"t": 1794832113.2123177, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)"}
+{"t": 1794832114.1585853, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s"}
+{"t": 1794832116.532817, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832116.5575867, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832117.1813035, "node": "destravar", "text": "BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo"}
+{"t": 1794832117.1829164, "node": "destravar", "text": "DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (1/2)"}
+{"t": 1794832119.8277545, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832119.850418, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832120.4789853, "node": "destravar", "text": "BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo"}
+{"t": 1794832120.4853306, "node": "destravar", "text": "DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (2/2)"}
+{"t": 1794832123.0456743, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: caminho_invalido,sem_caminho_global (planner sem_caminho, frente 260 cm, retornos 0)"}
+{"t": 1794832123.43972, "node": "destravar", "text": "DESTRAVAR: DECISAO: lateral (40 cm para esq; depois o corpo anda 50 cm no caminho (area 57% observada)) | recusadas: retomar: planner sem caminho"}
+{"t": 1794832129.4840205, "node": "destravar", "text": "DESTRAVAR: RESULTADO lateral: ok | LiDAR: obstaculo a menos de 4 cm na direcao | ICP: 26 cm na direcao pedida (dx -13, dy +26 cm)"}
+{"t": 1794832129.4954245, "node": "destravar", "text": "DESTRAVAR: OK: lateral (40 cm para esq; depois o corpo anda 50 cm no caminho (area 57% observada); ICP: 26 cm na direcao pedida (dx -13, dy +26 cm))"}
+{"t": 1794832129.7544513, "node": "destravar", "text": "DESTRAVAR: lateral (40 cm para esq; depois o corpo anda 50 cm no caminho (area 57% observada); ICP: 26 cm na direcao pedida (dx -13, dy +26 cm))"}
+{"t": 1794832129.8548293, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832132.5052638, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832132.5258849, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832133.1471593, "node": "destravar", "text": "BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo"}
+{"t": 1794832133.1658015, "node": "destravar", "text": "DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (1/2)"}
+{"t": 1794832133.689552, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832133.528 for reason 'discarding message because the queue is full'"}
+{"t": 1794832135.808531, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832135.834746, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832136.458205, "node": "destravar", "text": "BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo"}
+{"t": 1794832136.4644525, "node": "destravar", "text": "DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (2/2)"}
+{"t": 1794832139.070901, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: caminho_invalido,sem_caminho_global (planner sem_caminho, frente 248 cm, retornos 0)"}
+{"t": 1794832139.4920309, "node": "destravar", "text": "DESTRAVAR: DECISAO: lateral (40 cm para dir; depois o corpo anda 18 cm no caminho (area 62% observada)) | recusadas: retomar: planner sem caminho"}
+{"t": 1794832141.626113, "node": "destravar", "text": "DESTRAVAR: RESULTADO lateral: nao_verificado | LiDAR: obstaculo a menos de 4 cm na direcao | ICP: so 0 cm na direcao pedida"}
+{"t": 1794832141.738935, "node": "destravar", "text": "DESTRAVAR: DECISAO: falhar (sem alternativa segura) | recusadas: retomar: planner sem caminho | lateral: ja tentado aqui sem resultado | mover: corpo nao passa 10 cm + continuacao na direcao do caminho | giro: caminho a menos de 45 graus: giro nao ajuda | re: 30 cm: 3 ponto(s) do LiDAR na area varrida; 10 cm: 2 ponto(s) do LiDAR na area varrida"}
+{"t": 1794832141.7471867, "node": "destravar", "text": "DESTRAVAR: FALHA: sem alternativa segura (retomar: planner sem caminho | lateral: ja tentado aqui sem resultado | mover: corpo nao passa 10 cm + continuacao na direcao do caminho | giro: caminho a menos de 45 graus: giro nao ajuda | re: 30 cm: 3 ponto(s) do LiDAR na area varrida; 10 cm: 2 ponto(s) do LiDAR na area varrida)"}
+{"t": 1794832142.0117133, "node": "destravar", "text": "DESTRAVAR: sem alternativa segura (retomar: planner sem caminho | lateral: ja tentado aqui sem resultado | mover: corpo nao passa 10 cm + continuacao na direcao do caminho | giro: caminho a menos de 45 graus: giro nao ajuda | re: 30 cm: 3 ponto(s) do LiDAR na area varrida; 10 cm: 2 ponto(s) do LiDAR na area varrida)"}
+{"t": 1794832142.0338078, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Aborting handle."}
+{"t": 1794832142.0341215, "node": "bt_navigator", "text": "Goal failed"}
+{"t": 1794832142.4235108, "node": "alinhador_passagem", "text": "GOAL FINAL: FALHOU"}
+{"t": 1794832154.645666, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794832154.6614661, "node": "alinhador_passagem", "text": "Novo goal: x=0.11 y=0.04 yaw=3 graus"}
+{"t": 1794832155.3399956, "node": "alinhador_passagem", "text": "ROTA_MAPA_OBSTACULO (recusar): 9 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (2.02, 0.79)"}
+{"t": 1794832156.1986024, "node": "alinhador_passagem", "text": "Planner: sem caminho; mapa: 6.0 m: sigo a rota do mapa"}
+{"t": 1794832156.3216882, "node": "alinhador_passagem", "text": "Analise: passagem em (1.84, 0.86) sem espaco livre para a pose de preparo."}
+{"t": 1794832156.3591747, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832156.3735094, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832158.5971727, "node": "alinhador_passagem", "text": "GOAL FINAL: VIRAR_REPLANEJA: planner continua sem caminho; rota do mapa com o 1o metro livre no costmap atual: viro por ela"}
+{"t": 1794832158.6186051, "node": "alinhador_passagem", "text": "GOAL FINAL: x=0.11 y=0.04 yaw=3 graus"}
+{"t": 1794832158.6209047, "node": "bt_navigator", "text": "Begin navigating from current location (2.57, 4.18) to (0.11, 0.04)"}
+{"t": 1794832158.6458526, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832161.437196, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832161.4581273, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832162.0819917, "node": "destravar", "text": "BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo"}
+{"t": 1794832162.0876443, "node": "destravar", "text": "DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (1/2)"}
+{"t": 1794832164.739288, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832164.7600298, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832165.3824842, "node": "destravar", "text": "BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo"}
+{"t": 1794832165.4053967, "node": "destravar", "text": "DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (2/2)"}
+{"t": 1794832167.3160279, "node": "alinhador_passagem", "text": "Novo goal: x=2.07 y=2.46 yaw=3 graus"}
+{"t": 1794832167.3452575, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling."}
+{"t": 1794832167.35116, "node": "bt_navigator", "text": "Goal canceled"}
+{"t": 1794832167.6912987, "node": "alinhador_passagem", "text": "Goal substituido por um novo."}
+{"t": 1794832167.6963243, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794832167.9980106, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: caminho_invalido,sem_caminho_global (planner sem_caminho, frente 248 cm, retornos 1)"}
+{"t": 1794832168.00552, "node": "destravar", "text": "DESTRAVAR: FALHA: cancelado"}
+{"t": 1794832168.2731535, "node": "destravar", "text": "DESTRAVAR: cancelado"}
+{"t": 1794832168.3770142, "node": "alinhador_passagem", "text": "Analise: nenhuma passagem estreita no caminho."}
+{"t": 1794832168.4873402, "node": "alinhador_passagem", "text": "GOAL FINAL: x=2.07 y=2.46 yaw=3 graus"}
+{"t": 1794832168.492394, "node": "bt_navigator", "text": "Begin navigating from current location (2.57, 4.18) to (2.07, 2.46)"}
+{"t": 1794832168.5175571, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794832169.621568, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832169.8953285, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832169.711 for reason 'discarding message because the queue is full'"}
+{"t": 1794832170.1201537, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832170.7231517, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832171.0035856, "node": "global_costmap.global_costmap", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832170.692 for reason 'the timestamp on the message is earlier than all the data in the transform cache'"}
+{"t": 1794832172.0010517, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832172.1966672, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832172.2976065, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832178.4182024, "node": "controller_server", "text": "Failed to make progress"}
+{"t": 1794832178.419374, "node": "controller_server", "text": "[follow_path] [ActionServer] Aborting handle."}
+{"t": 1794832178.4647994, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)"}
+{"t": 1794832178.496167, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832178.536541, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832178.5975862, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832179.3787282, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s"}
+{"t": 1794832180.9358382, "node": "destravar", "text": "DESTRAVAR: caminho novo (56 pontos)"}
+{"t": 1794832181.4412932, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: cm_bloqueou,dwb_sem_trajetoria,sem_progresso_fisico,frente_barrada (planner ok, frente 11 cm, retornos 0)"}
+{"t": 1794832181.8816068, "node": "destravar", "text": "DESTRAVAR: DECISAO: lateral (30 cm para esq; depois o corpo anda 22 cm no caminho (area 55% observada)) | recusadas: retomar: causa cm_bloqueou,sem_progresso_fisico: o mesmo controle repetiria | contornar: nao e objeto pequeno com lado livre"}
+{"t": 1794832181.8865323, "node": "destravar", "text": "BLOQUEIO: marquei 30 cm a frente do robo por 10 s"}
+{"t": 1794832183.3153727, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832183.132 for reason 'discarding message because the queue is full'"}
+{"t": 1794832186.3175316, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832186.058 for reason 'discarding message because the queue is full'"}
+{"t": 1794832188.745732, "node": "destravar", "text": "DESTRAVAR: RESULTADO lateral: ok | chegou | ICP: 19 cm na direcao pedida (dx +8, dy +19 cm)"}
+{"t": 1794832188.7475429, "node": "destravar", "text": "DESTRAVAR: OK: lateral (30 cm para esq; depois o corpo anda 22 cm no caminho (area 55% observada); ICP: 19 cm na direcao pedida (dx +8, dy +19 cm))"}
+{"t": 1794832189.0215814, "node": "destravar", "text": "DESTRAVAR: lateral (30 cm para esq; depois o corpo anda 22 cm no caminho (area 55% observada); ICP: 19 cm na direcao pedida (dx +8, dy +19 cm))"}
+{"t": 1794832189.0576224, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794832192.7116132, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832200.1593227, "node": "controller_server", "text": "Cancellation was successful. Stopping the robot."}
+{"t": 1794832200.1603801, "node": "controller_server", "text": "[follow_path] [ActionServer] Client requested to cancel the goal. Cancelling."}
+{"t": 1794832200.160402, "node": "alinhador_passagem", "text": "Novo goal: x=0.00 y=0.25 yaw=-5 graus"}
+{"t": 1794832200.163467, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling."}
+{"t": 1794832200.1682234, "node": "bt_navigator", "text": "Goal canceled"}
+{"t": 1794832200.5279648, "node": "alinhador_passagem", "text": "Goal substituido por um novo."}
+{"t": 1794832200.5372832, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794832201.2537982, "node": "alinhador_passagem", "text": "ROTA_MAPA_OBSTACULO (recusar): 39 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (1.32, -0.21)"}
+{"t": 1794832202.5838964, "node": "alinhador_passagem", "text": "Planner: sem caminho; mapa: 4.1 m: sigo a rota do mapa"}
+{"t": 1794832202.6773205, "node": "alinhador_passagem", "text": "Analise: passagem em (1.84, 0.86) sem espaco livre para a pose de preparo."}
+{"t": 1794832202.7037375, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832202.717246, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832204.8547761, "node": "alinhador_passagem", "text": "GOAL FINAL: VIRAR_REPLANEJA: rota do mapa com objeto do momento a < 35 cm no 1o metro (1.82, 1.14): nao viro por ela"}
+{"t": 1794832204.8718698, "node": "alinhador_passagem", "text": "GOAL FINAL: x=0.00 y=0.25 yaw=-5 graus"}
+{"t": 1794832204.876307, "node": "bt_navigator", "text": "Begin navigating from current location (1.94, 2.33) to (0.00, 0.25)"}
+{"t": 1794832204.896984, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832207.2386265, "node": "destravar", "text": "DESTRAVAR: caminho novo (8 pontos)"}
+{"t": 1794832207.83533, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: dwb_sem_trajetoria (planner ok, frente 133 cm, retornos 0)"}
+{"t": 1794832208.5125313, "node": "destravar", "text": "DESTRAVAR: DECISAO: orientar (gira +115 graus pelo lado curto para ficar de frente para o caminho (+115); area 58% observada) | recusadas: retomar: caminho para tras (+115 graus): o DWB nao da re | lateral: esq 40 cm: depois o caminho so anda 0 cm; esq 30 cm: depois o caminho so anda 0 cm; esq 25 cm: depois o caminho so anda 0 cm; esq 15 cm: area varrida 48% observada (minimo 50%)"}
+{"t": 1794832213.5952315, "node": "local_costmap.local_costmap", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832213.286 for reason 'the timestamp on the message is earlier than all the data in the transform cache'"}
+{"t": 1794832216.7456508, "node": "destravar", "text": "DESTRAVAR: RESULTADO orientar: ok | orientar: chegou | IMU: girou +117 de +115 graus (falta -2)"}
+{"t": 1794832216.7613041, "node": "destravar", "text": "DESTRAVAR: OK: orientar (gira +115 graus pelo lado curto para ficar de frente para o caminho (+115); area 58% observada; IMU: girou +117 de +115 graus (falta -2))"}
+{"t": 1794832217.0376244, "node": "destravar", "text": "DESTRAVAR: orientar (gira +115 graus pelo lado curto para ficar de frente para o caminho (+115); area 58% observada; IMU: girou +117 de +115 graus (falta -2))"}
+{"t": 1794832217.0830274, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832217.1543505, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794832217.7541504, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832218.2566261, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832218.7578173, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832219.854664, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832220.9575586, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832221.2515879, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832221.082 for reason 'discarding message because the queue is full'"}
+{"t": 1794832221.4588501, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832221.9565063, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832222.5541115, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832223.056949, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832223.5545292, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832224.0564225, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832225.0245554, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832224.826 for reason 'discarding message because the queue is full'"}
+{"t": 1794832225.1552017, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832225.6580644, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832226.2566254, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832226.7546408, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832229.355761, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832230.45527, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832230.9554076, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832231.5569584, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832231.9906268, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832232.1560185, "node": "controller_server", "text": "Cancellation was successful. Stopping the robot."}
+{"t": 1794832232.1560273, "node": "controller_server", "text": "[follow_path] [ActionServer] Client requested to cancel the goal. Cancelling."}
+{"t": 1794832232.1957343, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)"}
+{"t": 1794832232.4747825, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832232.298 for reason 'discarding message because the queue is full'"}
+{"t": 1794832233.1050112, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s"}
+{"t": 1794832235.5252478, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832235.5514548, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832236.1841183, "node": "destravar", "text": "BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo"}
+{"t": 1794832236.1876447, "node": "destravar", "text": "DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (1/2)"}
+{"t": 1794832238.841769, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832238.8624468, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832239.48416, "node": "destravar", "text": "BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo"}
+{"t": 1794832239.4930334, "node": "destravar", "text": "DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (2/2)"}
+{"t": 1794832242.0455832, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: caminho_invalido,sem_caminho_global (planner sem_caminho, frente 26 cm, retornos 0)"}
+{"t": 1794832242.2678523, "node": "destravar", "text": "DESTRAVAR: DECISAO: lateral (40 cm para dir; depois o corpo anda 50 cm no caminho (area 62% observada)) | recusadas: retomar: planner sem caminho"}
+{"t": 1794832244.9446323, "node": "destravar", "text": "DESTRAVAR: RESULTADO lateral: nao_verificado | LiDAR: obstaculo a menos de 4 cm na direcao | ICP: so 0 cm na direcao pedida"}
+{"t": 1794832245.000929, "node": "destravar", "text": "DESTRAVAR: DECISAO: giro (gira -40 graus para o caminho (-95); area 60% observada) | recusadas: retomar: planner sem caminho | lateral: ja tentado aqui sem resultado | orientar: planner sem caminho agora: nao giro por direcao antiga"}
+{"t": 1794832247.5209851, "node": "destravar", "text": "DESTRAVAR: RESULTADO giro: ok | smart_spin: abertura frontal verificada após 7.6 graus; BT pode replanejar | IMU: girou -9 graus"}
+{"t": 1794832247.5456626, "node": "destravar", "text": "DESTRAVAR: OK: giro (gira -40 graus para o caminho (-95); area 60% observada; IMU: girou -9 graus)"}
+{"t": 1794832247.8066378, "node": "destravar", "text": "DESTRAVAR: giro (gira -40 graus para o caminho (-95); area 60% observada; IMU: girou -9 graus)"}
+{"t": 1794832247.879771, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832250.8190386, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832250.8396654, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832251.4622896, "node": "destravar", "text": "BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo"}
+{"t": 1794832251.4700904, "node": "destravar", "text": "DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (1/2)"}
+{"t": 1794832254.1252968, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832254.1464624, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832254.774311, "node": "destravar", "text": "BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo"}
+{"t": 1794832254.7904608, "node": "destravar", "text": "DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (2/2)"}
+{"t": 1794832257.4429452, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: caminho_invalido,sem_caminho_global (planner sem_caminho, frente 26 cm, retornos 1)"}
+{"t": 1794832259.422513, "node": "destravar", "text": "DESTRAVAR: DECISAO: re (re 30 cm para abrir espaco (area 80% observada); depois reavalia) | recusadas: retomar: planner sem caminho | lateral: ja tentado aqui sem resultado | mover: corpo nao passa 10 cm + continuacao na direcao do caminho | orientar: planner sem caminho agora: nao giro por direcao antiga | giro: ja girou aqui sem resultado"}
+{"t": 1794832260.559284, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832260.278 for reason 'discarding message because the queue is full'"}
+{"t": 1794832262.344219, "node": "destravar", "text": "DESTRAVAR: RESULTADO re: nao_verificado | LiDAR: obstaculo a menos de 4 cm na direcao | ICP: so 7 cm na direcao pedida"}
+{"t": 1794832262.3757098, "node": "destravar", "text": "DESTRAVAR: DECISAO: falhar (sem alternativa segura) | recusadas: retomar: planner sem caminho | lateral: ja tentado aqui sem resultado | giro: ja girou aqui sem resultado | afastar: corpo a 32 cm do mais perto: nao esta encostado | re: ja tentado aqui sem resultado"}
+{"t": 1794832262.3861413, "node": "destravar", "text": "DESTRAVAR: FALHA: sem alternativa segura (retomar: planner sem caminho | lateral: ja tentado aqui sem resultado | giro: ja girou aqui sem resultado | afastar: corpo a 32 cm do mais perto: nao esta encostado | re: ja tentado aqui sem resultado)"}
+{"t": 1794832262.6457345, "node": "destravar", "text": "DESTRAVAR: sem alternativa segura (retomar: planner sem caminho | lateral: ja tentado aqui sem resultado | giro: ja girou aqui sem resultado | afastar: corpo a 32 cm do mais perto: nao esta encostado | re: ja tentado aqui sem resultado)"}
+{"t": 1794832262.6702945, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Aborting handle."}
+{"t": 1794832262.6735659, "node": "bt_navigator", "text": "Goal failed"}
+{"t": 1794832263.0569856, "node": "alinhador_passagem", "text": "GOAL FINAL: FALHOU"}
+{"t": 1794832269.9918654, "node": "alinhador_passagem", "text": "Novo goal: x=0.06 y=-0.16 yaw=-2 graus"}
+{"t": 1794832270.008878, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794832270.7205825, "node": "alinhador_passagem", "text": "ROTA_MAPA_OBSTACULO (recusar): 21 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (1.57, -0.11)"}
+{"t": 1794832271.7078, "node": "alinhador_passagem", "text": "Planner: sem caminho; mapa: 3.9 m: sigo a rota do mapa"}
+{"t": 1794832271.8199227, "node": "alinhador_passagem", "text": "Analise: passagem em (1.84, 0.86) sem espaco livre para a pose de preparo."}
+{"t": 1794832271.8522394, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832271.8677604, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832274.048341, "node": "alinhador_passagem", "text": "GOAL FINAL: VIRAR_REPLANEJA: planner continua sem caminho; rota do mapa com o 1o metro livre no costmap atual: viro por ela"}
+{"t": 1794832274.0661585, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): o caminho sai a -93 graus da frente: viro antes do Nav2"}
+{"t": 1794832279.7645206, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): angulo -99 graus (erro -2.6)"}
+{"t": 1794832280.0506568, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): SUCESSO"}
+{"t": 1794832280.065949, "node": "alinhador_passagem", "text": "GOAL FINAL: x=0.06 y=-0.16 yaw=-2 graus"}
+{"t": 1794832280.0699341, "node": "bt_navigator", "text": "Begin navigating from current location (2.20, 2.02) to (0.06, -0.16)"}
+{"t": 1794832280.0931437, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832281.2399414, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832281.2602155, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832281.8817697, "node": "destravar", "text": "BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo"}
+{"t": 1794832281.8860471, "node": "destravar", "text": "DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (1/2)"}
+{"t": 1794832284.5380373, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832284.5653179, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832285.1847913, "node": "destravar", "text": "BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo"}
+{"t": 1794832285.1945603, "node": "destravar", "text": "DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (2/2)"}
+{"t": 1794832287.6798136, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: caminho_invalido,sem_caminho_global (planner sem_caminho, frente 108 cm, retornos 2)"}
+{"t": 1794832287.7034273, "node": "destravar", "text": "DESTRAVAR: DECISAO: falhar (sem alternativa segura) | recusadas: retomar: planner sem caminho | lateral: ja tentado aqui sem resultado | giro: ja girou aqui sem resultado | afastar: corpo a 31 cm do mais perto: nao esta encostado | re: ja tentado aqui sem resultado"}
+{"t": 1794832287.7106638, "node": "destravar", "text": "DESTRAVAR: FALHA: sem alternativa segura (retomar: planner sem caminho | lateral: ja tentado aqui sem resultado | giro: ja girou aqui sem resultado | afastar: corpo a 31 cm do mais perto: nao esta encostado | re: ja tentado aqui sem resultado)"}
+{"t": 1794832287.973628, "node": "destravar", "text": "DESTRAVAR: sem alternativa segura (retomar: planner sem caminho | lateral: ja tentado aqui sem resultado | giro: ja girou aqui sem resultado | afastar: corpo a 31 cm do mais perto: nao esta encostado | re: ja tentado aqui sem resultado)"}
+{"t": 1794832288.0002873, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Aborting handle."}
+{"t": 1794832288.0005982, "node": "bt_navigator", "text": "Goal failed"}
+{"t": 1794832288.0934508, "node": "global_costmap.global_costmap", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832287.786 for reason 'the timestamp on the message is earlier than all the data in the transform cache'"}
+{"t": 1794832288.377173, "node": "alinhador_passagem", "text": "GOAL FINAL: FALHOU"}
+{"t": 1794832302.5822182, "node": "alinhador_passagem", "text": "Novo goal: x=0.01 y=0.06 yaw=-2 graus"}
+{"t": 1794832302.5848894, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794832303.3031697, "node": "alinhador_passagem", "text": "ROTA_MAPA_OBSTACULO (recusar): 11 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (1.57, -0.11)"}
+{"t": 1794832304.2828908, "node": "alinhador_passagem", "text": "Planner: sem caminho; mapa: 3.8 m: sigo a rota do mapa"}
+{"t": 1794832304.3609807, "node": "alinhador_passagem", "text": "Analise: passagem em (1.84, 0.86) sem espaco livre para a pose de preparo."}
+{"t": 1794832304.394329, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832304.4085274, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832306.6097283, "node": "alinhador_passagem", "text": "GOAL FINAL: VIRAR_REPLANEJA: planner continua sem caminho; rota do mapa com o 1o metro livre no costmap atual: viro por ela"}
+{"t": 1794832306.6185286, "node": "alinhador_passagem", "text": "GOAL FINAL: x=0.01 y=0.06 yaw=-2 graus"}
+{"t": 1794832306.6219585, "node": "bt_navigator", "text": "Begin navigating from current location (2.20, 2.02) to (0.01, 0.06)"}
+{"t": 1794832306.6433156, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832307.166137, "node": "destravar", "text": "DESTRAVAR: FALHA: mesmo bloqueio pela 4a vez: alternativas esgotadas"}
+{"t": 1794832307.4336016, "node": "destravar", "text": "DESTRAVAR: mesmo bloqueio pela 4a vez: alternativas esgotadas"}
+{"t": 1794832307.4629943, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Aborting handle."}
+{"t": 1794832307.4640486, "node": "bt_navigator", "text": "Goal failed"}
+{"t": 1794832307.8452315, "node": "alinhador_passagem", "text": "GOAL FINAL: FALHOU"}
+{"t": 1794832318.151018, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794832318.1640272, "node": "alinhador_passagem", "text": "Novo goal: x=1.80 y=1.07 yaw=-2 graus"}
+{"t": 1794832318.7566936, "node": "alinhador_passagem", "text": "Analise: nenhuma passagem estreita no caminho."}
+{"t": 1794832318.8072603, "node": "alinhador_passagem", "text": "GOAL FINAL: x=1.80 y=1.07 yaw=-2 graus"}
+{"t": 1794832318.8149896, "node": "bt_navigator", "text": "Begin navigating from current location (2.20, 2.02) to (1.80, 1.07)"}
+{"t": 1794832318.8388462, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794832324.599248, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832328.6047783, "node": "alinhador_passagem", "text": "Novo goal: x=-0.01 y=0.06 yaw=-2 graus"}
+{"t": 1794832328.6077492, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling."}
+{"t": 1794832328.6088142, "node": "bt_navigator", "text": "Goal canceled"}
+{"t": 1794832328.6416361, "node": "controller_server", "text": "Cancellation was successful. Stopping the robot."}
+{"t": 1794832328.641645, "node": "controller_server", "text": "[follow_path] [ActionServer] Client requested to cancel the goal. Cancelling."}
+{"t": 1794832328.7356627, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832328.9577591, "node": "alinhador_passagem", "text": "Goal substituido por um novo."}
+{"t": 1794832328.9604025, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794832329.6232734, "node": "alinhador_passagem", "text": "Analise: passagem em (1.72, -0.00) sem espaco livre para a pose de preparo."}
+{"t": 1794832329.7169256, "node": "alinhador_passagem", "text": "GOAL FINAL: x=-0.01 y=0.06 yaw=-2 graus"}
+{"t": 1794832329.7206519, "node": "bt_navigator", "text": "Begin navigating from current location (1.92, 1.04) to (-0.01, 0.06)"}
+{"t": 1794832329.746224, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794832330.0375352, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832330.1984596, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832330.3034878, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832330.3477805, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832330.8476393, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832331.3483095, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832331.9515154, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832332.9473019, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832334.047112, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832335.046845, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832335.6477525, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832335.7965696, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832335.628 for reason 'discarding message because the queue is full'"}
+{"t": 1794832336.4470906, "node": "controller_server", "text": "Failed to make progress"}
+{"t": 1794832336.4472272, "node": "controller_server", "text": "[follow_path] [ActionServer] Aborting handle."}
+{"t": 1794832336.4998665, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832336.5022316, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)"}
+{"t": 1794832336.5366745, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832337.4180183, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s"}
+{"t": 1794832339.47154, "node": "destravar", "text": "DESTRAVAR: caminho novo (111 pontos)"}
+{"t": 1794832340.0384214, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: caminho_invalido,cm_bloqueou,dwb_sem_trajetoria,sem_progresso_fisico,quina_dir,frente_barrada (planner ok, frente 3 cm, retornos 0)"}
+{"t": 1794832342.8005888, "node": "destravar", "text": "DESTRAVAR: DECISAO: re (re 30 cm para abrir espaco (area 74% observada); depois reavalia) | recusadas: retomar: causa cm_bloqueou,sem_progresso_fisico: o mesmo controle repetiria | contornar: nao e objeto pequeno com lado livre | lateral: esq 40 cm: 14 ponto(s) do LiDAR na area varrida; esq 30 cm: 13 ponto(s) do LiDAR na area varrida; esq 25 cm: 12 ponto(s) do LiDAR na area varrida; esq 15 cm: 6 ponto(s) do LiDAR na area varrida | mover: corpo nao passa 10 cm + continuacao na direcao do caminho | giro: caminho a menos de 45 graus: giro nao ajuda"}
+{"t": 1794832342.8029985, "node": "destravar", "text": "BLOQUEIO: marquei 30 cm a frente do robo por 10 s"}
+{"t": 1794832345.753, "node": "destravar", "text": "DESTRAVAR: RESULTADO re: falhou | Collision Monitor parou | ICP: so -0 cm na direcao pedida"}
+{"t": 1794832346.1047032, "node": "destravar", "text": "DESTRAVAR: DECISAO: falhar (sem alternativa segura) | recusadas: retomar: causa cm_bloqueou,sem_progresso_fisico: o mesmo controle repetiria | contornar: nao e objeto pequeno com lado livre | lateral: esq 40 cm: 14 ponto(s) do LiDAR na area varrida; esq 30 cm: 12 ponto(s) do LiDAR na area varrida; esq 25 cm: 12 ponto(s) do LiDAR na area varrida; esq 15 cm: 6 ponto(s) do LiDAR na area varrida | mover: corpo nao passa 10 cm + continuacao na direcao do caminho | giro: caminho a menos de 45 graus: giro nao ajuda | re: ja tentado aqui sem resultado"}
+{"t": 1794832346.1188154, "node": "destravar", "text": "DESTRAVAR: FALHA: sem alternativa segura (retomar: causa cm_bloqueou,sem_progresso_fisico: o mesmo controle repetiria | contornar: nao e objeto pequeno com lado livre | lateral: esq 40 cm: 14 ponto(s) do LiDAR na area varrida; esq 30 cm: 12 ponto(s) do LiDAR na area varrida; esq 25 cm: 12 ponto(s) do LiDAR na area varrida; esq 15 cm: 6 ponto(s) do LiDAR na area varrida | mover: corpo nao passa 10 cm + continuacao na direcao do caminho | giro: caminho a menos de 45 graus: giro nao ajuda | re: ja tentado aqui sem resultado)"}
+{"t": 1794832346.3853962, "node": "destravar", "text": "DESTRAVAR: sem alternativa segura (retomar: causa cm_bloqueou,sem_progresso_fisico: o mesmo controle repetiria | contornar: nao e objeto pequeno com lado livre | lateral: esq 40 cm: 14 ponto(s) do LiDAR na area varrida; esq 30 cm: 12 ponto(s) do LiDAR na area varrida; esq 25 cm: 12 ponto(s) do LiDAR na area varrida; esq 15 cm: 6 ponto(s) do LiDAR na area varrida | mover: corpo nao passa 10 cm + continuacao na direcao do caminho | giro: caminho a menos de 45 graus: giro nao ajuda | re: ja tentado aqui sem resultado)"}
+{"t": 1794832346.412798, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Aborting handle."}
+{"t": 1794832346.4142387, "node": "bt_navigator", "text": "Goal failed"}
+{"t": 1794832346.7848141, "node": "alinhador_passagem", "text": "GOAL FINAL: FALHOU"}
+{"t": 1794832353.7144935, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832356.8534534, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794832356.866831, "node": "alinhador_passagem", "text": "Novo goal: x=1.78 y=1.70 yaw=-2 graus"}
+{"t": 1794832357.448697, "node": "alinhador_passagem", "text": "Analise: nenhuma passagem estreita no caminho."}
+{"t": 1794832357.5522544, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): o caminho sai a -166 graus da frente: viro antes do Nav2"}
+{"t": 1794832357.823963, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): girando -166 graus a quina pegaria: primeiro 26 cm para tras"}
+{"t": 1794832357.8912356, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832358.297043, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832358.5371747, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832358.8194554, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): andei 4 cm para tras"}
+{"t": 1794832359.0837107, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): girando -166 graus a quina pegaria: primeiro 10 cm para esq"}
+{"t": 1794832361.2424233, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): andei 10 cm para esq"}
+{"t": 1794832374.02706, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): angulo 85 graus (erro -1.8)"}
+{"t": 1794832374.2855284, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): SUCESSO"}
+{"t": 1794832374.2935507, "node": "alinhador_passagem", "text": "GOAL FINAL: x=1.78 y=1.70 yaw=-2 graus"}
+{"t": 1794832374.296251, "node": "bt_navigator", "text": "Begin navigating from current location (2.01, 1.07) to (1.78, 1.70)"}
+{"t": 1794832374.3205142, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794832374.925264, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832375.1946526, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832374.988 for reason 'discarding message because the queue is full'"}
+{"t": 1794832375.42237, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832375.9249063, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832376.5234754, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832377.0222287, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832377.523386, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832378.122775, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832379.6248078, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832381.2233682, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832381.8604188, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832381.627 for reason 'discarding message because the queue is full'"}
+{"t": 1794832382.32381, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832382.8223608, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832383.3269215, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832384.9225478, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832385.4228427, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832387.0252824, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832387.2578058, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832386.970 for reason 'discarding message because the queue is full'"}
+{"t": 1794832389.1228719, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832389.7222013, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832390.2225113, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832390.7215593, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832390.9446638, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832390.688 for reason 'discarding message because the queue is full'"}
+{"t": 1794832391.3215454, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832391.822632, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832392.3215725, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832393.921651, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832394.424887, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832394.9228196, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832395.5215397, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832397.6424227, "node": "controller_server", "text": "Reached the goal!"}
+{"t": 1794832397.6611514, "node": "bt_navigator", "text": "Goal succeeded"}
+{"t": 1794832398.047723, "node": "alinhador_passagem", "text": "GOAL FINAL: SUCESSO"}
+{"t": 1794832402.8844368, "node": "alinhador_passagem", "text": "Novo goal: x=1.85 y=2.29 yaw=-2 graus"}
+{"t": 1794832402.9024482, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794832403.377744, "node": "alinhador_passagem", "text": "Analise: nenhuma passagem estreita no caminho."}
+{"t": 1794832403.4702349, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): o caminho sai a +77 graus da frente: viro antes do Nav2"}
+{"t": 1794832403.7454045, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): girando 77 graus a quina pegaria: primeiro 10 cm para esq"}
+{"t": 1794832404.818173, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832404.577 for reason 'discarding message because the queue is full'"}
+{"t": 1794832405.8252795, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): andei 9 cm para esq"}
+{"t": 1794832410.8048143, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): angulo 80 graus (erro 2.0)"}
+{"t": 1794832411.077889, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): SUCESSO"}
+{"t": 1794832411.082591, "node": "alinhador_passagem", "text": "GOAL FINAL: x=1.85 y=2.29 yaw=-2 graus"}
+{"t": 1794832411.084875, "node": "bt_navigator", "text": "Begin navigating from current location (1.73, 1.80) to (1.85, 2.29)"}
+{"t": 1794832411.1085956, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794832411.7884192, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832411.534 for reason 'discarding message because the queue is full'"}
+{"t": 1794832412.2108, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832419.225378, "node": "controller_server", "text": "Reached the goal!"}
+{"t": 1794832419.2530558, "node": "bt_navigator", "text": "Goal succeeded"}
+{"t": 1794832419.6365747, "node": "alinhador_passagem", "text": "GOAL FINAL: SUCESSO"}
+{"t": 1794832426.4043763, "node": "alinhador_passagem", "text": "Novo goal: x=0.05 y=-0.07 yaw=-2 graus"}
+{"t": 1794832426.4243262, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794832427.156967, "node": "alinhador_passagem", "text": "ROTA_MAPA_OBSTACULO (recusar): 27 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (1.22, -0.21)"}
+{"t": 1794832428.3230124, "node": "alinhador_passagem", "text": "Planner: sem caminho; mapa: 4.1 m: sigo a rota do mapa"}
+{"t": 1794832428.4151967, "node": "alinhador_passagem", "text": "Analise: passagem em (1.84, 0.86) sem espaco livre para a pose de preparo."}
+{"t": 1794832428.4448092, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832428.4603465, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832430.6753912, "node": "alinhador_passagem", "text": "GOAL FINAL: VIRAR_REPLANEJA: planner continua sem caminho; rota do mapa com o 1o metro livre no costmap atual: viro por ela"}
+{"t": 1794832430.6927829, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): o caminho sai a -76 graus da frente: viro antes do Nav2"}
+{"t": 1794832430.9841218, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): girando -76 graus a quina pegaria: primeiro 20 cm para frente"}
+{"t": 1794832431.7435277, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832431.548 for reason 'discarding message because the queue is full'"}
+{"t": 1794832433.4432526, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): andei 19 cm para frente"}
+{"t": 1794832438.2167501, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): angulo -74 graus (erro -3.3)"}
+{"t": 1794832438.483389, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): SUCESSO"}
+{"t": 1794832438.4844298, "node": "alinhador_passagem", "text": "GOAL FINAL: x=0.05 y=-0.07 yaw=-2 graus"}
+{"t": 1794832438.4856706, "node": "bt_navigator", "text": "Begin navigating from current location (2.02, 2.34) to (0.05, -0.07)"}
+{"t": 1794832438.5092385, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832439.8116624, "node": "destravar", "text": "DESTRAVAR: caminho novo (6 pontos)"}
+{"t": 1794832440.3064544, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: dwb_sem_trajetoria (planner ok, frente 135 cm, retornos 0)"}
+{"t": 1794832440.587781, "node": "destravar", "text": "DESTRAVAR: DECISAO: lateral (40 cm para esq; depois o corpo anda 50 cm no caminho (area 57% observada)) | recusadas: retomar: corpo so anda 50 cm na direcao do caminho (area varrida 48% observada (minimo 50%))"}
+{"t": 1794832441.3178961, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832441.074 for reason 'discarding message because the queue is full'"}
+{"t": 1794832443.7052903, "node": "destravar", "text": "DESTRAVAR: RESULTADO lateral: nao_verificado | LiDAR: obstaculo a menos de 4 cm na direcao | ICP: so 0 cm na direcao pedida"}
+{"t": 1794832443.7976217, "node": "destravar", "text": "DESTRAVAR: DECISAO: orientar (gira -95 graus pelo lado curto para ficar de frente para o caminho (-95); area 60% observada) | recusadas: retomar: caminho para tras (-95 graus): o DWB nao da re | lateral: ja tentado aqui sem resultado"}
+{"t": 1794832448.1182327, "node": "destravar", "text": "DESTRAVAR: ORIENTAR_ROBUSTO 1: girando vi 1 ponto(s) do LiDAR na area varrida; parado, o arco que falta (-35 graus) NAO esta livre (1 ponto(s) do LiDAR na area varrida): paro"}
+{"t": 1794832448.8344965, "node": "destravar", "text": "DESTRAVAR: RESULTADO orientar: falhou | orientar: LiDAR (parado): 1 ponto(s) do LiDAR na area varrida no arco que falta | IMU: girou -61 de -95 graus (falta -35)"}
+{"t": 1794832448.854028, "node": "destravar", "text": "DESTRAVAR: FALHA: nenhuma manobra confirmada (lateral=nao_verificado; orientar=falhou)"}
+{"t": 1794832449.1138253, "node": "destravar", "text": "DESTRAVAR: nenhuma manobra confirmada (lateral=nao_verificado; orientar=falhou)"}
+{"t": 1794832449.1364348, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Aborting handle."}
+{"t": 1794832449.139929, "node": "bt_navigator", "text": "Goal failed"}
+{"t": 1794832449.5294683, "node": "alinhador_passagem", "text": "GOAL FINAL: FALHOU"}
+{"t": 1794832472.6335309, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794832472.6587536, "node": "alinhador_passagem", "text": "Novo goal: x=1.76 y=0.10 yaw=-2 graus"}
+{"t": 1794832473.2831624, "node": "alinhador_passagem", "text": "ROTA_MAPA_OBSTACULO (recusar): 27 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (1.67, -0.16)"}
+{"t": 1794832474.4086409, "node": "alinhador_passagem", "text": "Planner: sem caminho; mapa: 2.4 m: sigo a rota do mapa"}
+{"t": 1794832474.4528744, "node": "alinhador_passagem", "text": "Analise: passagem em (1.84, 0.86) sem espaco livre para a pose de preparo."}
+{"t": 1794832474.4810236, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832474.4935708, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832476.7062454, "node": "alinhador_passagem", "text": "GOAL FINAL: VIRAR_REPLANEJA: planner continua sem caminho; rota do mapa com o 1o metro livre no costmap atual: viro por ela"}
+{"t": 1794832476.7217858, "node": "alinhador_passagem", "text": "GOAL FINAL: x=1.76 y=0.10 yaw=-2 graus"}
+{"t": 1794832476.7333045, "node": "bt_navigator", "text": "Begin navigating from current location (2.05, 2.33) to (1.76, 0.10)"}
+{"t": 1794832476.7568605, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832478.6504798, "node": "alinhador_passagem", "text": "Novo goal: x=1.88 y=0.77 yaw=-2 graus"}
+{"t": 1794832478.66588, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling."}
+{"t": 1794832478.668267, "node": "bt_navigator", "text": "Goal canceled"}
+{"t": 1794832479.0057096, "node": "alinhador_passagem", "text": "Goal substituido por um novo."}
+{"t": 1794832479.007131, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794832479.4647417, "node": "destravar", "text": "DESTRAVAR: caminho novo (65 pontos)"}
+{"t": 1794832479.7377505, "node": "alinhador_passagem", "text": "Analise: nenhuma passagem estreita no caminho."}
+{"t": 1794832479.8243763, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): o caminho sai a +48 graus da frente: viro antes do Nav2"}
+{"t": 1794832480.0061343, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: caminho_invalido,dwb_sem_trajetoria (planner ok, frente 53 cm, retornos 1)"}
+{"t": 1794832480.0194473, "node": "destravar", "text": "DESTRAVAR: FALHA: cancelado"}
+{"t": 1794832480.297531, "node": "destravar", "text": "DESTRAVAR: cancelado"}
+{"t": 1794832483.7637181, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): angulo -84 graus (erro 2.3)"}
+{"t": 1794832484.035163, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): SUCESSO"}
+{"t": 1794832484.064163, "node": "alinhador_passagem", "text": "GOAL FINAL: x=1.88 y=0.77 yaw=-2 graus"}
+{"t": 1794832484.0659988, "node": "bt_navigator", "text": "Begin navigating from current location (2.05, 2.33) to (1.88, 0.77)"}
+{"t": 1794832484.0928597, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794832484.6286263, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832484.8250577, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832484.628 for reason 'discarding message because the queue is full'"}
+{"t": 1794832485.2031312, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832485.8046749, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832486.301237, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832486.800715, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832487.2968414, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832487.8973684, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832488.3967862, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832488.9025662, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832489.3981123, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832490.0002782, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832490.499175, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832490.6004553, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832490.998393, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832491.198161, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832491.3981104, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832492.0973856, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832492.5967524, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832497.3971543, "node": "controller_server", "text": "Failed to make progress"}
+{"t": 1794832497.3980415, "node": "controller_server", "text": "[follow_path] [ActionServer] Aborting handle."}
+{"t": 1794832497.4411814, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)"}
+{"t": 1794832497.536904, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832497.5977483, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832497.637057, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832498.364054, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s"}
+{"t": 1794832500.338162, "node": "destravar", "text": "DESTRAVAR: caminho novo (11 pontos)"}
+{"t": 1794832500.8013148, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: caminho_invalido,cm_bloqueou,dwb_sem_trajetoria,sem_progresso_fisico,quina_esq,frente_barrada (planner ok, frente 8 cm, retornos 0)"}
+{"t": 1794832501.3126144, "node": "alinhador_passagem", "text": "Novo goal: x=0.18 y=0.07 yaw=-2 graus"}
+{"t": 1794832501.3457778, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling."}
+{"t": 1794832501.3460503, "node": "bt_navigator", "text": "Goal canceled"}
+{"t": 1794832501.684128, "node": "alinhador_passagem", "text": "Goal substituido por um novo."}
+{"t": 1794832501.6854966, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794832502.4796164, "node": "alinhador_passagem", "text": "Analise: passagem em (1.73, -0.01) sem espaco livre para a pose de preparo."}
+{"t": 1794832502.5800698, "node": "alinhador_passagem", "text": "GOAL FINAL: x=0.18 y=0.07 yaw=-2 graus"}
+{"t": 1794832502.5816412, "node": "bt_navigator", "text": "Begin navigating from current location (2.02, 1.02) to (0.18, 0.07)"}
+{"t": 1794832502.606977, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794832502.9005797, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832503.2184615, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832503.3036966, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832503.010 for reason 'discarding message because the queue is full'"}
+{"t": 1794832503.7078009, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832504.2611184, "node": "destravar", "text": "DESTRAVAR: DECISAO: re (re 30 cm para abrir espaco (area 74% observada); depois reavalia) | recusadas: retomar: causa cm_bloqueou,sem_progresso_fisico: o mesmo controle repetiria | contornar: nao e objeto pequeno com lado livre | lateral: dir 40 cm: 23 ponto(s) do LiDAR na area varrida; dir 30 cm: 21 ponto(s) do LiDAR na area varrida; dir 25 cm: 21 ponto(s) do LiDAR na area varrida; dir 15 cm: depois o caminho so anda 2 cm | mover: corpo nao passa 10 cm + continuacao na direcao do caminho | giro: caminho a menos de 45 graus: giro nao ajuda"}
+{"t": 1794832504.264228, "node": "destravar", "text": "BLOQUEIO: marquei 30 cm a frente do robo por 10 s"}
+{"t": 1794832504.2976742, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832504.3085802, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832504.6793516, "node": "destravar", "text": "DESTRAVAR: FALHA: cancelado durante re"}
+{"t": 1794832504.7377944, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 352! "}
+{"t": 1794832504.8099577, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832504.8361251, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832504.973266, "node": "destravar", "text": "DESTRAVAR: cancelado durante re"}
+{"t": 1794832505.0366888, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832505.2792115, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832505.7136009, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832505.7477684, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 344! "}
+{"t": 1794832505.8509958, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832505.598 for reason 'discarding message because the queue is full'"}
+{"t": 1794832506.1416848, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832506.1962612, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832506.2076812, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832506.4579232, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832506.5004706, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832506.7082806, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832507.3135467, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832507.8076544, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832508.3096874, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832508.8055022, "node": "global_costmap.global_costmap", "text": "Received request to clear entirely the global_costmap"}
+{"t": 1794832509.2079666, "node": "controller_server", "text": "Cancellation was successful. Stopping the robot."}
+{"t": 1794832509.2080436, "node": "controller_server", "text": "[follow_path] [ActionServer] Client requested to cancel the goal. Cancelling."}
+{"t": 1794832509.2517111, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)"}
+{"t": 1794832510.1647897, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s"}
+{"t": 1794832510.6730192, "node": "destravar", "text": "DESTRAVAR: caminho novo (73 pontos)"}
+{"t": 1794832511.1787434, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: caminho_invalido,dwb_sem_trajetoria,oscilacao (planner ok, frente 47 cm, retornos 0)"}
+{"t": 1794832511.5314283, "node": "destravar", "text": "DESTRAVAR: DECISAO: lateral (40 cm para esq; depois o corpo anda 28 cm no caminho (area 58% observada)) | recusadas: retomar: causa oscilacao: o mesmo controle repetiria"}
+{"t": 1794832511.7045498, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling."}
+{"t": 1794832511.7048616, "node": "bt_navigator", "text": "Goal canceled"}
+{"t": 1794832511.7055924, "node": "destravar", "text": "DESTRAVAR: FALHA: cancelado durante lateral"}
+{"t": 1794832511.7381337, "node": "alinhador_passagem", "text": "GOAL FINAL: interrompido para alinhar"}
+{"t": 1794832511.9789166, "node": "destravar", "text": "DESTRAVAR: cancelado durante lateral"}
+{"t": 1794832512.090305, "node": "alinhador_passagem", "text": "Passagem 1: entrada (1.75, -0.01), eixo 177 graus, largura no mapa 0.73 m, preparo a 1.00 m da entrada"}
+{"t": 1794832512.1020238, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): x=2.75 y=-0.07 yaw=177 graus"}
+{"t": 1794832512.2219367, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem) (posicao): x=2.75 y=-0.07 yaw=3 graus"}
+{"t": 1794832512.2247856, "node": "bt_navigator", "text": "Begin navigating from current location (1.87, 0.42) to (2.75, -0.07)"}
+{"t": 1794832512.2499638, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794832512.8573804, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832512.9770174, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832512.713 for reason 'discarding message because the queue is full'"}
+{"t": 1794832513.3526218, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832513.8575125, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832514.2976232, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832514.339145, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832514.4576156, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832514.6959193, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832514.9074776, "node": "filtro_corpo_scan", "text": "MEMORIA_PERTO: 10 pontos no ponto cego do LiDAR devolvidos ao /scan_nav (103 guardados)"}
+{"t": 1794832514.9564736, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832515.2135885, "node": "local_costmap.local_costmap", "text": "Received request to clear entirely the local_costmap"}
+{"t": 1794832515.3874516, "node": "controller_server", "text": "Control loop missed its desired rate of 10.0000 Hz. Current loop rate is 7.5914 Hz."}
+{"t": 1794832515.4882183, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832515.990176, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832516.3401377, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832516.9039426, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832517.4391782, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832517.5878053, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832517.6371968, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832518.0949225, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832518.3369126, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832518.6969411, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832519.6880155, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832524.7878156, "node": "controller_server", "text": "Failed to make progress"}
+{"t": 1794832524.7896588, "node": "controller_server", "text": "[follow_path] [ActionServer] Aborting handle."}
+{"t": 1794832524.8411303, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)"}
+{"t": 1794832524.8985238, "node": "filtro_corpo_scan", "text": "MEMORIA_PERTO: 545 pontos no ponto cego do LiDAR devolvidos ao /scan_nav (90 guardados)"}
+{"t": 1794832524.9375186, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832525.7667074, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s"}
+{"t": 1794832527.8133776, "node": "destravar", "text": "DESTRAVAR: caminho novo (33 pontos)"}
+{"t": 1794832528.4195995, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: caminho_invalido,dwb_sem_trajetoria,sem_progresso_fisico,frente_barrada (planner ok, frente 10 cm, retornos 0)"}
+{"t": 1794832529.4317713, "node": "destravar", "text": "DESTRAVAR: DECISAO: falhar (sem alternativa segura) | recusadas: retomar: causa sem_progresso_fisico: o mesmo controle repetiria | contornar: nao e objeto pequeno com lado livre | lateral: esq 40 cm: 58 ponto(s) do LiDAR na area varrida; esq 30 cm: 58 ponto(s) do LiDAR na area varrida; esq 25 cm: 46 ponto(s) do LiDAR na area varrida; esq 15 cm: depois o caminho so anda 2 cm | mover: corpo nao passa 10 cm + continuacao na direcao do caminho | orientar: +73 graus pelo lado curto: 54 ponto(s) do LiDAR na area varrida; -287 graus pelo outro lado: 56 ponto(s) do LiDAR na area varrida | giro: 34 ponto(s) do LiDAR na area varrida | re: 30 cm: 3 ponto(s) do LiDAR na area varrida; 10 cm: 1 ponto(s) do LiDAR na area varrida"}
+{"t": 1794832529.4337962, "node": "destravar", "text": "DESTRAVAR: FALHA: sem alternativa segura (retomar: causa sem_progresso_fisico: o mesmo controle repetiria | contornar: nao e objeto pequeno com lado livre | lateral: esq 40 cm: 58 ponto(s) do LiDAR na area varrida; esq 30 cm: 58 ponto(s) do LiDAR na area varrida; esq 25 cm: 46 ponto(s) do LiDAR na area varrida; esq 15 cm: depois o caminho so anda 2 cm | mover: corpo nao passa 10 cm + continuacao na direcao do caminho | orientar: +73 graus pelo lado curto: 54 ponto(s) do LiDAR na area varrida; -287 graus pelo outro lado: 56 ponto(s) do LiDAR na area varrida | giro: 34 ponto(s) do LiDAR na area varrida | re: 30 cm: 3 ponto(s) do LiDAR na area varrida; 10 cm: 1 ponto(s) do LiDAR na area varrida)"}
+{"t": 1794832529.7055988, "node": "destravar", "text": "DESTRAVAR: sem alternativa segura (retomar: causa sem_progresso_fisico: o mesmo controle repetiria | contornar: nao e objeto pequeno com lado livre | lateral: esq 40 cm: 58 ponto(s) do LiDAR na area varrida; esq 30 cm: 58 ponto(s) do LiDAR na area varrida; esq 25 cm: 46 ponto(s) do LiDAR na area varrida; esq 15 cm: depois o caminho so anda 2 cm | mover: corpo nao passa 10 cm + continuacao na direcao do caminho | orientar: +73 graus pelo lado curto: 54 ponto(s) do LiDAR na area varrida; -287 graus pelo outro lado: 56 ponto(s) do LiDAR na area varrida | giro: 34 ponto(s) do LiDAR na area varrida | re: 30 cm: 3 ponto(s) do LiDAR na area varrida; 10 cm: 1 ponto(s) do LiDAR na area varrida)"}
+{"t": 1794832529.732301, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Aborting handle."}
+{"t": 1794832529.7326684, "node": "bt_navigator", "text": "Goal failed"}
+{"t": 1794832530.1268883, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem) (posicao): FALHOU"}
+{"t": 1794832530.1576705, "node": "alinhador_passagem", "text": "Preparo 1 falhou. Parei fora da passagem; mande o goal de novo."}
+{"t": 1794832534.899067, "node": "filtro_corpo_scan", "text": "MEMORIA_PERTO: 428 pontos no ponto cego do LiDAR devolvidos ao /scan_nav (79 guardados)"}
+{"t": 1794832542.5720487, "node": "alinhador_passagem", "text": "Novo goal: x=0.24 y=0.07 yaw=-2 graus"}
+{"t": 1794832542.583988, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794832543.1470292, "node": "alinhador_passagem", "text": "Analise: nenhuma passagem estreita no caminho."}
+{"t": 1794832543.2125404, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): o caminho sai a -78 graus da frente: viro antes do Nav2"}
+{"t": 1794832543.486823, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): girando -78 graus a quina pegaria: primeiro 6 cm para tras"}
+{"t": 1794832544.6037385, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): andei 5 cm para tras"}
+{"t": 1794832544.8847694, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): girando -79 graus a quina pegaria: primeiro 5 cm para tras"}
+{"t": 1794832544.9002135, "node": "filtro_corpo_scan", "text": "MEMORIA_PERTO: 386 pontos no ponto cego do LiDAR devolvidos ao /scan_nav (103 guardados)"}
+{"t": 1794832546.0040262, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): andei 5 cm para tras"}
+{"t": 1794832548.6230214, "node": "global_costmap.global_costmap", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832548.313 for reason 'the timestamp on the message is earlier than all the data in the transform cache'"}
+{"t": 1794832552.4403136, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): angulo -170 graus (erro -2.2)"}
+{"t": 1794832552.7270296, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): SUCESSO"}
+{"t": 1794832552.7381086, "node": "alinhador_passagem", "text": "GOAL FINAL: x=0.24 y=0.07 yaw=-2 graus"}
+{"t": 1794832552.739463, "node": "bt_navigator", "text": "Begin navigating from current location (1.95, 0.11) to (0.24, 0.07)"}
+{"t": 1794832552.7532609, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794832553.3556006, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832553.3783476, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 352! "}
+{"t": 1794832553.5357225, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832553.316 for reason 'discarding message because the queue is full'"}
+{"t": 1794832553.8374655, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832553.855182, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832553.8735442, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794832553.9754713, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794832554.4567454, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832554.95413, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832555.4561808, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832555.7967937, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832555.9378898, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832556.197574, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832556.5544417, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832556.5792632, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 352! "}
+{"t": 1794832557.0565972, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832557.554639, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832557.672373, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 344! "}
+{"t": 1794832557.7760262, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 352! "}
+{"t": 1794832557.9779685, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 352! "}
+{"t": 1794832558.0677276, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832558.269539, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 344! "}
+{"t": 1794832558.3710659, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 352! "}
+{"t": 1794832558.3990235, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832558.6001997, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832558.8820267, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 352! "}
+{"t": 1794832558.9734864, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 352! "}
+{"t": 1794832559.0374393, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832559.1540575, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832559.199552, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832559.4843278, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 352! "}
+{"t": 1794832559.584234, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 352! "}
+{"t": 1794832559.642454, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794832559.6545653, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832559.7984908, "node": "slam_toolbox", "text": "Message Filter dropping message: frame 'laser_raw' at time 1794832559.613 for reason 'discarding message because the queue is full'"}
+{"t": 1794832559.7995133, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794832560.2547016, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832560.6894858, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 352! "}
+{"t": 1794832560.753937, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832561.3546014, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832561.856181, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832562.3539917, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832562.9545681, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832563.4555652, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832567.057657, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794832572.8668687, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794832572.9683983, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794832578.2678885, "node": "controller_server", "text": "Reached the goal!"}
+{"t": 1794832578.29019, "node": "bt_navigator", "text": "Goal succeeded"}
+{"t": 1794832578.6654158, "node": "alinhador_passagem", "text": "GOAL FINAL: SUCESSO"}

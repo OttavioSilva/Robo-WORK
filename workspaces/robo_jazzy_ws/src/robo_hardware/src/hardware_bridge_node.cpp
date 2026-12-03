@@ -156,8 +156,19 @@ public:
     minimum_pwm_ = declare_parameter<int>("minimum_pwm", 150);
     minimum_rotation_pwm_ = declare_parameter<int>("minimum_rotation_pwm", 100);
     maximum_pwm_ = declare_parameter<int>("maximum_pwm", 215);
+    // GANHO_LATERAL (12/11): ganho de PWM por roda so no movimento lateral (1.0 = como antes)
+    lateral_wheel_gain_[0] = declare_parameter<double>("lateral_wheel_gain_fl", 1.0);
+    lateral_wheel_gain_[1] = declare_parameter<double>("lateral_wheel_gain_fr", 1.0);
+    lateral_wheel_gain_[2] = declare_parameter<double>("lateral_wheel_gain_rl", 1.0);
+    lateral_wheel_gain_[3] = declare_parameter<double>("lateral_wheel_gain_rr", 1.0);
+    for (const double g : lateral_wheel_gain_) {
+      if (!(g >= 0.5 && g <= 1.6)) {
+        throw std::invalid_argument("lateral_wheel_gain_* must be between 0.5 and 1.6");
+      }
+    }
     command_rate_hz_ = declare_parameter<double>("command_rate_hz", 20.0);
     command_timeout_s_ = declare_parameter<double>("command_timeout_s", 0.25);
+    rx_stall_reconnect_s_ = declare_parameter<double>("rx_stall_reconnect_s", 2.5);  // MEGA_RECONECTA (27/11)
     scan_frame_ = declare_parameter<std::string>("scan_frame", "laser_raw");
     scan_range_min_m_ = declare_parameter<double>("scan_range_min_m", 0.08);
     scan_range_max_m_ = declare_parameter<double>("scan_range_max_m", 6.0);
@@ -213,8 +224,10 @@ public:
         return update_heading_hold_parameters(parameters);
       });
 
+    // LIDAR_M2M2 (24/11): com o M2M2 a ponte m2m2_bridge publica scan_raw;
+    // o scan do Delta-2D (via Mega) vai para outro topico (scan_topic:=scan_raw_delta).
     scan_publisher_ = create_publisher<sensor_msgs::msg::LaserScan>(
-      "scan_raw", rclcpp::SensorDataQoS().keep_last(5));
+      declare_parameter<std::string>("scan_topic", "scan_raw"), rclcpp::SensorDataQoS().keep_last(5));
     imu_publisher_ = create_publisher<sensor_msgs::msg::Imu>(
       "imu/data", rclcpp::SensorDataQoS().keep_last(20));
     yaw_publisher_ = create_publisher<std_msgs::msg::Float64>(
@@ -376,6 +389,7 @@ private:
     double linear_deadband = heading_hold_linear_deadband_mps_;
     double angular_deadband = heading_hold_angular_deadband_rps_;
     double imu_timeout = heading_hold_imu_timeout_s_;
+    std::array<double, 4> lateral_gains = lateral_wheel_gain_;   // GANHO_LATERAL (12/11)
 
     rcl_interfaces::msg::SetParametersResult result;
     result.successful = false;
@@ -412,6 +426,19 @@ private:
           linear_deadband = parameter.as_double();
         } else if (name == "heading_hold_angular_deadband_rps") {
           angular_deadband = parameter.as_double();
+        } else if (name.rfind("lateral_wheel_gain_", 0) == 0) {   // GANHO_LATERAL (12/11)
+          const double g = parameter.as_double();
+          if (!(g >= 0.5 && g <= 1.6)) {
+            result.reason = "lateral_wheel_gain_* must be between 0.5 and 1.6";
+            return result;
+          }
+          const std::size_t i = name == "lateral_wheel_gain_fl" ? 0U : name == "lateral_wheel_gain_fr" ? 1U :
+            name == "lateral_wheel_gain_rl" ? 2U : name == "lateral_wheel_gain_rr" ? 3U : 4U;
+          if (i > 3U) {
+            result.reason = "unknown lateral wheel gain";
+            return result;
+          }
+          lateral_gains[i] = g;
         } else if (name == "heading_hold_imu_timeout_s") {
           imu_timeout = parameter.as_double();
         }
@@ -443,6 +470,7 @@ private:
     heading_hold_linear_deadband_mps_ = linear_deadband;
     heading_hold_angular_deadband_rps_ = angular_deadband;
     heading_hold_imu_timeout_s_ = imu_timeout;
+    lateral_wheel_gain_ = lateral_gains;   // GANHO_LATERAL (12/11)
     reset_heading_hold();
 
     result.successful = true;
@@ -556,6 +584,7 @@ private:
     pending_tx_offset_ = 0;
     have_latest_imu_ = false;
     reset_heading_hold();
+    rx_since_open_ = false;  // MEGA_RECONECTA
   }
 
   void handle_serial_error(const char * operation)
@@ -578,6 +607,23 @@ private:
       return;
     }
 
+    // MEGA_RECONECTA (27/11): serial aberta mas muda -> fecha e reabre (reabrir reseta o Mega)
+    rx_stall_reconnect_s_ = get_parameter("rx_stall_reconnect_s").as_double();
+    if (rx_stall_reconnect_s_ > 0.0) {
+      const auto agora = steady_clock_.now();
+      const double mudo = rx_since_open_ ? (agora - last_rx_time_).seconds() :
+        (agora - serial_open_time_).seconds() - 9.5;
+      if (mudo > rx_stall_reconnect_s_) {
+        ++mega_reconnects_;
+        RCLCPP_ERROR(
+          get_logger(), "MEGA_RECONECTA %d: serial sem RX ha %.1f s (%s): fecho e reabro %s",
+          mega_reconnects_, rx_since_open_ ? mudo : mudo + 9.5,
+          rx_since_open_ ? "parou no meio" : "nada desde que abri", serial_port_.c_str());
+        close_serial();
+        next_reconnect_time_ = agora + rclcpp::Duration::from_seconds(0.5);
+        return;
+      }
+    }
     pollfd descriptor{};
     descriptor.fd = serial_fd_;
     descriptor.events = POLLIN;
@@ -625,6 +671,12 @@ private:
         raw.data.assign(read_buffer.begin(), read_buffer.begin()+count);
         rx_publisher_->publish(raw);
         host_rx_bytes_ += static_cast<uint64_t>(count);
+        if (!rx_since_open_ && mega_reconnects_ > 0) {  // MEGA_RECONECTA
+          RCLCPP_WARN(get_logger(), "MEGA_RECONECTA %d: dados voltaram %.1f s depois de reabrir",
+            mega_reconnects_, (steady_clock_.now() - serial_open_time_).seconds());
+        }
+        last_rx_time_ = steady_clock_.now();  // MEGA_RECONECTA
+        rx_since_open_ = true;
         ++host_rx_reads_;
         for (ssize_t i = 0; i < count; ++i) {
           process_rx_byte(read_buffer[static_cast<std::size_t>(i)]);
@@ -1188,9 +1240,18 @@ private:
     const int effective_minimum_pwm =
       rotation_only ? minimum_rotation_pwm_ : minimum_pwm_;
 
+    // GANHO_LATERAL (12/11): peso do movimento lateral no comando (0 = frente/tras/giro/parado)
+    const double linear_sum = std::abs(commanded_vx_mps_) + std::abs(commanded_vy_mps_);
+    const double lateral_weight = linear_sum > 1e-9 ? std::abs(commanded_vy_mps_) / linear_sum : 0.0;
     std::array<int16_t, 4> pwm{{0, 0, 0, 0}};
     for (std::size_t index = 0; index < pwm.size(); ++index) {
       pwm[index] = wheel_speed_to_pwm(wheel_speed[index], effective_minimum_pwm);
+      const double gain = 1.0 + lateral_weight * (lateral_wheel_gain_[index] - 1.0);
+      if (pwm[index] != 0 && gain != 1.0) {
+        const long scaled = std::lround(std::abs(static_cast<double>(pwm[index])) * gain);
+        const long limited = std::clamp<long>(scaled, effective_minimum_pwm, maximum_pwm_);
+        pwm[index] = static_cast<int16_t>(pwm[index] < 0 ? -limited : limited);
+      }
     }
     return pwm;
   }
@@ -1397,6 +1458,7 @@ private:
   int minimum_pwm_{150};
   int minimum_rotation_pwm_{100};
   int maximum_pwm_{215};
+  std::array<double, 4> lateral_wheel_gain_{{1.0, 1.0, 1.0, 1.0}};   // GANHO_LATERAL (12/11): FL FR RL RR
   double command_rate_hz_{20.0};
   double command_timeout_s_{0.25};
   std::string scan_frame_{"laser_raw"};
@@ -1442,6 +1504,10 @@ private:
   rclcpp::Clock steady_clock_;
   rclcpp::Time next_reconnect_time_{0, 0, RCL_STEADY_TIME};
   rclcpp::Time serial_open_time_{0, 0, RCL_STEADY_TIME};
+  rclcpp::Time last_rx_time_{0, 0, RCL_STEADY_TIME};  // MEGA_RECONECTA
+  bool rx_since_open_{false};
+  double rx_stall_reconnect_s_{2.5};
+  int mega_reconnects_{0};
   rclcpp::Time serial_command_ready_time_{0, 0, RCL_STEADY_TIME};
 
   bool rx_saw_first_sof_{false};

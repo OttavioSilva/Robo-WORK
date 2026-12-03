@@ -1,0 +1,354 @@
+[
+ {
+  "cenario": "s01_oeste_sul",
+  "descricao": "corredor oeste: WS01 e WS02 colados na parede, volta pela quina do toco sul do START",
+  "rota": [
+   "WS01",
+   "WS02",
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "WS01",
+    "disse": "WS01 SUCESSO folga=10.5cm ang=+0.9 centro=-1.2cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 91.8,
+    "percurso_m": 5.87,
+    "folga_min_cena_cm": 3.3,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.0,
+    "erro_final_graus": 0.9,
+    "erro_amcl_max_cm": 29.2
+   },
+   {
+    "area": "WS02",
+    "disse": "WS02 SUCESSO folga=10.6cm ang=-0.5 centro=+0.7cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 45.3,
+    "percurso_m": 2.35,
+    "folga_min_cena_cm": 8.9,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.1,
+    "erro_final_graus": 0.6,
+    "erro_amcl_max_cm": 19.1
+   },
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ponto sem mesa)",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 76.3,
+    "percurso_m": 6.7,
+    "folga_min_cena_cm": 5.6,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 6.4,
+    "erro_final_graus": 140.7,
+    "erro_amcl_max_cm": 26.0
+   }
+  ],
+  "tempo_total_s": 213.4,
+  "destravar": 19,
+  "anti_ciscado": 4,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ },
+ {
+  "cenario": "s02_quina_norte",
+  "descricao": "WS07 e SH03 (shelf entre parede norte e toco de 0,98 m: quina apertada)",
+  "rota": [
+   "WS07",
+   "SH03",
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "WS07",
+    "disse": "WS07 SUCESSO folga=10.8cm ang=+0.5 centro=+1.8cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 79.9,
+    "percurso_m": 3.25,
+    "folga_min_cena_cm": 9.5,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.1,
+    "erro_final_graus": 0.4,
+    "erro_amcl_max_cm": 28.9
+   },
+   {
+    "area": "SH03",
+    "disse": "SH03 SUCESSO folga=10.6cm ang=-0.0 centro=+0.9cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 55.6,
+    "percurso_m": 3.44,
+    "folga_min_cena_cm": 5.6,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.4,
+    "erro_final_graus": 0.0,
+    "erro_amcl_max_cm": 12.7
+   },
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ponto sem mesa)",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 83.4,
+    "percurso_m": 5.07,
+    "folga_min_cena_cm": 6.9,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 8.3,
+    "erro_final_graus": 120.3,
+    "erro_amcl_max_cm": 7.3
+   }
+  ],
+  "tempo_total_s": 218.9,
+  "destravar": 40,
+  "anti_ciscado": 2,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ },
+ {
+  "cenario": "s03_mesa_central",
+  "descricao": "WS06 e WS05: contorna a ponta da parede do meio (x 1,36) e a mesa central",
+  "rota": [
+   "WS06",
+   "WS05",
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "WS06",
+    "disse": "WS06 SUCESSO folga=10.3cm ang=-0.0 centro=-1.3cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 46.5,
+    "percurso_m": 2.88,
+    "folga_min_cena_cm": 9.3,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.3,
+    "erro_final_graus": 0.1,
+    "erro_amcl_max_cm": 13.0
+   },
+   {
+    "area": "WS05",
+    "disse": "WS05 SUCESSO folga=10.0cm ang=-1.6 centro=-1.3cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 93.7,
+    "percurso_m": 5.16,
+    "folga_min_cena_cm": 6.7,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.2,
+    "erro_final_graus": 1.5,
+    "erro_amcl_max_cm": 51.7
+   },
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ponto sem mesa)",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 100.7,
+    "percurso_m": 4.97,
+    "folga_min_cena_cm": 6.2,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 25.5,
+    "erro_final_graus": 152.0,
+    "erro_amcl_max_cm": 35.3
+   }
+  ],
+  "tempo_total_s": 240.9,
+  "destravar": 28,
+  "anti_ciscado": 4,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ },
+ {
+  "cenario": "s04_precision",
+  "descricao": "PP02 e PP01: atravessa o vao do meio (1,36-5,64) e contorna a parede leste do meio",
+  "rota": [
+   "PP02",
+   "PP01",
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "PP02",
+    "disse": "PP02 SUCESSO folga=10.2cm ang=+0.8 centro=-0.9cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 42.3,
+    "percurso_m": 5.62,
+    "folga_min_cena_cm": 7.5,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.0,
+    "erro_final_graus": 0.8,
+    "erro_amcl_max_cm": 9.4
+   },
+   {
+    "area": "PP01",
+    "disse": "PP01 SUCESSO folga=10.4cm ang=+0.3 centro=+1.4cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 128.5,
+    "percurso_m": 5.41,
+    "folga_min_cena_cm": 4.9,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.7,
+    "erro_final_graus": 0.3,
+    "erro_amcl_max_cm": 32.1
+   },
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ponto sem mesa)",
+    "sucesso": true,
+    "colisao": true,
+    "visitas_obst": 0,
+    "tempo_s": 92.6,
+    "percurso_m": 6.92,
+    "folga_min_cena_cm": 0.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 7.6,
+    "erro_final_graus": 137.7,
+    "erro_amcl_max_cm": 41.7
+   }
+  ],
+  "tempo_total_s": 263.4,
+  "destravar": 17,
+  "anti_ciscado": 2,
+  "recuperacoes": 2,
+  "aborts": 1,
+  "passagem_impossivel": 0,
+  "reinsistir": 1,
+  "memoria_barreira": 1,
+  "ok": false
+ },
+ {
+  "cenario": "s05_diagonais",
+  "descricao": "SH04 e SH02 a 45 graus nos cantos leste: aproximacao diagonal",
+  "rota": [
+   "SH04",
+   "SH02",
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "SH04",
+    "disse": "SH04 SUCESSO folga=10.9cm ang=+0.1 centro=+1.4cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 243.7,
+    "percurso_m": 9.9,
+    "folga_min_cena_cm": 1.6,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.6,
+    "erro_final_graus": 0.1,
+    "erro_amcl_max_cm": 441.0
+   }
+  ],
+  "tempo_total_s": 243.7,
+  "destravar": 60,
+  "anti_ciscado": 7,
+  "recuperacoes": 2,
+  "aborts": 2,
+  "passagem_impossivel": 4,
+  "reinsistir": 3,
+  "memoria_barreira": 4,
+  "ok": false
+ },
+ {
+  "cenario": "s06_ilhas",
+  "descricao": "WS10/WS09 e WS04/WS03: dar a volta nas ilhas de mesa + parede",
+  "rota": [
+   "WS10",
+   "WS09",
+   "WS04",
+   "WS03",
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "WS10",
+    "disse": "WS10 SUCESSO folga=10.8cm ang=-0.1 centro=-0.4cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 75.0,
+    "percurso_m": 3.02,
+    "folga_min_cena_cm": 6.9,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.3,
+    "erro_final_graus": 0.0,
+    "erro_amcl_max_cm": 349.5
+   },
+   {
+    "area": "WS09",
+    "disse": "WS09 SUCESSO folga=9.8cm ang=+0.5 centro=+1.5cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 109.4,
+    "percurso_m": 4.89,
+    "folga_min_cena_cm": 6.8,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 1.5,
+    "erro_final_graus": 0.3,
+    "erro_amcl_max_cm": 35.0
+   },
+   {
+    "area": "WS04",
+    "disse": "SEM RESPOSTA (timeout 240 s)",
+    "sucesso": false,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 243.7,
+    "percurso_m": 9.15,
+    "folga_min_cena_cm": 3.8,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 43.7,
+    "erro_final_graus": 30.5,
+    "erro_amcl_max_cm": 31.3
+   }
+  ],
+  "tempo_total_s": 428.1,
+  "destravar": 80,
+  "anti_ciscado": 8,
+  "recuperacoes": 5,
+  "aborts": 1,
+  "passagem_impossivel": 0,
+  "reinsistir": 1,
+  "memoria_barreira": 1,
+  "ok": false
+ }
+]

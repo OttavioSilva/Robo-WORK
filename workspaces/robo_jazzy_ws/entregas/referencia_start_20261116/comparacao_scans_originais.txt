@@ -1,0 +1,4 @@
+raio-a-raio vs scan#1: n=109 mediana |dr|=0.307 m, dr mediano=-0.094
+inicio(1-23) n_ref=2668 | START salvo: med 0.199, <5cm 17% | SLAM: med 0.037, <5cm 68% | melhor: (-0.02, 0.28, -0.5 graus) med 0.010, <5cm 78%
+meio(280-296) n_ref=1825 | START salvo: med 0.176, <5cm 12% | SLAM: med 0.036, <5cm 66% | melhor: (-0.02, 0.25, 0.5 graus) med 0.011, <5cm 80%
+fim(950-978) n_ref=3430 | START salvo: med 0.160, <5cm 15% | SLAM: med 0.017, <5cm 82% | melhor: (-0.03, 0.27, -0.5 graus) med 0.007, <5cm 82%

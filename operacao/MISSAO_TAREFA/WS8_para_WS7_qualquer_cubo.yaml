@@ -1,0 +1,13 @@
+# Teste 28/11: pega um cubo (id 0 = qualquer numero) na WS8, deixa na WS7 e volta ao FINISH
+task_id: WS8_WS7
+name: Transporte de um cubo qualquer da WS8 para a WS7
+duration_min: 10
+active_service_areas: [WS_8, WS_7]
+objects:
+- {id: 0}
+start_state:
+  WS_8:
+    obj_ids: [0]
+finish_state:
+  WS_7:
+    obj_ids: [0]

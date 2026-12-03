@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "scans_antigos": 1456,
+    "NAV2_PRINCIPAL: goal terminou: status=6 codigo=105 motivo=": 2,
+    "passagem_confirmada_sem_transferencia": 37,
+    "decisoes_destravar": 16,
+    "NAV2_PRINCIPAL: goal terminou: status=6 codigo=208 motivo=": 7
+  },
+  "goals": {
+    "ec67c695-01ee-4663-99a6-339feb6eb63e": {
+      "sem_transferencia": 4
+    },
+    "1b155a5e-0093-46b8-aff5-9eaf93d29ce0": {
+      "sem_transferencia": 2
+    },
+    "8fb4b33b-6923-4dd0-ae79-adb448543fc4": {
+      "sem_transferencia": 18
+    },
+    "9df9b981-9f46-4757-832f-55f2cb5e7de1": {
+      "sem_transferencia": 2
+    },
+    "16a624e3-d81d-4387-a1d6-3e2d1e4e8b7f": {
+      "sem_transferencia": 11
+    }
+  },
+  "messages": 1952
+}

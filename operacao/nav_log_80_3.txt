@@ -1,0 +1,1259 @@
+[INFO] [launch]: All log files can be found below /home/marcos/.ros/log/2026-10-06-19-07-52-447642-marcos-ThinkPad-E14-Gen-2-36852
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [controller_server-1]: process started with pid [36856]
+[INFO] [planner_server-2]: process started with pid [36857]
+[INFO] [bt_navigator-3]: process started with pid [36858]
+[INFO] [behavior_server-4]: process started with pid [36859]
+[INFO] [lifecycle_manager-5]: process started with pid [36860]
+[bt_navigator-3] [INFO] [1791324472.542386942] [bt_navigator]: 
+[bt_navigator-3] 	bt_navigator lifecycle node launched. 
+[bt_navigator-3] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-3] [INFO] [1791324472.544525132] [bt_navigator]: Creating
+[behavior_server-4] [INFO] [1791324472.545246320] [behavior_server]: 
+[behavior_server-4] 	behavior_server lifecycle node launched. 
+[behavior_server-4] 	Waiting on external lifecycle transitions to activate
+[behavior_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-5] [INFO] [1791324472.545802281] [lifecycle_manager_navigation]: Creating
+[controller_server-1] [INFO] [1791324472.547149423] [controller_server]: 
+[controller_server-1] 	controller_server lifecycle node launched. 
+[controller_server-1] 	Waiting on external lifecycle transitions to activate
+[controller_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-5] [INFO] [1791324472.550090651] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[planner_server-2] [INFO] [1791324472.550861456] [planner_server]: 
+[planner_server-2] 	planner_server lifecycle node launched. 
+[planner_server-2] 	Waiting on external lifecycle transitions to activate
+[planner_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-1] [INFO] [1791324472.550943771] [controller_server]: Creating controller server
+[planner_server-2] [INFO] [1791324472.552071563] [planner_server]: Creating
+[controller_server-1] [INFO] [1791324472.556851177] [local_costmap.local_costmap]: 
+[controller_server-1] 	local_costmap lifecycle node launched. 
+[controller_server-1] 	Waiting on external lifecycle transitions to activate
+[controller_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-1] [INFO] [1791324472.557259429] [local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-5] [INFO] [1791324472.564153004] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-5] [INFO] [1791324472.564198975] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[planner_server-2] [INFO] [1791324472.566062944] [global_costmap.global_costmap]: 
+[planner_server-2] 	global_costmap lifecycle node launched. 
+[planner_server-2] 	Waiting on external lifecycle transitions to activate
+[planner_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-2] [INFO] [1791324472.566600506] [global_costmap.global_costmap]: Creating Costmap
+[controller_server-1] [INFO] [1791324472.751959670] [controller_server]: Configuring controller interface
+[controller_server-1] [INFO] [1791324472.751985738] [controller_server]: getting progress checker plugins..
+[controller_server-1] [INFO] [1791324472.752084082] [controller_server]: getting goal checker plugins..
+[controller_server-1] [INFO] [1791324472.752200166] [controller_server]: Controller frequency set to 10.0000Hz
+[controller_server-1] [INFO] [1791324472.752225727] [local_costmap.local_costmap]: Configuring
+[controller_server-1] [INFO] [1791324472.755250651] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-1] [INFO] [1791324472.757788521] [local_costmap.local_costmap]: Subscribed to Topics: scan_mark scan_clear
+[controller_server-1] [INFO] [1791324472.760412593] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-1] [INFO] [1791324472.760437710] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-1] [INFO] [1791324472.760843935] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-1] [INFO] [1791324472.770492892] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-1] [INFO] [1791324472.770628806] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-1] [INFO] [1791324472.770926830] [controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-1] [INFO] [1791324472.771149215] [controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-1] [INFO] [1791324472.771771085] [controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-1] [INFO] [1791324472.774007264] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-5] [INFO] [1791324472.776570486] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-2] [INFO] [1791324472.776678333] [planner_server]: Configuring
+[planner_server-2] [INFO] [1791324472.776699269] [global_costmap.global_costmap]: Configuring
+[planner_server-2] [INFO] [1791324472.780460240] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-2] [INFO] [1791324472.783117259] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-2] [INFO] [1791324472.783767554] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-2] [INFO] [1791324472.783785934] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-2] [INFO] [1791324472.784132607] [global_costmap.global_costmap]: Subscribed to Topics: scan_mark scan_clear
+[planner_server-2] [INFO] [1791324472.786668353] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-2] [INFO] [1791324472.786684847] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-2] [INFO] [1791324472.787020278] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-2] [INFO] [1791324472.794993085] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 110 X 46 at 0.050000 m/pix
+[planner_server-2] [INFO] [1791324472.795286137] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-2] [INFO] [1791324472.795333255] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-2] [INFO] [1791324472.795964217] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-5] [INFO] [1791324472.800795446] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-4] [INFO] [1791324472.800914281] [behavior_server]: Configuring
+[behavior_server-4] [INFO] [1791324472.802929768] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[behavior_server-4] [INFO] [1791324472.803555347] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[behavior_server-4] [INFO] [1791324472.804066715] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors::DriveOnHeading
+[behavior_server-4] [INFO] [1791324472.804553127] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[behavior_server-4] [INFO] [1791324472.808205897] [behavior_server]: Configuring spin
+[behavior_server-4] [INFO] [1791324472.810417026] [behavior_server]: Configuring backup
+[behavior_server-4] [INFO] [1791324472.812041059] [behavior_server]: Configuring drive_on_heading
+[behavior_server-4] [INFO] [1791324472.813953420] [behavior_server]: Configuring wait
+[lifecycle_manager-5] [INFO] [1791324472.816101152] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-3] [INFO] [1791324472.816245863] [bt_navigator]: Configuring
+[bt_navigator-3] [INFO] [1791324472.819255978] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[bt_navigator-3] [WARN] [1791324472.822204726] [bt_navigator]: Error_code parameters were not set. Using default values of: follow_path_error_code compute_path_error_code
+[bt_navigator-3] Make sure these match your BT and there are not other sources of error codes youreported to your application
+[bt_navigator-3] [INFO] [1791324472.858042576] [bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[lifecycle_manager-5] [INFO] [1791324472.867861459] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-1] [INFO] [1791324472.867993569] [controller_server]: Activating
+[controller_server-1] [INFO] [1791324472.868020690] [local_costmap.local_costmap]: Activating
+[controller_server-1] [INFO] [1791324472.868026429] [local_costmap.local_costmap]: Checking transform
+[controller_server-1] [INFO] [1791324472.868148905] [local_costmap.local_costmap]: start
+[controller_server-1] [INFO] [1791324473.118740794] [controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-1] [INFO] [1791324473.118777608] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-5] [INFO] [1791324473.220949999] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-5] [INFO] [1791324473.220975801] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-2] [INFO] [1791324473.221094273] [planner_server]: Activating
+[planner_server-2] [INFO] [1791324473.221119936] [global_costmap.global_costmap]: Activating
+[planner_server-2] [INFO] [1791324473.221125321] [global_costmap.global_costmap]: Checking transform
+[planner_server-2] [INFO] [1791324473.221177860] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 1791324473.211167 but the earliest data is at time 1791324473.396027, when looking up transform from frame [base_link] to frame [map]
+[planner_server-2] [INFO] [1791324473.721276509] [global_costmap.global_costmap]: start
+[planner_server-2] [INFO] [1791324474.221977078] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-2] [INFO] [1791324474.222390659] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-5] [INFO] [1791324474.323927357] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-5] [INFO] [1791324474.323955833] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-4] [INFO] [1791324474.324084019] [behavior_server]: Activating
+[behavior_server-4] [INFO] [1791324474.324101316] [behavior_server]: Activating spin
+[behavior_server-4] [INFO] [1791324474.324109396] [behavior_server]: Activating backup
+[behavior_server-4] [INFO] [1791324474.324115435] [behavior_server]: Activating drive_on_heading
+[behavior_server-4] [INFO] [1791324474.324121004] [behavior_server]: Activating wait
+[behavior_server-4] [INFO] [1791324474.324130714] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-5] [INFO] [1791324474.425740414] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-5] [INFO] [1791324474.425769825] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-3] [INFO] [1791324474.425912054] [bt_navigator]: Activating
+[bt_navigator-3] [INFO] [1791324474.447465225] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-5] [INFO] [1791324474.548913502] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-5] [INFO] [1791324474.548942174] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-5] [INFO] [1791324474.548951330] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[bt_navigator-3] [INFO] [1791324481.657825864] [bt_navigator]: Begin navigating from current location (0.00, 0.00) to (1.91, -0.03)
+[controller_server-1] [INFO] [1791324481.679567842] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1791324481.679727378] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once.
+[controller_server-1] [WARN] [1791324481.679743868] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[controller_server-1] [INFO] [1791324482.779906249] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324483.780033134] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324484.779974441] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324485.779922014] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791324486.221414686] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 116 X 49 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791324486.880008203] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324487.879925519] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791324488.221409663] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 147 X 68 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791324488.879925566] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324489.979905306] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791324490.221401179] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 166 X 82 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791324490.979941442] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324491.979921629] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791324492.221406219] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 167 X 133 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791324492.979901996] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324494.079922554] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791324494.221403470] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 167 X 187 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791324495.079937846] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324496.079919585] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324497.179953792] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324498.179925099] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324499.179925847] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324500.179934857] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791324500.221412374] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 173 X 193 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791324501.279900625] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791324502.221410600] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 173 X 202 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791324502.279940990] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324503.279905082] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791324504.221408322] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 173 X 206 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791324504.279923499] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791324505.080029549] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324505.180021959] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324505.280003397] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [INFO] [1791324505.379936300] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791324505.380133571] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324505.480017159] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324505.579983296] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324505.680007078] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324505.780019926] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324505.880012183] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324506.180029995] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324506.280016048] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [INFO] [1791324506.379941822] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791324506.580005154] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324506.679994573] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324506.780020691] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324506.879986577] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324506.980022956] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324507.079994097] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324507.180014362] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324507.280008474] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [INFO] [1791324507.379923078] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791324507.380088443] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324507.480010740] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [ERROR] [1791324507.480068020] [controller_server]: Controller patience exceeded
+[controller_server-1] [WARN] [1791324507.480107331] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1791324507.498308040] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-1] [INFO] [1791324507.498731726] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1791324507.668942995] [controller_server]: Control loop missed its desired rate of 10.0000 Hz. Current loop rate is 5.8763 Hz.
+[controller_server-1] [INFO] [1791324508.369060242] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324509.269123412] [controller_server]: Reached the goal!
+[bt_navigator-3] [INFO] [1791324509.298081358] [bt_navigator]: Goal succeeded
+[bt_navigator-3] [INFO] [1791324514.306494729] [bt_navigator]: Begin navigating from current location (1.88, 0.00) to (2.30, 1.51)
+[controller_server-1] [INFO] [1791324514.327481176] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791324515.427629772] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324516.427622425] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324517.427625482] [controller_server]: Passing new path to controller.
+[controller_server-1] 1791324518.269113 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324518.319742 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324518.319748 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324518.319750 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324518.319751 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[lifecycle_manager-5] 1791324518.320956 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.320965 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.320966 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.320968 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[planner_server-2] 1791324518.323288 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[planner_server-2] 1791324518.323296 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[planner_server-2] 1791324518.323297 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[planner_server-2] 1791324518.323299 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.323953 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.323956 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.323958 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.323959 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[behavior_server-4] 1791324518.325127 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[behavior_server-4] 1791324518.325136 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[behavior_server-4] 1791324518.325138 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[behavior_server-4] 1791324518.325139 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.325734 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.325737 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.325738 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.325740 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[controller_server-1] 1791324518.327981 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324518.327996 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7411 failed with retcode -1
+[bt_navigator-3] 1791324518.348284 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[bt_navigator-3] 1791324518.348298 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[bt_navigator-3] 1791324518.348300 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[bt_navigator-3] 1791324518.348302 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.348900 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.348905 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.348907 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.348908 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[controller_server-1] 1791324518.369155 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324518.419713 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324518.419719 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324518.419721 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324518.419722 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[lifecycle_manager-5] 1791324518.420924 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.420929 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.420931 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.420932 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[planner_server-2] 1791324518.423242 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[planner_server-2] 1791324518.423247 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[planner_server-2] 1791324518.423249 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[planner_server-2] 1791324518.423250 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.423974 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.423979 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.423980 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.423982 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[behavior_server-4] 1791324518.425335 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[behavior_server-4] 1791324518.425354 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[behavior_server-4] 1791324518.425356 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[behavior_server-4] 1791324518.425359 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[behavior_server-4] 1791324518.425422 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[behavior_server-4] 1791324518.425428 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[behavior_server-4] 1791324518.425430 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[behavior_server-4] 1791324518.425431 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.425914 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.425921 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.425925 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.425928 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[bt_navigator-3] 1791324518.427134 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324518.427857 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324518.427877 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7411 failed with retcode -1
+[bt_navigator-3] [WARN] [1791324518.447860224] [bt_navigator_navigate_to_pose_rclcpp_node]: Timed out while waiting for action server to acknowledge goal request for compute_path_to_pose
+[bt_navigator-3] 1791324518.447979 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[bt_navigator-3] 1791324518.448231 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[bt_navigator-3] 1791324518.448234 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[bt_navigator-3] 1791324518.448235 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[bt_navigator-3] 1791324518.448236 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.448960 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.448967 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.448968 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.448970 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[bt_navigator-3] [ERROR] [1791324518.468094316] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to cancel action server for follow_path
+[controller_server-1] 1791324518.468835 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[bt_navigator-3] [ERROR] [1791324518.488239731] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-3] [WARN] [1791324518.488349376] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[bt_navigator-3] [ERROR] [1791324518.488391545] [bt_navigator]: Goal failed
+[controller_server-1] 1791324518.519746 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324518.519752 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324518.519753 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324518.519755 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[lifecycle_manager-5] 1791324518.521006 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.521028 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.521031 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.521033 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[planner_server-2] 1791324518.523357 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[planner_server-2] 1791324518.523363 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[planner_server-2] 1791324518.523364 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[planner_server-2] 1791324518.523366 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.523955 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.523959 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.523960 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.523962 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[behavior_server-4] 1791324518.525443 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[behavior_server-4] 1791324518.525461 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[behavior_server-4] 1791324518.525463 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[behavior_server-4] 1791324518.525466 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.525782 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.525785 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.525787 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.525790 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[bt_navigator-3] 1791324518.527197 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324518.527846 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324518.527858 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7411 failed with retcode -1
+[bt_navigator-3] 1791324518.545165 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7438 failed with retcode -1
+[planner_server-2] 1791324518.547245 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7438 failed with retcode -1
+[controller_server-1] [INFO] [1791324518.547348473] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser' at time 1791324518.246 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-2] [INFO] [1791324518.547357956] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser' at time 1791324518.246 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[behavior_server-4] 1791324518.547655 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7438 failed with retcode -1
+[bt_navigator-3] 1791324518.548086 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[bt_navigator-3] 1791324518.548234 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[bt_navigator-3] 1791324518.548236 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[bt_navigator-3] 1791324518.548237 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[bt_navigator-3] 1791324518.548239 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.548929 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.548934 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.548935 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.548937 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.552454 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7438 failed with retcode -1
+[controller_server-1] 1791324518.569365 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324518.619746 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324518.619753 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324518.619754 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324518.619756 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[lifecycle_manager-5] 1791324518.620951 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.620956 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.620958 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.620959 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[planner_server-2] 1791324518.623240 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[planner_server-2] 1791324518.623245 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[planner_server-2] 1791324518.623246 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[planner_server-2] 1791324518.623248 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.623976 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.623981 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.623983 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.623985 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[behavior_server-4] 1791324518.625404 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[behavior_server-4] 1791324518.625423 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[behavior_server-4] 1791324518.625426 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[behavior_server-4] 1791324518.625428 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.625799 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.625807 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.625809 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.625810 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[bt_navigator-3] 1791324518.627300 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324518.627824 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324518.627835 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7411 failed with retcode -1
+[bt_navigator-3] 1791324518.648185 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[bt_navigator-3] 1791324518.648376 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[bt_navigator-3] 1791324518.648380 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[bt_navigator-3] 1791324518.648382 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[bt_navigator-3] 1791324518.648383 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.648892 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.648896 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.648898 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.648899 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[controller_server-1] 1791324518.668787 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324518.668841 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[controller_server-1] 1791324518.668844 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[controller_server-1] 1791324518.668883 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324518.668885 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324518.719750 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324518.719756 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324518.719757 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324518.719759 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[lifecycle_manager-5] 1791324518.720963 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.720968 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.720969 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.720971 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[planner_server-2] 1791324518.722241 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[planner_server-2] 1791324518.722247 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[planner_server-2] 1791324518.722250 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[planner_server-2] 1791324518.723271 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[planner_server-2] 1791324518.723275 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[planner_server-2] 1791324518.723277 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[planner_server-2] 1791324518.723279 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.723943 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.723947 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.723949 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.723951 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[behavior_server-4] 1791324518.725424 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[behavior_server-4] 1791324518.725440 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[behavior_server-4] 1791324518.725442 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[behavior_server-4] 1791324518.725443 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.726014 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.726030 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.726034 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.726038 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[bt_navigator-3] 1791324518.727313 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324518.727824 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324518.727835 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7411 failed with retcode -1
+[bt_navigator-3] 1791324518.748293 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[bt_navigator-3] 1791324518.748436 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[bt_navigator-3] 1791324518.748441 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[bt_navigator-3] 1791324518.748442 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[bt_navigator-3] 1791324518.748443 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.748897 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.748902 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.748903 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.748905 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[controller_server-1] 1791324518.768949 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[controller_server-1] 1791324518.768955 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324518.769467 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324518.819746 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324518.819752 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324518.819754 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324518.819755 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[lifecycle_manager-5] 1791324518.820939 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.820945 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.820947 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.820949 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[planner_server-2] 1791324518.822301 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[planner_server-2] 1791324518.823261 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[planner_server-2] 1791324518.823264 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[planner_server-2] 1791324518.823266 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[planner_server-2] 1791324518.823267 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.823972 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.823976 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.823978 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.823979 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[behavior_server-4] 1791324518.825104 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[behavior_server-4] 1791324518.825107 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[behavior_server-4] 1791324518.825109 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[behavior_server-4] 1791324518.825110 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.825740 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.825743 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.825744 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.825746 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[bt_navigator-3] 1791324518.827369 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324518.827824 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324518.827836 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7411 failed with retcode -1
+[bt_navigator-3] 1791324518.848275 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[bt_navigator-3] 1791324518.848282 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[bt_navigator-3] 1791324518.848284 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[bt_navigator-3] 1791324518.848285 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[bt_navigator-3] 1791324518.848329 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.848896 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.848900 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.848901 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.848903 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[controller_server-1] 1791324518.868965 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324518.869027 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[controller_server-1] 1791324518.869030 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324518.919713 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324518.919717 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324518.919719 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324518.919720 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[lifecycle_manager-5] 1791324518.920969 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.920973 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.920974 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.920976 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[planner_server-2] 1791324518.922358 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[planner_server-2] 1791324518.923263 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[planner_server-2] 1791324518.923266 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[planner_server-2] 1791324518.923268 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[planner_server-2] 1791324518.923270 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.923953 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.923958 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.923960 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.923963 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[behavior_server-4] 1791324518.925400 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[behavior_server-4] 1791324518.925421 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[behavior_server-4] 1791324518.925423 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[behavior_server-4] 1791324518.925424 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.925778 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.925786 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.925787 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.925790 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[bt_navigator-3] 1791324518.927450 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324518.927994 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324518.928010 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7411 failed with retcode -1
+[bt_navigator-3] 1791324518.948310 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[bt_navigator-3] 1791324518.948318 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[bt_navigator-3] 1791324518.948320 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[bt_navigator-3] 1791324518.948321 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[bt_navigator-3] 1791324518.948390 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324518.948916 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324518.948920 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324518.948922 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324518.948923 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[controller_server-1] 1791324518.969169 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[controller_server-1] 1791324518.969188 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324518.969591 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.019718 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324519.019724 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324519.019726 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.019727 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[lifecycle_manager-5] 1791324519.020929 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.020933 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.020935 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.020936 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[planner_server-2] 1791324519.022416 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[planner_server-2] 1791324519.023382 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[planner_server-2] 1791324519.023389 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[planner_server-2] 1791324519.023391 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[planner_server-2] 1791324519.023392 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.023977 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.023981 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.023983 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.023984 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[behavior_server-4] 1791324519.025446 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[behavior_server-4] 1791324519.025463 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[behavior_server-4] 1791324519.025464 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[behavior_server-4] 1791324519.025466 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.025737 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.025743 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.025745 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.025747 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[bt_navigator-3] 1791324519.027534 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324519.027900 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324519.027913 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7411 failed with retcode -1
+[bt_navigator-3] 1791324519.048404 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[bt_navigator-3] 1791324519.048413 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[bt_navigator-3] 1791324519.048415 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[bt_navigator-3] 1791324519.048416 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[bt_navigator-3] 1791324519.048469 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.048896 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.048900 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.048902 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.048903 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[controller_server-1] 1791324519.068955 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.069230 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[controller_server-1] 1791324519.069236 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.119719 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324519.119725 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324519.119727 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.119729 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[lifecycle_manager-5] 1791324519.120946 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.120950 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.120952 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.120953 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[planner_server-2] 1791324519.122475 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[planner_server-2] 1791324519.123266 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[planner_server-2] 1791324519.123271 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[planner_server-2] 1791324519.123272 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[planner_server-2] 1791324519.123274 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.123967 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.123970 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.123972 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.123973 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[behavior_server-4] 1791324519.125384 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[behavior_server-4] 1791324519.125402 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[behavior_server-4] 1791324519.125403 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[behavior_server-4] 1791324519.125405 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.125746 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.125751 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.125752 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.125754 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[controller_server-1] 1791324519.127905 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324519.127920 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7411 failed with retcode -1
+[bt_navigator-3] 1791324519.148310 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[bt_navigator-3] 1791324519.148317 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[bt_navigator-3] 1791324519.148319 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[bt_navigator-3] 1791324519.148320 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.148934 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.148941 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.148944 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.148946 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[controller_server-1] 1791324519.169270 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[controller_server-1] 1791324519.169277 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.169695 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.219714 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324519.219719 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324519.219721 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.219722 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[lifecycle_manager-5] 1791324519.220962 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.220967 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.220968 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.220970 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[planner_server-2] 1791324519.222571 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[planner_server-2] 1791324519.223254 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[planner_server-2] 1791324519.223257 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[planner_server-2] 1791324519.223259 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[planner_server-2] 1791324519.223261 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.223995 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.224003 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.224006 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.224009 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[behavior_server-4] 1791324519.225503 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[behavior_server-4] 1791324519.225526 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[behavior_server-4] 1791324519.225529 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[behavior_server-4] 1791324519.225534 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.225830 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.225836 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.225839 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.225842 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[bt_navigator-3] 1791324519.227591 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324519.227938 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324519.227960 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7411 failed with retcode -1
+[bt_navigator-3] 1791324519.248419 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[bt_navigator-3] 1791324519.248429 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[bt_navigator-3] 1791324519.248430 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[bt_navigator-3] 1791324519.248432 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[bt_navigator-3] 1791324519.248521 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.248908 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.248914 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.248917 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.248919 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[controller_server-1] 1791324519.268889 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.268965 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[controller_server-1] 1791324519.268969 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[controller_server-1] 1791324519.269046 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.269050 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.319737 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324519.319746 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324519.319749 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.319751 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[lifecycle_manager-5] 1791324519.320946 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.320953 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.320956 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.320958 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[planner_server-2] 1791324519.322655 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[planner_server-2] 1791324519.323276 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[planner_server-2] 1791324519.323283 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[planner_server-2] 1791324519.323285 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[planner_server-2] 1791324519.323287 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.323996 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.324003 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.324005 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.324007 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[behavior_server-4] 1791324519.325439 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[behavior_server-4] 1791324519.325455 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[behavior_server-4] 1791324519.325457 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[behavior_server-4] 1791324519.325459 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.325766 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.325770 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.325773 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.325776 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[controller_server-1] 1791324519.327848 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324519.327863 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7411 failed with retcode -1
+[bt_navigator-3] 1791324519.348265 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[bt_navigator-3] 1791324519.348272 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[bt_navigator-3] 1791324519.348274 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[bt_navigator-3] 1791324519.348275 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.348899 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.348904 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.348905 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.348907 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[controller_server-1] 1791324519.369641 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[controller_server-1] 1791324519.369660 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.369818 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.419757 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324519.419764 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324519.419765 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.419767 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[lifecycle_manager-5] 1791324519.420953 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.420957 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.420959 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.420960 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[planner_server-2] 1791324519.423276 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[planner_server-2] 1791324519.423280 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[planner_server-2] 1791324519.423282 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[planner_server-2] 1791324519.423284 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.423937 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.423940 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.423942 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.423944 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[behavior_server-4] 1791324519.425506 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[behavior_server-4] 1791324519.425528 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[behavior_server-4] 1791324519.425529 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[behavior_server-4] 1791324519.425531 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.425820 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.425828 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.425831 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.425835 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[bt_navigator-3] 1791324519.427645 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324519.427968 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324519.427988 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7411 failed with retcode -1
+[bt_navigator-3] 1791324519.448376 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[bt_navigator-3] 1791324519.448386 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[bt_navigator-3] 1791324519.448389 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[bt_navigator-3] 1791324519.448391 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[bt_navigator-3] 1791324519.448585 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.448912 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.448918 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.448921 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.448923 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[controller_server-1] 1791324519.468892 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.469558 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[controller_server-1] 1791324519.469562 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.519728 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324519.519734 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324519.519736 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.519738 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[lifecycle_manager-5] 1791324519.520939 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.520944 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.520947 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.520949 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[planner_server-2] 1791324519.522749 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[planner_server-2] 1791324519.523247 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[planner_server-2] 1791324519.523254 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[planner_server-2] 1791324519.523256 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[planner_server-2] 1791324519.523257 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.523967 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.523973 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.523974 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.523976 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[behavior_server-4] 1791324519.525429 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[behavior_server-4] 1791324519.525448 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[behavior_server-4] 1791324519.525449 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[behavior_server-4] 1791324519.525450 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.525769 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.525774 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.525776 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.525778 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[controller_server-1] 1791324519.527833 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324519.527844 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7411 failed with retcode -1
+[bt_navigator-3] 1791324519.548304 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[bt_navigator-3] 1791324519.548311 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[bt_navigator-3] 1791324519.548312 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[bt_navigator-3] 1791324519.548314 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.548893 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.548899 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.548901 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.548902 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[controller_server-1] 1791324519.569740 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[controller_server-1] 1791324519.569750 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.569920 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.619753 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324519.619761 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324519.619764 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.619767 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[lifecycle_manager-5] 1791324519.620933 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.620938 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.620940 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.620941 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[planner_server-2] 1791324519.623287 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[planner_server-2] 1791324519.623292 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[planner_server-2] 1791324519.623293 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[planner_server-2] 1791324519.623295 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.623956 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.623959 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.623960 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.623962 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[behavior_server-4] 1791324519.625107 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[behavior_server-4] 1791324519.625111 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[behavior_server-4] 1791324519.625113 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[behavior_server-4] 1791324519.625114 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.625763 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.625768 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.625769 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.625771 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[controller_server-1] 1791324519.628379 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324519.628446 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7411 failed with retcode -1
+[planner_server-2] 1791324519.646269 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7439 failed with retcode -1
+[controller_server-1] 1791324519.646323 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7439 failed with retcode -1
+[bt_navigator-3] 1791324519.646352 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7439 failed with retcode -1
+[behavior_server-4] 1791324519.646357 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7439 failed with retcode -1
+[lifecycle_manager-5] 1791324519.646404 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7439 failed with retcode -1
+[bt_navigator-3] 1791324519.648309 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[bt_navigator-3] 1791324519.648313 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[bt_navigator-3] 1791324519.648315 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[bt_navigator-3] 1791324519.648316 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.648951 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.648956 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.648957 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.648959 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[controller_server-1] 1791324519.668903 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.669803 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[controller_server-1] 1791324519.669816 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.719739 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[controller_server-1] 1791324519.719746 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324519.719749 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[controller_server-1] 1791324519.719751 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[lifecycle_manager-5] 1791324519.720929 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.720933 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.720934 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.720936 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[planner_server-2] 1791324519.722846 [0]        tev: ddsi_udp_conn_write to udp/10.24.12.99:7417 failed with retcode -1
+[planner_server-2] 1791324519.723236 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[planner_server-2] 1791324519.723240 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[planner_server-2] 1791324519.723242 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[planner_server-2] 1791324519.723243 [0] planner_se: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.723958 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.723961 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.723963 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.723964 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[behavior_server-4] 1791324519.725462 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[behavior_server-4] 1791324519.725481 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[behavior_server-4] 1791324519.725482 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[behavior_server-4] 1791324519.725483 [0] behavior_s: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.725778 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.725788 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.725792 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.725796 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[controller_server-1] 1791324519.727878 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[controller_server-1] 1791324519.727892 [0] controller: ddsi_udp_conn_write to udp/10.24.12.99:7411 failed with retcode -1
+[bt_navigator-3] 1791324519.748327 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[bt_navigator-3] 1791324519.748337 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[bt_navigator-3] 1791324519.748338 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7433 failed with retcode -1
+[bt_navigator-3] 1791324519.748340 [0] bt_navigat: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[lifecycle_manager-5] 1791324519.748943 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7427 failed with retcode -1
+[lifecycle_manager-5] 1791324519.748950 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7429 failed with retcode -1
+[lifecycle_manager-5] 1791324519.748951 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7431 failed with retcode -1
+[lifecycle_manager-5] 1791324519.748953 [0] lifecycle_: ddsi_udp_conn_write to udp/10.24.12.99:7435 failed with retcode -1
+[controller_server-1] [INFO] [1791324519.927618466] [controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-1] [INFO] [1791324519.927645723] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[planner_server-2] [INFO] [1791324520.221423242] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 173 X 211 at 0.050000 m/pix
+[bt_navigator-3] [INFO] [1791324542.618125823] [bt_navigator]: Begin navigating from current location (2.05, 0.13) to (2.26, 1.22)
+[controller_server-1] [INFO] [1791324542.648662963] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791324543.748779288] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324544.748781872] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324545.748802214] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791324546.221628899] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 173 X 212 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791324546.748728663] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324547.848801949] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791324548.221636411] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 190 X 219 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791324548.848777447] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324549.848781654] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324550.948806549] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324551.948798986] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324552.948800464] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324553.948777972] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791324554.221538237] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 221 X 219 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791324555.048778613] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324556.048778955] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324556.148877914] [controller_server]: Reached the goal!
+[bt_navigator-3] [INFO] [1791324556.178322421] [bt_navigator]: Goal succeeded
+[bt_navigator-3] [INFO] [1791324564.899873349] [bt_navigator]: Begin navigating from current location (2.29, 1.26) to (2.25, 1.92)
+[controller_server-1] [INFO] [1791324564.921627930] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791324566.021867349] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791324566.221408827] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 222 X 219 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791324567.021864478] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324568.021875613] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324569.121874419] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324570.121874564] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324571.121883000] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324572.121807870] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324572.321983879] [controller_server]: Reached the goal!
+[bt_navigator-3] [INFO] [1791324572.350062966] [bt_navigator]: Goal succeeded
+[planner_server-2] [INFO] [1791324574.221415703] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 222 X 221 at 0.050000 m/pix
+[bt_navigator-3] [INFO] [1791324578.682268960] [bt_navigator]: Begin navigating from current location (2.23, 1.86) to (2.34, 3.62)
+[controller_server-1] [INFO] [1791324578.703784786] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791324579.803947792] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324580.803898681] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324581.803958734] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791324582.604106954] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324582.704086493] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [INFO] [1791324582.903922970] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324583.903922910] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324584.904025202] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324585.903897663] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324587.003977213] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791324587.804124857] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324587.904109755] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [INFO] [1791324588.003938437] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791324588.004184305] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324588.504080741] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324588.604055965] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324588.704106193] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324588.804079206] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324588.904158339] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [INFO] [1791324589.003923742] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791324589.004147067] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324589.104086369] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324589.204078075] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324589.304078956] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791324589.404095221] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [ERROR] [1791324589.404126984] [controller_server]: Controller patience exceeded
+[controller_server-1] [WARN] [1791324589.404187431] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1791324589.422600040] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-1] [INFO] [1791324589.422933489] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791324590.023079579] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324591.023036336] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324592.123062534] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324593.123080850] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324594.123077054] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324595.223047968] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324596.223077608] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324597.223061874] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324598.223037227] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324599.323044787] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324599.923178383] [controller_server]: Reached the goal!
+[bt_navigator-3] [INFO] [1791324599.952425234] [bt_navigator]: Goal succeeded
+[bt_navigator-3] [INFO] [1791324607.790684630] [bt_navigator]: Begin navigating from current location (2.33, 3.61) to (2.01, 4.39)
+[controller_server-1] [INFO] [1791324607.811350607] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791324608.911526532] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324609.911481244] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324610.911480540] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324612.011482248] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324613.011503927] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324614.011521958] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324615.011503344] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324616.011477203] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324617.111479584] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324618.111480854] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324619.111490159] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324620.211498978] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324621.211486445] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324622.211484734] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324622.611588476] [controller_server]: Reached the goal!
+[bt_navigator-3] [INFO] [1791324622.640886271] [bt_navigator]: Goal succeeded
+[bt_navigator-3] [INFO] [1791324629.602347032] [bt_navigator]: Begin navigating from current location (1.99, 4.35) to (0.74, -0.01)
+[controller_server-1] [INFO] [1791324629.622985729] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791324630.723129916] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324631.723144555] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324632.723127633] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324633.823146040] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324634.823147717] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324635.823101528] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324636.823134431] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324637.923157499] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324638.923137090] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324639.923139898] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324640.923113962] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324642.023104840] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324643.023102149] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324644.023116238] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324645.023143021] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324646.123139316] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324647.123126660] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324648.123141867] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324649.123108829] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324650.223140404] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324651.223138294] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324652.223130714] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324653.223135730] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324654.323101555] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324655.323104046] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324656.323129422] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324657.323127484] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324658.423139653] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324659.423143355] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324660.423127357] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324661.423120342] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324662.523144896] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324663.523127332] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324664.523124918] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324665.623130314] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324666.623152735] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324667.623140150] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324668.623063138] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324669.723142124] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324670.723123205] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324671.723102832] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324672.823123983] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324673.823141214] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324674.823129049] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324675.823124819] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324676.923122099] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324677.923115629] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324678.923112022] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324680.023125057] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791324680.221413643] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 222 X 221 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791324681.023120531] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324682.023118753] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324683.023095720] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324684.123219093] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791324684.221417375] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 224 X 221 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791324685.123227538] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324686.123164114] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791324686.221403568] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 225 X 221 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791324687.223109307] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324688.223151672] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324689.223205596] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324690.223105167] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324691.323137900] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324692.323211542] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324693.323157361] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324694.423129291] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324695.423169809] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324696.423204786] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324697.423139932] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324698.523072498] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324699.523106053] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324700.523173927] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324701.523119735] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324702.623146289] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324703.623215739] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324703.723532019] [controller_server]: Reached the goal!
+[bt_navigator-3] [INFO] [1791324703.752499103] [bt_navigator]: Goal succeeded
+[bt_navigator-3] [INFO] [1791324816.444035921] [bt_navigator]: Begin navigating from current location (0.70, 0.03) to (2.19, 4.30)
+[controller_server-1] [INFO] [1791324816.464758623] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791324817.564931706] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324818.564920500] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324819.564931054] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324820.664914666] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324821.664930834] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324822.664932909] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324823.664928013] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324824.764931802] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324825.764928970] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324826.764930354] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324827.764889591] [controller_server]: Passing new path to controller.
+[planner_server-2] [WARN] [1791324828.778003024] [planner_server]: GridBased plugin failed to plan from (0.67, -0.02) to (2.19, 4.30): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324828.778035925] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-2] [INFO] [1791324828.794736033] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-2] [WARN] [1791324829.227383039] [planner_server]: GridBased plugin failed to plan from (0.73, -0.04) to (2.19, 4.30): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324829.227421912] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1791324829.264931538] [controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-1] [INFO] [1791324829.264957095] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1791324829.265158980] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-2] [INFO] [1791324829.265465164] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-2] [WARN] [1791324829.727546455] [planner_server]: GridBased plugin failed to plan from (0.76, -0.04) to (2.19, 4.30): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324829.727584343] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-2] [INFO] [1791324829.746464408] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-2] [WARN] [1791324830.228127766] [planner_server]: GridBased plugin failed to plan from (0.76, -0.05) to (2.19, 4.30): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324830.228163591] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-4] [INFO] [1791324830.246892878] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1791324830.247017033] [behavior_server]: Turning 1.57 for spin behavior.
+[behavior_server-4] [INFO] [1791324836.447214575] [behavior_server]: spin completed successfully
+[controller_server-1] [INFO] [1791324836.486881309] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791324837.587123481] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324838.587005194] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324839.587008725] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324840.687047051] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324841.687036587] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324842.687041047] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324843.687033447] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324844.787023543] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324845.787028195] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324846.787035632] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324847.787040050] [controller_server]: Passing new path to controller.
+[planner_server-2] [WARN] [1791324848.788603627] [planner_server]: GridBased plugin failed to plan from (1.30, -0.12) to (2.19, 4.30): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324848.788633326] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-2] [INFO] [1791324848.796687773] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-2] [WARN] [1791324849.229377557] [planner_server]: GridBased plugin failed to plan from (1.32, -0.13) to (2.19, 4.30): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324849.229421849] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[bt_navigator-3] [ERROR] [1791324849.266732394] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[behavior_server-4] [INFO] [1791324849.267048803] [behavior_server]: Running wait
+[controller_server-1] [INFO] [1791324849.287007145] [controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-1] [INFO] [1791324849.287038457] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[behavior_server-4] [INFO] [1791324854.267237947] [behavior_server]: wait completed successfully
+[planner_server-2] [WARN] [1791324854.269754111] [planner_server]: GridBased plugin failed to plan from (1.41, -0.14) to (2.19, 4.30): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324854.269792513] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-2] [INFO] [1791324854.287615035] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-2] [WARN] [1791324854.729818185] [planner_server]: GridBased plugin failed to plan from (1.40, -0.14) to (2.19, 4.30): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324854.729869670] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-4] [INFO] [1791324854.747719787] [behavior_server]: Running backup
+[behavior_server-4] [INFO] [1791324861.947947700] [behavior_server]: backup completed successfully
+[planner_server-2] [WARN] [1791324861.969499974] [planner_server]: GridBased plugin failed to plan from (1.11, -0.07) to (2.19, 4.30): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324861.969542563] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-2] [INFO] [1791324861.988336745] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[controller_server-1] [INFO] [1791324862.247981798] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791324863.348136108] [controller_server]: Passing new path to controller.
+[planner_server-2] [WARN] [1791324864.290244185] [planner_server]: GridBased plugin failed to plan from (1.24, -0.12) to (2.19, 4.30): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324864.290285209] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-2] [INFO] [1791324864.307453605] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[controller_server-1] [INFO] [1791324864.748120964] [controller_server]: Passing new path to controller.
+[planner_server-2] [WARN] [1791324865.758964786] [planner_server]: GridBased plugin failed to plan from (1.38, -0.15) to (2.19, 4.30): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324865.759007667] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-2] [INFO] [1791324865.777626319] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-2] [WARN] [1791324866.229587640] [planner_server]: GridBased plugin failed to plan from (1.40, -0.15) to (2.19, 4.30): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324866.229635331] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1791324866.248157776] [controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-1] [INFO] [1791324866.248207760] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1791324866.248354383] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-2] [INFO] [1791324866.248617751] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-2] [WARN] [1791324866.730767113] [planner_server]: GridBased plugin failed to plan from (1.44, -0.15) to (2.19, 4.30): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324866.730802704] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-2] [INFO] [1791324866.747644292] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-2] [WARN] [1791324867.229336082] [planner_server]: GridBased plugin failed to plan from (1.43, -0.15) to (2.19, 4.30): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324867.229375361] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-4] [INFO] [1791324867.247736473] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1791324867.247785370] [behavior_server]: Turning 1.57 for spin behavior.
+[behavior_server-4] [INFO] [1791324873.547958238] [behavior_server]: spin completed successfully
+[planner_server-2] [WARN] [1791324873.570798798] [planner_server]: GridBased plugin failed to plan from (1.53, -0.11) to (2.19, 4.30): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324873.570997182] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-2] [INFO] [1791324873.587720589] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-2] [WARN] [1791324873.729566190] [planner_server]: GridBased plugin failed to plan from (1.47, -0.10) to (2.19, 4.30): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324873.729603404] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[bt_navigator-3] [WARN] [1791324873.757340834] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[bt_navigator-3] [ERROR] [1791324873.757396764] [bt_navigator]: Goal failed
+[bt_navigator-3] [INFO] [1791324884.140337055] [bt_navigator]: Begin navigating from current location (1.47, -0.10) to (2.02, -0.01)
+[controller_server-1] [INFO] [1791324884.160847418] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791324885.260962861] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324886.260962823] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324887.260963741] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324888.360985987] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324889.360962296] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324890.360987388] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324891.360962417] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324892.360962132] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324893.460965673] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324894.460984461] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324895.461006347] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324896.460960127] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324897.560967141] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324898.560988225] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324899.560987681] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324900.560963919] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324901.660986736] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324902.261125849] [controller_server]: Reached the goal!
+[bt_navigator-3] [INFO] [1791324902.290665804] [bt_navigator]: Goal succeeded
+[bt_navigator-3] [INFO] [1791324912.085595022] [bt_navigator]: Begin navigating from current location (2.01, 0.01) to (2.16, 4.25)
+[planner_server-2] [WARN] [1791324912.086549314] [planner_server]: GridBased plugin failed to plan from (2.01, 0.01) to (2.16, 4.25): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324912.086589476] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-2] [INFO] [1791324912.105987971] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-2] [WARN] [1791324912.226676438] [planner_server]: GridBased plugin failed to plan from (2.01, 0.01) to (2.16, 4.25): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324912.226722890] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1791324912.246044534] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-2] [INFO] [1791324912.246281676] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-2] [WARN] [1791324912.728812972] [planner_server]: GridBased plugin failed to plan from (2.01, 0.01) to (2.16, 4.25): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324912.728851362] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-2] [INFO] [1791324912.746187192] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-2] [WARN] [1791324913.228773237] [planner_server]: GridBased plugin failed to plan from (2.01, 0.01) to (2.16, 4.25): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324913.228810790] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-4] [INFO] [1791324913.246152661] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1791324913.246246042] [behavior_server]: Turning 1.57 for spin behavior.
+[behavior_server-4] [INFO] [1791324919.246386153] [behavior_server]: spin completed successfully
+[planner_server-2] [WARN] [1791324919.269233179] [planner_server]: GridBased plugin failed to plan from (2.12, -0.01) to (2.16, 4.25): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324919.269274956] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-2] [INFO] [1791324919.285960999] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-2] [WARN] [1791324919.727498842] [planner_server]: GridBased plugin failed to plan from (2.13, -0.01) to (2.16, 4.25): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324919.727532853] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-4] [INFO] [1791324919.746170403] [behavior_server]: Running wait
+[behavior_server-4] [INFO] [1791324924.746363185] [behavior_server]: wait completed successfully
+[planner_server-2] [WARN] [1791324924.767591789] [planner_server]: GridBased plugin failed to plan from (2.13, -0.01) to (2.16, 4.25): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324924.767627463] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-2] [INFO] [1791324924.785949131] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-2] [WARN] [1791324925.227589808] [planner_server]: GridBased plugin failed to plan from (2.13, -0.01) to (2.16, 4.25): "Failed to create plan with tolerance of: 0.250000"
+[planner_server-2] [WARN] [1791324925.227626774] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-4] [INFO] [1791324925.246143004] [behavior_server]: Running backup
+[behavior_server-4] [INFO] [1791324931.046909774] [behavior_server]: backup completed successfully
+[controller_server-1] [INFO] [1791324931.086237777] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791324932.186358836] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324933.186359101] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324934.186365831] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324935.186352613] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324936.286363107] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324937.286363886] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324938.286353583] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324939.386357840] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324940.386358609] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324941.386358285] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324942.386351902] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324943.486457699] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324944.486353743] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324945.486365608] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324946.486419561] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324947.586446403] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324948.586359085] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324949.586354374] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324950.686337273] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324951.686451734] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324952.686406469] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324953.686356925] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324954.786360220] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324955.786445186] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324956.786354252] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324957.886376107] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324958.886356730] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324959.886450320] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324960.886359247] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324961.886360274] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324962.986358460] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324963.986357367] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324964.986361878] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324965.986452207] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324967.086361588] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324968.086352318] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324969.086356275] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324970.086360706] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324971.186353976] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324972.186359416] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324973.186354900] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324974.186372953] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324975.286355583] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324976.286360246] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324977.286357831] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324978.386360680] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324979.386356248] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324980.386424311] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324981.386355065] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324982.486356112] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324983.486359450] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324984.486355894] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324985.486359065] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324986.586359212] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324987.586362111] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324988.586394206] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324989.586351718] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324990.686333905] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324991.686354470] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324992.686362737] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324993.686353163] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324994.786360469] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324995.786359547] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324996.786364743] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324997.886356545] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324998.886363203] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791324999.886360711] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325000.886318453] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325001.986379895] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325002.986364103] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325003.986365937] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325004.986368678] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325005.986353763] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325007.086361946] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325008.086359771] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325009.086363687] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325010.186361783] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325011.186360274] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325012.186378967] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325012.186795405] [controller_server]: Reached the goal!
+[bt_navigator-3] [INFO] [1791325012.225821396] [bt_navigator]: Goal succeeded
+[bt_navigator-3] [INFO] [1791325027.507862062] [bt_navigator]: Begin navigating from current location (2.20, 4.26) to (0.52, 0.11)
+[controller_server-1] [INFO] [1791325027.528443681] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791325028.628558454] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325029.628561452] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325030.628583594] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325031.728556900] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325032.728584589] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325033.728583734] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325034.728553971] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325035.828588292] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325036.828584556] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325037.828589651] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325038.928596305] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325039.928558016] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325040.928556932] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325041.928555400] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1791325042.528655974] [controller_server]: Failed to make progress
+[controller_server-1] [WARN] [1791325042.528708197] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1791325042.548378276] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-1] [INFO] [1791325042.548810043] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1791325042.669345445] [controller_server]: Control loop missed its desired rate of 10.0000 Hz. Current loop rate is 8.2987 Hz.
+[controller_server-1] [INFO] [1791325042.969487315] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325043.969486946] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325045.069477018] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325046.069499935] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325047.069476836] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325048.069488898] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325049.169502701] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325050.169490861] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325051.169480563] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325052.269474016] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325053.269474874] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325054.269477450] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325055.269474910] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325056.369478406] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325057.369479528] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1791325057.669511922] [controller_server]: Failed to make progress
+[controller_server-1] [WARN] [1791325057.669566544] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1791325057.688252544] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-2] [INFO] [1791325057.688525067] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[controller_server-1] [INFO] [1791325057.748542743] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1791325057.868936348] [controller_server]: Control loop missed its desired rate of 10.0000 Hz. Current loop rate is 8.3094 Hz.
+[controller_server-1] [INFO] [1791325058.769040647] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325059.869062592] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325060.869061584] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325061.869061337] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325062.869021995] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325063.969067046] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325064.969063004] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325065.969072641] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325066.969044438] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325068.069057965] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325069.069113661] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325070.069018318] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325071.169020324] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325072.169057470] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1791325072.869099852] [controller_server]: Failed to make progress
+[controller_server-1] [WARN] [1791325072.869182223] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1791325072.888444585] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-1] [INFO] [1791325072.888906139] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1791325073.069384880] [controller_server]: Control loop missed its desired rate of 10.0000 Hz. Current loop rate is 5.5419 Hz.
+[controller_server-1] [INFO] [1791325073.169479963] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325074.169478114] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325075.269493950] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325076.269477774] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325077.269476192] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325078.369480712] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325079.369479124] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791325080.369483651] [controller_server]: Passing new path to controller.

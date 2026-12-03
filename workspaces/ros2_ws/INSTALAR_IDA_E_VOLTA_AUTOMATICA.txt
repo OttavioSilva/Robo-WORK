@@ -1,0 +1,39 @@
+IDA E VOLTA AUTOMATICA - SIMULACAO 2D
+=====================================
+
+Pacote atualizado:
+  robo_simulation 0.2.0
+
+O no round_trip_test registra a origem, envia a meta de ida, aguarda dois
+segundos e retorna. Ele nao publica cmd_vel: usa a cadeia Nav2 ja validada.
+
+1. Encerre o launch atual com Ctrl+C e mantenha o Arduino desconectado.
+
+2. Extraia o patch:
+
+   tar -xzf /home/marcos/Downloads/robo_ida_volta_automatica_2026-08-31.tar.gz \
+     -C /home/marcos/ros2_ws
+
+3. Compile:
+
+   source /opt/ros/jazzy/setup.bash
+   cd /home/marcos/ros2_ws
+   colcon build --symlink-install \
+     --packages-select robo_simulation \
+     --executor sequential
+
+4. Reinicie o mesmo launch do ambiente fisico. Quando todos os lifecycle
+   nodes estiverem active, inicie a sequencia em outro terminal:
+
+   source /opt/ros/jazzy/setup.bash
+   source /home/marcos/ros2_ws/install/setup.bash
+   export ROS_DOMAIN_ID=42
+   ros2 service call /round_trip/start std_srvs/srv/Trigger "{}"
+
+Status:
+   ros2 service call /round_trip/status std_srvs/srv/Trigger "{}"
+
+Cancelamento:
+   ros2 service call /round_trip/cancel std_srvs/srv/Trigger "{}"
+
+Nao envie uma meta pelo RViz durante a sequencia automatica.

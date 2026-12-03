@@ -1,0 +1,173 @@
+[
+ {
+  "cenario": "d00_sem_obstaculo",
+  "descricao": "controle: WS10 sem obstaculo",
+  "rota": [
+   "WS10"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "WS10",
+    "disse": "WS10 SUCESSO folga=10.7cm ang=-0.1 centro=-3.1cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 70.2,
+    "percurso_m": 5.54,
+    "folga_min_cena_cm": 4.9,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 3.2,
+    "erro_final_graus": 0.2,
+    "erro_amcl_max_cm": 13.0,
+    "onde_folga": {
+     "x": 2.65,
+     "y": 6.9,
+     "yaw": 0,
+     "frac": 0.81
+    }
+   }
+  ],
+  "tempo_total_s": 70.2,
+  "destravar": 0,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ },
+ {
+  "cenario": "d01_poste_ws10",
+  "descricao": "poste no meio da reta para a WS10",
+  "rota": [
+   "WS10"
+  ],
+  "obstaculos": [
+   [
+    2.04,
+    5.7
+   ]
+  ],
+  "trechos": [
+   {
+    "area": "WS10",
+    "disse": "WS10 FALHOU encosto: nao consegui alinhar com a mesa (3.2 graus, centro -1.9 cm)",
+    "sucesso": false,
+    "colisao": false,
+    "visitas_obst": 1,
+    "tempo_s": 161.0,
+    "percurso_m": 7.46,
+    "folga_min_cena_cm": 6.7,
+    "folga_min_obst_cm": 6.9,
+    "erro_final_cm": 13.7,
+    "erro_final_graus": 3.4,
+    "erro_amcl_max_cm": 29.5,
+    "onde_folga": {
+     "x": 2.74,
+     "y": 6.94,
+     "yaw": -3,
+     "frac": 0.99
+    }
+   }
+  ],
+  "tempo_total_s": 161.0,
+  "destravar": 7,
+  "anti_ciscado": 2,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": false
+ },
+ {
+  "cenario": "d02_poste_ws03",
+  "descricao": "poste no meio da reta para a WS03",
+  "rota": [
+   "WS03"
+  ],
+  "obstaculos": [
+   [
+    1.69,
+    3.4
+   ]
+  ],
+  "trechos": [
+   {
+    "area": "WS03",
+    "disse": "WS03 SUCESSO folga=10.1cm ang=+1.3 centro=+2.6cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 2,
+    "tempo_s": 73.7,
+    "percurso_m": 4.6,
+    "folga_min_cena_cm": 7.2,
+    "folga_min_obst_cm": 21.0,
+    "erro_final_cm": 4.6,
+    "erro_final_graus": 1.1,
+    "erro_amcl_max_cm": 12.3,
+    "onde_folga": {
+     "x": 2.45,
+     "y": 2.61,
+     "yaw": 0,
+     "frac": 0.69
+    }
+   }
+  ],
+  "tempo_total_s": 73.7,
+  "destravar": 0,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ },
+ {
+  "cenario": "d03_poste_parcial_ws07",
+  "descricao": "poste pegando so o lado direito da reta para a WS07",
+  "rota": [
+   "WS07"
+  ],
+  "obstaculos": [
+   [
+    2.3,
+    5.9
+   ]
+  ],
+  "trechos": [
+   {
+    "area": "WS07",
+    "disse": "WS07 SUCESSO folga=7.0cm ang=+0.3 centro=-0.5cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 1,
+    "tempo_s": 70.6,
+    "percurso_m": 5.49,
+    "folga_min_cena_cm": 5.8,
+    "folga_min_obst_cm": 5.6,
+    "erro_final_cm": 2.2,
+    "erro_final_graus": 0.4,
+    "erro_amcl_max_cm": 14.6,
+    "onde_folga": {
+     "x": 0.94,
+     "y": 7.03,
+     "yaw": 180,
+     "frac": 0.97
+    }
+   }
+  ],
+  "tempo_total_s": 70.6,
+  "destravar": 0,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ }
+]

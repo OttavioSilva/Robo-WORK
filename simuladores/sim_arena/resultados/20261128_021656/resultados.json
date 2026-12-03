@@ -1,0 +1,18 @@
+[
+ {
+  "cenario": "c01_meio_ws10",
+  "descricao": "caixa no meio da via para a WS10",
+  "rota": [
+   "WS10"
+  ],
+  "obstaculos": [
+   [
+    2.04,
+    5.7,
+    90
+   ]
+  ],
+  "trechos": [],
+  "falha": "Nav2 nao ficou ativo (veja c01_meio_ws10_nav.log)"
+ }
+]

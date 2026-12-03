@@ -1,0 +1,25 @@
+CORRECAO DO COSTMAP - NAV2 JAZZY
+================================
+
+Falha corrigida:
+  width e height do costmap eram serializados como DOUBLE (20.0 e 8.0).
+  O Nav2 Jazzy declara esses parametros como INTEGER e abortava o
+  planner_server com exit code -6.
+
+1. Encerre o launch atual com Ctrl+C.
+
+2. Extraia este patch:
+
+   tar -xzf /home/marcos/Downloads/robo_correcao_costmap_jazzy_2026-08-31.tar.gz \
+     -C /home/marcos/ros2_ws
+
+3. Compile os dois pacotes, pois os launches da simulacao tambem foram
+   normalizados para usar literais inteiros:
+
+   source /opt/ros/jazzy/setup.bash
+   cd /home/marcos/ros2_ws
+   colcon build --symlink-install \
+     --packages-select robo_navigation robo_simulation \
+     --executor sequential
+
+O Arduino continua desconectado durante todo o teste virtual.

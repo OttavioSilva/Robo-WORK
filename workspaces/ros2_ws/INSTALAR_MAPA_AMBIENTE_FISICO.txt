@@ -1,0 +1,53 @@
+MAPA DO AMBIENTE FISICO - ROS 2 JAZZY
+======================================
+
+Conteudo:
+  src/robo_simulation  0.1.4
+  src/robo_navigation  0.4.8
+
+O novo cenario preserva as medidas informadas:
+  corredor principal: 2,38 m
+  estreitamento:       1,92 m
+  passagem do movel:   1,40 m
+
+1. Mantenha todos os processos ROS encerrados e o Arduino desconectado.
+
+2. Extraia o arquivo na raiz do workspace:
+
+   tar -xzf /home/marcos/Downloads/robo_mapa_ambiente_fisico_2026-08-31.tar.gz \
+     -C /home/marcos/ros2_ws
+
+3. Compile somente os dois pacotes atualizados:
+
+   source /opt/ros/jazzy/setup.bash
+   cd /home/marcos/ros2_ws
+   colcon build --symlink-install \
+     --packages-select robo_navigation robo_simulation \
+     --executor sequential
+
+4. Inicie o cenario sem conectar o cabo do Arduino:
+
+   source /opt/ros/jazzy/setup.bash
+   source /home/marcos/ros2_ws/install/setup.bash
+   export ROS_DOMAIN_ID=42
+
+   ros2 launch robo_simulation simulation.launch.py \
+     world:=ambiente_fisico \
+     profile:=odom \
+     controller:=mppi \
+     rviz:=true \
+     diagnostics:=true \
+     navigation_debug:=false
+
+5. Antes de enviar uma meta, confira em outro terminal:
+
+   source /opt/ros/jazzy/setup.bash
+   source /home/marcos/ros2_ws/install/setup.bash
+   export ROS_DOMAIN_ID=42
+   ros2 param get /kinematic_simulator world_name
+
+Resultado esperado:
+   String value is: ambiente_fisico_2026_08_31
+
+Observacao: no RViz o desenho aparece girado 90 graus, com o corredor no
+sentido +x. Essa rotacao mantem a pose inicial em odom=(0, 0, 0).

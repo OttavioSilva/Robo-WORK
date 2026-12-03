@@ -1,0 +1,497 @@
+[INFO] [launch]: All log files can be found below /home/marcos/.ros/log/2026-10-06-18-24-38-896533-marcos-ThinkPad-E14-Gen-2-33027
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [controller_server-1]: process started with pid [33031]
+[INFO] [planner_server-2]: process started with pid [33032]
+[INFO] [bt_navigator-3]: process started with pid [33033]
+[INFO] [behavior_server-4]: process started with pid [33034]
+[INFO] [lifecycle_manager-5]: process started with pid [33035]
+[behavior_server-4] [INFO] [1791321878.995403615] [behavior_server]: 
+[behavior_server-4] 	behavior_server lifecycle node launched. 
+[behavior_server-4] 	Waiting on external lifecycle transitions to activate
+[behavior_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-1] [INFO] [1791321878.997370679] [controller_server]: 
+[controller_server-1] 	controller_server lifecycle node launched. 
+[controller_server-1] 	Waiting on external lifecycle transitions to activate
+[controller_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-1] [INFO] [1791321879.000734421] [controller_server]: Creating controller server
+[planner_server-2] [INFO] [1791321879.006220838] [planner_server]: 
+[planner_server-2] 	planner_server lifecycle node launched. 
+[planner_server-2] 	Waiting on external lifecycle transitions to activate
+[planner_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-3] [INFO] [1791321879.006410994] [bt_navigator]: 
+[bt_navigator-3] 	bt_navigator lifecycle node launched. 
+[bt_navigator-3] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-2] [INFO] [1791321879.007602896] [planner_server]: Creating
+[lifecycle_manager-5] [INFO] [1791321879.012515569] [lifecycle_manager_navigation]: Creating
+[bt_navigator-3] [INFO] [1791321879.013677092] [bt_navigator]: Creating
+[planner_server-2] [INFO] [1791321879.017330584] [global_costmap.global_costmap]: 
+[planner_server-2] 	global_costmap lifecycle node launched. 
+[planner_server-2] 	Waiting on external lifecycle transitions to activate
+[planner_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-2] [INFO] [1791321879.021895255] [global_costmap.global_costmap]: Creating Costmap
+[lifecycle_manager-5] [INFO] [1791321879.025703157] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[controller_server-1] [INFO] [1791321879.027625375] [local_costmap.local_costmap]: 
+[controller_server-1] 	local_costmap lifecycle node launched. 
+[controller_server-1] 	Waiting on external lifecycle transitions to activate
+[controller_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-1] [INFO] [1791321879.028113845] [local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-5] [INFO] [1791321879.039317522] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-5] [INFO] [1791321879.039350662] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-1] [INFO] [1791321879.039537163] [controller_server]: Configuring controller interface
+[controller_server-1] [INFO] [1791321879.039558041] [controller_server]: getting progress checker plugins..
+[controller_server-1] [INFO] [1791321879.039647096] [controller_server]: getting goal checker plugins..
+[controller_server-1] [INFO] [1791321879.039733272] [controller_server]: Controller frequency set to 10.0000Hz
+[controller_server-1] [INFO] [1791321879.039760008] [local_costmap.local_costmap]: Configuring
+[controller_server-1] [INFO] [1791321879.042677620] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-1] [INFO] [1791321879.045315221] [local_costmap.local_costmap]: Subscribed to Topics: scan_mark scan_clear
+[controller_server-1] [INFO] [1791321879.048091641] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-1] [INFO] [1791321879.048116966] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-1] [INFO] [1791321879.048607487] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-1] [INFO] [1791321879.060097923] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-1] [INFO] [1791321879.060328993] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-1] [INFO] [1791321879.060755839] [controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-1] [INFO] [1791321879.061039049] [controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-1] [INFO] [1791321879.061907188] [controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-1] [INFO] [1791321879.064602749] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-5] [INFO] [1791321879.069048492] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-2] [INFO] [1791321879.069373423] [planner_server]: Configuring
+[planner_server-2] [INFO] [1791321879.069431518] [global_costmap.global_costmap]: Configuring
+[planner_server-2] [INFO] [1791321879.073783788] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-2] [INFO] [1791321879.076235856] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-2] [INFO] [1791321879.076801114] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-2] [INFO] [1791321879.076817239] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-2] [INFO] [1791321879.077150945] [global_costmap.global_costmap]: Subscribed to Topics: scan_mark scan_clear
+[planner_server-2] [INFO] [1791321879.079695187] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-2] [INFO] [1791321879.079711625] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-2] [INFO] [1791321879.080013340] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-2] [INFO] [1791321879.090969570] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 127 X 50 at 0.050000 m/pix
+[planner_server-2] [INFO] [1791321879.091280736] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-2] [INFO] [1791321879.091300915] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-2] [INFO] [1791321879.091535455] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-5] [INFO] [1791321879.095354283] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-4] [INFO] [1791321879.095500114] [behavior_server]: Configuring
+[behavior_server-4] [INFO] [1791321879.097468077] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[behavior_server-4] [INFO] [1791321879.098191372] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[behavior_server-4] [INFO] [1791321879.098748545] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors::DriveOnHeading
+[behavior_server-4] [INFO] [1791321879.099472322] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[behavior_server-4] [INFO] [1791321879.105802496] [behavior_server]: Configuring spin
+[behavior_server-4] [INFO] [1791321879.108078011] [behavior_server]: Configuring backup
+[behavior_server-4] [INFO] [1791321879.109672233] [behavior_server]: Configuring drive_on_heading
+[behavior_server-4] [INFO] [1791321879.111400764] [behavior_server]: Configuring wait
+[lifecycle_manager-5] [INFO] [1791321879.113041742] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-3] [INFO] [1791321879.113173414] [bt_navigator]: Configuring
+[bt_navigator-3] [INFO] [1791321879.115944656] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[bt_navigator-3] [WARN] [1791321879.122087690] [bt_navigator]: Error_code parameters were not set. Using default values of: follow_path_error_code compute_path_error_code
+[bt_navigator-3] Make sure these match your BT and there are not other sources of error codes youreported to your application
+[bt_navigator-3] [INFO] [1791321879.159553558] [bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[lifecycle_manager-5] [INFO] [1791321879.171691603] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-1] [INFO] [1791321879.171966641] [controller_server]: Activating
+[controller_server-1] [INFO] [1791321879.171998569] [local_costmap.local_costmap]: Activating
+[controller_server-1] [INFO] [1791321879.172008174] [local_costmap.local_costmap]: Checking transform
+[controller_server-1] [INFO] [1791321879.172152990] [local_costmap.local_costmap]: start
+[controller_server-1] [INFO] [1791321879.372972305] [controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-1] [INFO] [1791321879.373005463] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-5] [INFO] [1791321879.474819431] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-5] [INFO] [1791321879.474852389] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-2] [INFO] [1791321879.474978343] [planner_server]: Activating
+[planner_server-2] [INFO] [1791321879.475000697] [global_costmap.global_costmap]: Activating
+[planner_server-2] [INFO] [1791321879.475006797] [global_costmap.global_costmap]: Checking transform
+[planner_server-2] [INFO] [1791321879.475066890] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 1791321879.444644 but the earliest data is at time 1791321879.678019, when looking up transform from frame [base_link] to frame [map]
+[planner_server-2] [INFO] [1791321879.975159254] [global_costmap.global_costmap]: start
+[planner_server-2] [INFO] [1791321880.476095628] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-2] [INFO] [1791321880.476726627] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-5] [INFO] [1791321880.578685565] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-5] [INFO] [1791321880.578720340] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-4] [INFO] [1791321880.578857549] [behavior_server]: Activating
+[behavior_server-4] [INFO] [1791321880.578877979] [behavior_server]: Activating spin
+[behavior_server-4] [INFO] [1791321880.578888035] [behavior_server]: Activating backup
+[behavior_server-4] [INFO] [1791321880.578896723] [behavior_server]: Activating drive_on_heading
+[behavior_server-4] [INFO] [1791321880.578905148] [behavior_server]: Activating wait
+[behavior_server-4] [INFO] [1791321880.578916959] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-5] [INFO] [1791321880.680907459] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-5] [INFO] [1791321880.681086879] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-3] [INFO] [1791321880.682116798] [bt_navigator]: Activating
+[bt_navigator-3] [INFO] [1791321880.704996268] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-5] [INFO] [1791321880.806460688] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-5] [INFO] [1791321880.806491553] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-5] [INFO] [1791321880.806500686] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[bt_navigator-3] [INFO] [1791321925.522942594] [bt_navigator]: Begin navigating from current location (0.00, 0.00) to (1.86, 0.07)
+[controller_server-1] [INFO] [1791321925.543672577] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1791321925.543720410] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once.
+[controller_server-1] [WARN] [1791321925.543727613] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[controller_server-1] [INFO] [1791321926.643839277] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791321927.475297343] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 147 X 69 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791321927.643844192] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321928.643858711] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791321929.475296860] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 147 X 84 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791321929.643836549] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321930.743827151] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791321931.475296802] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 147 X 86 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791321931.743834604] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321932.743863449] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791321933.475299977] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 147 X 135 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791321933.843846465] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321934.843820066] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791321935.475319424] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 147 X 159 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791321935.843856665] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321936.843838335] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321937.943852529] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321938.943854977] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791321939.475296694] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 167 X 159 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791321939.943859310] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321940.943834370] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321942.043837941] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321942.543967041] [controller_server]: Reached the goal!
+[bt_navigator-3] [INFO] [1791321942.573262362] [bt_navigator]: Goal succeeded
+[bt_navigator-3] [INFO] [1791321949.426789459] [bt_navigator]: Begin navigating from current location (1.84, 0.07) to (2.16, 1.30)
+[controller_server-1] [INFO] [1791321949.447455879] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791321950.547558079] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321951.547668256] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321952.547586263] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321953.547559375] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321954.647561829] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791321955.475298201] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 181 X 207 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791321955.647673417] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321956.647562773] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791321957.475297254] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 181 X 210 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791321957.647562295] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321958.747559925] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791321959.475299038] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 183 X 216 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791321959.747565812] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321960.747568202] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321961.747554528] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321962.847639686] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791321963.475302560] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 185 X 218 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791321963.847666472] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321964.847576735] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791321965.475334004] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 209 X 218 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791321965.647668633] [controller_server]: Reached the goal!
+[bt_navigator-3] [INFO] [1791321965.676990299] [bt_navigator]: Goal succeeded
+[bt_navigator-3] [INFO] [1791321986.774091866] [bt_navigator]: Begin navigating from current location (2.16, 1.33) to (2.00, 2.51)
+[controller_server-1] [INFO] [1791321986.795669592] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1791321986.795968044] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321986.895969379] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321986.996571447] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321987.096200361] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321987.196032879] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321987.295975001] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321987.395968400] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321987.495992529] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321987.595985647] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321987.696133203] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321987.795994569] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [ERROR] [1791321987.796028376] [controller_server]: Controller patience exceeded
+[controller_server-1] [WARN] [1791321987.796067593] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1791321987.814529618] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-1] [INFO] [1791321987.814836342] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791321987.974950274] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791321987.975358096] [controller_server]: Control loop missed its desired rate of 10.0000 Hz. Current loop rate is 6.2311 Hz.
+[controller_server-1] [INFO] [1791321988.875443384] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791321989.475331194] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 215 X 218 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791321989.875531709] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321990.975588060] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321991.975525807] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321992.975450503] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321993.975473884] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321995.075525219] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321996.075530547] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791321997.075519520] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791321997.476007178] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321997.575841645] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321997.675935266] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321997.775706953] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321997.875932114] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321997.975967639] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [INFO] [1791321998.075448583] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791321998.075785055] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321998.175787519] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321998.275818360] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321998.375841309] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [ERROR] [1791321998.375968638] [controller_server]: Controller patience exceeded
+[controller_server-1] [WARN] [1791321998.376074383] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1791321998.394719468] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-2] [INFO] [1791321998.394939181] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[controller_server-1] [INFO] [1791321998.504611280] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1791321998.575330873] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321998.605517674] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321998.705326883] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321998.804871343] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321998.905524556] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321999.004842463] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321999.104877233] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321999.204808954] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321999.304829859] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321999.404814002] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321999.504827271] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [ERROR] [1791321999.504856343] [controller_server]: Controller patience exceeded
+[controller_server-1] [WARN] [1791321999.504893338] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1791321999.525611212] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-1] [INFO] [1791321999.526436236] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791321999.576599246] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791321999.577406141] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321999.626677849] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321999.726660384] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321999.826684373] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791321999.926680125] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322000.026647993] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322000.126651849] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322000.226687626] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322000.326662311] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322000.426679148] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322000.526671253] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [ERROR] [1791322000.526700990] [controller_server]: Controller patience exceeded
+[controller_server-1] [WARN] [1791322000.526752476] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-4] [INFO] [1791322000.544842251] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1791322000.544970444] [behavior_server]: Turning 1.57 for spin behavior.
+[behavior_server-4] [INFO] [1791322005.645098862] [behavior_server]: spin completed successfully
+[controller_server-1] [INFO] [1791322005.684552796] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791322006.784680626] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322007.784687514] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322008.784687974] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322009.784684778] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322010.884690118] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791322010.984797825] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322011.084783428] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322011.184820625] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322011.284788954] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [INFO] [1791322011.884701889] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791322011.985417259] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322012.085417659] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322012.385140463] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322012.485143557] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322012.585148704] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322012.685267552] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322012.785132916] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [INFO] [1791322012.884690837] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791322012.884956484] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322012.984786199] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322013.084767956] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322013.184772086] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322013.284792739] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322013.384795346] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [ERROR] [1791322013.384824044] [controller_server]: Controller patience exceeded
+[controller_server-1] [WARN] [1791322013.384856925] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1791322013.404498005] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-1] [INFO] [1791322013.404794344] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1791322013.575004989] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322013.575075349] [controller_server]: Control loop missed its desired rate of 10.0000 Hz. Current loop rate is 5.8739 Hz.
+[controller_server-1] [WARN] [1791322013.575127366] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322013.675237567] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322013.775248925] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [INFO] [1791322013.875150855] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791322013.875306786] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322013.975323888] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322014.075248313] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322014.175229164] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322014.275237353] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322014.375232640] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322014.475243349] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [ERROR] [1791322014.475273299] [controller_server]: Controller patience exceeded
+[controller_server-1] [WARN] [1791322014.475309442] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-4] [INFO] [1791322014.494713410] [behavior_server]: Running wait
+[bt_navigator-3] [INFO] [1791322018.694372503] [bt_navigator]: Received goal preemption request
+[bt_navigator-3] [INFO] [1791322018.694472901] [bt_navigator]: Begin navigating from current location (2.02, 2.27) to (2.45, 3.77)
+[behavior_server-4] [INFO] [1791322019.494963711] [behavior_server]: wait completed successfully
+[controller_server-1] [INFO] [1791322019.534640682] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1791322019.535002293] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322019.635006548] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322019.735030239] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322019.835057970] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322019.935040979] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322020.035933090] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322020.135223530] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322020.235172787] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322020.335169430] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322020.435038419] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322020.535210982] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [ERROR] [1791322020.535242600] [controller_server]: Controller patience exceeded
+[controller_server-1] [WARN] [1791322020.535307394] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1791322020.555126606] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-1] [INFO] [1791322020.555914530] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791322020.576017306] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791322020.576537740] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322020.656239194] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322020.756433817] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322020.856452761] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322020.956323558] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322021.056309155] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322021.156286225] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322021.256294978] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322021.356309222] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322021.456299668] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322021.556587814] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [ERROR] [1791322021.556747930] [controller_server]: Controller patience exceeded
+[controller_server-1] [WARN] [1791322021.557119528] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-4] [INFO] [1791322021.574615595] [behavior_server]: Running backup
+[behavior_server-4] [INFO] [1791322026.574827208] [behavior_server]: backup completed successfully
+[controller_server-1] [INFO] [1791322026.614649586] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791322027.714791911] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322028.714793751] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322029.714785046] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322030.814796882] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322031.814789720] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322032.814766747] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322033.814920019] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322034.914766288] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322035.914806513] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322036.914872285] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322037.914773873] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322039.014786939] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322040.014765732] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322041.014769109] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322042.014898448] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322043.114862515] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322044.114771134] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322045.114779587] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322046.114767694] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322047.114763154] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322048.214870574] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791322049.014921021] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322049.115459923] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [INFO] [1791322049.214835852] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791322049.215910374] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322049.315329800] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322049.415405264] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322049.515177457] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322049.614860907] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322049.715497961] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322049.815387415] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322049.914898875] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [ERROR] [1791322049.914941234] [controller_server]: Controller patience exceeded
+[controller_server-1] [WARN] [1791322049.915010565] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1791322049.934584803] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-1] [INFO] [1791322049.935029418] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1791322050.135282730] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [INFO] [1791322050.235181751] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791322050.235392263] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322050.335294548] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322050.435297538] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322050.535281822] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322050.635265111] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322050.735259572] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322050.835294121] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322050.935348957] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322051.035269038] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [ERROR] [1791322051.035313071] [controller_server]: Controller patience exceeded
+[controller_server-1] [WARN] [1791322051.035392623] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1791322051.054630000] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-2] [INFO] [1791322051.054823015] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[controller_server-1] [INFO] [1791322051.504652483] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1791322051.504804808] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322051.604852844] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322051.704893496] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322051.804879627] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322051.904872443] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322052.004853139] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322052.104878545] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322052.204907769] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322052.304846576] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322052.404858963] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322052.504898710] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [ERROR] [1791322052.504943047] [controller_server]: Controller patience exceeded
+[controller_server-1] [WARN] [1791322052.504989153] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1791322052.524610905] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-1] [INFO] [1791322052.524851689] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791322052.575061771] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1791322052.575363816] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322052.625027767] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322052.725039700] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322052.825072056] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322052.925053833] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322053.025078865] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322053.125058454] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322053.225087707] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322053.325027846] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322053.425078154] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1791322053.525066386] [controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [ERROR] [1791322053.525108142] [controller_server]: Controller patience exceeded
+[controller_server-1] [WARN] [1791322053.525175947] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-4] [INFO] [1791322053.544683051] [behavior_server]: Running spin
+[behavior_server-4] [INFO] [1791322053.544736619] [behavior_server]: Turning 1.57 for spin behavior.
+[bt_navigator-3] [INFO] [1791322053.994353876] [bt_navigator]: Received goal preemption request
+[bt_navigator-3] [INFO] [1791322053.994449848] [bt_navigator]: Begin navigating from current location (2.35, 3.83) to (1.85, 4.59)
+[behavior_server-4] [INFO] [1791322058.444881231] [behavior_server]: spin completed successfully
+[controller_server-1] [INFO] [1791322058.484601840] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791322059.584713128] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322060.584715072] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322061.584714511] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322062.584716655] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322063.684717259] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322064.684719101] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322065.684721371] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322066.684721417] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322067.784712800] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322068.784714249] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322069.784749116] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322070.784739712] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322071.884714275] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322072.884719115] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322073.884718383] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322074.884719313] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322075.084801618] [controller_server]: Reached the goal!
+[bt_navigator-3] [INFO] [1791322075.114304801] [bt_navigator]: Goal succeeded
+[bt_navigator-3] [INFO] [1791322083.204534706] [bt_navigator]: Begin navigating from current location (1.85, 4.59) to (0.71, -0.05)
+[controller_server-1] [INFO] [1791322083.225299402] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1791322084.325478150] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322085.325431103] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322086.325525531] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322087.425591368] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322088.425429848] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322089.425422812] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322090.425606691] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322091.525460407] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322092.525429455] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322093.525493160] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322094.625429110] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322095.625440451] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322096.625422517] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322097.625429151] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322098.725424742] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322099.725453004] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322100.725477112] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322101.725425086] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322102.825421863] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322103.825422890] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322104.825539650] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322105.825456379] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322106.925443682] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322107.925446105] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322108.925423220] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322109.925429722] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322111.025423614] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322112.025427804] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322113.025424301] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322114.025420406] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322115.125436497] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322116.125427798] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322117.125419716] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322118.225423352] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322119.225472547] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322120.225423780] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322121.225419540] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322122.325422661] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322123.325424919] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322124.325422378] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322125.425422515] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322126.425511195] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322127.425527804] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322128.425426753] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322129.525443089] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322130.525466806] [controller_server]: Passing new path to controller.
+[planner_server-2] [INFO] [1791322131.475290643] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 215 X 218 at 0.050000 m/pix
+[controller_server-1] [INFO] [1791322131.525421891] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322132.525418786] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322133.625428155] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322134.625423937] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322135.625425665] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322136.725414027] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322137.725427309] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322138.725449968] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322139.725422243] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322140.825424131] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322141.825442100] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322142.825433354] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322143.825416421] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1791322143.925549827] [controller_server]: Reached the goal!
+[bt_navigator-3] [INFO] [1791322143.954754731] [bt_navigator]: Goal succeeded

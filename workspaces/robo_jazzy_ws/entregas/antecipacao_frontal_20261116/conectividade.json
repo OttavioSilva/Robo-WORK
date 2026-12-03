@@ -1,0 +1,23 @@
+{
+  "start": [
+    2.132977989037669,
+    4.816468824926832
+  ],
+  "goal": [
+    2.31,
+    1.75
+  ],
+  "results": {
+    "map": {
+      "start_cost": 0,
+      "goal_cost": 0,
+      "connected_8neighbors": true
+    },
+    "global_costmap_costmap_raw": {
+      "start_cost": 206,
+      "goal_cost": 0,
+      "connected_8neighbors": false
+    }
+  },
+  "static_radius_m": 0.215
+}

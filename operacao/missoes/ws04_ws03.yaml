@@ -1,0 +1,7 @@
+# Arena grande: WS04 -> WS03 -> FINISH (pontos afastados 6 cm da barra do T)
+mesas: [WS04, WS03]
+cubos: []
+altura_mesa_cm: 10
+pausa_s: 6
+pegar: false
+voltar: true

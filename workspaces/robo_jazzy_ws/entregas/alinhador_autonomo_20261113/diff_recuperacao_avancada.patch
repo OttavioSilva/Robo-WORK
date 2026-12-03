@@ -1,0 +1,195 @@
+--- /home/marcos/robo_jazzy_ws/entregas/alinhador_autonomo_20261113/backup_antes/recuperacao_avancada.py	2026-11-11 16:21:09.370937225 -0300
++++ src/robo_navigation/scripts/recuperacao_avancada.py	2026-11-13 13:30:49.965681892 -0300
+@@ -446,7 +446,14 @@
+     deriva_lateral: float = 0.40       # avanco por metro de deslize (06/11: 0,31-0,37; folga a mais)
+     giro_max: float = 0.70             # limite do smart_spin
+     re_max: float = 0.15
++    sem_caminho_unico: bool = False    # SEM_CAMINHO_UNICO (13/11): espera de 2x2 s so na 1a chamada no lugar
+     continuacao: float = 0.15          # o corpo precisa andar isto na direcao do caminho depois
++    # ORIENTAR_CAMINHO (13/11): giro de orientacao para o caminho (False = como antes: so a varredura de 40 graus)
++    giro_orientar: bool = False
++    giro_orientar_max: float = 2 * math.pi      # giro acumulado maximo (pelo outro lado: 360 - |angulo|)
++    giro_orientar_wz: float = 0.20              # rad/s (o DWB usa ate 0,20; o motor gira parado no minimo ~0,15)
++    giro_orientar_tol: float = math.radians(20.0)   # sobra aceita no fim (o DWB acerta o resto andando)
++    giro_orientar_reavaliar: int = 0            # v2 ORIENTAR_ROBUSTO: paradas p/ reavaliar o arco (0 = v1: aborta)
+ 
+ 
+ @dataclass
+@@ -594,6 +601,32 @@
+     elif 'mover' in es.bloqueadas:
+         rec.append(('mover', 'ja tentado aqui sem resultado'))
+ 
++    # ---- ORIENTAR_CAMINHO (13/11): giro de ORIENTACAO (ficar de frente para o caminho). A varredura do smart_spin
++    # (abaixo) para na 1a abertura frontal e no maximo 40 graus: no bag de 13/11 11:41 girou 7 de 162 graus.
++    # So com caminho ATUAL do planner (skill robo-work-nav-melhoria: nada de giro por rota nao validada).
++    if cfg.giro_orientar and cfg.permitir_giro and ang is not None and abs(ang) >= math.radians(45):
++        if not es.planner_ok:
++            rec.append(('orientar', 'planner sem caminho agora: nao giro por direcao antiga'))
++        elif 'orientar' in es.bloqueadas:
++            rec.append(('orientar', 'ja tentei orientar aqui sem resultado'))
++        elif cm_barraria(pts, 'stopped'):
++            rec.append(('orientar', 'o Collision Monitor barraria (ponto a < 3 cm do corpo)'))
++        else:
++            mot = []
++            longo = ang - math.copysign(2 * math.pi, ang)
++            for g, lado in ((ang, 'pelo lado curto'), (longo, 'pelo outro lado')):
++                if abs(g) > cfg.giro_orientar_max + 1e-9:
++                    mot.append('%+.0f graus %s: acima do limite de %.0f' % (
++                        math.degrees(g), lado, math.degrees(cfg.giro_orientar_max)))
++                    continue
++                av = avaliar(es.raios, [(0.0, 0.0, g)], margem=0.045, cobertura_min=cfg.cobertura_giro)
++                if av.livre:
++                    return Decisao('orientar', (0.0, 0.0, g), 'gira %+.0f graus %s para ficar de frente para o '
++                                   'caminho (%+.0f); area %.0f%% observada' % (
++                                       math.degrees(g), lado, math.degrees(ang), 100 * av.cobertura), rec)
++                mot.append('%+.0f graus %s: %s' % (math.degrees(g), lado, av.motivo))
++            rec.append(('orientar', '; '.join(mot)))
++
+     # ---- ETAPA F: giro (pelo smart_spin)
+     if not cfg.permitir_giro:
+         rec.append(('giro', 'desligado (permitir_giro=false)'))
+@@ -878,6 +911,95 @@
+         motivo, dl = self.transladar(1.0, 0.0, g.AVANCO, 0.10, t_fim)
+         return True, 'venci: %.0f cm de lado (odom) e %.0f cm para frente (%s)' % (100 * lat, 100 * dl[0], motivo)
+ 
++    def girar_orientar(self, g, t_fim):
++        """ORIENTAR_CAMINHO (13/11): gira g rad parado (sentido fixo), medindo pelo yaw da IMU ACUMULADO.
++        A cada scan novo confere o arco dos proximos 30 graus (corpo + 3 cm) pelo LiDAR. Para por: chegou (falta
++        < 3 graus), cancelamento, tempo, sensor parado, comando estrangeiro, controlador comandando, Collision
++        Monitor (na hora), LiDAR no arco seguinte ou IMU sem progresso por 2 s. -> (motivo, girou_rad)"""
++        io, cfg = self.io, self.cfg
++        sentido = 1.0 if g > 0 else -1.0
++        yaw_ant = io.odom()[3]
++        girou, ult_scan, motivo = 0.0, None, 'chegou'
++        reav = 0                           # v2 ORIENTAR_ROBUSTO: paradas para reavaliar o arco
++        wz = 0.15
++        t_ini = io.agora()
++        t_prog = t_ini
++        t_lim = min(t_ini + 3.0 + abs(g) / 0.10, t_fim + 10.0)
++        while True:
++            agora = io.agora()
++            od = io.odom()
++            d = ang_norm(od[3] - yaw_ant)
++            yaw_ant = od[3]
++            girou += d
++            if abs(d) > 0.003:
++                t_prog = agora
++            falta = g - girou
++            if falta * sentido <= math.radians(3.0):
++                break
++            if io.cancelado():
++                motivo = 'cancelado'
++                break
++            if agora >= t_lim:
++                motivo = 'tempo'
++                break
++            if not self._sensores_ok():
++                motivo = 'sensor parado'
++                break
++            e = io.ultimo_estrangeiro()
++            if e is not None and agora - e < 0.3:
++                motivo = 'comando estrangeiro em /cmd_vel_nav'
++                break
++            c = io.ultimo_ctrl()
++            if c is not None and agora - c < 0.3:
++                motivo = 'controlador comandando'
++                break
++            if io.cm_stop():
++                motivo = 'Collision Monitor parou'
++                break
++            if agora - t_prog > 2.0 and agora - t_ini > 2.0:
++                motivo = 'IMU sem progresso angular (giro nao comecou ou travou)'
++                break
++            sc = io.scan()
++            if sc.t != ult_scan:
++                ult_scan = sc.t
++                prox = sentido * min(abs(falta), math.radians(30.0))
++                av = avaliar(sc, [(0.0, 0.0, prox)], margem=0.03)
++                if not av.livre and reav < cfg.giro_orientar_reavaliar:
++                    # v2 ORIENTAR_ROBUSTO (teste 13/11 13:17:34): 1 ponto num scan tirado GIRANDO derrubou o giro
++                    # com 6 de 164 graus, embora a foto parada desse a area livre. Agora: para, foto PARADA e
++                    # reavalia o arco que FALTA com o mesmo criterio do inicio. O CM continua parando na hora.
++                    reav += 1
++                    io.parar()
++                    foto = self.foto(t_lim)
++                    od = io.odom()
++                    girou += ang_norm(od[3] - yaw_ant)
++                    yaw_ant = od[3]
++                    falta = g - girou
++                    if foto is None:
++                        motivo = 'LiDAR: %s no arco seguinte (sem foto parada para reavaliar)' % av.motivo
++                        break
++                    av2 = avaliar(foto, [(0.0, 0.0, falta)], margem=0.045, cobertura_min=cfg.cobertura_giro)
++                    io.log('info' if av2.livre else 'warn',
++                           'ORIENTAR_ROBUSTO %d: girando vi %s; parado, o arco que falta (%+.0f graus) %s' % (
++                               reav, av.motivo, math.degrees(falta),
++                               'esta livre: continuo' if av2.livre else 'NAO esta livre (%s): paro' % av2.motivo))
++                    if not av2.livre:
++                        motivo = 'LiDAR (parado): %s no arco que falta' % av2.motivo
++                        break
++                    ult_scan, t_prog, t_ini = foto.t, io.agora(), io.agora()
++                    continue
++                if not av.livre:
++                    motivo = 'LiDAR: %s no arco seguinte' % av.motivo
++                    break
++                folgado = avaliar(sc, [(0.0, 0.0, prox)], margem=0.07).livre
++                wz = cfg.giro_orientar_wz if folgado and abs(falta) > math.radians(15.0) else 0.15
++            io.enviar(0.0, 0.0, sentido * wz)
++            io.dormir(0.05)
++        io.parar()
++        io.dormir(0.3)                     # o motor ainda gira um pouco depois do zero
++        girou += ang_norm(io.odom()[3] - yaw_ant)
++        return motivo, girou
++
+     # ---------------- a chamada
+     def executar(self, dist=0.25, vcmd=0.03, tmax=15.0, chamador_oscilou=False):
+         """-> (ok, mensagem, relatorio)"""
+@@ -909,7 +1031,12 @@
+         jan = io.janela()
+         planner = io.replanejar()
+         tent = 0
+-        while planner is False and tent < 2 and io.agora() < t_fim - 6.0:
++        # SEM_CAMINHO_UNICO (13/11): voltando ao mesmo lugar, a espera ja foi feita e nao trouxe caminho
++        tent_max = 0 if (cfg.sem_caminho_unico and retornos >= 1) else 2
++        if planner is False and tent_max == 0:
++            io.log('info', 'SEM CAMINHO de novo no mesmo lugar (%da chamada aqui): nao repito a espera de '
++                           '2 x 2 s; vou direto as manobras' % (retornos + 1))
++        while planner is False and tent < tent_max and io.agora() < t_fim - 6.0:
+             # BLOQUEIO_LOCAL do v3 + SEM_CAMINHO (10/11): no bag de 10/11 a passagem fechou por paredes
+             # fantasmas (SLAM saltando); limpa, espera PARADO a localizacao assentar e o costmap remarcar
+             io.soltar_bloqueio()
+@@ -959,7 +1086,11 @@
+                 marcou = True
+             o0 = io.odom()
+             manobras += 1
+-            if dec.acao == 'giro':
++            if dec.acao == 'orientar':      # ORIENTAR_CAMINHO (13/11): o proprio destravar gira
++                motivo, self._orientar_girou = self.girar_orientar(dec.mov[2], t_fim)
++                ok_mov = motivo == 'chegou'
++                motivo = 'orientar: ' + motivo
++            elif dec.acao == 'giro':
+                 ok_mov, txt_mov = io.smart_spin(dec.mov[2], max(3.0, min(12.0, t_fim - io.agora() - 2.0)))
+                 motivo = 'smart_spin: ' + txt_mov
+             elif dec.acao == 'contornar':
+@@ -975,13 +1106,19 @@
+             if io.cancelado():
+                 self.hist.registrar(io.agora(), ref[0], ref[1], dec.acao, 'falhou', 'cancelado')
+                 return fim(False, 'cancelado durante %s' % dec.acao)
+-            foto1 = self.foto(t_fim + 2.0)
++            foto1 = self.foto(t_fim + 2.0 if dec.acao != 'orientar' else max(t_fim, io.agora()) + 2.0)
+             o1 = io.odom()
+             if foto1 is None:
+                 self.hist.registrar(io.agora(), ref[0], ref[1], dec.acao, 'nao_verificado', 'sem foto')
+                 return fim(False, '%s sem foto depois: resultado nao verificado' % dec.acao)
+             # ---- verificacao com evidencia independente da odometria
+-            if dec.acao == 'giro':
++            if dec.acao == 'orientar':
++                girou = self._orientar_girou
++                falta = dec.mov[2] - girou
++                ok = girou * dec.mov[2] > 0 and abs(falta) <= cfg.giro_orientar_tol
++                evid = 'IMU: girou %+.0f de %+.0f graus (falta %+.0f)' % (
++                    math.degrees(girou), math.degrees(dec.mov[2]), math.degrees(falta))
++            elif dec.acao == 'giro':
+                 dyaw = ang_norm(o1[3] - o0[3])
+                 ok = ok_mov and abs(dyaw) >= 0.08 and dyaw * dec.mov[2] > 0
+                 evid = 'IMU: girou %+.0f graus' % math.degrees(dyaw)

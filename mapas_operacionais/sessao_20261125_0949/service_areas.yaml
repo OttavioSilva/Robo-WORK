@@ -1,0 +1,4 @@
+# Areas marcadas (WS/SH/PP). Frame map. Gravado por teleop_mapeamento_joy.py em 2026-11-25 10:53:45; face do LiDAR, ou estimada a 0.60 m quando origem: teleop
+frame: map
+service_areas: {}
+gerado_em: '2026-11-25 10:53:45'

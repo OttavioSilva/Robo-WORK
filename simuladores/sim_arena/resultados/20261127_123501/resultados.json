@@ -1,0 +1,80 @@
+[
+ {
+  "cenario": "h01_missao_1125",
+  "descricao": "missao real 27/11 11:25: WS09 falhou (fresta SH03), WS06 encosto abortado, FINISH LiDAR",
+  "rota": [
+   "WS10",
+   "WS09",
+   "WS06",
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "WS10",
+    "disse": "WS10 SUCESSO folga=9.3cm ang=+0.3 centro=-3.7cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 72.3,
+    "percurso_m": 5.62,
+    "folga_min_cena_cm": 3.3,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.3,
+    "erro_final_graus": 0.4,
+    "erro_amcl_max_cm": 10.9
+   },
+   {
+    "area": "WS09",
+    "disse": "WS09 SUCESSO folga=10.3cm ang=+1.1 centro=+2.9cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 112.3,
+    "percurso_m": 4.05,
+    "folga_min_cena_cm": 2.5,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.7,
+    "erro_final_graus": 0.9,
+    "erro_amcl_max_cm": 28.0
+   },
+   {
+    "area": "WS06",
+    "disse": "WS06 SUCESSO folga=10.5cm ang=+0.5 centro=-1.8cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 73.5,
+    "percurso_m": 4.47,
+    "folga_min_cena_cm": 8.5,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 3.8,
+    "erro_final_graus": 0.5,
+    "erro_amcl_max_cm": 28.7
+   },
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ROTA_RETAS)",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 60.8,
+    "percurso_m": 4.63,
+    "folga_min_cena_cm": 9.2,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 8.8,
+    "erro_final_graus": 179.5,
+    "erro_amcl_max_cm": 17.6
+   }
+  ],
+  "tempo_total_s": 318.8,
+  "destravar": 0,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ }
+]

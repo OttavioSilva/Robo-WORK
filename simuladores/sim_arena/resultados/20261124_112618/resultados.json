@@ -1,0 +1,116 @@
+[
+ {
+  "cenario": "s01_oeste_sul",
+  "descricao": "corredor oeste: WS01 e WS02 colados na parede, volta pela quina do toco sul do START",
+  "rota": [
+   "WS01",
+   "WS02",
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "WS01",
+    "disse": "WS01 SUCESSO folga=10.7cm ang=+0.2 centro=-1.5cm",
+    "sucesso": true,
+    "colisao": false,
+    "tempo_s": 78.6,
+    "percurso_m": 5.41,
+    "folga_min_cena_cm": 9.5,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.6,
+    "erro_final_graus": 0.2,
+    "erro_amcl_max_cm": 21.4
+   },
+   {
+    "area": "WS02",
+    "disse": "WS02 SUCESSO folga=10.7cm ang=+0.7 centro=+0.8cm",
+    "sucesso": true,
+    "colisao": false,
+    "tempo_s": 47.0,
+    "percurso_m": 2.27,
+    "folga_min_cena_cm": 5.1,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.6,
+    "erro_final_graus": 0.5,
+    "erro_amcl_max_cm": 18.2
+   },
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ponto sem mesa, entrada transladando)",
+    "sucesso": true,
+    "colisao": false,
+    "tempo_s": 109.8,
+    "percurso_m": 7.53,
+    "folga_min_cena_cm": 1.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 10.7,
+    "erro_final_graus": 3.3,
+    "erro_amcl_max_cm": 28.2
+   }
+  ],
+  "tempo_total_s": 235.4,
+  "destravar": 21,
+  "anti_ciscado": 4,
+  "recuperacoes": 10,
+  "aborts": 0,
+  "ok": true
+ },
+ {
+  "cenario": "s04_precision",
+  "descricao": "PP02 e PP01: atravessa o vao do meio (1,36-5,64) e contorna a parede leste do meio",
+  "rota": [
+   "PP02",
+   "PP01",
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "PP02",
+    "disse": "PP02 SUCESSO folga=10.2cm ang=+0.4 centro=-1.6cm",
+    "sucesso": true,
+    "colisao": false,
+    "tempo_s": 40.2,
+    "percurso_m": 6.06,
+    "folga_min_cena_cm": 9.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.3,
+    "erro_final_graus": 0.3,
+    "erro_amcl_max_cm": 8.2
+   },
+   {
+    "area": "PP01",
+    "disse": "PP01 SUCESSO folga=10.1cm ang=-0.2 centro=-0.2cm",
+    "sucesso": true,
+    "colisao": false,
+    "tempo_s": 89.6,
+    "percurso_m": 4.63,
+    "folga_min_cena_cm": 7.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.1,
+    "erro_final_graus": 0.3,
+    "erro_amcl_max_cm": 38.7
+   },
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ponto sem mesa, entrada transladando)",
+    "sucesso": true,
+    "colisao": true,
+    "tempo_s": 117.2,
+    "percurso_m": 6.88,
+    "folga_min_cena_cm": 0.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 10.7,
+    "erro_final_graus": 4.2,
+    "erro_amcl_max_cm": 19.5
+   }
+  ],
+  "tempo_total_s": 247.0,
+  "destravar": 16,
+  "anti_ciscado": 4,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "ok": false
+ }
+]

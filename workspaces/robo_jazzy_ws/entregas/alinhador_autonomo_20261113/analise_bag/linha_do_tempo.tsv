@@ -1,0 +1,1289 @@
+11:29:32.940	I	rosbag2_recorder	Press SPACE for pausing/resuming
+11:29:32.940	I	rosbag2_recorder	Event publisher thread: Started
+11:29:32.959	I	rosbag2_recorder	Starting recording to '/home/marcos/bags/arena_start_20261113_112926_056396/bag'
+11:29:32.965	I	rosbag2_recorder	Subscribed to topic '/rosout'
+11:29:32.971	I	rosbag2_recorder	Subscribed to topic '/events/write_split'
+11:29:32.972	I	rosbag2_recorder	Listening for topics...
+11:29:32.972	I	rosbag2_recorder	Recording...
+11:29:32.972	I	rosbag2_recorder	Topics discovery started.
+11:29:33.076	I	rosbag2_recorder	Subscribed to topic '/parameter_events'
+11:29:33.113	I	rosbag2_recorder	Subscribed to topic '/odom'
+11:29:33.190	I	rosbag2_recorder	Subscribed to topic '/tf'
+11:29:33.281	I	rosbag2_recorder	Subscribed to topic '/imu/data_temporal'
+11:29:33.286	I	rosbag2_recorder	Subscribed to topic '/scan_raw_temporal'
+11:29:33.762	I	rosbag2_recorder	Subscribed to topic '/cmd_vel_nav'
+11:29:33.766	I	rosbag2_recorder	Subscribed to topic '/scan_temporal_front'
+11:29:33.781	I	rosbag2_recorder	Subscribed to topic '/navigate_to_pose/_action/feedback'
+11:29:33.790	I	rosbag2_recorder	Subscribed to topic '/navigate_to_pose/_action/status'
+11:29:33.791	I	rosbag2_recorder	Overriding subscription profile for /tf_static
+11:29:33.793	I	rosbag2_recorder	Subscribed to topic '/tf_static'
+11:29:33.810	I	rosbag2_recorder	Subscribed to topic '/global_costmap/static_layer_raw_updates'
+11:29:33.814	I	rosbag2_recorder	Subscribed to topic '/global_costmap/static_layer'
+11:29:33.821	I	rosbag2_recorder	Subscribed to topic '/global_costmap/obstacle_layer_updates'
+11:29:33.824	I	rosbag2_recorder	Subscribed to topic '/cmd_vel_nav_t'
+11:29:33.826	I	rosbag2_recorder	Subscribed to topic '/imu/data'
+11:29:33.830	I	rosbag2_recorder	Subscribed to topic '/hardware/sensor_timing'
+11:29:33.844	I	rosbag2_recorder	Subscribed to topic '/global_costmap/global_costmap/transition_event'
+11:29:33.867	I	rosbag2_recorder	Subscribed to topic '/hardware/serial_rx'
+11:29:33.882	I	rosbag2_recorder	Subscribed to topic '/global_costmap/obstacle_layer_raw'
+11:29:33.897	I	rosbag2_recorder	Subscribed to topic '/global_costmap/obstacle_layer_raw_updates'
+11:29:33.900	I	rosbag2_recorder	Subscribed to topic '/hardware/lidar_packets'
+11:29:33.904	I	rosbag2_recorder	Subscribed to topic '/hardware/tx_frames'
+11:29:33.908	I	rosbag2_recorder	Subscribed to topic '/scan_raw'
+11:29:33.915	I	rosbag2_recorder	Subscribed to topic '/global_costmap/costmap_raw'
+11:29:33.919	I	rosbag2_recorder	Subscribed to topic '/imu/yaw_deg'
+11:29:33.924	I	rosbag2_recorder	Subscribed to topic '/navegacao/heartbeat'
+11:29:33.926	I	rosbag2_recorder	Subscribed to topic '/compute_path_through_poses/_action/status'
+11:29:33.929	I	rosbag2_recorder	Subscribed to topic '/navigate_through_poses/_action/status'
+11:29:33.932	I	rosbag2_recorder	Subscribed to topic '/compute_path_to_pose/_action/status'
+11:29:33.935	I	rosbag2_recorder	Subscribed to topic '/navigate_through_poses/_action/feedback'
+11:29:33.940	I	rosbag2_recorder	Subscribed to topic '/smart_spin/_action/feedback'
+11:29:33.943	I	rosbag2_recorder	Subscribed to topic '/ir_para_area/resultado'
+11:29:33.946	I	rosbag2_recorder	Subscribed to topic '/plan'
+11:29:33.952	I	rosbag2_recorder	Subscribed to topic '/planner_server/transition_event'
+11:29:33.959	I	rosbag2_recorder	Subscribed to topic '/alinhador/etapas'
+11:29:33.964	I	rosbag2_recorder	Subscribed to topic '/smart_spin/_action/status'
+11:29:33.980	I	rosbag2_recorder	Subscribed to topic '/diagnostics'
+11:29:33.984	I	rosbag2_recorder	Subscribed to topic '/compute_path_through_poses/_action/feedback'
+11:29:33.989	I	rosbag2_recorder	Subscribed to topic '/global_costmap/published_footprint'
+11:29:33.993	I	rosbag2_recorder	Subscribed to topic '/teste/trajetoria_estimada'
+11:29:34.000	I	rosbag2_recorder	Subscribed to topic '/compute_path_to_pose/_action/feedback'
+11:29:34.006	I	rosbag2_recorder	Subscribed to topic '/global_costmap/obstacle_layer'
+11:29:34.014	I	rosbag2_recorder	Subscribed to topic '/cmd_vel_hardware'
+11:29:34.021	I	rosbag2_recorder	Subscribed to topic '/bt_navigator/transition_event'
+11:29:34.024	I	rosbag2_recorder	Subscribed to topic '/global_costmap/costmap_raw_updates'
+11:29:34.025	I	rosbag2_recorder	Overriding subscription profile for /global_costmap/costmap
+11:29:34.027	I	rosbag2_recorder	Subscribed to topic '/global_costmap/costmap'
+11:29:34.030	I	rosbag2_recorder	Subscribed to topic '/alinhador/estado_t'
+11:29:34.035	I	rosbag2_recorder	Subscribed to topic '/global_costmap/costmap_updates'
+11:29:34.039	I	rosbag2_recorder	Subscribed to topic '/global_costmap/static_layer_raw'
+11:29:34.047	I	rosbag2_recorder	Subscribed to topic '/global_costmap/static_layer_updates'
+11:29:34.083	I	rosbag2_recorder	Subscribed to topic '/slam_toolbox/update'
+11:29:34.087	I	rosbag2_recorder	Subscribed to topic '/map_metadata'
+11:29:34.092	I	rosbag2_recorder	Subscribed to topic '/slam_toolbox/scan_visualization'
+11:29:34.097	I	rosbag2_recorder	Subscribed to topic '/slam_toolbox/transition_event'
+11:29:34.103	I	rosbag2_recorder	Subscribed to topic '/bond'
+11:29:34.104	I	rosbag2_recorder	Overriding subscription profile for /map
+11:29:34.106	I	rosbag2_recorder	Subscribed to topic '/map'
+11:29:34.110	I	rosbag2_recorder	Subscribed to topic '/slam_toolbox/graph_visualization'
+11:29:34.113	I	rosbag2_recorder	Subscribed to topic '/scan_nav'
+11:29:34.117	I	rosbag2_recorder	Subscribed to topic '/pose'
+11:29:34.281	I	rosbag2_recorder	Subscribed to topic '/mecanum_escape/_action/status'
+11:29:34.285	I	rosbag2_recorder	Subscribed to topic '/mecanum_escape/_action/feedback'
+11:29:34.600	I	rosbag2_recorder	Subscribed to topic '/goal_pose_alinhado'
+11:29:34.617	I	rosbag2_recorder	Subscribed to topic '/initialpose'
+11:29:34.621	I	rosbag2_recorder	Subscribed to topic '/clicked_point'
+11:29:34.746	I	rosbag2_recorder	Subscribed to topic '/scan_front'
+11:29:34.749	I	rosbag2_recorder	Subscribed to topic '/controller_server/transition_event'
+11:29:34.780	I	rosbag2_recorder	Subscribed to topic '/collision_monitor/transition_event'
+11:29:34.783	I	rosbag2_recorder	Subscribed to topic '/velocity_smoother/transition_event'
+11:29:34.896	I	rosbag2_recorder	Subscribed to topic '/collision_monitor_velocity_polygon'
+11:29:34.899	I	rosbag2_recorder	Subscribed to topic '/collision_monitor/collision_points_marker'
+11:29:34.905	I	rosbag2_recorder	Subscribed to topic '/cmd_vel'
+11:29:34.911	I	rosbag2_recorder	Subscribed to topic '/collision_monitor_swept_turn'
+11:29:34.916	I	rosbag2_recorder	Subscribed to topic '/cmd_vel_smoothed'
+11:29:34.921	I	rosbag2_recorder	Subscribed to topic '/collision_monitor_state'
+11:29:34.926	I	rosbag2_recorder	Subscribed to topic '/spin/_action/feedback'
+11:29:34.930	I	rosbag2_recorder	Subscribed to topic '/spin/_action/status'
+11:29:34.981	I	rosbag2_recorder	Subscribed to topic '/wait/_action/status'
+11:29:34.986	I	rosbag2_recorder	Subscribed to topic '/drive_on_heading/_action/feedback'
+11:29:34.996	I	rosbag2_recorder	Subscribed to topic '/behavior_server/transition_event'
+11:29:35.004	I	rosbag2_recorder	Subscribed to topic '/backup/_action/status'
+11:29:35.012	I	rosbag2_recorder	Subscribed to topic '/backup/_action/feedback'
+11:29:35.020	I	rosbag2_recorder	Subscribed to topic '/drive_on_heading/_action/status'
+11:29:35.027	I	rosbag2_recorder	Subscribed to topic '/wait/_action/feedback'
+11:29:35.549	I	rosbag2_recorder	Subscribed to topic '/smoother_server/transition_event'
+11:29:35.563	I	rosbag2_recorder	Subscribed to topic '/bloqueio_virtual'
+11:29:35.566	I	rosbag2_recorder	Subscribed to topic '/destravar/estado'
+11:29:35.572	I	rosbag2_recorder	Subscribed to topic '/plan_smoothed'
+11:29:35.613	I	rosbag2_recorder	Subscribed to topic '/follow_waypoints/_action/status'
+11:29:35.616	I	rosbag2_recorder	Subscribed to topic '/smooth_path/_action/status'
+11:29:35.622	I	rosbag2_recorder	Subscribed to topic '/follow_waypoints/_action/feedback'
+11:29:35.626	I	rosbag2_recorder	Subscribed to topic '/follow_path/_action/feedback'
+11:29:35.630	I	rosbag2_recorder	Subscribed to topic '/cmd_vel_ctrl'
+11:29:35.634	I	rosbag2_recorder	Subscribed to topic '/local_costmap/obstacle_layer_updates'
+11:29:35.641	I	rosbag2_recorder	Subscribed to topic '/follow_gps_waypoints/_action/feedback'
+11:29:35.646	I	rosbag2_recorder	Subscribed to topic '/smooth_path/_action/feedback'
+11:29:35.647	I	rosbag2_recorder	Overriding subscription profile for /local_costmap/costmap
+11:29:35.650	I	rosbag2_recorder	Subscribed to topic '/local_costmap/costmap'
+11:29:35.659	I	rosbag2_recorder	Subscribed to topic '/local_costmap/obstacle_layer_raw_updates'
+11:29:35.663	I	rosbag2_recorder	Subscribed to topic '/waypoint_follower/transition_event'
+11:29:35.668	I	rosbag2_recorder	Subscribed to topic '/local_costmap/obstacle_layer_raw'
+11:29:35.673	I	rosbag2_recorder	Subscribed to topic '/received_global_plan'
+11:29:35.679	I	rosbag2_recorder	Subscribed to topic '/local_costmap/obstacle_layer'
+11:29:35.692	I	rosbag2_recorder	Subscribed to topic '/evaluation'
+11:29:35.697	I	rosbag2_recorder	Subscribed to topic '/local_costmap/local_costmap/transition_event'
+11:29:35.703	I	rosbag2_recorder	Subscribed to topic '/local_plan'
+11:29:35.707	I	rosbag2_recorder	Subscribed to topic '/local_costmap/costmap_raw'
+11:29:35.712	I	rosbag2_recorder	Subscribed to topic '/destravar/_action/status'
+11:29:35.717	I	rosbag2_recorder	Subscribed to topic '/local_costmap/published_footprint'
+11:29:35.721	I	rosbag2_recorder	Subscribed to topic '/local_costmap/costmap_raw_updates'
+11:29:35.726	I	rosbag2_recorder	Subscribed to topic '/local_costmap/costmap_updates'
+11:29:35.730	I	rosbag2_recorder	Subscribed to topic '/follow_path/_action/status'
+11:29:35.735	I	rosbag2_recorder	Subscribed to topic '/destravar/_action/feedback'
+11:29:35.748	I	rosbag2_recorder	Subscribed to topic '/cost_cloud'
+11:29:35.759	I	rosbag2_recorder	Subscribed to topic '/transformed_global_plan'
+11:29:35.765	I	rosbag2_recorder	Subscribed to topic '/marker'
+11:29:35.773	I	rosbag2_recorder	Subscribed to topic '/follow_gps_waypoints/_action/status'
+11:30:07.208	I	local_costmap.local_costmap	Message Filter dropping message: frame 'map' at time 1794580206.884 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+11:30:07.921	I	rviz	Message Filter dropping message: frame 'laser_raw' at time 1794580206.425 for reason 'discarding message because the queue is full'
+11:30:09.027	I	tf2_echo	Waiting for transform map ->  base_link: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+11:30:10.184	I	local_costmap.local_costmap	Message Filter dropping message: frame 'map' at time 1794580209.884 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+11:30:10.480	I	rviz	Message Filter dropping message: frame 'laser_raw' at time 1794580208.961 for reason 'discarding message because the queue is full'
+11:30:10.955	I	tf2_echo	Waiting for transform map ->  base_link: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+11:30:11.354	I	local_costmap.local_costmap	Message Filter dropping message: frame 'laser_raw' at time 1794580211.049 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+11:30:11.955	I	tf2_echo	Waiting for transform map ->  base_link: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+11:30:12.684	I	local_costmap.local_costmap	Message Filter dropping message: frame 'map' at time 1794580212.384 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+11:30:12.957	I	tf2_echo	Waiting for transform map ->  base_link: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+11:30:13.008	I	rviz	Message Filter dropping message: frame 'laser_raw' at time 1794580211.495 for reason 'discarding message because the queue is full'
+11:30:14.955	I	tf2_echo	Waiting for transform map ->  base_link: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+11:30:15.498	I	command_imu_odometry	Odometria zerada na pose atual
+11:30:15.537	I	rviz	Message Filter dropping message: frame 'laser_raw' at time 1794580214.033 for reason 'discarding message because the queue is full'
+11:30:15.686	I	local_costmap.local_costmap	Message Filter dropping message: frame 'map' at time 1794580215.385 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+11:30:15.957	I	tf2_echo	Waiting for transform map ->  base_link: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+11:30:18.096	I	rviz	Message Filter dropping message: frame 'laser_raw' at time 1794580216.567 for reason 'discarding message because the queue is full'
+11:30:18.683	I	local_costmap.local_costmap	Message Filter dropping message: frame 'map' at time 1794580218.383 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+11:30:20.602	I	rviz	Message Filter dropping message: frame 'laser_raw' at time 1794580219.103 for reason 'discarding message because the queue is full'
+11:30:21.244	I	local_costmap.local_costmap	Message Filter dropping message: frame 'map' at time 1794580220.907 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+11:30:21.808	I	slam_toolbox	Node using stack size 40000000
+11:30:22.561	I	slam_toolbox	Configuring
+11:30:22.587	I	slam_toolbox	Using solver plugin solver_plugins::CeresSolver
+11:30:22.589	I	slam_toolbox	CeresSolver: Using SCHUR_JACOBI preconditioner.
+11:30:22.678	I	slam_toolbox	Activating
+11:30:23.156	I	rviz	Message Filter dropping message: frame 'laser_raw' at time 1794580221.639 for reason 'discarding message because the queue is full'
+11:30:24.184	I	local_costmap.local_costmap	Message Filter dropping message: frame 'map' at time 1794580223.884 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+11:30:34.770	I	rviz	Message Filter dropping message: frame 'laser_raw' at time 1794580224.472 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+11:30:42.971	I	local_costmap.local_costmap	Message Filter dropping message: frame 'laser_raw' at time 1794580242.663 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+11:31:11.435	I	local_costmap.local_costmap	Message Filter dropping message: frame 'laser_raw' at time 1794580271.127 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+11:32:05.231	I	view_frames	Listening to tf data for 5.0 seconds...
+11:32:11.183	I	tf2_echo	Waiting for transform base_link ->  laser_raw: Invalid frame ID "base_link" passed to canTransform argument target_frame - frame does not exist
+11:32:13.013	I	tf2_echo	Waiting for transform base_link ->  laser_raw: Invalid frame ID "base_link" passed to canTransform argument target_frame - frame does not exist
+11:32:16.233	I	tf2_echo	Waiting for transform base_link ->  laser: Invalid frame ID "base_link" passed to canTransform argument target_frame - frame does not exist
+11:32:18.139	I	tf2_echo	Waiting for transform base_link ->  laser: Invalid frame ID "laser" passed to canTransform argument source_frame - frame does not exist
+11:32:20.139	I	tf2_echo	Waiting for transform base_link ->  laser: Invalid frame ID "laser" passed to canTransform argument source_frame - frame does not exist
+11:32:21.453	I	tf2_echo	Waiting for transform base_footprint ->  base_link: Invalid frame ID "base_footprint" passed to canTransform argument target_frame - frame does not exist
+11:32:23.240	I	tf2_echo	Waiting for transform base_footprint ->  base_link: Invalid frame ID "base_footprint" passed to canTransform argument target_frame - frame does not exist
+11:32:25.240	I	tf2_echo	Waiting for transform base_footprint ->  base_link: Invalid frame ID "base_footprint" passed to canTransform argument target_frame - frame does not exist
+11:32:26.059	I	tf2_echo	Waiting for transform odom ->  base_link: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+11:32:27.999	I	tf2_echo	Waiting for transform odom ->  base_link: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+11:32:54.832	I	tf2_echo	Waiting for transform base_link ->  laser_raw: Invalid frame ID "base_link" passed to canTransform argument target_frame - frame does not exist
+11:33:00.702	I	tf2_echo	Waiting for transform odom ->  base_link: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+11:33:06.850	I	tf2_echo	Waiting for transform map ->  odom: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+11:33:08.739	I	tf2_echo	Waiting for transform map ->  odom: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+11:33:12.767	I	tf2_echo	Waiting for transform map ->  base_link: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+11:33:14.667	I	tf2_echo	Waiting for transform map ->  base_link: Invalid frame ID "base_link" passed to canTransform argument source_frame - frame does not exist
+11:35:13.529	I	planner_server	Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+11:35:13.529	I	planner_server	Cleaning up
+11:35:13.530	I	smoother_server	Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+11:35:13.530	I	smoother_server	Deactivating
+11:35:13.530	I	smoother_server	Destroying bond (smoother_server) to lifecycle manager.
+11:35:13.530	I	bt_navigator	Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+11:35:13.530	I	velocity_smoother	Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+11:35:13.530	I	bt_navigator	Cleaning up
+11:35:13.530	I	controller_server	Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+11:35:13.530	I	behavior_server	Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+11:35:13.530	I	controller_server	Deactivating
+11:35:13.530	I	behavior_server	Cleaning up
+11:35:13.530	I	local_costmap.local_costmap	Deactivating
+11:35:13.530	I	lifecycle_manager_navigation	Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+11:35:13.532	I	collision_monitor	Running Nav2 LifecycleNode rcl preshutdown (collision_monitor)
+11:35:13.532	I	collision_monitor	Cleaning up
+11:35:13.532	I	velocity_smoother	Cleaning up
+11:35:13.532	I	collision_monitor	[VelocityPolygonStop]: Destroying VelocityPolygon
+11:35:13.532	I	collision_monitor	[VelocityPolygonStop]: Destroying Polygon
+11:35:13.532	I	collision_monitor	[SweptTurnStop]: Destroying VelocityPolygon
+11:35:13.532	I	velocity_smoother	Destroying bond (velocity_smoother) to lifecycle manager.
+11:35:13.532	I	collision_monitor	[SweptTurnStop]: Destroying Polygon
+11:35:13.532	I	collision_monitor	[scan]: Destroying Scan
+11:35:13.533	I	waypoint_follower	Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+11:35:13.533	I	waypoint_follower	Cleaning up
+11:35:13.548	I	smoother_server	Cleaning up
+11:35:13.550	I	behavior_server	Destroying bond (behavior_server) to lifecycle manager.
+11:35:13.556	I	controller_server	Destroying bond (controller_server) to lifecycle manager.
+11:35:13.602	I	controller_server	Cleaning up
+11:35:13.602	I	local_costmap.local_costmap	Cleaning up
+11:35:13.618	I	collision_monitor	Destroying bond (collision_monitor) to lifecycle manager.
+11:35:13.703	I	waypoint_follower	Destroying bond (waypoint_follower) to lifecycle manager.
+11:35:13.768	I	smoother_server	Destroying bond (smoother_server) to lifecycle manager.
+11:35:13.848	I	global_costmap.global_costmap	Cleaning up
+11:35:13.994	I	planner_server	Cleaning up plugin GridBased of type NavfnPlanner
+11:35:13.994	I	planner_server	Destroying plugin GridBased of type NavfnPlanner
+11:35:14.243	I	controller_server	Destroying bond (controller_server) to lifecycle manager.
+11:35:14.289	I	planner_server	Destroying bond (planner_server) to lifecycle manager.
+11:35:14.296	I	bt_navigator	Completed Cleaning up
+11:35:14.296	I	bt_navigator	Destroying bond (bt_navigator) to lifecycle manager.
+11:35:16.946	I	velocity_smoother	 | 	velocity_smoother lifecycle node launched.  | 	Waiting on external lifecycle transitions to activate | 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+11:35:17.155	I	smoother_server	 | 	smoother_server lifecycle node launched.  | 	Waiting on external lifecycle transitions to activate | 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+11:35:17.163	I	smoother_server	Creating smoother server
+11:35:17.185	I	controller_server	 | 	controller_server lifecycle node launched.  | 	Waiting on external lifecycle transitions to activate | 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+11:35:17.186	I	planner_server	 | 	planner_server lifecycle node launched.  | 	Waiting on external lifecycle transitions to activate | 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+11:35:17.200	I	planner_server	Creating
+11:35:17.208	I	controller_server	Creating controller server
+11:35:17.421	I	local_costmap.local_costmap	 | 	local_costmap lifecycle node launched.  | 	Waiting on external lifecycle transitions to activate | 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+11:35:17.427	I	local_costmap.local_costmap	Creating Costmap
+11:35:17.451	I	behavior_server	 | 	behavior_server lifecycle node launched.  | 	Waiting on external lifecycle transitions to activate | 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+11:35:17.523	I	global_costmap.global_costmap	 | 	global_costmap lifecycle node launched.  | 	Waiting on external lifecycle transitions to activate | 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+11:35:17.530	I	global_costmap.global_costmap	Creating Costmap
+11:35:17.578	I	collision_monitor	 | 	collision_monitor lifecycle node launched.  | 	Waiting on external lifecycle transitions to activate | 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+11:35:17.615	I	bt_navigator	 | 	bt_navigator lifecycle node launched.  | 	Waiting on external lifecycle transitions to activate | 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+11:35:17.639	I	bt_navigator	Creating
+11:35:17.731	I	waypoint_follower	 | 	waypoint_follower lifecycle node launched.  | 	Waiting on external lifecycle transitions to activate | 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+11:35:17.732	I	waypoint_follower	Creating
+11:35:18.958	I	lifecycle_manager_navigation	Creating
+11:35:18.964	I	suavizador_nav	Suavizador pronto: /cmd_vel_ctrl -> /cmd_vel_nav (tau 0.25 s)
+11:35:18.973	I	lifecycle_manager_navigation	[34m[1mCreating and initializing lifecycle service clients[0m[0m
+11:35:19.018	I	filtro_corpo_scan	Filtro do corpo: /scan_front -> /scan_nav
+11:35:19.262	I	slam_toolbox	Message Filter dropping message: frame 'laser_raw' at time 1794580519.259 for reason 'discarding message because the queue is full'
+11:35:20.433	I	alinhador_passagem	Alinhador pronto. Envie goals em /goal_pose_alinhado.
+11:35:20.442	I	progressive_spin	smart_spin pronto; micro-giros usam spin. CM continua ativo.
+11:35:20.598	I	destravar	Destravar v4 pronto (acao /destravar): diagnostica, devolve ao Nav2 se ainda contorna, desliza com continuacao, gira pelo smart_spin; re LIBERADA.
+11:35:20.648	I	mecanum_escape_node	Mecanum Escape pronto. Aguardando action /mecanum_escape.
+11:35:21.120	I	lifecycle_manager_navigation	[34m[1mStarting managed nodes bringup...[0m[0m
+11:35:21.125	I	lifecycle_manager_navigation	[34m[1mConfiguring controller_server[0m[0m
+11:35:21.128	I	controller_server	Configuring controller interface
+11:35:21.128	I	controller_server	getting progress checker plugins..
+11:35:21.132	I	controller_server	getting goal checker plugins..
+11:35:21.141	I	controller_server	Controller frequency set to 10.0000Hz
+11:35:21.142	I	local_costmap.local_costmap	Configuring
+11:35:21.155	I	alinhador_passagem	Laser em base_link: x=0.330 y=0.005 yaw=0.0 graus
+11:35:21.269	I	local_costmap.local_costmap	Using plugin "obstacle_layer"
+11:35:21.286	I	local_costmap.local_costmap	Subscribed to Topics: scan bloqueio
+11:35:21.293	I	filtro_corpo_scan	LiDAR em base_link: x=0.330 y=0.005 yaw=0.0 graus
+11:35:21.327	I	local_costmap.local_costmap	Initialized plugin "obstacle_layer"
+11:35:21.328	I	local_costmap.local_costmap	Using plugin "inflation_layer"
+11:35:21.331	I	local_costmap.local_costmap	Initialized plugin "inflation_layer"
+11:35:21.450	I	controller_server	Created progress_checker : progress_checker of type nav2_controller::PoseProgressChecker
+11:35:21.455	I	controller_server	Controller Server has progress_checker  progress checkers available.
+11:35:21.458	I	controller_server	Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+11:35:21.458	I	controller_server	Controller Server has goal_checker  goal checkers available.
+11:35:21.468	I	controller_server	Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+11:35:21.470	I	controller_server	Setting transform_tolerance to 0.300000
+11:35:21.524	I	controller_server	Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+11:35:21.528	I	controller_server	Critic plugin initialized
+11:35:21.528	I	controller_server	Using critic "Oscillation" (dwb_critics::OscillationCritic)
+11:35:21.529	I	controller_server	Critic plugin initialized
+11:35:21.529	I	controller_server	Using critic "ObstacleFootprint" (dwb_critics::ObstacleFootprintCritic)
+11:35:21.530	I	controller_server	Critic plugin initialized
+11:35:21.530	I	controller_server	Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+11:35:21.531	I	controller_server	Critic plugin initialized
+11:35:21.531	I	controller_server	Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+11:35:21.532	I	controller_server	Critic plugin initialized
+11:35:21.532	I	controller_server	Using critic "PathDist" (dwb_critics::PathDistCritic)
+11:35:21.532	I	controller_server	Critic plugin initialized
+11:35:21.532	I	controller_server	Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+11:35:21.533	I	controller_server	Critic plugin initialized
+11:35:21.533	I	controller_server	Using critic "Twirling" (dwb_critics::TwirlingCritic)
+11:35:21.533	I	controller_server	Critic plugin initialized
+11:35:21.533	I	controller_server	Controller Server has FollowPath  controllers available.
+11:35:21.589	I	lifecycle_manager_navigation	[34m[1mConfiguring smoother_server[0m[0m
+11:35:21.593	I	smoother_server	Configuring smoother server
+11:35:21.674	I	smoother_server	Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+11:35:21.681	I	smoother_server	Smoother Server has simple_smoother  smoothers available.
+11:35:21.726	I	lifecycle_manager_navigation	[34m[1mConfiguring planner_server[0m[0m
+11:35:21.727	I	planner_server	Configuring
+11:35:21.727	I	global_costmap.global_costmap	Configuring
+11:35:21.781	I	global_costmap.global_costmap	Using plugin "static_layer"
+11:35:21.794	I	global_costmap.global_costmap	Subscribing to the map topic (/map) with transient local durability
+11:35:21.804	I	global_costmap.global_costmap	Subscribing to updates
+11:35:21.814	I	global_costmap.global_costmap	Initialized plugin "static_layer"
+11:35:21.814	I	global_costmap.global_costmap	Using plugin "obstacle_layer"
+11:35:21.815	I	global_costmap.global_costmap	Subscribed to Topics: scan
+11:35:21.825	I	global_costmap.global_costmap	Initialized plugin "obstacle_layer"
+11:35:21.826	I	global_costmap.global_costmap	Using plugin "inflation_layer"
+11:35:21.827	I	global_costmap.global_costmap	Initialized plugin "inflation_layer"
+11:35:21.946	I	planner_server	Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+11:35:21.946	I	planner_server	Configuring plugin GridBased of type NavfnPlanner
+11:35:21.947	I	global_costmap.global_costmap	StaticLayer: Resizing costmap to 250 X 267 at 0.050000 m/pix
+11:35:21.956	I	planner_server	Planner Server has GridBased  planners available.
+11:35:22.006	I	lifecycle_manager_navigation	[34m[1mConfiguring behavior_server[0m[0m
+11:35:22.007	I	behavior_server	Configuring
+11:35:22.041	I	behavior_server	Creating behavior plugin spin of type nav2_behaviors::Spin
+11:35:22.044	I	behavior_server	Creating behavior plugin backup of type nav2_behaviors::BackUp
+11:35:22.047	I	behavior_server	Creating behavior plugin drive_on_heading of type nav2_behaviors::DriveOnHeading
+11:35:22.050	I	behavior_server	Creating behavior plugin wait of type nav2_behaviors::Wait
+11:35:22.085	I	behavior_server	Configuring spin
+11:35:22.130	I	behavior_server	Configuring backup
+11:35:22.174	I	behavior_server	Configuring drive_on_heading
+11:35:22.206	I	behavior_server	Configuring wait
+11:35:22.244	I	lifecycle_manager_navigation	[34m[1mConfiguring bt_navigator[0m[0m
+11:35:22.245	I	bt_navigator	Configuring
+11:35:22.277	I	bt_navigator	Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+11:35:22.288	W	bt_navigator	Error_code parameters were not set. Using default values of: follow_path_error_code compute_path_error_code | Make sure these match your BT and there are not other sources of error codes youreported to your application
+11:35:22.604	I	bt_navigator	Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+11:35:22.711	I	lifecycle_manager_navigation	[34m[1mConfiguring waypoint_follower[0m[0m
+11:35:22.713	I	waypoint_follower	Configuring
+11:35:22.830	I	waypoint_follower	Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+11:35:22.831	I	waypoint_follower	Waypoint pause duration is set to zero, disabling task executor plugin.
+11:35:22.836	I	lifecycle_manager_navigation	[34m[1mConfiguring velocity_smoother[0m[0m
+11:35:22.838	I	velocity_smoother	Configuring velocity smoother
+11:35:22.863	I	lifecycle_manager_navigation	[34m[1mConfiguring collision_monitor[0m[0m
+11:35:22.864	I	collision_monitor	Configuring
+11:35:22.885	I	collision_monitor	[scan]: Creating Scan
+11:35:22.894	I	collision_monitor	[VelocityPolygonStop]: Creating Polygon
+11:35:22.894	I	collision_monitor	[VelocityPolygonStop]: Creating VelocityPolygon
+11:35:22.957	I	collision_monitor	[SweptTurnStop]: Creating Polygon
+11:35:22.958	I	collision_monitor	[SweptTurnStop]: Creating VelocityPolygon
+11:35:23.022	I	lifecycle_manager_navigation	[34m[1mActivating controller_server[0m[0m
+11:35:23.024	I	controller_server	Activating
+11:35:23.025	I	local_costmap.local_costmap	Activating
+11:35:23.025	I	local_costmap.local_costmap	Checking transform
+11:35:23.025	I	local_costmap.local_costmap	start
+11:35:23.235	I	controller_server	Creating bond (controller_server) to lifecycle manager.
+11:35:23.341	I	lifecycle_manager_navigation	Server controller_server connected with bond.
+11:35:23.341	I	lifecycle_manager_navigation	[34m[1mActivating smoother_server[0m[0m
+11:35:23.341	I	smoother_server	Activating
+11:35:23.341	I	smoother_server	Creating bond (smoother_server) to lifecycle manager.
+11:35:23.453	I	lifecycle_manager_navigation	Server smoother_server connected with bond.
+11:35:23.453	I	lifecycle_manager_navigation	[34m[1mActivating planner_server[0m[0m
+11:35:23.453	I	planner_server	Activating
+11:35:23.453	I	global_costmap.global_costmap	Activating
+11:35:23.454	I	global_costmap.global_costmap	Checking transform
+11:35:23.454	I	global_costmap.global_costmap	start
+11:35:24.007	I	planner_server	Activating plugin GridBased of type NavfnPlanner
+11:35:24.010	I	planner_server	Creating bond (planner_server) to lifecycle manager.
+11:35:24.130	I	lifecycle_manager_navigation	Server planner_server connected with bond.
+11:35:24.130	I	lifecycle_manager_navigation	[34m[1mActivating behavior_server[0m[0m
+11:35:24.133	I	behavior_server	Activating
+11:35:24.133	I	behavior_server	Activating spin
+11:35:24.133	I	behavior_server	Activating backup
+11:35:24.133	I	behavior_server	Activating drive_on_heading
+11:35:24.133	I	behavior_server	Activating wait
+11:35:24.133	I	behavior_server	Creating bond (behavior_server) to lifecycle manager.
+11:35:24.250	I	lifecycle_manager_navigation	Server behavior_server connected with bond.
+11:35:24.250	I	lifecycle_manager_navigation	[34m[1mActivating bt_navigator[0m[0m
+11:35:24.250	I	bt_navigator	Activating
+11:35:24.461	I	rosbag2_recorder	Subscribed to topic '/behavior_tree_log'
+11:35:24.551	I	bt_navigator	Creating bond (bt_navigator) to lifecycle manager.
+11:35:24.663	I	lifecycle_manager_navigation	Server bt_navigator connected with bond.
+11:35:24.664	I	lifecycle_manager_navigation	[34m[1mActivating waypoint_follower[0m[0m
+11:35:24.665	I	waypoint_follower	Activating
+11:35:24.665	I	waypoint_follower	Creating bond (waypoint_follower) to lifecycle manager.
+11:35:24.781	I	lifecycle_manager_navigation	Server waypoint_follower connected with bond.
+11:35:24.781	I	lifecycle_manager_navigation	[34m[1mActivating velocity_smoother[0m[0m
+11:35:24.782	I	velocity_smoother	Activating
+11:35:24.782	I	velocity_smoother	Creating bond (velocity_smoother) to lifecycle manager.
+11:35:24.898	I	lifecycle_manager_navigation	Server velocity_smoother connected with bond.
+11:35:24.898	I	lifecycle_manager_navigation	[34m[1mActivating collision_monitor[0m[0m
+11:35:24.899	I	collision_monitor	Activating
+11:35:24.900	I	collision_monitor	Creating bond (collision_monitor) to lifecycle manager.
+11:35:25.017	I	lifecycle_manager_navigation	Server collision_monitor connected with bond.
+11:35:25.017	I	lifecycle_manager_navigation	[34m[1mManaged nodes are active[0m[0m
+11:35:25.017	I	lifecycle_manager_navigation	[34m[1mCreating bond timer...[0m[0m
+11:37:19.890	E	robo_hardware	Serial write failed on /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: Input/output error
+11:37:20.894	I	robo_hardware	Serial connected: /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0; command TX starts after 5.0 s
+11:37:25.942	E	robo_hardware	Serial write failed on /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0: Input/output error
+11:37:26.943	I	robo_hardware	Serial connected: /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0; command TX starts after 5.0 s
+11:37:28.484	W	command_imu_odometry	IMU voltou depois de 8.7 s: yaw da odom mantido
+11:37:34.100	W	command_imu_odometry	IMU voltou depois de 5.1 s: yaw da odom mantido
+11:37:38.957	I	filtro_corpo_scan	MEMORIA_PERTO: 89 pontos no ponto cego do LiDAR devolvidos ao /scan_nav (6 guardados)
+11:37:45.606	I	alinhador_passagem	Novo goal: x=2.02 y=2.49 yaw=90 graus
+11:37:45.607	I	alinhador_passagem	TRABALHADOR RECEBEU: goal sem area
+11:37:46.131	I	alinhador_passagem	Passagem 1: entrada (0.95, 0.02), eixo -1 graus, largura no mapa 0.73 m, preparo a 0.60 m da entrada
+11:37:46.142	I	alinhador_passagem	PREPARO 1 (alinhar fora da passagem): x=0.35 y=0.04 yaw=-1 graus
+11:37:48.253	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:37:48.324	I	alinhador_passagem	PREPARO 1 (alinhar fora da passagem): andei 10 cm para dir
+11:37:51.453	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:37:51.500	I	alinhador_passagem	PREPARO 1 (alinhar fora da passagem): andei 28 cm para frente
+11:37:51.503	I	alinhador_passagem	PREPARO 1 (alinhar fora da passagem): SUCESSO (7 cm e 5 graus do preparo)
+11:37:52.048	I	alinhador_passagem	Passagem 1 termina num cruzamento em (1.90, -0.00) com curva para a ESQUERDA: modo de curva: lateral
+11:37:52.058	I	alinhador_passagem	TRAVESSIA 1: travessia pelo LiDAR ate (1.82, 0.00) + 0.00 m
+11:37:52.225	I	alinhador_passagem	TRAVESSIA 1: Paredes vistas: entrando sem parar (+1.3 graus, centro -5.8 cm)
+11:38:09.553	I	collision_monitor	Robot to stop due to VelocityPolygonStop polygon
+11:38:09.655	I	collision_monitor	Robot to continue normal operation
+11:38:09.693	I	collision_monitor	Robot to stop due to VelocityPolygonStop polygon
+11:38:11.115	I	alinhador_passagem	TRAVESSIA 1: FREIO_CURVA: Collision Monitor segurando 10 cm alem do ponto do cruzamento (tolerancia 9 cm): paro aqui e sigo a saida
+11:38:11.441	I	alinhador_passagem	TRAVESSIA 1 (LiDAR): SUCESSO
+11:38:11.443	I	alinhador_passagem	CURVA 1: saindo de lado para a ESQUERDA ate (1.85, 0.85) + 0.60 m
+11:38:11.444	I	alinhador_passagem	CURVA 1: Cruzamento: saindo de lado para a ESQUERDA
+11:38:12.341	I	alinhador_passagem	CURVA 1: Medicao: girar +0.0 graus, centro -4.8 cm a frente (1 parede(s)), folga frente - / tras - cm
+11:38:12.493	I	collision_monitor	Robot to continue normal operation
+11:38:13.093	I	collision_monitor	Robot to stop due to VelocityPolygonStop polygon
+11:38:13.400	I	alinhador_passagem	CURVA 1: PARADA DE SEGURANCA: folga frente 0 / tras 35 cm
+11:38:13.553	I	collision_monitor	Robot to continue normal operation
+11:38:14.288	I	alinhador_passagem	CURVA 1: Medicao: girar +0.0 graus, centro -4.8 cm a frente (1 parede(s)), folga frente 0 / tras - cm
+11:38:14.302	I	alinhador_passagem	CURVA 1: Perto da parede: afastando -4.0 cm
+11:38:15.638	I	alinhador_passagem	CURVA 1: Medicao: girar +0.0 graus, centro -4.1 cm a frente (1 parede(s)), folga frente 0 / tras 35 cm
+11:38:15.641	I	alinhador_passagem	CURVA 1: Perto da parede: afastando -4.0 cm
+11:38:16.155	I	collision_monitor	Robot to stop due to VelocityPolygonStop polygon
+11:38:16.978	I	alinhador_passagem	CURVA 1: Medicao: girar +0.0 graus, centro -4.1 cm a frente (1 parede(s)), folga frente 0 / tras - cm
+11:38:16.982	I	alinhador_passagem	CURVA 1: Perto da parede: afastando -4.0 cm
+11:38:17.153	I	collision_monitor	Robot to continue normal operation
+11:38:17.454	I	collision_monitor	Robot to stop due to VelocityPolygonStop polygon
+11:38:18.340	I	alinhador_passagem	CURVA 1: Medicao: girar +0.0 graus, centro -4.2 cm a frente (1 parede(s)), folga frente 0 / tras 36 cm
+11:38:18.341	I	alinhador_passagem	CURVA 1: Perto da parede: afastando -4.0 cm
+11:38:18.493	I	collision_monitor	Robot to continue normal operation
+11:38:18.793	I	collision_monitor	Robot to stop due to VelocityPolygonStop polygon
+11:38:19.053	I	collision_monitor	Robot to continue normal operation
+11:38:19.664	I	alinhador_passagem	CURVA 1: Medicao: girar +0.0 graus, centro -4.9 cm a frente (1 parede(s)), folga frente 3 / tras 35 cm
+11:38:19.665	I	alinhador_passagem	CURVA 1: Perto da parede: afastando -4.0 cm
+11:38:22.611	I	alinhador_passagem	CURVA 1: Sem parede do corredor novo agora: deslizando com o rumo atual
+11:38:27.190	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:38:28.957	I	filtro_corpo_scan	MEMORIA_PERTO: 81 pontos no ponto cego do LiDAR devolvidos ao /scan_nav (84 guardados)
+11:38:29.565	I	alinhador_passagem	CURVA 1: Rumo saiu -5.2 graus: corrigindo parado
+11:38:30.687	I	alinhador_passagem	CURVA 1: Medicao: girar +4.2 graus, centro -2.0 cm a frente (folgas), folga frente 8 / tras 12 cm
+11:38:31.701	I	alinhador_passagem	CURVA 1: Medicao: girar +3.8 graus, centro -1.6 cm a frente (folgas), folga frente 9 / tras 12 cm
+11:38:32.766	I	alinhador_passagem	CURVA 1: Medicao: girar +3.0 graus, centro -1.4 cm a frente (folgas), folga frente 10 / tras 12 cm
+11:38:33.540	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:38:37.090	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:38:38.957	I	filtro_corpo_scan	MEMORIA_PERTO: 581 pontos no ponto cego do LiDAR devolvidos ao /scan_nav (44 guardados)
+11:38:39.990	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:38:40.622	I	alinhador_passagem	CURVA 1: Rumo saiu -5.2 graus: corrigindo parado
+11:38:41.682	I	alinhador_passagem	CURVA 1: Medicao: girar +0.0 graus, centro +2.2 cm a frente (folgas), folga frente 12 / tras 8 cm
+11:38:42.590	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:38:47.040	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:38:48.957	I	filtro_corpo_scan	MEMORIA_PERTO: 83 pontos no ponto cego do LiDAR devolvidos ao /scan_nav (33 guardados)
+11:38:49.040	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:38:51.540	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:38:52.982	I	alinhador_passagem	CURVA 1: Rumo saiu -5.1 graus: corrigindo parado
+11:38:55.764	I	alinhador_passagem	CURVA 1: Paredes acabaram perto da saida: terminando de sair
+11:38:56.340	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:38:57.927	I	alinhador_passagem	CURVA 1: Rumo saiu -5.0 graus: corrigindo parado
+11:39:00.699	I	alinhador_passagem	CURVA 1: Paredes acabaram perto da saida: terminando de sair
+11:39:01.991	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:39:03.004	I	alinhador_passagem	CURVA 1: Rumo saiu -5.0 graus: corrigindo parado
+11:39:05.757	I	alinhador_passagem	CURVA 1: Paredes acabaram perto da saida: terminando de sair
+11:39:06.077	I	alinhador_passagem	CURVA 1: Rumo saiu -5.5 graus: corrigindo parado
+11:39:08.821	I	alinhador_passagem	CURVA 1: Paredes acabaram perto da saida: terminando de sair
+11:39:09.146	I	alinhador_passagem	CURVA 1: Rumo saiu -5.9 graus: corrigindo parado
+11:39:11.964	I	alinhador_passagem	CURVA 1: Paredes acabaram perto da saida: terminando de sair
+11:39:12.387	I	alinhador_passagem	CURVA 1: Rumo saiu -5.2 graus: corrigindo parado
+11:39:15.181	I	alinhador_passagem	CURVA 1: Paredes acabaram perto da saida: terminando de sair
+11:39:15.523	I	alinhador_passagem	CURVA 1: Rumo saiu -5.2 graus: corrigindo parado
+11:39:16.587	I	alinhador_passagem	CURVA 1: Medicao: girar +0.0 graus, centro -10.7 cm a frente (1 parede(s)), folga frente - / tras 20 cm
+11:39:17.090	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:39:18.055	I	alinhador_passagem	CURVA 1: Medicao: girar +0.0 graus, centro -10.0 cm a frente (1 parede(s)), folga frente - / tras 19 cm
+11:39:19.564	I	alinhador_passagem	CURVA 1: Medicao: girar +0.0 graus, centro -4.1 cm a frente (1 parede(s)), folga frente - / tras 14 cm
+11:39:20.390	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:39:23.190	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:39:24.285	I	alinhador_passagem	CURVA 1: Saida lateral concluida
+11:39:24.562	I	alinhador_passagem	CURVA 1: SUCESSO
+11:39:24.753	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:39:24.793	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:39:24.946	I	alinhador_passagem	Analise: nenhuma passagem estreita no caminho.
+11:39:24.988	I	alinhador_passagem	GOAL FINAL (virar para o caminho): o caminho sai a +63 graus da frente: viro antes do Nav2
+11:39:25.260	I	alinhador_passagem	GOAL FINAL (virar para o caminho): girando 63 graus a quina pegaria: primeiro 10 cm para esq
+11:39:27.293	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:39:27.380	I	alinhador_passagem	GOAL FINAL (virar para o caminho): andei 10 cm para esq
+11:39:31.818	W	command_imu_odometry	IMU voltou depois de 1.1 s: yaw da odom mantido
+11:39:34.793	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:39:34.976	I	alinhador_passagem	GOAL FINAL (virar para o caminho): angulo 44 graus (erro 2.6)
+11:39:35.242	I	alinhador_passagem	GOAL FINAL (virar para o caminho): SUCESSO
+11:39:35.243	I	alinhador_passagem	GOAL FINAL: x=2.02 y=2.49 yaw=90 graus
+11:39:35.245	I	bt_navigator	Begin navigating from current location (1.88, 1.47) to (2.02, 2.49)
+11:39:35.265	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: sem costmap ainda: sigo com o original sem conferir (como antes)
+11:39:35.267	I	controller_server	Received a goal, begin computing control effort.
+11:39:35.267	W	controller_server	No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once.
+11:39:35.267	W	controller_server	No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+11:39:46.391	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:39:51.076	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (0 poses, 0 rasantes)
+11:39:51.168	I	controller_server	Passing new path to controller.
+11:39:51.777	I	controller_server	Reached the goal!
+11:39:51.805	I	bt_navigator	Goal succeeded
+11:39:52.053	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:39:52.182	I	alinhador_passagem	GOAL FINAL: SUCESSO
+11:40:13.903	I	alinhador_passagem	Novo goal: x=2.13 y=5.14 yaw=90 graus
+11:40:13.905	I	alinhador_passagem	TRABALHADOR RECEBEU: goal sem area
+11:40:14.406	I	alinhador_passagem	Analise: nenhuma passagem estreita no caminho.
+11:40:14.451	I	alinhador_passagem	GOAL FINAL: x=2.13 y=5.14 yaw=90 graus
+11:40:14.454	I	bt_navigator	Begin navigating from current location (2.04, 2.49) to (2.13, 5.14)
+11:40:14.476	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (75 poses, 0 rasantes)
+11:40:14.477	I	controller_server	Received a goal, begin computing control effort.
+11:40:15.078	I	controller_server	Passing new path to controller.
+11:40:15.890	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:40:17.891	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:40:18.246	E	bt_navigator_navigate_to_pose_rclcpp_node	Failed to get result for follow_path in node halt!
+11:40:18.246	I	bt_navigator	[navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+11:40:18.246	I	bt_navigator	Goal canceled
+11:40:18.278	I	controller_server	Cancellation was successful. Stopping the robot.
+11:40:18.278	I	controller_server	[follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+11:40:18.520	W	alinhador_passagem	GOAL FINAL: IMU parado ha 1.7 s: parei
+11:40:20.546	W	alinhador_passagem	GOAL FINAL: IMU parado ha 4.0 s: parei
+11:40:22.587	W	alinhador_passagem	GOAL FINAL: IMU parado ha 6.1 s: parei
+11:40:24.625	W	alinhador_passagem	GOAL FINAL: IMU parado ha 8.1 s: parei
+11:40:26.675	W	alinhador_passagem	GOAL FINAL: IMU parado ha 10.1 s: parei
+11:40:28.703	W	alinhador_passagem	GOAL FINAL: IMU parado ha 12.2 s: parei
+11:40:30.728	W	alinhador_passagem	GOAL FINAL: IMU parado ha 14.2 s: parei
+11:40:32.763	W	alinhador_passagem	GOAL FINAL: IMU parado ha 16.2 s: parei
+11:40:34.787	W	alinhador_passagem	GOAL FINAL: IMU parado ha 18.3 s: parei
+11:40:36.823	W	alinhador_passagem	GOAL FINAL: IMU parado ha 20.3 s: parei
+11:40:38.843	W	alinhador_passagem	GOAL FINAL: IMU parado ha 22.3 s: parei
+11:40:40.861	W	alinhador_passagem	GOAL FINAL: IMU parado ha 24.3 s: parei
+11:40:42.318	W	command_imu_odometry	IMU voltou depois de 25.8 s: yaw da odom mantido
+11:40:42.386	I	alinhador_passagem	GOAL FINAL: sensores voltaram depois de 24.1 s: medindo de novo
+11:40:42.389	I	alinhador_passagem	GOAL FINAL: x=2.13 y=5.14 yaw=90 graus
+11:40:42.391	I	bt_navigator	Begin navigating from current location (2.05, 2.74) to (2.13, 5.14)
+11:40:42.413	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (63 poses, 0 rasantes)
+11:40:42.415	I	controller_server	Received a goal, begin computing control effort.
+11:40:42.940	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:40:43.518	I	controller_server	Passing new path to controller.
+11:40:43.828	W	command_imu_odometry	IMU voltou depois de 1.1 s: yaw da odom mantido
+11:40:45.290	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:40:47.553	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (45 poses, 0 rasantes)
+11:40:47.618	I	controller_server	Passing new path to controller.
+11:40:48.118	I	controller_server	Passing new path to controller.
+11:40:49.040	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:40:51.140	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:40:53.541	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:41:02.990	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:41:03.892	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (0 poses, 0 rasantes)
+11:41:03.918	I	controller_server	Passing new path to controller.
+11:41:05.040	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:41:05.917	W	command_imu_odometry	IMU voltou depois de 1.1 s: yaw da odom mantido
+11:41:09.028	I	controller_server	Reached the goal!
+11:41:09.052	I	bt_navigator	Goal succeeded
+11:41:09.295	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:41:09.353	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:41:09.424	I	alinhador_passagem	GOAL FINAL: SUCESSO
+11:41:14.175	I	alinhador_passagem	TRABALHADOR RECEBEU: goal sem area
+11:41:14.178	W	planner_server	GridBased plugin failed to plan from (2.19, 5.13) to (1.29, 2.46): "Failed to create plan with tolerance of: 0.100000"
+11:41:14.178	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:41:14.183	I	alinhador_passagem	Novo goal: x=1.29 y=2.46 yaw=90 graus
+11:41:14.606	W	alinhador_passagem	ROTA_MAPA_OBSTACULO (recusar): 44 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (1.57, 2.34)
+11:41:15.146	W	alinhador_passagem	Planner: sem caminho; mapa: 3.0 m: sigo a rota do mapa
+11:41:15.196	I	alinhador_passagem	Analise: nenhuma passagem estreita no caminho.
+11:41:15.200	W	planner_server	GridBased plugin failed to plan from (2.19, 5.13) to (1.29, 2.46): "Failed to create plan with tolerance of: 0.100000"
+11:41:15.200	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:41:15.218	I	alinhador_passagem	GOAL FINAL: x=1.29 y=2.46 yaw=90 graus
+11:41:15.220	I	bt_navigator	Begin navigating from current location (2.19, 5.13) to (1.29, 2.46)
+11:41:15.221	W	planner_server	GridBased plugin failed to plan from (2.19, 5.13) to (1.29, 2.46): "Failed to create plan with tolerance of: 0.100000"
+11:41:15.223	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:41:15.241	I	global_costmap.global_costmap	Received request to clear entirely the global_costmap
+11:41:15.481	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.98, 4.78) a 0.47 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:41:15.482	I	controller_server	Received a goal, begin computing control effort.
+11:41:15.996	W	planner_server	GridBased plugin failed to plan from (2.16, 5.13) to (1.29, 2.46): "Failed to create plan with tolerance of: 0.100000"
+11:41:15.997	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:41:16.001	I	global_costmap.global_costmap	Received request to clear entirely the global_costmap
+11:41:16.465	W	planner_server	GridBased plugin failed to plan from (2.12, 5.10) to (1.29, 2.46): "Failed to create plan with tolerance of: 0.100000"
+11:41:16.465	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:41:16.483	I	controller_server	Cancellation was successful. Stopping the robot.
+11:41:16.483	I	controller_server	[follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+11:41:16.520	W	destravar	DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)
+11:41:16.753	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:41:16.794	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:41:17.425	I	destravar	DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s
+11:41:18.414	W	planner_server	GridBased plugin failed to plan from (2.08, 5.07) to (1.29, 2.46): "Failed to create plan with tolerance of: 0.100000"
+11:41:18.414	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:41:19.055	I	global_costmap.global_costmap	Received request to clear entirely the global_costmap
+11:41:19.079	I	local_costmap.local_costmap	Received request to clear entirely the local_costmap
+11:41:19.700	I	destravar	BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo
+11:41:19.703	I	destravar	DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (1/2)
+11:41:21.705	W	planner_server	GridBased plugin failed to plan from (2.08, 5.07) to (1.29, 2.46): "Failed to create plan with tolerance of: 0.100000"
+11:41:21.706	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:41:22.347	I	global_costmap.global_costmap	Received request to clear entirely the global_costmap
+11:41:22.367	I	local_costmap.local_costmap	Received request to clear entirely the local_costmap
+11:41:22.989	I	destravar	BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo
+11:41:23.000	I	destravar	DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (2/2)
+11:41:25.003	W	planner_server	GridBased plugin failed to plan from (2.08, 5.07) to (1.29, 2.46): "Failed to create plan with tolerance of: 0.100000"
+11:41:25.004	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:41:25.629	I	destravar	DESTRAVAR: DIAGNOSTICO: caminho_invalido,sem_caminho_global (planner sem_caminho, frente 117 cm, retornos 0)
+11:41:26.044	I	destravar	DESTRAVAR: DECISAO: giro (gira +40 graus para o caminho (+162); area 59% observada) | recusadas: retomar: planner sem caminho | lateral: esq 40 cm: depois o caminho so anda 0 cm; esq 30 cm: depois o caminho so anda 0 cm; esq 25 cm: depois o caminho so anda 0 cm; esq 15 cm: depois o caminho so anda 0 cm
+11:41:26.542	I	progressive_spin	spin avaliacao: sentido=+1 arco_livre=20.6 graus folga_extra=0.04 m abertura=0.20 m folga_giro=0.300 m
+11:41:26.546	I	progressive_spin	spin avaliacao: sentido=-1 arco_livre=20.6 graus folga_extra=0.04 m abertura=0.20 m folga_giro=0.300 m
+11:41:26.556	I	progressive_spin	micro-giro +6.9 graus (acumulado 0.0 / max 40.1)
+11:41:26.558	I	behavior_server	Running spin
+11:41:26.558	I	behavior_server	Turning 0.12 for spin behavior.
+11:41:27.759	I	behavior_server	spin completed successfully
+11:41:27.804	I	progressive_spin	smart_spin ok: abertura frontal verificada após 6.9 graus; BT pode replanejar
+11:41:28.053	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:41:28.559	I	destravar	DESTRAVAR: RESULTADO giro: ok | smart_spin: abertura frontal verificada após 6.9 graus; BT pode replanejar | IMU: girou +9 graus
+11:41:28.566	I	destravar	DESTRAVAR: OK: giro (gira +40 graus para o caminho (+162); area 59% observada; IMU: girou +9 graus)
+11:41:28.822	I	destravar	DESTRAVAR: giro (gira +40 graus para o caminho (+162); area 59% observada; IMU: girou +9 graus)
+11:41:28.842	W	planner_server	GridBased plugin failed to plan from (2.08, 5.07) to (1.29, 2.46): "Failed to create plan with tolerance of: 0.100000"
+11:41:28.842	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:41:28.865	W	planner_server	GridBased plugin failed to plan from (2.08, 5.07) to (1.29, 2.46): "Failed to create plan with tolerance of: 0.100000"
+11:41:28.865	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:41:28.881	I	global_costmap.global_costmap	Received request to clear entirely the global_costmap
+11:41:28.981	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (2.48, 4.75) a 0.52 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:41:28.982	I	controller_server	Received a goal, begin computing control effort.
+11:41:29.501	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (2.48, 4.75) a 0.56 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:41:29.583	I	controller_server	Passing new path to controller.
+11:41:30.014	W	planner_server	GridBased plugin failed to plan from (2.04, 5.04) to (1.29, 2.46): "Failed to create plan with tolerance of: 0.100000"
+11:41:30.014	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:41:30.031	I	global_costmap.global_costmap	Received request to clear entirely the global_costmap
+11:41:30.481	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (2.42, 4.56) a 0.59 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:41:30.483	I	controller_server	Passing new path to controller.
+11:41:30.995	W	planner_server	GridBased plugin failed to plan from (2.07, 5.04) to (1.29, 2.46): "Failed to create plan with tolerance of: 0.100000"
+11:41:30.995	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:41:31.001	I	global_costmap.global_costmap	Received request to clear entirely the global_costmap
+11:41:31.464	W	planner_server	GridBased plugin failed to plan from (2.04, 5.02) to (1.29, 2.46): "Failed to create plan with tolerance of: 0.100000"
+11:41:31.465	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:41:31.483	I	controller_server	Cancellation was successful. Stopping the robot.
+11:41:31.483	I	controller_server	[follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+11:41:31.519	W	destravar	DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)
+11:41:31.753	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:41:31.795	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:41:32.425	I	destravar	DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s
+11:41:33.405	W	planner_server	GridBased plugin failed to plan from (2.04, 5.02) to (1.29, 2.46): "Failed to create plan with tolerance of: 0.100000"
+11:41:33.405	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:41:34.047	I	global_costmap.global_costmap	Received request to clear entirely the global_costmap
+11:41:34.067	I	local_costmap.local_costmap	Received request to clear entirely the local_costmap
+11:41:34.696	I	destravar	BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo
+11:41:34.700	I	destravar	DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (1/2)
+11:41:36.703	W	planner_server	GridBased plugin failed to plan from (2.04, 5.02) to (1.29, 2.46): "Failed to create plan with tolerance of: 0.100000"
+11:41:36.703	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:41:37.343	I	global_costmap.global_costmap	Received request to clear entirely the global_costmap
+11:41:37.365	I	local_costmap.local_costmap	Received request to clear entirely the local_costmap
+11:41:37.987	I	destravar	BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo
+11:41:38.000	I	destravar	DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (2/2)
+11:41:40.003	W	planner_server	GridBased plugin failed to plan from (2.04, 5.02) to (1.29, 2.46): "Failed to create plan with tolerance of: 0.100000"
+11:41:40.003	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:41:40.528	I	destravar	DESTRAVAR: DIAGNOSTICO: caminho_invalido,sem_caminho_global (planner sem_caminho, frente 69 cm, retornos 1)
+11:41:41.904	I	destravar	DESTRAVAR: DECISAO: re (re 30 cm para abrir espaco (area 75% observada); depois reavalia) | recusadas: retomar: planner sem caminho | lateral: dir 40 cm: depois o caminho so anda 0 cm; dir 30 cm: depois o caminho so anda 0 cm; dir 25 cm: depois o caminho so anda 0 cm; dir 15 cm: depois o caminho so anda 0 cm | giro: ja girou aqui sem resultado
+11:41:45.353	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:41:45.394	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:41:46.164	I	destravar	DESTRAVAR: RESULTADO re: ok | chegou | ICP: 29 cm na direcao pedida (dx -29, dy +0 cm)
+11:41:46.209	I	destravar	DESTRAVAR: caminho novo (108 pontos)
+11:41:46.219	I	destravar	DESTRAVAR: REAVALIACAO depois da re: frente 94 cm, planner True
+11:41:46.590	I	destravar	DESTRAVAR: DECISAO: falhar (sem alternativa segura) | recusadas: retomar: caminho para tras (+162 graus): o DWB nao da re | lateral: esq 40 cm: depois o caminho so anda 0 cm; esq 30 cm: depois o caminho so anda 0 cm; esq 25 cm: depois o caminho so anda 0 cm; esq 15 cm: depois o caminho so anda 0 cm | giro: ja girou aqui sem resultado | re: acabou de dar re: nunca duas seguidas
+11:41:46.594	I	destravar	DESTRAVAR: OK: re (re 30 cm para abrir espaco (area 75% observada); depois reavalia; ICP: 29 cm na direcao pedida (dx -29, dy +0 cm)); sem 2a manobra segura: devolvo ao Nav2 para replanejar
+11:41:46.854	I	destravar	DESTRAVAR: re (re 30 cm para abrir espaco (area 75% observada); depois reavalia; ICP: 29 cm na direcao pedida (dx -29, dy +0 cm)); sem 2a manobra segura: devolvo ao Nav2 para replanejar
+11:41:46.891	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: sem costmap ainda: sigo com o original sem conferir (como antes)
+11:41:46.913	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (2.19, 3.58) a 1.25 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:41:46.915	I	controller_server	Received a goal, begin computing control effort.
+11:41:47.432	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.97, 3.23) a 1.69 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:41:47.516	I	controller_server	Passing new path to controller.
+11:41:47.951	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.93, 3.24) a 1.62 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:41:48.016	I	controller_server	Passing new path to controller.
+11:41:48.481	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (2.11, 3.69) a 1.13 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:41:48.516	I	controller_server	Passing new path to controller.
+11:41:49.012	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (2.12, 3.75) a 1.07 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:41:49.016	I	controller_server	Passing new path to controller.
+11:41:49.523	W	planner_server	GridBased plugin failed to plan from (2.02, 4.77) to (1.29, 2.46): "Failed to create plan with tolerance of: 0.100000"
+11:41:49.524	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:41:49.533	I	global_costmap.global_costmap	Received request to clear entirely the global_costmap
+11:41:49.790	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:41:49.966	W	planner_server	GridBased plugin failed to plan from (2.01, 4.76) to (1.29, 2.46): "Failed to create plan with tolerance of: 0.100000"
+11:41:49.966	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:41:50.001	E	bt_navigator_navigate_to_pose_rclcpp_node	Failed to get result for follow_path in node halt!
+11:41:50.016	I	controller_server	Cancellation was successful. Stopping the robot.
+11:41:50.016	I	controller_server	[follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+11:41:50.028	W	destravar	DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)
+11:41:50.293	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:41:50.936	I	destravar	DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s
+11:41:51.975	I	destravar	DESTRAVAR: caminho novo (91 pontos)
+11:41:52.509	I	destravar	DESTRAVAR: DIAGNOSTICO: caminho_invalido,dwb_sem_trajetoria,oscilacao (planner ok, frente 78 cm, retornos 0)
+11:41:52.954	I	destravar	DESTRAVAR: DECISAO: giro (gira +40 graus para o caminho (+157); area 59% observada) | recusadas: retomar: causa oscilacao: o mesmo controle repetiria | lateral: esq 40 cm: depois o caminho so anda 0 cm; esq 30 cm: depois o caminho so anda 0 cm; esq 25 cm: depois o caminho so anda 0 cm; esq 15 cm: depois o caminho so anda 0 cm
+11:41:53.409	I	progressive_spin	spin avaliacao: sentido=+1 arco_livre=20.6 graus folga_extra=0.04 m abertura=0.20 m folga_giro=0.300 m
+11:41:53.414	I	progressive_spin	spin avaliacao: sentido=-1 arco_livre=20.6 graus folga_extra=0.04 m abertura=0.20 m folga_giro=0.300 m
+11:41:53.427	I	progressive_spin	micro-giro +6.9 graus (acumulado 0.0 / max 40.1)
+11:41:53.430	I	behavior_server	Running spin
+11:41:53.432	I	behavior_server	Turning 0.12 for spin behavior.
+11:41:54.233	I	behavior_server	spin completed successfully
+11:41:54.278	I	progressive_spin	smart_spin ok: abertura frontal verificada após 7.3 graus; BT pode replanejar
+11:41:54.493	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:41:54.553	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:41:55.174	I	destravar	DESTRAVAR: RESULTADO giro: ok | smart_spin: abertura frontal verificada após 7.3 graus; BT pode replanejar | IMU: girou +10 graus
+11:41:55.182	I	destravar	DESTRAVAR: OK: giro (gira +40 graus para o caminho (+157); area 59% observada; IMU: girou +10 graus)
+11:41:55.439	I	destravar	DESTRAVAR: giro (gira +40 graus para o caminho (+157); area 59% observada; IMU: girou +10 graus)
+11:41:55.464	W	planner_server	GridBased plugin failed to plan from (2.00, 4.76) to (1.29, 2.46): "Failed to create plan with tolerance of: 0.100000"
+11:41:55.464	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:41:55.486	W	planner_server	GridBased plugin failed to plan from (2.00, 4.76) to (1.29, 2.46): "Failed to create plan with tolerance of: 0.100000"
+11:41:55.486	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:41:55.504	I	global_costmap.global_costmap	Received request to clear entirely the global_costmap
+11:41:55.603	I	alinhador_passagem	Novo goal: x=2.06 y=2.88 yaw=90 graus
+11:41:55.624	E	bt_navigator_navigate_to_pose_rclcpp_node	Failed to get result for compute_path_to_pose in node halt!
+11:41:55.625	I	bt_navigator	[navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+11:41:55.625	I	bt_navigator	Goal canceled
+11:41:55.653	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:41:55.693	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:41:55.966	I	planner_server	Goal was canceled. Canceling planning action.
+11:41:55.966	I	planner_server	[compute_path_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+11:41:56.020	I	alinhador_passagem	GOAL FINAL: FALHOU
+11:41:56.028	I	alinhador_passagem	TRABALHADOR RECEBEU: goal sem area
+11:41:56.455	I	alinhador_passagem	Analise: nenhuma passagem estreita no caminho.
+11:41:56.503	I	alinhador_passagem	GOAL FINAL (virar para o caminho): o caminho sai a +146 graus da frente: viro antes do Nav2
+11:41:58.153	I	collision_monitor	Robot to stop due to VelocityPolygonStop polygon
+11:41:59.093	I	collision_monitor	Robot to continue normal operation
+11:41:59.244	I	alinhador_passagem	GOAL FINAL (virar para o caminho): Collision Monitor travou o giro
+11:41:59.516	I	alinhador_passagem	GOAL FINAL (virar para o caminho): girando 115 graus a quina pegaria: primeiro 10 cm para dir
+11:42:01.494	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:42:01.582	I	alinhador_passagem	GOAL FINAL (virar para o caminho): andei 9 cm para dir
+11:42:10.076	I	alinhador_passagem	Novo goal: x=1.26 y=2.58 yaw=90 graus
+11:42:10.493	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:42:10.553	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:42:10.691	I	alinhador_passagem	GOAL FINAL (virar para o caminho): angulo -97 graus (erro 1.5)
+11:42:10.969	I	alinhador_passagem	GOAL FINAL (virar para o caminho): SUCESSO
+11:42:10.978	I	alinhador_passagem	GOAL FINAL: x=2.06 y=2.88 yaw=90 graus
+11:42:10.980	I	bt_navigator	Begin navigating from current location (2.03, 4.90) to (2.06, 2.88)
+11:42:10.994	I	alinhador_passagem	Goal substituido por um novo.
+11:42:11.001	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (49 poses, 0 rasantes)
+11:42:11.002	I	controller_server	Received a goal, begin computing control effort.
+11:42:11.016	W	alinhador_passagem	ENVIO_GOAL_SEGURO: goal aceito depois de abandonado: cancelo
+11:42:11.017	I	alinhador_passagem	TRABALHADOR RECEBEU: goal sem area
+11:42:11.044	E	bt_navigator_navigate_to_pose_rclcpp_node	Failed to get result for follow_path in node halt!
+11:42:11.045	I	bt_navigator	[navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+11:42:11.045	I	bt_navigator	Goal canceled
+11:42:11.103	I	controller_server	Cancellation was successful. Stopping the robot.
+11:42:11.103	I	controller_server	[follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+11:42:11.393	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:42:11.532	I	alinhador_passagem	Analise: nenhuma passagem estreita no caminho.
+11:42:11.574	I	alinhador_passagem	GOAL FINAL: x=1.26 y=2.58 yaw=90 graus
+11:42:11.577	I	bt_navigator	Begin navigating from current location (2.03, 4.90) to (1.26, 2.58)
+11:42:11.598	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (2.02, 3.12) a 1.94 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:42:11.599	I	controller_server	Received a goal, begin computing control effort.
+11:42:12.128	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.99, 3.13) a 1.90 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:42:12.200	I	controller_server	Passing new path to controller.
+11:42:12.658	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (2.02, 3.12) a 1.85 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:42:12.700	I	controller_server	Passing new path to controller.
+11:42:13.190	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.97, 3.19) a 1.74 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:42:13.200	I	controller_server	Passing new path to controller.
+11:42:13.708	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.97, 3.19) a 1.68 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:42:13.800	I	controller_server	Passing new path to controller.
+11:42:14.238	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (102 poses, 0 rasantes)
+11:42:14.300	I	controller_server	Passing new path to controller.
+11:42:14.768	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.97, 3.13) a 1.55 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:42:14.800	I	controller_server	Passing new path to controller.
+11:42:15.300	I	controller_server	Passing new path to controller.
+11:42:15.900	I	controller_server	Passing new path to controller.
+11:42:16.193	I	collision_monitor	Robot to stop due to VelocityPolygonStop polygon
+11:42:16.254	I	collision_monitor	Robot to continue normal operation
+11:42:16.304	I	collision_monitor	Robot to stop due to VelocityPolygonStop polygon
+11:42:16.338	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (85 poses, 0 rasantes)
+11:42:16.400	I	controller_server	Passing new path to controller.
+11:42:16.553	I	collision_monitor	Robot to continue normal operation
+11:42:16.900	I	controller_server	Passing new path to controller.
+11:42:17.500	I	controller_server	Passing new path to controller.
+11:42:18.000	I	controller_server	Passing new path to controller.
+11:42:18.958	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (81 poses, 0 rasantes)
+11:42:19.000	I	controller_server	Passing new path to controller.
+11:42:19.500	I	controller_server	Passing new path to controller.
+11:42:20.100	I	controller_server	Passing new path to controller.
+11:42:20.600	I	controller_server	Passing new path to controller.
+11:42:21.068	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (78 poses, 1 rasantes)
+11:42:21.100	I	controller_server	Passing new path to controller.
+11:42:21.600	I	controller_server	Passing new path to controller.
+11:42:22.200	I	controller_server	Passing new path to controller.
+11:42:22.700	I	controller_server	Passing new path to controller.
+11:42:23.190	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (71 poses, 2 rasantes)
+11:42:23.200	I	controller_server	Passing new path to controller.
+11:42:23.800	I	controller_server	Passing new path to controller.
+11:42:24.300	I	controller_server	Passing new path to controller.
+11:42:24.800	I	controller_server	Passing new path to controller.
+11:42:25.308	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (56 poses, 0 rasantes)
+11:42:25.400	I	controller_server	Passing new path to controller.
+11:42:25.654	I	collision_monitor	Robot to stop due to VelocityPolygonStop polygon
+11:42:25.839	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.60, 3.16) a 0.46 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:42:25.900	I	controller_server	Passing new path to controller.
+11:42:26.368	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.70, 3.21) a 0.31 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:42:26.400	I	controller_server	Passing new path to controller.
+11:42:26.898	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.50, 3.16) a 0.53 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:42:26.900	I	controller_server	Passing new path to controller.
+11:42:27.431	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.50, 3.16) a 0.53 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:42:27.500	I	controller_server	Passing new path to controller.
+11:42:27.958	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.50, 3.16) a 0.53 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:42:28.478	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.50, 3.16) a 0.53 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:42:29.008	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.50, 3.16) a 0.53 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:42:29.538	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.50, 3.16) a 0.53 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:42:30.068	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.50, 3.16) a 0.53 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:42:30.598	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.50, 3.16) a 0.53 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:42:31.119	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.50, 3.16) a 0.53 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:42:31.608	E	controller_server	Failed to make progress
+11:42:31.608	W	controller_server	[follow_path] [ActionServer] Aborting handle.
+11:42:31.634	I	planner_server	Goal was canceled. Canceling planning action.
+11:42:31.634	I	planner_server	[compute_path_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+11:42:31.664	W	destravar	DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)
+11:42:31.693	I	collision_monitor	Robot to continue normal operation
+11:42:31.893	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:42:32.566	I	destravar	DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s
+11:42:33.446	I	destravar	DESTRAVAR: caminho novo (37 pontos)
+11:42:34.027	I	destravar	DESTRAVAR: DIAGNOSTICO: caminho_invalido,dwb_sem_trajetoria,sem_progresso_fisico,frente_barrada (planner ok, frente 11 cm, retornos 0)
+11:42:34.478	I	destravar	DESTRAVAR: DECISAO: giro (gira -40 graus para o caminho (-53); area 63% observada) | recusadas: retomar: causa sem_progresso_fisico: o mesmo controle repetiria | contornar: 2 ponto(s) do LiDAR na area varrida | lateral: dir 40 cm: 17 ponto(s) do LiDAR na area varrida; dir 30 cm: 17 ponto(s) do LiDAR na area varrida; dir 25 cm: 10 ponto(s) do LiDAR na area varrida; dir 15 cm: depois o caminho so anda 4 cm | mover: corpo nao passa 10 cm + continuacao na direcao do caminho
+11:42:34.480	I	destravar	BLOQUEIO: marquei 30 cm a frente do robo por 10 s
+11:42:35.110	I	progressive_spin	spin avaliacao: sentido=+1 arco_livre=17.2 graus folga_extra=0.04 m abertura=0.08 m folga_giro=0.040 m
+11:42:35.116	I	progressive_spin	spin avaliacao: sentido=-1 arco_livre=20.6 graus folga_extra=0.04 m abertura=0.08 m folga_giro=0.102 m
+11:42:35.130	I	progressive_spin	micro-giro -6.9 graus (acumulado 0.0 / max 40.1)
+11:42:35.132	I	behavior_server	Running spin
+11:42:35.132	I	behavior_server	Turning -0.12 for spin behavior.
+11:42:35.932	I	behavior_server	spin completed successfully
+11:42:36.193	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:42:36.331	I	progressive_spin	spin avaliacao: sentido=+1 arco_livre=20.6 graus folga_extra=0.04 m abertura=0.08 m folga_giro=0.073 m
+11:42:36.335	I	progressive_spin	spin avaliacao: sentido=-1 arco_livre=20.6 graus folga_extra=0.04 m abertura=0.08 m folga_giro=0.089 m
+11:42:36.345	I	progressive_spin	micro-giro -6.9 graus (acumulado 7.7 / max 40.1)
+11:42:36.346	I	behavior_server	Running spin
+11:42:36.347	I	behavior_server	Turning -0.12 for spin behavior.
+11:42:37.147	I	behavior_server	spin completed successfully
+11:42:37.454	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:42:37.468	I	progressive_spin	spin avaliacao: sentido=+1 arco_livre=20.6 graus folga_extra=0.04 m abertura=0.08 m folga_giro=0.104 m
+11:42:37.474	I	progressive_spin	spin avaliacao: sentido=-1 arco_livre=20.6 graus folga_extra=0.04 m abertura=0.08 m folga_giro=0.058 m
+11:42:37.508	I	progressive_spin	micro-giro -6.9 graus (acumulado 16.1 / max 40.1)
+11:42:37.511	I	behavior_server	Running spin
+11:42:37.512	I	behavior_server	Turning -0.12 for spin behavior.
+11:42:38.312	I	behavior_server	spin completed successfully
+11:42:38.593	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:42:38.624	I	progressive_spin	spin avaliacao: sentido=+1 arco_livre=16.4 graus folga_extra=0.04 m abertura=0.08 m folga_giro=0.090 m
+11:42:38.630	I	progressive_spin	spin avaliacao: sentido=-1 arco_livre=16.4 graus folga_extra=0.04 m abertura=0.00 m folga_giro=0.015 m
+11:42:38.652	I	progressive_spin	micro-giro -6.9 graus (acumulado 23.8 / max 40.1)
+11:42:38.655	I	behavior_server	Running spin
+11:42:38.655	I	behavior_server	Turning -0.12 for spin behavior.
+11:42:39.255	W	behavior_server	Collision Ahead - Exiting Spin
+11:42:39.255	W	behavior_server	spin failed
+11:42:39.255	W	behavior_server	[spin] [ActionServer] Aborting handle.
+11:42:39.281	I	progressive_spin	smart_spin fail: spin nativo status=6 error_code=703
+11:42:39.553	I	collision_monitor	Robot to stop due to VelocityPolygonStop polygon
+11:42:39.555	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:42:40.120	W	destravar	DESTRAVAR: RESULTADO giro: falhou | smart_spin: spin nativo status=6 error_code=703 | IMU: girou -38 graus
+11:42:40.353	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:42:41.061	I	destravar	DESTRAVAR: DECISAO: re (re 30 cm para abrir espaco (area 79% observada); depois reavalia) | recusadas: retomar: causa sem_progresso_fisico: o mesmo controle repetiria | contornar: nao e objeto pequeno com lado livre | lateral: dir: o Collision Monitor barraria (obstaculo a < 5 cm do corpo); esq 40 cm: 17 ponto(s) do LiDAR na area varrida; esq 30 cm: 16 ponto(s) do LiDAR na area varrida; esq 25 cm: 11 ponto(s) do LiDAR na area varrida | mover: corpo nao passa 10 cm + continuacao na direcao do caminho | giro: ja girou aqui sem resultado
+11:42:42.363	W	destravar	DESTRAVAR: RESULTADO re: falhou | Collision Monitor parou | ICP: so -0 cm na direcao pedida
+11:42:42.374	W	destravar	DESTRAVAR: FALHA: nenhuma manobra confirmada (giro=falhou; re=falhou)
+11:42:42.635	W	destravar	DESTRAVAR: nenhuma manobra confirmada (giro=falhou; re=falhou)
+11:42:42.657	W	bt_navigator	[navigate_to_pose] [ActionServer] Aborting handle.
+11:42:42.657	E	bt_navigator	Goal failed
+11:42:43.027	I	alinhador_passagem	GOAL FINAL: FALHOU
+11:42:45.421	I	local_costmap.local_costmap	Received request to clear entirely the local_costmap
+11:43:19.648	I	alinhador_passagem	Novo goal: x=2.36 y=3.57 yaw=90 graus
+11:43:19.649	I	alinhador_passagem	TRABALHADOR RECEBEU: goal sem area
+11:43:19.987	I	alinhador_passagem	Analise: nenhuma passagem estreita no caminho.
+11:43:20.037	I	alinhador_passagem	TRAJETO CURTO: 48 cm em linha reta, sem Nav2 (angulo 90 graus)
+11:43:20.301	I	alinhador_passagem	TRAJETO CURTO: girando -125 graus a quina pegaria: primeiro 34 cm para tras
+11:43:20.393	I	collision_monitor	Robot to continue normal operation
+11:43:23.954	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:43:24.023	I	alinhador_passagem	TRAJETO CURTO: andei 33 cm para tras
+11:43:26.521	I	alinhador_passagem	Novo goal: x=0.26 y=0.21 yaw=90 graus
+11:43:26.786	I	alinhador_passagem	Goal substituido por um novo.
+11:43:26.787	I	alinhador_passagem	TRABALHADOR RECEBEU: goal sem area
+11:43:26.994	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:43:27.417	I	alinhador_passagem	Analise: passagem em (1.86, 0.91) sem espaco livre para a pose de preparo.
+11:43:27.483	I	alinhador_passagem	GOAL FINAL (virar para o caminho): o caminho sai a +98 graus da frente: viro antes do Nav2
+11:43:35.193	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:43:35.380	I	alinhador_passagem	GOAL FINAL (virar para o caminho): angulo -82 graus (erro 1.3)
+11:43:35.643	I	alinhador_passagem	GOAL FINAL (virar para o caminho): SUCESSO
+11:43:35.644	I	alinhador_passagem	GOAL FINAL: x=0.26 y=0.21 yaw=90 graus
+11:43:35.645	I	bt_navigator	Begin navigating from current location (2.21, 3.46) to (0.26, 0.21)
+11:43:35.668	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.93, 0.93) a 2.62 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:43:35.670	I	controller_server	Received a goal, begin computing control effort.
+11:43:36.187	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.93, 0.92) a 2.58 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:43:36.272	I	controller_server	Passing new path to controller.
+11:43:36.717	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.93, 0.93) a 2.52 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:43:36.772	I	controller_server	Passing new path to controller.
+11:43:37.247	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.93, 0.93) a 2.44 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:43:37.272	I	controller_server	Passing new path to controller.
+11:43:37.777	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.93, 0.93) a 2.35 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:43:37.872	I	controller_server	Passing new path to controller.
+11:43:38.307	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.93, 0.92) a 2.28 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:43:38.372	I	controller_server	Passing new path to controller.
+11:43:38.837	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.93, 0.92) a 2.14 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:43:38.872	I	controller_server	Passing new path to controller.
+11:43:39.367	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.93, 0.91) a 2.03 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:43:39.372	I	controller_server	Passing new path to controller.
+11:43:39.887	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.93, 0.93) a 1.91 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:43:39.972	I	controller_server	Passing new path to controller.
+11:43:40.418	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.93, 0.93) a 1.77 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:43:40.472	I	controller_server	Passing new path to controller.
+11:43:40.928	W	planner_server	GridBased plugin failed to plan from (2.26, 2.54) to (0.26, 0.21): "Failed to create plan with tolerance of: 0.100000"
+11:43:40.928	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:43:40.946	I	global_costmap.global_costmap	Received request to clear entirely the global_costmap
+11:43:40.974	W	planner_server	GridBased plugin failed to plan from (2.26, 2.53) to (0.26, 0.21): "Failed to create plan with tolerance of: 0.100000"
+11:43:40.975	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:43:41.019	E	bt_navigator_navigate_to_pose_rclcpp_node	Failed to get result for follow_path in node halt!
+11:43:41.058	W	destravar	DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)
+11:43:41.072	I	controller_server	Cancellation was successful. Stopping the robot.
+11:43:41.072	I	controller_server	[follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+11:43:41.354	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:43:41.393	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:43:42.064	I	destravar	DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 1.0 s
+11:43:43.206	W	planner_server	GridBased plugin failed to plan from (2.24, 2.42) to (0.26, 0.21): "Failed to create plan with tolerance of: 0.100000"
+11:43:43.206	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:43:43.847	I	global_costmap.global_costmap	Received request to clear entirely the global_costmap
+11:43:43.867	I	local_costmap.local_costmap	Received request to clear entirely the local_costmap
+11:43:44.499	I	destravar	BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo
+11:43:44.501	I	destravar	DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (1/2)
+11:43:46.504	W	planner_server	GridBased plugin failed to plan from (2.24, 2.42) to (0.26, 0.21): "Failed to create plan with tolerance of: 0.100000"
+11:43:46.505	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:43:47.144	I	global_costmap.global_costmap	Received request to clear entirely the global_costmap
+11:43:47.164	I	local_costmap.local_costmap	Received request to clear entirely the local_costmap
+11:43:47.785	I	destravar	BLOQUEIO: sem caminho: apaguei 0 bloqueio(s), limpei os costmaps e planejo de novo
+11:43:47.789	I	destravar	DESTRAVAR: SEM CAMINHO: limpei os costmaps; espero 2 s parado e planejo de novo (2/2)
+11:43:49.794	W	planner_server	GridBased plugin failed to plan from (2.24, 2.42) to (0.26, 0.21): "Failed to create plan with tolerance of: 0.100000"
+11:43:49.794	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:43:50.275	I	destravar	DESTRAVAR: DIAGNOSTICO: caminho_invalido,sem_caminho_global (planner sem_caminho, frente 148 cm, retornos 0)
+11:43:50.516	I	destravar	DESTRAVAR: DECISAO: lateral (40 cm para dir; depois o corpo anda 50 cm no caminho (area 63% observada)) | recusadas: retomar: planner sem caminho
+11:43:57.196	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:43:57.919	I	destravar	DESTRAVAR: RESULTADO lateral: ok | chegou | ICP: 29 cm na direcao pedida (dx -2, dy -29 cm)
+11:43:57.927	I	destravar	DESTRAVAR: OK: lateral (40 cm para dir; depois o corpo anda 50 cm no caminho (area 63% observada); ICP: 29 cm na direcao pedida (dx -2, dy -29 cm))
+11:43:58.186	I	destravar	DESTRAVAR: lateral (40 cm para dir; depois o corpo anda 50 cm no caminho (area 63% observada); ICP: 29 cm na direcao pedida (dx -2, dy -29 cm))
+11:43:58.207	W	planner_server	GridBased plugin failed to plan from (1.98, 2.45) to (0.26, 0.21): "Failed to create plan with tolerance of: 0.100000"
+11:43:58.208	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:43:58.229	W	planner_server	GridBased plugin failed to plan from (1.98, 2.45) to (0.26, 0.21): "Failed to create plan with tolerance of: 0.100000"
+11:43:58.230	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:43:58.246	I	global_costmap.global_costmap	Received request to clear entirely the global_costmap
+11:43:58.393	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:43:58.453	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:43:58.486	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.93, 0.93) a 1.62 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:43:58.488	I	controller_server	Received a goal, begin computing control effort.
+11:43:59.003	W	planner_server	GridBased plugin failed to plan from (1.99, 2.40) to (0.26, 0.21): "Failed to create plan with tolerance of: 0.100000"
+11:43:59.003	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:43:59.006	I	global_costmap.global_costmap	Received request to clear entirely the global_costmap
+11:43:59.470	W	planner_server	GridBased plugin failed to plan from (1.97, 2.32) to (0.26, 0.21): "Failed to create plan with tolerance of: 0.100000"
+11:43:59.470	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:43:59.489	I	controller_server	Cancellation was successful. Stopping the robot.
+11:43:59.489	I	controller_server	[follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+11:43:59.524	W	destravar	DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)
+11:43:59.753	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:43:59.793	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:43:59.853	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:44:00.427	I	destravar	DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s
+11:44:01.443	I	destravar	DESTRAVAR: caminho novo (153 pontos)
+11:44:01.928	I	destravar	DESTRAVAR: DIAGNOSTICO: caminho_invalido,dwb_sem_trajetoria (planner ok, frente 133 cm, retornos 0)
+11:44:01.980	I	destravar	DESTRAVAR: DECISAO: retomar (caminho novo e corpo passa 50 cm na direcao dele) | recusadas: -
+11:44:01.987	I	destravar	DESTRAVAR: OK: contorno normal: caminho novo e corpo passa 50 cm na direcao dele
+11:44:02.253	I	destravar	DESTRAVAR: contorno normal: caminho novo e corpo passa 50 cm na direcao dele
+11:44:02.286	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.94, 0.92) a 1.39 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:02.306	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.94, 0.92) a 1.39 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:02.308	I	controller_server	Received a goal, begin computing control effort.
+11:44:02.828	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.94, 0.92) a 1.34 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:02.911	I	controller_server	Passing new path to controller.
+11:44:03.346	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.94, 0.92) a 1.27 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:03.412	I	controller_server	Passing new path to controller.
+11:44:03.876	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.94, 0.92) a 1.19 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:03.910	I	controller_server	Passing new path to controller.
+11:44:04.406	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.94, 0.92) a 1.09 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:04.409	I	controller_server	Passing new path to controller.
+11:44:04.927	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.95, 0.93) a 0.97 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:05.010	I	controller_server	Passing new path to controller.
+11:44:05.197	I	slam_toolbox	Message Filter dropping message: frame 'laser_raw' at time 1794581045.017 for reason 'discarding message because the queue is full'
+11:44:05.240	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:44:05.457	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.94, 0.91) a 0.94 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:05.509	I	controller_server	Passing new path to controller.
+11:44:05.986	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.94, 0.93) a 0.87 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:06.009	I	controller_server	Passing new path to controller.
+11:44:06.499	W	planner_server	GridBased plugin failed to plan from (2.06, 1.61) to (0.26, 0.21): "Failed to create plan with tolerance of: 0.100000"
+11:44:06.499	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:44:06.517	I	global_costmap.global_costmap	Received request to clear entirely the global_costmap
+11:44:06.976	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.94, 0.93) a 0.66 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:07.009	I	controller_server	Passing new path to controller.
+11:44:07.506	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.95, 0.93) a 0.54 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:07.510	I	controller_server	Passing new path to controller.
+11:44:08.027	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.95, 0.94) a 0.41 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:08.110	I	controller_server	Passing new path to controller.
+11:44:08.556	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.94, 0.92) a 0.32 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:08.609	I	controller_server	Passing new path to controller.
+11:44:09.068	W	planner_server	GridBased plugin failed to plan from (2.04, 1.12) to (0.26, 0.21): "Failed to create plan with tolerance of: 0.100000"
+11:44:09.068	W	planner_server	[compute_path_to_pose] [ActionServer] Aborting handle.
+11:44:09.086	I	global_costmap.global_costmap	Received request to clear entirely the global_costmap
+11:44:09.253	I	collision_monitor	Robot to stop due to VelocityPolygonStop polygon
+11:44:09.486	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.90, 0.80) a 0.31 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:09.511	I	controller_server	Passing new path to controller.
+11:44:09.853	I	collision_monitor	Robot to continue normal operation
+11:44:10.016	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.90, 0.80) a 0.31 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:10.053	I	collision_monitor	Robot to stop due to VelocityPolygonStop polygon
+11:44:10.110	I	controller_server	Passing new path to controller.
+11:44:10.546	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.90, 0.80) a 0.31 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:10.613	I	controller_server	Passing new path to controller.
+11:44:11.076	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.90, 0.79) a 0.32 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:11.109	I	controller_server	Passing new path to controller.
+11:44:11.606	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.90, 0.79) a 0.32 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:12.127	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.90, 0.79) a 0.32 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:12.657	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.90, 0.79) a 0.32 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:12.709	I	controller_server	Passing new path to controller.
+11:44:13.186	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.90, 0.79) a 0.32 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:13.209	I	controller_server	Passing new path to controller.
+11:44:13.718	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.90, 0.79) a 0.32 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:13.809	I	controller_server	Passing new path to controller.
+11:44:14.247	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.90, 0.79) a 0.32 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:14.777	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.90, 0.79) a 0.32 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:15.306	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.90, 0.79) a 0.32 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:15.827	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.90, 0.79) a 0.32 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:16.009	E	controller_server	Failed to make progress
+11:44:16.011	W	controller_server	[follow_path] [ActionServer] Aborting handle.
+11:44:16.054	I	collision_monitor	Robot to continue normal operation
+11:44:16.054	W	destravar	DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)
+11:44:16.293	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:44:16.964	I	destravar	DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s
+11:44:18.089	I	destravar	DESTRAVAR: caminho novo (101 pontos)
+11:44:18.681	I	destravar	DESTRAVAR: DIAGNOSTICO: caminho_invalido,dwb_sem_trajetoria,sem_progresso_fisico,frente_barrada (planner ok, frente 12 cm, retornos 0)
+11:44:20.280	I	destravar	DESTRAVAR: DECISAO: re (re 30 cm para abrir espaco (area 78% observada); depois reavalia) | recusadas: retomar: causa sem_progresso_fisico: o mesmo controle repetiria | contornar: nao e objeto pequeno com lado livre | lateral: dir 40 cm: 12 ponto(s) do LiDAR na area varrida; dir 30 cm: 11 ponto(s) do LiDAR na area varrida; dir 25 cm: depois o caminho so anda 0 cm; dir 15 cm: depois o caminho so anda 2 cm | mover: corpo nao passa 10 cm + continuacao na direcao do caminho | giro: caminho a menos de 45 graus: giro nao ajuda
+11:44:20.282	I	destravar	BLOQUEIO: marquei 30 cm a frente do robo por 10 s
+11:44:24.193	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:44:24.253	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:44:24.966	I	destravar	DESTRAVAR: RESULTADO re: ok | chegou | ICP: 28 cm na direcao pedida (dx -28, dy +0 cm)
+11:44:25.015	I	destravar	DESTRAVAR: caminho novo (110 pontos)
+11:44:25.020	I	destravar	DESTRAVAR: REAVALIACAO depois da re: frente 39 cm, planner True
+11:44:25.064	I	destravar	DESTRAVAR: DECISAO: retomar (caminho novo e corpo passa 38 cm na direcao dele) | recusadas: -
+11:44:25.074	I	destravar	DESTRAVAR: OK: re (re 30 cm para abrir espaco (area 78% observada); depois reavalia; ICP: 28 cm na direcao pedida (dx -28, dy +0 cm)) + contorno normal: caminho novo e corpo passa 38 cm na direcao dele
+11:44:25.340	I	destravar	DESTRAVAR: re (re 30 cm para abrir espaco (area 78% observada); depois reavalia; ICP: 28 cm na direcao pedida (dx -28, dy +0 cm)) + contorno normal: caminho novo e corpo passa 38 cm na direcao dele
+11:44:25.376	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.94, 0.93) a 0.42 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:25.397	W	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL (registrar): REPROVARIA: footprint bloqueado em (1.94, 0.93) a 0.42 m do robo; nenhum deslocamento lateral ate 0.10 m livra
+11:44:25.398	I	controller_server	Received a goal, begin computing control effort.
+11:44:25.799	I	controller_server	Cancellation was successful. Stopping the robot.
+11:44:25.799	I	controller_server	[follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+11:44:25.800	I	bt_navigator	[navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+11:44:25.800	I	bt_navigator	Goal canceled
+11:44:25.842	I	alinhador_passagem	GOAL FINAL: interrompido para alinhar
+11:44:26.054	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:44:26.093	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:44:26.200	I	alinhador_passagem	Passagem 1: entrada (1.87, 0.83), eixo -91 graus, largura no mapa 0.70 m, preparo a 0.50 m da entrada
+11:44:26.201	I	alinhador_passagem	PREPARO 1 (alinhar fora da passagem): x=1.88 y=1.33 yaw=-91 graus
+11:44:28.854	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:44:28.893	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:44:28.942	I	alinhador_passagem	PREPARO 1 (alinhar fora da passagem): andei 13 cm para dir
+11:44:30.454	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:44:30.518	I	alinhador_passagem	PREPARO 1 (alinhar fora da passagem): andei 10 cm para tras
+11:44:30.922	I	local_costmap.local_costmap	Received request to clear entirely the local_costmap
+11:44:31.594	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:44:31.653	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:44:31.804	I	alinhador_passagem	PREPARO 1 (alinhar fora da passagem): angulo -91 graus (erro -1.9)
+11:44:32.081	I	alinhador_passagem	PREPARO 1 (alinhar fora da passagem): SUCESSO (11 cm e 2 graus do preparo)
+11:44:32.293	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:44:32.645	I	alinhador_passagem	Passagem 1 termina num cruzamento em (1.86, -0.01) com curva para a DIREITA: modo de curva: lateral
+11:44:32.657	I	alinhador_passagem	TRAVESSIA 1: travessia pelo LiDAR ate (1.86, 0.07) + 0.00 m
+11:44:33.141	I	alinhador_passagem	TRAVESSIA 1: Paredes vistas (largura 0.86 m): parando na boca para alinhar
+11:44:34.141	I	alinhador_passagem	TRAVESSIA 1: Medicao 1: girar -0.9 graus, centro a -8.2 cm, largura 0.88 m
+11:44:35.023	I	slam_toolbox	Message Filter dropping message: frame 'laser_raw' at time 1794581074.865 for reason 'discarding message because the queue is full'
+11:44:37.125	I	alinhador_passagem	TRAVESSIA 1: Medicao 2: girar -1.4 graus, centro a +2.2 cm, largura 0.89 m
+11:44:41.045	I	alinhador_passagem	TRAVESSIA 1: So vejo uma parede: usando a largura de 0.89 m para achar o centro
+11:44:41.046	I	alinhador_passagem	TRAVESSIA 1: Medicao 3: girar +0.0 graus, centro a -0.6 cm, largura 0.89 m
+11:44:41.047	I	alinhador_passagem	TRAVESSIA 1: Alinhado: atravessando
+11:44:42.340	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:44:42.954	I	global_costmap.global_costmap	StaticLayer: Resizing costmap to 250 X 267 at 0.050000 m/pix
+11:44:47.490	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:44:58.043	I	alinhador_passagem	TRAVESSIA 1: FREIO_CURVA: algo a 8 cm do para-choque, 0 cm antes do ponto do cruzamento (tolerancia 10 cm: o corpo ja cabe no corredor novo): paro aqui e sigo a saida
+11:44:58.304	I	alinhador_passagem	TRAVESSIA 1 (LiDAR): SUCESSO
+11:44:58.306	I	alinhador_passagem	CURVA 1: saindo de lado para a DIREITA ate (0.97, 0.02) + 0.60 m
+11:44:58.307	I	alinhador_passagem	CURVA 1: Cruzamento: saindo de lado para a DIREITA
+11:45:00.755	I	alinhador_passagem	CURVA 1: Sem parede do corredor novo agora: deslizando com o rumo atual
+11:45:01.790	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:45:03.423	I	alinhador_passagem	CURVA 1: PARADA DE SEGURANCA: folga frente 8 / tras 4 cm
+11:45:05.853	I	alinhador_passagem	CURVA 1: Perto da parede (sem medicao): afastando +4.0 cm
+11:45:08.787	I	alinhador_passagem	CURVA 1: Sem parede do corredor novo agora: deslizando com o rumo atual
+11:45:08.957	I	filtro_corpo_scan	MEMORIA_PERTO: 155 pontos no ponto cego do LiDAR devolvidos ao /scan_nav (274 guardados)
+11:45:13.446	I	alinhador_passagem	CURVA 1: PARADA DE SEGURANCA: folga frente 10 / tras 4 cm
+11:45:14.343	I	alinhador_passagem	CURVA 1: Medicao: girar +0.0 graus, centro +5.6 cm a frente (1 parede(s)), folga frente 11 / tras 3 cm
+11:45:14.344	I	alinhador_passagem	CURVA 1: Perto da parede: afastando +4.0 cm
+11:45:15.702	I	alinhador_passagem	CURVA 1: Medicao: girar +0.0 graus, centro +2.5 cm a frente (1 parede(s)), folga frente 7 / tras 6 cm
+11:45:16.590	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:45:17.166	I	alinhador_passagem	CURVA 1: PARADA DE SEGURANCA: folga frente 9 / tras 4 cm
+11:45:18.075	I	alinhador_passagem	CURVA 1: Medicao: girar +0.0 graus, centro +4.5 cm a frente (1 parede(s)), folga frente 9 / tras 4 cm
+11:45:18.076	I	alinhador_passagem	CURVA 1: Perto da parede: afastando +4.0 cm
+11:45:18.958	I	filtro_corpo_scan	MEMORIA_PERTO: 251 pontos no ponto cego do LiDAR devolvidos ao /scan_nav (362 guardados)
+11:45:19.404	I	alinhador_passagem	CURVA 1: Medicao: girar +0.0 graus, centro +0.4 cm a frente (1 parede(s)), folga frente 6 / tras 7 cm
+11:45:21.181	I	alinhador_passagem	CURVA 1: PARADA DE SEGURANCA: folga frente 10 / tras 4 cm
+11:45:21.290	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:45:22.099	I	alinhador_passagem	CURVA 1: Medicao: girar +0.0 graus, centro +4.9 cm a frente (1 parede(s)), folga frente 10 / tras 4 cm
+11:45:22.101	I	alinhador_passagem	CURVA 1: Perto da parede: afastando +4.0 cm
+11:45:23.265	I	alinhador_passagem	CURVA 1: Medicao: girar +0.0 graus, centro +1.7 cm a frente (1 parede(s)), folga frente 8 / tras 6 cm
+11:45:24.024	I	alinhador_passagem	CURVA 1: PARADA DE SEGURANCA: folga frente 10 / tras 4 cm
+11:45:25.083	I	alinhador_passagem	CURVA 1: Medicao: girar +0.0 graus, centro +5.3 cm a frente (1 parede(s)), folga frente 11 / tras 3 cm
+11:45:25.084	I	alinhador_passagem	CURVA 1: Perto da parede: afastando +4.0 cm
+11:45:26.425	I	alinhador_passagem	CURVA 1: Medicao: girar +0.0 graus, centro +3.0 cm a frente (1 parede(s)), folga frente 9 / tras 5 cm
+11:45:27.241	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:45:27.922	I	alinhador_passagem	CURVA 1: PARADA DE SEGURANCA: folga frente 12 / tras 4 cm
+11:45:28.823	I	alinhador_passagem	CURVA 1: Medicao: girar +0.0 graus, centro +4.3 cm a frente (folgas), folga frente 12 / tras 4 cm
+11:45:28.829	I	alinhador_passagem	CURVA 1: Perto da parede: afastando +4.3 cm
+11:45:28.957	I	filtro_corpo_scan	MEMORIA_PERTO: 113 pontos no ponto cego do LiDAR devolvidos ao /scan_nav (179 guardados)
+11:45:30.183	I	alinhador_passagem	CURVA 1: Medicao: girar +0.0 graus, centro +0.7 cm a frente (folgas), folga frente 8 / tras 7 cm
+11:45:31.940	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:45:34.891	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:45:35.877	I	alinhador_passagem	CURVA 1: Rumo saiu +5.1 graus: corrigindo parado
+11:45:38.680	I	alinhador_passagem	CURVA 1: Paredes acabaram perto da saida: terminando de sair
+11:45:38.957	I	filtro_corpo_scan	MEMORIA_PERTO: 8 pontos no ponto cego do LiDAR devolvidos ao /scan_nav (66 guardados)
+11:45:39.103	I	alinhador_passagem	CURVA 1: Rumo saiu +5.4 graus: corrigindo parado
+11:45:41.893	I	alinhador_passagem	CURVA 1: Paredes acabaram perto da saida: terminando de sair
+11:45:42.212	I	alinhador_passagem	CURVA 1: Rumo saiu +5.6 graus: corrigindo parado
+11:45:44.996	I	alinhador_passagem	CURVA 1: Paredes acabaram perto da saida: terminando de sair
+11:45:45.320	I	alinhador_passagem	CURVA 1: Rumo saiu +5.1 graus: corrigindo parado
+11:45:48.099	I	alinhador_passagem	CURVA 1: Paredes acabaram perto da saida: terminando de sair
+11:45:49.740	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:45:51.420	I	alinhador_passagem	CURVA 1: Rumo saiu +5.3 graus: corrigindo parado
+11:45:54.184	I	alinhador_passagem	CURVA 1: Paredes acabaram perto da saida: terminando de sair
+11:45:54.890	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:45:56.499	I	alinhador_passagem	CURVA 1: Rumo saiu +5.3 graus: corrigindo parado
+11:45:59.283	I	alinhador_passagem	CURVA 1: Paredes acabaram perto da saida: terminando de sair
+11:45:59.601	I	alinhador_passagem	CURVA 1: Rumo saiu +5.4 graus: corrigindo parado
+11:46:02.384	I	alinhador_passagem	CURVA 1: Paredes acabaram perto da saida: terminando de sair
+11:46:02.710	I	alinhador_passagem	CURVA 1: Rumo saiu +5.7 graus: corrigindo parado
+11:46:05.499	I	alinhador_passagem	CURVA 1: Paredes acabaram perto da saida: terminando de sair
+11:46:06.579	I	alinhador_passagem	CURVA 1: Rumo saiu +5.1 graus: corrigindo parado
+11:46:09.355	I	alinhador_passagem	CURVA 1: Paredes acabaram perto da saida: terminando de sair
+11:46:09.677	I	alinhador_passagem	CURVA 1: Rumo saiu +5.1 graus: corrigindo parado
+11:46:12.446	I	alinhador_passagem	CURVA 1: Paredes acabaram perto da saida: terminando de sair
+11:46:13.286	I	alinhador_passagem	CURVA 1: Saida lateral concluida
+11:46:13.340	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:46:13.551	I	local_costmap.local_costmap	Message Filter dropping message: frame 'laser_raw' at time 1794581173.245 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+11:46:13.564	I	alinhador_passagem	CURVA 1: SUCESSO
+11:46:13.753	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:46:13.793	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:46:13.879	I	alinhador_passagem	Analise: nenhuma passagem estreita no caminho.
+11:46:13.912	I	alinhador_passagem	TRAJETO CURTO: 16 cm em linha reta, sem Nav2 (angulo 90 graus)
+11:46:37.393	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:46:37.583	I	alinhador_passagem	TRAJETO CURTO: angulo 90 graus (erro -3.1)
+11:46:39.153	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:46:39.225	I	alinhador_passagem	TRAJETO CURTO: andei 5 cm para esq
+11:46:41.093	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:46:41.153	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:46:41.202	I	alinhador_passagem	TRAJETO CURTO: andei 15 cm para frente
+11:46:43.490	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:46:44.854	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:46:44.943	I	alinhador_passagem	TRAJETO CURTO: andei 17 cm para dir
+11:46:46.993	I	collision_monitor	Robot to stop due to VelocityPolygonStop polygon
+11:46:47.053	I	collision_monitor	Robot to continue normal operation
+11:46:47.553	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:46:47.604	I	alinhador_passagem	TRAJETO CURTO: andei 21 cm para frente
+11:46:47.693	I	collision_monitor	Robot to stop due to VelocityPolygonStop polygon
+11:46:48.957	I	filtro_corpo_scan	MEMORIA_PERTO: 219 pontos no ponto cego do LiDAR devolvidos ao /scan_nav (42 guardados)
+11:46:55.553	I	collision_monitor	Robot to continue normal operation
+11:46:56.065	I	alinhador_passagem	TRAJETO CURTO: andei 0 cm para dir
+11:46:56.153	I	collision_monitor	Robot to stop due to VelocityPolygonStop polygon
+11:46:58.957	I	filtro_corpo_scan	MEMORIA_PERTO: 1005 pontos no ponto cego do LiDAR devolvidos ao /scan_nav (42 guardados)
+11:47:00.193	I	collision_monitor	Robot to continue normal operation
+11:47:00.699	I	alinhador_passagem	TRAJETO CURTO: andei 0 cm para frente
+11:47:00.793	I	collision_monitor	Robot to stop due to VelocityPolygonStop polygon
+11:47:08.653	I	collision_monitor	Robot to continue normal operation
+11:47:08.957	I	filtro_corpo_scan	MEMORIA_PERTO: 1005 pontos no ponto cego do LiDAR devolvidos ao /scan_nav (42 guardados)
+11:47:09.153	I	alinhador_passagem	TRAJETO CURTO: andei 0 cm para dir
+11:47:09.253	I	collision_monitor	Robot to stop due to VelocityPolygonStop polygon
+11:47:13.293	I	collision_monitor	Robot to continue normal operation
+11:47:13.821	I	alinhador_passagem	TRAJETO CURTO: andei 0 cm para frente
+11:47:13.824	W	alinhador_passagem	TRAJETO CURTO: fiquei a 31 cm do ponto: sigo pelo Nav2
+11:47:13.842	I	alinhador_passagem	GOAL FINAL: x=0.26 y=0.21 yaw=90 graus
+11:47:13.843	I	bt_navigator	Begin navigating from current location (0.06, -0.03) to (0.26, 0.21)
+11:47:13.864	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (0 poses, 0 rasantes)
+11:47:13.865	I	controller_server	Received a goal, begin computing control effort.
+11:47:13.953	I	collision_monitor	Robot to stop due to VelocityPolygonStop polygon
+11:47:15.973	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (0 poses, 0 rasantes)
+11:47:18.084	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (0 poses, 0 rasantes)
+11:47:18.957	I	filtro_corpo_scan	MEMORIA_PERTO: 1005 pontos no ponto cego do LiDAR devolvidos ao /scan_nav (42 guardados)
+11:47:19.865	E	controller_server	Failed to make progress
+11:47:19.866	W	controller_server	[follow_path] [ActionServer] Aborting handle.
+11:47:19.915	W	destravar	DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)
+11:47:19.993	I	collision_monitor	Robot to continue normal operation
+11:47:20.821	I	destravar	DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s
+11:47:22.161	I	destravar	DESTRAVAR: caminho novo (8 pontos)
+11:47:22.695	I	destravar	DESTRAVAR: DIAGNOSTICO: caminho_invalido,dwb_sem_trajetoria,sem_progresso_fisico,frente_barrada (planner ok, frente 4 cm, retornos 0)
+11:47:24.024	I	destravar	DESTRAVAR: DECISAO: re (re 30 cm para abrir espaco (area 80% observada); depois reavalia) | recusadas: retomar: causa sem_progresso_fisico: o mesmo controle repetiria | contornar: nao e objeto pequeno com lado livre | lateral: dir: o Collision Monitor barraria (obstaculo a < 5 cm do corpo); esq 40 cm: 42 ponto(s) do LiDAR na area varrida; esq 30 cm: 28 ponto(s) do LiDAR na area varrida; esq 25 cm: 20 ponto(s) do LiDAR na area varrida | mover: corpo nao passa 10 cm + continuacao na direcao do caminho | giro: 22 ponto(s) do LiDAR na area varrida
+11:47:24.025	I	destravar	BLOQUEIO: marquei 30 cm a frente do robo por 10 s
+11:47:27.754	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:47:27.793	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:47:28.721	I	destravar	DESTRAVAR: RESULTADO re: ok | chegou | ICP: 26 cm na direcao pedida (dx -26, dy +0 cm)
+11:47:28.764	I	destravar	DESTRAVAR: caminho novo (19 pontos)
+11:47:28.765	I	destravar	DESTRAVAR: REAVALIACAO depois da re: frente 30 cm, planner True
+11:47:28.806	I	destravar	DESTRAVAR: DECISAO: retomar (caminho novo e corpo passa 30 cm na direcao dele) | recusadas: -
+11:47:28.808	I	destravar	DESTRAVAR: OK: re (re 30 cm para abrir espaco (area 80% observada); depois reavalia; ICP: 26 cm na direcao pedida (dx -26, dy +0 cm)) + contorno normal: caminho novo e corpo passa 30 cm na direcao dele
+11:47:28.957	I	filtro_corpo_scan	MEMORIA_PERTO: 587 pontos no ponto cego do LiDAR devolvidos ao /scan_nav (41 guardados)
+11:47:29.068	I	destravar	DESTRAVAR: re (re 30 cm para abrir espaco (area 80% observada); depois reavalia; ICP: 26 cm na direcao pedida (dx -26, dy +0 cm)) + contorno normal: caminho novo e corpo passa 30 cm na direcao dele
+11:47:29.105	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (0 poses, 0 rasantes)
+11:47:29.124	I	controller_server	Received a goal, begin computing control effort.
+11:47:29.725	I	controller_server	Passing new path to controller.
+11:47:30.225	I	controller_server	Passing new path to controller.
+11:47:30.340	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:47:30.725	I	controller_server	Passing new path to controller.
+11:47:31.243	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (0 poses, 0 rasantes)
+11:47:31.325	I	controller_server	Passing new path to controller.
+11:47:31.825	I	controller_server	Passing new path to controller.
+11:47:32.325	I	controller_server	Passing new path to controller.
+11:47:33.104	E	bt_navigator_navigate_to_pose_rclcpp_node	Failed to get result for follow_path in node halt!
+11:47:33.104	I	bt_navigator	[navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+11:47:33.104	I	bt_navigator	Goal canceled
+11:47:33.125	I	controller_server	Cancellation was successful. Stopping the robot.
+11:47:33.125	I	controller_server	[follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+11:47:33.382	W	alinhador_passagem	GOAL FINAL: IMU parado ha 1.6 s: parei
+11:47:34.229	W	command_imu_odometry	IMU voltou depois de 2.7 s: yaw da odom mantido
+11:47:34.293	I	alinhador_passagem	GOAL FINAL: sensores voltaram depois de 1.2 s: medindo de novo
+11:47:34.303	I	alinhador_passagem	GOAL FINAL: x=0.26 y=0.21 yaw=90 graus
+11:47:34.305	I	bt_navigator	Begin navigating from current location (0.27, -0.06) to (0.26, 0.21)
+11:47:34.325	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (0 poses, 0 rasantes)
+11:47:34.326	I	controller_server	Received a goal, begin computing control effort.
+11:47:34.922	I	local_costmap.local_costmap	Received request to clear entirely the local_costmap
+11:47:35.039	W	controller_server	Control loop missed its desired rate of 10.0000 Hz. Current loop rate is 8.9481 Hz.
+11:47:35.491	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:47:35.997	E	bt_navigator_navigate_to_pose_rclcpp_node	Failed to get result for follow_path in node halt!
+11:47:35.997	I	bt_navigator	[navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+11:47:35.997	I	bt_navigator	Goal canceled
+11:47:36.039	I	controller_server	Cancellation was successful. Stopping the robot.
+11:47:36.039	I	controller_server	[follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+11:47:36.263	W	alinhador_passagem	GOAL FINAL: IMU parado ha 1.7 s: parei
+11:47:38.324	W	alinhador_passagem	GOAL FINAL: IMU parado ha 4.0 s: parei
+11:47:40.344	W	alinhador_passagem	GOAL FINAL: IMU parado ha 6.0 s: parei
+11:47:42.365	W	alinhador_passagem	GOAL FINAL: IMU parado ha 8.1 s: parei
+11:47:44.291	W	command_imu_odometry	IMU voltou depois de 10.0 s: yaw da odom mantido
+11:47:44.397	I	alinhador_passagem	GOAL FINAL: sensores voltaram depois de 8.4 s: medindo de novo
+11:47:44.404	I	alinhador_passagem	GOAL FINAL: x=0.26 y=0.21 yaw=90 graus
+11:47:44.405	I	bt_navigator	Begin navigating from current location (0.28, -0.05) to (0.26, 0.21)
+11:47:44.426	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (0 poses, 0 rasantes)
+11:47:44.427	I	controller_server	Received a goal, begin computing control effort.
+11:47:44.840	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:47:45.029	I	controller_server	Passing new path to controller.
+11:47:45.793	I	collision_monitor	Robot to stop due to VelocityPolygonStop polygon
+11:47:46.028	I	controller_server	Passing new path to controller.
+11:47:46.536	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (0 poses, 0 rasantes)
+11:47:46.628	I	controller_server	Passing new path to controller.
+11:47:48.648	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (0 poses, 0 rasantes)
+11:47:50.758	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (0 poses, 0 rasantes)
+11:47:51.728	E	controller_server	Failed to make progress
+11:47:51.731	W	controller_server	[follow_path] [ActionServer] Aborting handle.
+11:47:51.781	W	destravar	DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)
+11:47:51.854	I	collision_monitor	Robot to continue normal operation
+11:47:51.993	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:47:52.053	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:47:52.598	I	slam_toolbox	Message Filter dropping message: frame 'laser_raw' at time 1794581272.447 for reason 'discarding message because the queue is full'
+11:47:52.684	I	destravar	DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s
+11:47:54.141	I	destravar	DESTRAVAR: caminho novo (9 pontos)
+11:47:54.573	I	destravar	DESTRAVAR: DIAGNOSTICO: caminho_invalido,dwb_sem_trajetoria,sem_progresso_fisico,frente_barrada (planner ok, frente 14 cm, retornos 0)
+11:47:56.427	I	destravar	DESTRAVAR: DECISAO: re (re 30 cm para abrir espaco (area 81% observada); depois reavalia) | recusadas: retomar: causa sem_progresso_fisico: o mesmo controle repetiria | contornar: nao e objeto pequeno com lado livre | lateral: dir 40 cm: 10 ponto(s) do LiDAR na area varrida; dir 30 cm: 3 ponto(s) do LiDAR na area varrida; dir 25 cm: depois o caminho so anda 0 cm; dir 15 cm: depois o caminho so anda 4 cm | mover: corpo nao passa 10 cm + continuacao na direcao do caminho | giro: caminho a menos de 45 graus: giro nao ajuda
+11:47:56.428	I	destravar	BLOQUEIO: marquei 30 cm a frente do robo por 10 s
+11:47:58.241	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:47:59.092	W	command_imu_odometry	IMU voltou depois de 1.1 s: yaw da odom mantido
+11:48:01.494	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:48:02.469	I	destravar	DESTRAVAR: RESULTADO re: ok | chegou | ICP: 24 cm na direcao pedida (dx -24, dy +1 cm)
+11:48:02.514	I	destravar	DESTRAVAR: caminho novo (16 pontos)
+11:48:02.515	I	destravar	DESTRAVAR: REAVALIACAO depois da re: frente 39 cm, planner True
+11:48:02.553	I	destravar	DESTRAVAR: DECISAO: retomar (caminho novo e corpo passa 36 cm na direcao dele) | recusadas: -
+11:48:02.558	I	destravar	DESTRAVAR: OK: re (re 30 cm para abrir espaco (area 81% observada); depois reavalia; ICP: 24 cm na direcao pedida (dx -24, dy +1 cm)) + contorno normal: caminho novo e corpo passa 36 cm na direcao dele
+11:48:02.817	I	destravar	DESTRAVAR: re (re 30 cm para abrir espaco (area 81% observada); depois reavalia; ICP: 24 cm na direcao pedida (dx -24, dy +1 cm)) + contorno normal: caminho novo e corpo passa 36 cm na direcao dele
+11:48:02.856	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (0 poses, 0 rasantes)
+11:48:02.878	I	controller_server	Received a goal, begin computing control effort.
+11:48:03.479	I	controller_server	Passing new path to controller.
+11:48:03.979	I	controller_server	Passing new path to controller.
+11:48:04.140	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:48:04.479	I	controller_server	Passing new path to controller.
+11:48:04.966	I	bt_navigator_navigate_to_pose_rclcpp_node	CAMINHO_ORIGINAL: suavizado reprovado, original conferido e liberado (0 poses, 0 rasantes)
+11:48:04.980	I	controller_server	Passing new path to controller.
+11:48:05.437	E	bt_navigator_navigate_to_pose_rclcpp_node	Failed to get result for follow_path in node halt!
+11:48:05.437	I	bt_navigator	[navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+11:48:05.437	I	bt_navigator	Goal canceled
+11:48:05.479	I	controller_server	Cancellation was successful. Stopping the robot.
+11:48:05.481	I	controller_server	[follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+11:48:05.720	W	alinhador_passagem	GOAL FINAL: IMU parado ha 1.6 s: parei
+11:48:07.421	I	local_costmap.local_costmap	Received request to clear entirely the local_costmap
+11:48:07.745	W	alinhador_passagem	GOAL FINAL: IMU parado ha 3.8 s: parei
+11:48:09.781	W	alinhador_passagem	GOAL FINAL: IMU parado ha 5.9 s: parei
+11:48:11.802	W	alinhador_passagem	GOAL FINAL: IMU parado ha 7.9 s: parei
+11:48:13.284	I	alinhador_passagem	Novo goal: x=0.25 y=-0.00 yaw=2 graus
+11:48:14.374	I	alinhador_passagem	Goal substituido por um novo.
+11:48:14.381	I	alinhador_passagem	TRABALHADOR RECEBEU: goal sem area
+11:48:14.696	I	alinhador_passagem	Analise: nenhuma passagem estreita no caminho.
+11:48:14.740	I	alinhador_passagem	TRAJETO CURTO: 12 cm em linha reta, sem Nav2 (angulo 2 graus)
+11:48:15.001	W	alinhador_passagem	TRAJETO CURTO: IMU parado ha 10.8 s: parei
+11:48:17.025	W	alinhador_passagem	TRAJETO CURTO: IMU parado ha 13.1 s: parei
+11:48:19.048	W	alinhador_passagem	TRAJETO CURTO: IMU parado ha 15.1 s: parei
+11:48:21.084	W	alinhador_passagem	TRAJETO CURTO: IMU parado ha 17.2 s: parei
+11:48:21.606	W	command_imu_odometry	IMU voltou depois de 17.7 s: yaw da odom mantido
+11:48:21.698	I	alinhador_passagem	TRAJETO CURTO: sensores voltaram depois de 6.9 s: medindo de novo
+11:48:31.154	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:48:31.323	I	alinhador_passagem	TRAJETO CURTO: angulo 2 graus (erro -2.2)
+11:48:33.693	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:48:33.754	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:48:33.785	I	alinhador_passagem	TRAJETO CURTO: andei 10 cm para esq
+11:48:34.793	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:48:34.882	I	alinhador_passagem	TRAJETO CURTO: andei 5 cm para tras
+11:48:38.954	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:48:39.023	I	alinhador_passagem	TRAJETO CURTO: andei 22 cm para dir
+11:48:39.853	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:48:39.917	I	alinhador_passagem	TRAJETO CURTO: andei 3 cm para tras
+11:48:40.490	W	robo_hardware	Heading hold unavailable: waiting for a fresh BNO055 sample
+11:48:42.193	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:48:42.279	I	alinhador_passagem	TRAJETO CURTO: andei 10 cm para dir
+11:48:43.053	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:48:43.121	I	alinhador_passagem	TRAJETO CURTO: andei 3 cm para frente
+11:48:44.393	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:48:44.473	I	alinhador_passagem	TRAJETO CURTO: andei 5 cm para dir
+11:48:45.453	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:48:45.494	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:48:45.565	I	alinhador_passagem	TRAJETO CURTO: andei 5 cm para frente
+11:48:48.493	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:48:48.686	I	alinhador_passagem	TRAJETO CURTO: angulo 2 graus (erro 1.8)
+11:48:48.943	I	alinhador_passagem	TRAJETO CURTO: SUCESSO (3 cm do ponto)
+11:48:49.155	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:48:49.193	W	robo_hardware	Velocity command source timestamp invalid/stale
+11:49:20.661	I	slam_toolbox	Message Filter dropping message: frame 'laser_raw' at time 1794581360.507 for reason 'discarding message because the queue is full'
+11:49:29.364	I	rosbag2_recorder	Topics discovery stopped.

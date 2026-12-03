@@ -1,0 +1,94 @@
+kinematic_simulator:
+  ros__parameters:
+    # Cenario derivado do desenho do ambiente fisico (2026-08-31).
+    # No RViz ele aparece girado 90 graus: o corredor segue +x para que a
+    # pose inicial continue exatamente em odom=(0, 0, 0), voltada para frente.
+    world_name: ambiente_fisico_2026_08_31
+
+    # O topico isolado impede que uma ponte fisica receba comandos por engano.
+    command_topic: /sim/cmd_vel
+    wheel_speeds_topic: /wheel_speeds
+    scan_topic: /scan_raw
+    ground_truth_topic: /ground_truth/odom
+
+    update_rate_hz: 100.0
+    wheel_publish_rate_hz: 20.0
+    state_publish_rate_hz: 20.0
+    scan_publish_rate_hz: 8.0
+    command_timeout_s: 0.60
+
+    # Iguais aos parametros consumidos por robo_odometry.
+    wheel_radius_m: 0.055
+    robot_length_m: 0.551
+    robot_width_m: 0.430
+    wheel_speed_scales: [1.9961, 1.7802, 1.7499, 2.0476]
+    encoder_scale_errors: [1.0, 1.0, 1.0, 1.0]
+    encoder_noise_std_rad_s: 0.0
+    encoder_pulses_per_revolution: 194.0
+
+    maximum_velocity_x_mps: 0.30
+    maximum_velocity_y_mps: 0.30
+    maximum_velocity_yaw_rad_s: 1.0
+    maximum_acceleration_x_mps2: 0.50
+    maximum_acceleration_y_mps2: 0.50
+    maximum_acceleration_yaw_rad_s2: 1.50
+
+    # O robo nasce no centro da area alargada, olhando para o corredor.
+    start_pose: [0.0, 0.0, 0.0]
+    # Mesmo retangulo efetivo do costmap local: footprint mais padding.
+    collision_half_length_m: 0.32
+    collision_half_width_m: 0.36
+
+    # Envoltoria total: 9,40 m no sentido do corredor por 3,90 m de largura.
+    # A area alargada ocupa x=-0,80..0,80; o corredor, x=0,80..8,60.
+    room_bounds: [-0.80, 8.60, -1.95, 1.95]
+
+    # Grupos: centro_x, centro_y, tamanho_x, tamanho_y.
+    # As duas primeiras caixas fecham as laterais e deixam corredor de 2,38 m.
+    # As caixas curtas em x=6,15 deixam abertura de 1,92 m.
+    # O movel encostado na parede inferior deixa passagem exata de 1,40 m.
+    obstacle_boxes: [
+      4.70,  1.57, 7.80, 0.76,
+      4.70, -1.57, 7.80, 0.76,
+      6.15,  1.075, 0.86, 0.23,
+      6.15, -1.075, 0.86, 0.23,
+      2.575, -0.70, 1.85, 0.98
+    ]
+
+    lidar_x_m: 0.2755
+    lidar_y_m: 0.005
+    scan_count: 180
+    scan_angle_min_rad: -3.141592653589793
+    scan_angle_increment_rad: 0.03490658503988659
+    scan_range_min_m: 0.08
+    scan_range_max_m: 6.0
+    scan_noise_std_m: 0.003
+    # Reproduz a orientacao bruta que o filtro real corrige com invert_angles.
+    raw_scan_inverted: true
+
+    delayed_scan_seconds: 1.50
+    fault_spike_linear_mps: 0.60
+    random_seed: 20260831
+
+simulation_accuracy_monitor:
+  ros__parameters:
+    odom_topic: /odom
+    ground_truth_topic: /ground_truth/odom
+    warning_translation_m: 0.08
+    warning_yaw_rad: 0.10
+    report_period_s: 2.0
+
+round_trip_test:
+  ros__parameters:
+    # O alvo fica depois do movel e antes do estreitamento de 1,92 m.
+    # A pose e calculada relativamente a origem registrada no comando START.
+    action_name: /navigate_to_pose
+    odom_topic: /odom
+    scan_topic: /scan_front
+    global_frame: odom
+    target_forward_m: 5.0
+    target_left_m: 0.0
+    target_yaw_offset_rad: 0.0
+    pause_at_target_s: 2.0
+    goal_timeout_s: 180.0
+    sensor_timeout_s: 1.0

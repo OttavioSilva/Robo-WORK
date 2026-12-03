@@ -1,0 +1,35 @@
+/tf_static:
+  history: keep_last
+  depth: 1
+  reliability: reliable
+  durability: transient_local
+
+/map:
+  history: keep_last
+  depth: 1
+  reliability: reliable
+  durability: transient_local
+
+/global_costmap/costmap:
+  history: keep_last
+  depth: 1
+  reliability: reliable
+  durability: transient_local
+
+/local_costmap/costmap:
+  history: keep_last
+  depth: 1
+  reliability: reliable
+  durability: transient_local
+
+/rosout:
+  history: keep_last
+  depth: 1000
+  reliability: reliable
+  durability: transient_local
+
+/scan_slam_stable:
+  history: keep_last
+  depth: 10
+  reliability: best_effort
+  durability: volatile

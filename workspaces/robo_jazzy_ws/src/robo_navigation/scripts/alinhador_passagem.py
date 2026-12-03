@@ -36,7 +36,7 @@ parou). Agora, depois de um travamento, sempre consulta o escolher_manobra (pedi
 v3.29 (missao16 05/11): o DESVIO da v3.27 vem DESLIGADO (parametro desvio_lidar, padrao False). Na
 missao16 ele disparou 3 vezes saindo da WS_2 (a "peca" era a mesa + a peca, de -55 a +39 cm) e
 cada disparo cancelava o goal do Nav2 depois de 6 s: a arvore do Nav2 recomecava do zero e as
-recuperacoes dela nunca chegavam a rodar. Destravar agora e trabalho da arvore do Nav2
+recuperacoes dela nunca chegavam a rodar. Destravar agora e trabalho vscode-webview://03s9efjg3ojae7kbovrbalf104vffj3u43gdhp4l1o3vdkeh0cde/index.html?id=a6438e87-0c5a-48fb-9520-ef98f16784fa&parentId=1&origin=e86621de-a02d-4081-b5c2-9e064cde7405&swVersion=4&extensionId=Anthropic.claude-code&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app&session=4ee6ca48-9746-496a-a9f1-130f266db6fd#da arvore do Nav2
 (recuperacao "destravar": anda para a direcao com mais espaco).
 
 v3.28 (missao15 05/11): a travessia nao se joga mais na parede no fim do corredor. Na volta, ~0,8 m
@@ -354,6 +354,18 @@ def pontos_obstaculo_novo(mapa, pts_base, pose, alcance=0.60, meia_largura=0.45,
     return achados
 
 
+def com_barreiras(no, mapa):
+    """MEMORIA_BARREIRA (25/11): o mapa com as barreiras lembradas (/bloqueios_mapa), para as rotas do alinhador."""
+    b, m = getattr(no, 'barreiras_msg', None), getattr(no, 'mapa_msg', None)
+    if mapa is None or b is None or m is None or not no.p('memoria_barreira') or \
+            b.info.width != mapa.w or b.info.height != mapa.h or not any(v > 0 for v in b.data):
+        return mapa
+    i, q = m.info, m.info.origin.orientation
+    yaw = math.atan2(2 * (q.w * q.z + q.x * q.y), 1 - 2 * (q.y * q.y + q.z * q.z))
+    return Mapa(i.resolution, i.width, i.height, i.origin.position.x, i.origin.position.y, yaw,
+                [100 if bv > 0 else mv for mv, bv in zip(m.data, b.data)])
+
+
 def rota_cruza_bloqueio(pontos, bloqueios):
     """PASSAGEM_BLOQUEADA: algum ponto do caminho passa a menos do raio de um bloqueio?"""
     return bool(pontos) and any(math.hypot(px - bx, py - by) < br
@@ -547,6 +559,41 @@ def yaw_chegada(caminho, goal_xy, robo=None, recuo=0.30):
     return None
 
 
+def ponto_de_curva(caminho, mapa, ang_min=math.radians(60), janela=0.4, d_min=0.6, d_fim=0.5):
+    """GIRO_NA_CURVA (25/11): 1a curva fechada do caminho -> (x, y, rumo_entrada, rumo_saida) ou None."""
+    if not caminho or len(caminho) < 5 or mapa is None:
+        return None
+    s = [0.0]
+    for a, b in zip(caminho, caminho[1:]):
+        s.append(s[-1] + math.hypot(b[0] - a[0], b[1] - a[1]))
+    total = s[-1]
+    for i in range(1, len(caminho) - 1):
+        if s[i] < d_min or s[i] > total - d_fim:
+            continue
+        j0 = max(k for k in range(i + 1) if s[i] - s[k] >= janela) if s[i] >= janela else 0
+        j1 = min((k for k in range(i, len(caminho)) if s[k] - s[i] >= janela), default=len(caminho) - 1)
+        x, y = caminho[i]
+        h_in = math.atan2(y - caminho[j0][1], x - caminho[j0][0])
+        h_out = math.atan2(caminho[j1][1] - y, caminho[j1][0] - x)
+        dif = abs(_ang(h_out - h_in))
+        if dif >= ang_min:
+            melhor = (dif, i, h_in, h_out)
+            for m in range(i + 1, len(caminho) - 1):   # no mesmo trecho de curva, o vertice (maior mudanca)
+                if s[m] - s[i] > janela:
+                    break
+                m0 = max(k for k in range(m + 1) if s[m] - s[k] >= janela) if s[m] >= janela else 0
+                m1 = min((k for k in range(m, len(caminho)) if s[k] - s[m] >= janela), default=len(caminho) - 1)
+                hi = math.atan2(caminho[m][1] - caminho[m0][1], caminho[m][0] - caminho[m0][0])
+                ho = math.atan2(caminho[m1][1] - caminho[m][1], caminho[m1][0] - caminho[m][0])
+                if abs(_ang(ho - hi)) > melhor[0]:
+                    melhor = (abs(_ang(ho - hi)), m, hi, ho)
+            x, y = caminho[melhor[1]]
+            if giro_livre(mapa, x, y):
+                return (x, y, melhor[2], melhor[3])
+            return None
+    return None
+
+
 def rumo_do_caminho(caminho, x, y, dist=0.5):
     """v3.30: rumo (rad, frame do caminho) do robo ate o ponto do caminho 'dist' m adiante do ponto
     mais perto dele (como o RotationShim faz com forward_sampling_distance). None se nao der."""
@@ -603,6 +650,85 @@ def pose_livre(mapa, x, y, yaw, footprint=FOOTPRINT, margem=0.03, exigir_conheci
             v += passo
         u += passo
     return True
+
+
+def pose_pela_face(face, dist, ang_face, centro, pose_amcl=None):   # CORRIGE_POSE_MESA (24/11)
+    """Pose (x, y, yaw) do base_link no mapa a partir da face cadastrada e da medicao do LiDAR.
+    face: dict x, y, yaw (direcao robo->mesa). dist/ang_face/centro: como RastreioFaceWS (base_link).
+    centro None: componente ao longo da face vem de pose_amcl (None se nao houver)."""
+    fy = face['yaw']
+    ux, uy = math.cos(fy), math.sin(fy)
+    d = dist * math.cos(ang_face)
+    if centro is None:
+        if pose_amcl is None:
+            return None
+        t = (face['x'] - pose_amcl[0]) * -uy + (face['y'] - pose_amcl[1]) * ux
+    else:
+        t = centro
+    x = face['x'] - d * ux + t * uy
+    y = face['y'] - d * uy - t * ux
+    yaw = math.atan2(math.sin(fy - ang_face), math.cos(fy - ang_face))
+    return x, y, yaw
+
+
+def giro_livre(mapa, x, y, margem=0.03):   # ENTRADA_TRANSLADA (24/11)
+    return all(pose_livre(mapa, x, y, math.radians(a), margem=margem) for a in range(0, 360, 15))
+
+
+def ponto_de_giro(caminho, gx, gy, gyaw, mapa, d_min=0.15, d_max=2.5, passo=0.05, eixos=False):   # CAIXA_LATERAL: eixos
+    """ENTRADA_TRANSLADA: ultimo ponto do caminho (vindo do fim) onde o giro cabe e de onde o corpo
+    vai ao goal em linha reta com o yaw final. None se o giro ja cabe no goal ou se nao achou."""
+    if giro_livre(mapa, gx, gy):
+        return None
+    pts = list(reversed(caminho))
+    acum = 0.0
+    for k in range(1, len(pts)):
+        acum += math.hypot(pts[k][0] - pts[k - 1][0], pts[k][1] - pts[k - 1][1])
+        if acum > d_max:
+            break
+        x, y = pts[k]
+        d = math.hypot(x - gx, y - gy)
+        if d < d_min or k % 2:
+            continue
+        if not giro_livre(mapa, x, y):
+            continue
+        n = max(2, int(d / passo))
+        if all(pose_livre(mapa, x + (gx - x) * i / n, y + (gy - y) * i / n, gyaw, margem=0.02)
+               for i in range(n + 1)):
+            return (x, y)
+    return ponto_de_giro_eixos(gx, gy, gyaw, mapa, passo=passo) if eixos else None
+
+
+def ponto_de_giro_eixos(gx, gy, gyaw, mapa, passo=0.05):
+    """CAIXA_LATERAL (25/11): giro fora + 2 retas: P (gira) -> A (anda no eixo do yaw) -> goal (de lado).
+    O caminho do planner chega na diagonal (a reta bate no pilar) e ao lado da caixa o giro nao cabe
+    (parede a 0,41 m). Devolve P, com o menor percurso, ou None."""
+    def reta(x0, y0, x1, y1):
+        n = max(2, int(math.hypot(x1 - x0, y1 - y0) / passo))
+        return all(pose_livre(mapa, x0 + (x1 - x0) * i / n, y0 + (y1 - y0) * i / n, gyaw, margem=0.02)
+                   for i in range(n + 1))
+    c, s_ = math.cos(gyaw), math.sin(gyaw)
+    melhor = None
+    for lado in (1, -1):
+        lx, ly = -s_ * lado, c * lado
+        for kd in range(6, 31):                       # A a 0,30-1,50 m de lado do goal
+            d = kd * passo
+            ax, ay = gx + lx * d, gy + ly * d
+            if not pose_livre(mapa, ax, ay, gyaw, margem=0.02):
+                break
+            if not reta(ax, ay, gx, gy):
+                continue
+            for sinal in (1, -1):
+                for kf in range(0, 25):               # P ate 1,20 m de A no eixo do yaw
+                    f = kf * passo
+                    px, py = ax + c * f * sinal, ay + s_ * f * sinal
+                    if not pose_livre(mapa, px, py, gyaw, margem=0.02):
+                        break
+                    if giro_livre(mapa, px, py):
+                        if reta(px, py, ax, ay) and (melhor is None or d + f < melhor[2]):
+                            melhor = (px, py, d + f)
+                        break
+    return None if melhor is None else (melhor[0], melhor[1])
 
 
 def analisar_juncao(pontos, larg, trechos, k, gA, gap_max=1.30):
@@ -1455,10 +1581,9 @@ def giro_bloqueado(pts, ang, ret=RET_GIRO, min_pontos=3):
     return []
 
 
-def folga_direcao(pts, direcao):
+def folga_direcao(pts, direcao, m=0.02):   # CAIXA_LATERAL (25/11): m = alargamento da faixa do corpo
     """v3.20: distancia do corpo ate o ponto mais perto andando reto nessa direcao (m)."""
     x0, x1, y1 = FOOTPRINT[2][0], FOOTPRINT[0][0], FOOTPRINT[0][1]
-    m = 0.02
     if direcao == 'frente':
         d = [x - x1 for x, y in pts if x > x1 and abs(y) <= y1 + m]
     elif direcao == 'tras':
@@ -2238,6 +2363,8 @@ class Encosto:
         self.n_recuo = 0
         self.recuo_alvo = None
         self.lat_ini = None            # (folga, |centro|) no inicio do ultimo deslize
+        self.recuo_cego_max = 2        # RECUO_CEGO (24/11): re de 12 cm quando a 1a medicao nao ve a face
+        self.n_recuo_cego = 0
 
     def nova_medicao(self, t, med, pose):
         if med is None:
@@ -2376,6 +2503,14 @@ class Encosto:
                         and uv[1]['dist'] - self.pc < self.folga_cega:
                     # ENCOSTO_CEGO: encostado, a face sumiu na zona cega: vale a ultima medicao
                     return self._final_cego(uv[1]['dist'] - self.pc, uv[1]['ang'])
+                if e == 'medir' and self.n_recuo_cego < self.recuo_cego_max and not self.avancos \
+                        and self.centro_longe is None:
+                    # RECUO_CEGO (24/11): perto demais o meio da face cai na zona cega: recua e mede
+                    self.n_recuo_cego += 1
+                    self.log('RECUO_CEGO: sem face inteira na 1a medicao (perto demais?): re de 12 cm '
+                             'e meco de novo (%d/%d)' % (self.n_recuo_cego, self.recuo_cego_max))
+                    self._mudar('recuar_cego', t, pose)
+                    return 0.0, 0.0, 0.0
                 if e == 'medir' and any(m[1]['centro'] is None for m in self._novas(self.t_estado)):
                     # FACE_FRAGMENTADA (09/11): so o plano (parcial) nao alinha nem autoriza avancar
                     self.abortar('centro da face nao medido (so face parcial, sem as 2 pontas): '
@@ -2564,6 +2699,13 @@ class Encosto:
             self._mudar('lat_pulso', t, pose)
             return 0.0, 0.0, 0.0
 
+        if e == 'recuar_cego':   # RECUO_CEGO (24/11): re reta pela odom
+            dx, _ = self._desloc(self.ini, pose)
+            if -dx >= 0.12 or t - self.t_estado > 5.0:
+                self._mudar('assentar', t, pose)
+                return 0.0, 0.0, 0.0
+            return -self.v_aprox, 0.0, 0.0
+
         if e == 'recuar':
             # RECUO_LATERAL: re reta segurando o rumo da face; para pelo LiDAR (folga prevista)
             novas = self._novas(self.t_estado)
@@ -2719,6 +2861,8 @@ def main():
             # VIRAR_REPLANEJA (13/11): pre-giro tambem sem caminho do planner (replaneja / rota do mapa validada)
             self.declare_parameter('virar_replaneja', True)
             self.declare_parameter('max_passagens', 4)
+            self.declare_parameter('passagem_largura_minima', 0.40)   # PASSAGEM_IMPOSSIVEL (25/11); 0 = como antes
+            self.declare_parameter('passagem_replanejar_max', 2)      # PASSAGEM_IMPOSSIVEL; MEMORIA_BARREIRA: era 5
             self.declare_parameter('periodo_vigia', 1.0)
             # v3: travessia pelo LiDAR ('lidar') ou pelo Nav2 como na v2 ('nav2')
             self.declare_parameter('modo_travessia', 'lidar')
@@ -2750,6 +2894,10 @@ def main():
             self.declare_parameter('uma_parede', True)          # UMA_PAREDE
             self.declare_parameter('manobra_margem', 0.06)   # MANOBRA_FOLGA (12/11): 0 = como antes
             self.declare_parameter('rota_mapa', True)           # ROTA_MAPA
+            self.declare_parameter('planner_livre', True)       # PLANNER_LIVRE (25/11)
+            self.declare_parameter('memoria_barreira', True)    # MEMORIA_BARREIRA (25/11)
+            self.declare_parameter('caixa_lateral', True)       # CAIXA_LATERAL (25/11)
+            self.declare_parameter('saida_caixa', 0.70)         # SAIDA_CAIXA (25/11): m reto para fora do START; 0 desliga
             # ROTA_MAPA_OBSTACULO (11/11): ignorar | registrar | recusar (padrao ignorar = como antes)
             self.declare_parameter('rota_mapa_obstaculo', 'ignorar')
             # PASSAGEM_BLOQUEADA (11/11): objeto que barrou a travessia vale por N s (0 = como antes)
@@ -2766,6 +2914,8 @@ def main():
             self.declare_parameter('fallback_nav2', False)
             self.declare_parameter('largura_passagem', 0.82)  # usada quando so uma parede aparece
             self.declare_parameter('curto_max', 1.0)           # v3.23: trajeto curto sem Nav2 (m; 0 desliga)
+            # GIRO_PERTO (25/11): goal sem area a <= isto do robo so gira (RViz); 0 = como antes
+            self.declare_parameter('so_girar_perto', 0.15)
             # CURTO_SEM_PROGRESSO (13/11): tentativa que nao aproximou 2 cm nao se repete (padrao false: 1 mudanca/teste)
             self.declare_parameter('curto_sem_progresso', False)
             self.declare_parameter('desvio_lidar', False)     # v3.29: DESVIO da v3.27 (desligado: a arvore do Nav2 destrava)
@@ -2793,6 +2943,13 @@ def main():
             self.declare_parameter('arquivo_areas', os.path.expanduser('~/mapas/service_areas.yaml'))
             self.declare_parameter('distancia_encosto', 0.09)   # ENCOSTO_LINEAR: era 0.08; o CM trava em 9,5 cm
             self.declare_parameter('encosto_linear', True)
+            self.declare_parameter('encosto_recuo_cego', True)  # RECUO_CEGO (24/11)
+            self.declare_parameter('entrada_translada', True)  # ENTRADA_TRANSLADA (24/11)
+            self.declare_parameter('finish_chegada', True)     # FINISH_CHEGADA (25/11): sem mesa entra de frente
+            self.declare_parameter('finish_perpendicular', True)   # FINISH_PERPENDICULAR (25/11)
+            self.declare_parameter('raio_ponto_giro', 0.30)   # ENTRADA_ASSUME (25/11): 0 = como antes
+            self.declare_parameter('giro_na_curva', True)     # GIRO_NA_CURVA (25/11)
+            self.declare_parameter('corrige_pose_mesa', True)  # CORRIGE_POSE_MESA (24/11)
             # BASELINE_LEGADO (11/11): True = face escolhida pela referencia do mapa (09/11); False = so LiDAR (missao24)
             self.declare_parameter('encosto_referencia_mapa', False)
             self.declare_parameter('para_choque', 0.365)        # frente do robo em base_link (m)
@@ -2900,6 +3057,9 @@ def main():
             self.obs_msg = None   # ROTA_MAPA_OBSTACULO (11/11)
             self.create_subscription(OccupancyGrid, '/global_costmap/obstacle_layer', self.ao_obs_global,
                                      qos_mapa, callback_group=grupo)
+            self.barreiras_msg = None   # MEMORIA_BARREIRA (25/11): /bloqueios_mapa do bloqueios_rota.py
+            self.create_subscription(OccupancyGrid, '/bloqueios_mapa',
+                                     lambda m: setattr(self, 'barreiras_msg', m), qos_mapa, callback_group=grupo)
             self.create_subscription(PoseStamped, self.get_parameter('topico_goal').value,
                                      self.ao_goal, 10, callback_group=grupo)
             self.create_subscription(String, '/ir_para_area', self.ao_ir_area, 10,
@@ -3319,7 +3479,7 @@ def main():
                 self.get_logger().warn('%s: VIRAR_REPLANEJA: planner sem caminho e sem mapa/costmap para validar a '
                                        'rota: nao viro' % nome)
                 return None
-            rota = rota_no_mapa(mapa, pm, (alvo.pose.position.x, alvo.pose.position.y))
+            rota = rota_no_mapa(com_barreiras(self, mapa), pm, (alvo.pose.position.x, alvo.pose.position.y))   # MEMORIA_BARREIRA
             if not rota or len(rota) < 3:
                 self.get_logger().warn('%s: VIRAR_REPLANEJA: planner e mapa sem rota: nao viro' % nome)
                 return None
@@ -3361,6 +3521,32 @@ def main():
                 return self._navegar_principal(alvo, nome, vigia)
             return self._navegar_legado(alvo, nome, vigia, aceitar_perto, virar, _cisc)
 
+        def _giro_na_curva(self, alvo, nome, vigia):
+            """GIRO_NA_CURVA (25/11): ate 3 curvas fechadas: vai ate a curva, gira la. 'ok'/'nada'/'interrompido'."""
+            feito = 'nada'
+            for k in range(3):
+                pm, mapa = self._pose_mapa_yaw(), self._mapa()
+                caminho = self._caminho(alvo)
+                c = ponto_de_curva(caminho, mapa) if pm is not None else None
+                if c is None:
+                    return feito
+                n = '%s (curva %d)' % (nome, k + 1)
+                self.get_logger().info('GIRO_NA_CURVA: %s: curva de %+.0f graus em (%.2f, %.2f): vou ate la, giro e sigo' % (
+                    n, math.degrees(_ang(c[3] - c[2])), c[0], c[1]))
+                self._em_curva, self._raio_tmp = True, 0.25
+                try:
+                    r = self._navegar(self._pose(c[0], c[1], c[2]), n, vigia, aceitar_perto=True, virar=False)
+                finally:
+                    self._em_curva, self._raio_tmp = False, None
+                if r == 'interrompido':
+                    return r
+                if r != 'ok':
+                    self.get_logger().warn('GIRO_NA_CURVA: %s: nao cheguei na curva; sigo pelo Nav2' % n)
+                    return feito
+                self._girar_seguro(c[3], n, tempo_max=30.0, movs_max=4)
+                feito = 'ok'
+            return feito
+
         def _navegar_legado(self, alvo, nome, vigia=None, aceitar_perto=False, virar=True, _cisc=0):
             """Devolve 'ok', 'falha' ou 'interrompido' (vigia pediu para parar).
 
@@ -3372,6 +3558,10 @@ def main():
                 return 'falha'
             if virar:
                 self._virar_para_caminho(alvo, nome)
+                if self.p('giro_na_curva') and _cisc == 0 and not getattr(self, '_em_curva', False):   # GIRO_NA_CURVA
+                    r_c = self._giro_na_curva(alvo, nome, vigia)
+                    if r_c == 'interrompido':
+                        return r_c
             self._esperar_sensores(nome)   # SENSOR_PARADO
             req = NavigateToPose.Goal()
             req.pose = alvo
@@ -3427,7 +3617,8 @@ def main():
                     if aceitar_perto:
                         pm = self._pose_mapa()
                         if pm is not None and math.hypot(pm[0] - alvo.pose.position.x,
-                                                         pm[1] - alvo.pose.position.y) <= self.p('raio_chegada'):
+                                                         pm[1] - alvo.pose.position.y) <= \
+                                (getattr(self, '_raio_tmp', None) or self.p('raio_chegada')):   # ENTRADA_ASSUME
                             perto_desde = perto_desde or time.monotonic()
                             if time.monotonic() - perto_desde >= self.p('tempo_chegada'):
                                 h.cancel_goal_async()
@@ -3588,7 +3779,7 @@ def main():
                 return None, None
             return od, sc
 
-        def _andar_reto(self, direcao, dist, nome):
+        def _andar_reto(self, direcao, dist, nome, margem=0.02):   # CAIXA_LATERAL: margem da faixa
             """v3.20: anda 'dist' m numa direcao do robo (frente/tras/esq/dir), medido pela odom,
             parando antes se a folga nessa direcao cair abaixo de 7 cm (o Collision Monitor para
             a 6). Devolve o quanto andou (m)."""
@@ -3618,7 +3809,7 @@ def main():
                         break
                     dx, dy = od[1] - od0[1], od[2] - od0[2]
                     feito = (c0 * dx + s0 * dy) * ux + (-s0 * dx + c0 * dy) * uy
-                    if feito >= dist - freio or folga_direcao(sc[1], direcao) < FOLGA_MOV:
+                    if feito >= dist - freio or folga_direcao(sc[1], direcao, margem) < FOLGA_MOV:
                         break
                     self._publicar_vel(0.025 * ux, 0.025 * uy, 0.0)
                     time.sleep(0.05)
@@ -3632,16 +3823,70 @@ def main():
             self.get_logger().info('%s: andei %.0f cm para %s' % (nome, feito * 100, direcao))
             return feito
 
-        def _limpar_costmaps(self):
-            """v3.27: limpa os costmaps local e global (os obstaculos que ainda existem voltam no scan)."""
+        def _boca_da_caixa(self, area, info, gx, gy):
+            """CAIXA_LATERAL (25/11): passagem cuja entrada e a boca da caixa do START/FINISH."""
+            if not (self.p('caixa_lateral') and self.p('entrada_translada') and area in self.sem_encosto
+                    and str(area).startswith(('START', 'FINISH')) and isinstance(info, dict)):
+                return False
+            ex, ey = info['entrada'][0], info['entrada'][1]
+            if math.hypot(ex - gx, ey - gy) > 1.0:
+                return False
+            self.get_logger().info('CAIXA_LATERAL: passagem em (%.2f, %.2f) e a boca da caixa do %s: '
+                                   'entro pela ENTRADA_TRANSLADA' % (ex, ey, area))
+            return True
+
+        def _saida_caixa(self, area):
+            """SAIDA_CAIXA (25/11): robo encaixado num START/FINISH anda reto para fora antes de navegar."""
+            dist = float(self.p('saida_caixa'))
+            self.get_logger().info('SAIDA_CAIXA: confiro (dist %.2f, area %s)' % (dist, area))
+            if dist <= 0.0 or str(area or '').startswith(('START', 'FINISH')):
+                return
+            pm = self._pose_mapa_yaw()
+            if pm is None:
+                self.get_logger().warn('SAIDA_CAIXA: sem pose no mapa (TF map->base_link): nao confiro a caixa')
+                return
+            import yaml   # SAIDA_CAIXA: o modulo so importa yaml dentro das funcoes
+            try:
+                with open(self.p('arquivo_pontos')) as fp:
+                    pontos = (yaml.safe_load(fp) or {}).get('pontos') or {}
+            except Exception as exc:
+                self.get_logger().warn('SAIDA_CAIXA: nao li os pontos: %s' % exc)
+                return
+            for n, pt in pontos.items():
+                if not str(n).startswith(('START', 'FINISH')):
+                    continue
+                dyaw = abs(math.atan2(math.sin(pm[2] - pt['yaw']), math.cos(pm[2] - pt['yaw'])))
+                if math.hypot(pm[0] - pt['x'], pm[1] - pt['y']) <= 0.15 and dyaw <= math.radians(25):
+                    self.get_logger().info('SAIDA_CAIXA: robo no %s: ando %.0f cm reto para fora' % (n, dist * 100))
+                    self._andar_reto('frente', dist, 'SAIDA_CAIXA', margem=0.0)
+                    return
+            self.get_logger().info('SAIDA_CAIXA: robo em (%.2f, %.2f, %.0f graus) fora de START/FINISH' % (
+                pm[0], pm[1], math.degrees(pm[2])))
+
+        def _marcar_barreiras(self):
+            """MEMORIA_BARREIRA (25/11): grava o que o LiDAR ve fora do mapa no /bloqueios_mapa (sobrevive a limpeza)."""
+            if not self.p('memoria_barreira'):
+                return
+            from std_srvs.srv import Trigger
+            if getattr(self, 'cli_marcar', None) is None:
+                self.cli_marcar = self.create_client(Trigger, '/bloqueios/marcar')
+            if self.cli_marcar.wait_for_service(timeout_sec=0.5):
+                r = self._esperar(self.cli_marcar.call_async(Trigger.Request()), 2.0)
+                if r is not None:
+                    self.get_logger().info('MEMORIA_BARREIRA: %s' % r.message)
+
+        def _limpar_costmaps(self, so_local=False):
+            """v3.27: limpa os costmaps local e global (os obstaculos que ainda existem voltam no scan).
+            MEMORIA_BARREIRA (25/11): marca antes o que o LiDAR ve; so_local=True nao toca o global."""
+            self._marcar_barreiras()
             try:
                 from nav2_msgs.srv import ClearEntireCostmap
             except Exception:
                 return
             if not hasattr(self, 'cli_limpar'):
                 self.cli_limpar = {}
-            for srv in ('/local_costmap/clear_entirely_local_costmap',
-                        '/global_costmap/clear_entirely_global_costmap'):
+            for srv in ('/local_costmap/clear_entirely_local_costmap',) + \
+                    (() if so_local else ('/global_costmap/clear_entirely_global_costmap',)):
                 cli = self.cli_limpar.get(srv)
                 if cli is None:
                     cli = self.cli_limpar[srv] = self.create_client(ClearEntireCostmap, srv)
@@ -3852,7 +4097,60 @@ def main():
                 100 * math.hypot(x - pm[0], y - pm[1]), math.degrees(err)))
             return 'ok' if err < math.radians(25.0) else 'falha'
 
-        def _deslocar_ate(self, x, y, nome, tol=0.03, passo_max=0.30):
+        def _entrada_translada(self, area, gx, gy, gyaw, vigia):   # ENTRADA_TRANSLADA (24/11)
+            """Ponto sem mesa onde o giro nao cabe: gira no ultimo ponto que cabe e entra transladando.
+            None = nao se aplica (segue o fluxo de antes); 'ok' / 'falha' / 'interrompido'."""
+            mapa = self._mapa()
+            caminho = self._caminho(self._pose(gx, gy, gyaw)) if mapa is not None else None
+            if not caminho or len(caminho) < 2:
+                return None
+            p = ponto_de_giro(caminho, gx, gy, gyaw, mapa, eixos=bool(self.p('caixa_lateral')))   # CAIXA_LATERAL
+            if p is None:
+                self.get_logger().info('ENTRADA_TRANSLADA: %s: o giro cabe no ponto ou nao achei ponto de giro: '
+                                       'como antes' % area)
+                return None
+            n = 'ENTRADA %s' % area
+            self.get_logger().info('ENTRADA_TRANSLADA: %s: giro nao cabe no ponto; giro em (%.2f, %.2f) para %.0f '
+                                   'graus e entro transladando %.0f cm' % (
+                                       area, p[0], p[1], math.degrees(gyaw), 100 * math.hypot(gx - p[0], gy - p[1])))
+            pm = self._pose_mapa_yaw()
+            if pm is None or math.hypot(p[0] - pm[0], p[1] - pm[1]) > 0.10:
+                yaw_c = yaw_chegada(self._caminho(self._pose(p[0], p[1], gyaw)), p, pm)
+                alvo = self._pose(p[0], p[1], yaw_c if yaw_c is not None else gyaw)
+                self._raio_tmp = (min(float(self.p('raio_ponto_giro')),   # ENTRADA_ASSUME; RAIO_FORA (25/11)
+                                      max(0.10, math.hypot(gx - p[0], gy - p[1]) - 0.15))
+                                  if float(self.p('raio_ponto_giro')) > 0 else None)
+                try:
+                    r = self._navegar(alvo, n + ' (ponto de giro)', vigia, aceitar_perto=True)
+                finally:
+                    self._raio_tmp = None
+                if r != 'ok':
+                    return r
+            self._girar_seguro(gyaw, n, tempo_max=30.0, movs_max=4)
+            if self.p('caixa_lateral'):   # CAIXA_LATERAL (25/11): eixo cruzado primeiro, ainda fora da caixa
+                pm = self._pose_mapa_yaw()
+                if pm is not None:
+                    dx, dy = gx - pm[0], gy - pm[1]
+                    c, s_ = math.cos(pm[2]), math.sin(pm[2])
+                    fx, ly = c * dx + s_ * dy, -s_ * dx + c * dy
+                    if abs(ly) > abs(fx) and abs(fx) > 0.03:
+                        self.get_logger().info('CAIXA_LATERAL: %s: acerto %+.0f cm de frente antes de entrar de lado '
+                                               '(%.0f cm)' % (area, fx * 100, abs(ly) * 100))
+                        self._andar_reto('frente' if fx > 0 else 'tras', min(abs(fx), 0.5), n, margem=0.0)
+            d = None
+            for _ in range(4):
+                self._deslocar_ate(gx, gy, n, tol=0.04, passo_max=1.5,
+                                   margem=0.0 if self.p('caixa_lateral') else 0.02)   # CAIXA_LATERAL
+                pm = self._pose_mapa_yaw()
+                d = None if pm is None else math.hypot(gx - pm[0], gy - pm[1])
+                if d is not None and d <= 0.10:
+                    break
+            ok = d is not None and d <= 0.15
+            self.get_logger().info('ENTRADA_TRANSLADA: %s: %s (%s do ponto)' % (
+                area, 'SUCESSO' if ok else 'FALHOU', '?' if d is None else '%.0f cm' % (d * 100)))
+            return 'ok' if ok else 'falha'
+
+        def _deslocar_ate(self, x, y, nome, tol=0.03, passo_max=0.30, margem=0.02):
             """v3.20: ultimos cm ate (x, y) no mapa sem girar: de lado e depois frente/tras."""
             pm = self._pose_mapa_yaw()
             if pm is None:
@@ -3861,9 +4159,9 @@ def main():
             c, s_ = math.cos(pm[2]), math.sin(pm[2])
             fx, ly = c * dx + s_ * dy, -s_ * dx + c * dy
             if abs(ly) > tol:
-                self._andar_reto('esq' if ly > 0 else 'dir', min(abs(ly), passo_max), nome)
+                self._andar_reto('esq' if ly > 0 else 'dir', min(abs(ly), passo_max), nome, margem)
             if abs(fx) > tol:
-                self._andar_reto('frente' if fx > 0 else 'tras', min(abs(fx), passo_max), nome)
+                self._andar_reto('frente' if fx > 0 else 'tras', min(abs(fx), passo_max), nome, margem)
 
         def _trajeto_curto(self, goal, livre, nome='TRAJETO CURTO'):
             """v3.23 (missao9): destino perto (<= curto_max), caminho reto e livre: sem Nav2.
@@ -4509,6 +4807,8 @@ def main():
             enc = Encosto(linear=self.p('encosto_linear'),
                           distancia_alvo=self.p('distancia_encosto'), para_choque=self.p('para_choque'),
                           log=lambda m: self.get_logger().info('ENCOSTAR %s: %s' % (nome, m)))
+            if not self.p('encosto_recuo_cego'):   # RECUO_CEGO
+                enc.recuo_cego_max = 0
             self.get_logger().info('ENCOSTAR %s: medindo a face da mesa' % nome)
             seq = self.scan_seq
             bloqueado_desde = None
@@ -4569,6 +4869,10 @@ def main():
                 det = 'folga=%.1fcm ang=%+.1f centro=%s' % (
                     r.get('folga', 0.0) * 100, math.degrees(r.get('ang', 0.0)),
                     ('%+.1fcm' % (r['centro'] * 100)) if r.get('centro') is not None else 'nd')
+                try:   # CORRIGE_POSE_MESA (24/11): nunca derruba o encosto
+                    self._corrigir_pose_mesa(nome, face, r, enc.pc)
+                except Exception as exc:  # noqa: BLE001
+                    self.get_logger().error('CORRIGE_POSE_MESA: erro %s' % exc)
                 self._publicar_resultado(nome, True, det)
             else:
                 self.get_logger().warn('ENCOSTAR %s: FALHOU - %s' % (nome, enc.motivo))
@@ -4576,6 +4880,42 @@ def main():
                 if enc.meds and enc.meds[-1][1]['dist'] - enc.pc < 0.25:
                     self.encostado = True
                 self._publicar_resultado(nome, False, 'encosto: %s' % enc.motivo)
+
+        def _corrigir_pose_mesa(self, nome, face, r, pc):   # CORRIGE_POSE_MESA (24/11)
+            if not self.p('corrige_pose_mesa') or r.get('folga') is None or r.get('ang') is None:
+                return
+            if 'amcl' not in self.get_node_names():
+                self.get_logger().info('CORRIGE_POSE_MESA: %s: sem AMCL (SLAM): nao corrijo' % nome)
+                return
+            pm = self._pose_mapa_yaw()
+            nova = pose_pela_face(face, r['folga'] + pc, r['ang'], r.get('centro'), pm)
+            if nova is None or pm is None:
+                self.get_logger().warn('CORRIGE_POSE_MESA: %s: sem pose atual no mapa' % nome)
+                return
+            dd = math.hypot(nova[0] - pm[0], nova[1] - pm[1])
+            da = abs(math.atan2(math.sin(nova[2] - pm[2]), math.cos(nova[2] - pm[2])))
+            txt = '%s: AMCL (%.3f, %.3f, %.1f) -> mesa (%.3f, %.3f, %.1f): %.1f cm, %.1f graus%s' % (
+                nome, pm[0], pm[1], math.degrees(pm[2]), nova[0], nova[1], math.degrees(nova[2]),
+                dd * 100, math.degrees(da), '' if r.get('centro') is not None else ' (centro nao medido: so profundidade/angulo)')
+            if dd > 0.40 or da > math.radians(15):
+                self.get_logger().warn('CORRIGE_POSE_MESA: NAO corrijo (grande demais, face/mesa duvidosa) ' + txt)
+                return
+            if dd < 0.02 and da < math.radians(1.0):
+                self.get_logger().info('CORRIGE_POSE_MESA: ja certo ' + txt)
+                return
+            from geometry_msgs.msg import PoseWithCovarianceStamped
+            if getattr(self, 'pub_init_mesa', None) is None:
+                self.pub_init_mesa = self.create_publisher(PoseWithCovarianceStamped, '/initialpose', 10)
+            m = PoseWithCovarianceStamped()
+            m.header.frame_id = 'map'
+            m.header.stamp = self.get_clock().now().to_msg()
+            m.pose.pose.position.x, m.pose.pose.position.y = nova[0], nova[1]
+            m.pose.pose.orientation.z, m.pose.pose.orientation.w = math.sin(nova[2] / 2), math.cos(nova[2] / 2)
+            m.pose.covariance[0] = m.pose.covariance[7] = 0.03 ** 2
+            m.pose.covariance[35] = math.radians(2.0) ** 2
+            self.pub_init_mesa.publish(m)
+            self.get_logger().warn('CORRIGE_POSE_MESA: corrigido ' + txt)
+            time.sleep(0.5)
 
         def _publicar_resultado(self, nome, ok, texto):
             if ok:
@@ -4664,6 +5004,7 @@ def main():
                         if od is not None:
                             self._recuar(self.p('recuo_saida'), od[3], 'SAIR DA MESA')
                     self.res_area = None
+                    self._saida_caixa(area)   # SAIDA_CAIXA (25/11)
                     self.executar(goal, area)
                     if area is not None and self.res_area is None:
                         self._publicar_resultado(area, False, 'nao chegou na pose de aproximacao '
@@ -5008,7 +5349,7 @@ def main():
             agora, raio = time.monotonic(), float(self.p('passagem_bloqueada_raio'))
             self.bloqueios += [(x, y, raio, agora) for x, y in pts]
             mapa, pm = self._mapa(), self._pose_mapa()
-            rota = rota_no_mapa(mapa, pm, (gx, gy), bloqueios=self._bloqueios_ativos()) \
+            rota = rota_no_mapa(com_barreiras(self, mapa), pm, (gx, gy), bloqueios=self._bloqueios_ativos()) \
                 if mapa is not None and pm is not None else None
             xs, ys = [p[0] for p in pts], [p[1] for p in pts]
             onde = '(%.2f..%.2f, %.2f..%.2f)' % (min(xs), max(xs), min(ys), max(ys))
@@ -5049,16 +5390,21 @@ def main():
                 return [], 'caminho do planner pelo bloqueio marcado (o goal decide)'   # vigia nao interrompe
             if goal is not None and mapa is not None and pm is not None and self.p('rota_mapa') \
                     and (self.rota_tent.get((round(gx, 1), round(gy, 1)), 0) <= 2 or bloq):
-                rota = rota_no_mapa(mapa, pm, (gx, gy), bloqueios=bloq)
+                rota = rota_no_mapa(com_barreiras(self, mapa), pm, (gx, gy), bloqueios=bloq)   # MEMORIA_BARREIRA
                 if bloq and rota is None:
                     self.get_logger().warn('PASSAGEM_BLOQUEADA: sem caminho no mapa sem o objeto marcado: uso o mapa '
                                            'inteiro')
-                    rota = rota_no_mapa(mapa, pm, (gx, gy))
+                    rota = rota_no_mapa(com_barreiras(self, mapa), pm, (gx, gy))   # MEMORIA_BARREIRA
                 elif bloq and rota_cruza_bloqueio(pontos, bloq):
                     self.get_logger().warn('PASSAGEM_BLOQUEADA: o caminho do planner passa pelo objeto marcado: '
                                            'uso a rota do mapa sem ele (%.1f m)' % _comp_rota(rota))
                     pontos = None
-                if rota is not None and (pontos is None or _comp_rota(pontos) > 1.3 * _comp_rota(rota) + 0.5):
+                if rota is not None and pontos is not None and self.p('planner_livre') and \
+                        _comp_rota(pontos) > 1.3 * _comp_rota(rota) + 0.5:   # PLANNER_LIVRE (25/11)
+                    self.get_logger().info('PLANNER_LIVRE: fico com o caminho do planner (%.1f m; o mais curto do mapa '
+                                           'tem %.1f m): ele ve o que barra o curto' % (_comp_rota(pontos), _comp_rota(rota)))
+                if rota is not None and (pontos is None or (not self.p('planner_livre') and   # PLANNER_LIVRE
+                                                            _comp_rota(pontos) > 1.3 * _comp_rota(rota) + 0.5)):
                     modo_obs = str(self.p('rota_mapa_obstaculo'))   # ROTA_MAPA_OBSTACULO (11/11)
                     novos = obstaculo_novo_na_rota(mapa, self._obs_global(), rota) if modo_obs in (
                         'registrar', 'recusar') else []
@@ -5085,10 +5431,37 @@ def main():
                         pontos = rota
             if mapa is None or pontos is None:
                 return [], 'sem mapa ou sem caminho'
-            return planejar_etapas(mapa, pontos, (gx, gy), self.p('largura_estreita'),
-                                   self.p('distancia_preparo'), self.p('distancia_saida'),
-                                   ja_tratadas=tratadas,
-                                   preparo_lateral_max=float(self.p('preparo_lateral_max')))  # PREPARO_LATERAL (19/11)
+            etapas, info = planejar_etapas(mapa, pontos, (gx, gy), self.p('largura_estreita'),
+                                           self.p('distancia_preparo'), self.p('distancia_saida'),
+                                           ja_tratadas=tratadas,
+                                           preparo_lateral_max=float(self.p('preparo_lateral_max')))  # PREPARO_LATERAL
+            lmin = float(self.p('passagem_largura_minima'))   # PASSAGEM_IMPOSSIVEL (25/11)
+            if not etapas or lmin <= 0 or info['largura_mapa'] >= lmin:
+                return etapas, info
+            if goal is None:
+                return [], 'PASSAGEM_IMPOSSIVEL: largura %.2f m no mapa (vigia ignora)' % info['largura_mapa']
+            for k in range(int(self.p('passagem_replanejar_max'))):
+                self.get_logger().warn('PASSAGEM_IMPOSSIVEL %d: passagem de %.2f m no mapa em (%.2f, %.2f) (o robo tem '
+                                       '0,65 m): mapa e costmap discordam; limpo os costmaps e replanejo' % (
+                                           k + 1, info['largura_mapa'], info['entrada'][0], info['entrada'][1]))
+                if not (self.p('memoria_barreira') and info['largura_mapa'] < 0.05):   # MEMORIA_BARREIRA
+                    self._limpar_costmaps(so_local=bool(self.p('memoria_barreira')))
+                time.sleep(1.5)
+                if self._novo_goal_chegou():
+                    return [], 'PASSAGEM_IMPOSSIVEL: goal novo'
+                novo = self._caminho(goal)
+                if not novo:
+                    continue
+                etapas, info = planejar_etapas(mapa, novo, (gx, gy), self.p('largura_estreita'),
+                                               self.p('distancia_preparo'), self.p('distancia_saida'),
+                                               ja_tratadas=tratadas,
+                                               preparo_lateral_max=float(self.p('preparo_lateral_max')))
+                if not etapas or info['largura_mapa'] >= lmin:
+                    self.get_logger().info('PASSAGEM_IMPOSSIVEL: resolvido no replanejamento %d' % (k + 1))
+                    return etapas, info
+            self.get_logger().warn('PASSAGEM_IMPOSSIVEL: continua depois de %d replanejamentos: sem preparo/travessia, '
+                                   'sigo com o Nav2' % int(self.p('passagem_replanejar_max')))
+            return [], 'PASSAGEM_IMPOSSIVEL: sigo com o Nav2'
 
         def executar(self, goal, area=None):
             if self.p('nav2_principal'):
@@ -5109,6 +5482,8 @@ def main():
                 if pontos is None or idade > 3.0 or len(tratadas) >= int(self.p('max_passagens')):
                     return False
                 etapas, info = self._analisar(gx, gy, tratadas, pontos=pontos)
+                if etapas and self._boca_da_caixa(area, info, gx, gy):   # CAIXA_LATERAL (25/11)
+                    return False
                 if etapas:
                     alerta['etapas'], alerta['info'] = etapas, info
                     return True
@@ -5121,6 +5496,8 @@ def main():
                     etapas, info = alerta.pop('etapas'), alerta.pop('info')
                 else:
                     etapas, info = self._analisar(gx, gy, tratadas, goal=goal)
+                if etapas and self._boca_da_caixa(area, info, gx, gy):   # CAIXA_LATERAL (25/11)
+                    etapas, info = [], 'CAIXA_LATERAL: a passagem e a boca da caixa do %s' % area
                 if etapas:
                     tratadas.append(info['entrada'])
                     self.get_logger().info(
@@ -5266,13 +5643,40 @@ def main():
                     self.get_logger().info('Analise: %s.' % info)
                 # goal final, vigiando o caminho para passagens que aparecerem no mapa
                 livre = area is not None and area in self.sem_encosto
+                fin_reto = livre and str(area).startswith('FINISH') and self.p('finish_perpendicular')   # FINISH_ENTRA_RETO
+                if livre and self.p('entrada_translada') and (fin_reto or not self.p('finish_chegada')):   # ENTRADA_TRANSLADA; FINISH_CHEGADA
+                    yaw_ent = yaw_de(goal.pose.orientation) + (math.pi if fin_reto else 0.0)   # FINISH_ENTRA_RETO
+                    r_ent = self._entrada_translada(area, gx, gy, yaw_ent, vigia)
+                    if r_ent == 'ok':
+                        self._publicar_resultado(area, True, 'chegou (ponto sem mesa, entrada transladando)')
+                        return
+                    if r_ent == 'falha':
+                        return
+                    if r_ent == 'interrompido':
+                        continue
                 if livre:
                     # v3.10: ponto sem mesa: angulo de chegada pelo caminho, nada de giro final
                     yaw = yaw_chegada(self._caminho(goal), (gx, gy), self._pose_mapa_yaw())
+                    if str(area).startswith('FINISH') and self.p('finish_perpendicular'):   # FINISH_PERPENDICULAR
+                        yaw = yaw_de(goal.pose.orientation) + math.pi
+                        self.get_logger().info('FINISH_PERPENDICULAR: %s: entro de frente para a caixa (%.0f graus)' % (
+                            area, math.degrees(math.atan2(math.sin(yaw), math.cos(yaw)))))
                     if yaw is not None:
                         self.get_logger().info('%s: angulo livre, usando o de chegada (%.0f graus)' % (
                             area, math.degrees(yaw)))
                         goal = self._pose(gx, gy, yaw)
+                # GIRO_PERTO (25/11): goal sem area colado no robo = intencao de girar no lugar
+                pm_gp = self._pose_mapa_yaw()
+                lim_gp = float(self.p('so_girar_perto'))
+                if area is None and lim_gp > 0.0 and pm_gp is not None and \
+                        math.hypot(gx - pm_gp[0], gy - pm_gp[1]) <= lim_gp:
+                    yaw_gp = yaw_de(goal.pose.orientation)
+                    self.get_logger().info('GIRO_PERTO: goal a %.0f cm (<= %.0f): so giro para %.0f graus, sem andar'
+                                           % (100 * math.hypot(gx - pm_gp[0], gy - pm_gp[1]), 100 * lim_gp,
+                                              math.degrees(yaw_gp)))
+                    ok_gp = self._girar_seguro(yaw_gp, 'GIRO_PERTO')
+                    self.get_logger().info('GIRO_PERTO: %s' % ('SUCESSO' if ok_gp else 'nao terminou o giro'))
+                    return
                 resultado = self._trajeto_curto(goal, livre)
                 if resultado is None:
                     def vigia_final():
@@ -5306,7 +5710,8 @@ def main():
                         self.get_logger().warn(
                             'REINSISTIR %d/%d: o Nav2 desistiu do GOAL FINAL; reanaliso, viro para o caminho e '
                             'mando de novo' % (alerta['reinsistir'], int(self.p('reinsistir_goal_final'))))
-                        fim_espera = time.monotonic() + 1.0
+                        self._limpar_costmaps(so_local=bool(self.p('memoria_barreira')))   # REINSISTIR_LIMPA (25/11); MEMORIA_BARREIRA
+                        fim_espera = time.monotonic() + 1.5
                         while time.monotonic() < fim_espera and not self._novo_goal_chegou():
                             time.sleep(0.05)
                         self.hist_nav = None

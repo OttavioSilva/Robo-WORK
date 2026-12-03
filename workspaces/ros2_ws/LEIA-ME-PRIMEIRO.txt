@@ -1,0 +1,119 @@
+NAV2 NO CHAO - TESTE DIRETO DE IDA E VOLTA
+==========================================
+
+OBJETIVO
+--------
+Repetir no ambiente real o teste aprovado no Gazebo:
+  - origem no centro da area inferior do desenho;
+  - robo apontado para o corredor;
+  - alvo 5,00 m a frente;
+  - pausa de 2 s;
+  - retorno automatico para a origem.
+
+IMPORTANTE
+----------
+O sucesso virtual nao transforma toda falha real em falha mecanica. Ainda
+podem aparecer falhas de:
+  - correspondencia entre o ambiente real e o mapa criado pelo SLAM;
+  - scan matching / TF map -> odom;
+  - atraso do LiDAR ou de processos ROS;
+  - velocidade fisica diferente da prevista por /cmd_vel;
+  - piso, tracao, bateria, rodas mecanum ou outro item mecanico.
+
+O firmware atual usa PWM minimo 180. O percurso completo sera iniciado
+diretamente; qualquer falha sera registrada para analise posterior.
+
+INSTALACAO (PODE SER FEITA COM O ROBO DESLIGADO)
+-------------------------------------------------
+1. Extraia este arquivo na raiz do workspace:
+
+   tar -xzf /home/marcos/Downloads/robo_nav2_pratico_2026-09-02.tar.gz \
+     -C /home/marcos/ros2_ws \
+     --strip-components=1
+
+2. Compile os dois pacotes do teste:
+
+   source /opt/ros/jazzy/setup.bash
+   cd /home/marcos/ros2_ws
+   colcon build --symlink-install \
+     --packages-select robo_lidar_odometry robo_physical_test \
+     --executor sequential
+
+PREPARACAO FISICA AMANHA
+------------------------
+1. Use o mesmo ambiente do desenho, sem pessoas no corredor.
+2. Coloque o robo na origem, apontado para a frente do corredor.
+3. Deixe um corte fisico de energia ao alcance. O servico de cancelamento
+   depende do ROS; o corte de energia e a protecao final.
+4. Feche Arduino IDE/Monitor Serial e todos os terminais ROS antigos.
+5. Confirme que o Mega esta com o firmware PWM180 que responde status 259.
+
+ABRIR O SISTEMA - AINDA SEM MOVIMENTO
+-------------------------------------
+Terminal 1:
+
+   source /opt/ros/jazzy/setup.bash
+   source /home/marcos/ros2_ws/install/setup.bash
+   export ROS_DOMAIN_ID=42
+   ros2 launch robo_physical_test physical_nav_test.launch.py \
+     port:=/dev/ttyUSB0
+
+Esse launch abre base, LiDAR, odometria por scan matching sem encoders, SLAM,
+Nav2 MPPI, diagnostico, gate e RViz. Ele NAO envia meta automaticamente.
+
+CANCELAMENTO - DEIXE PRONTO NO TERMINAL 2
+-----------------------------------------
+Terminal 2:
+
+   source /opt/ros/jazzy/setup.bash
+   source /home/marcos/ros2_ws/install/setup.bash
+   export ROS_DOMAIN_ID=42
+   ros2 service call /physical_nav/cancel std_srvs/srv/Trigger "{}"
+
+O terminal pode ficar com a linha digitada, pronta para Enter.
+
+INICIAR O PERCURSO COMPLETO
+---------------------------
+Terminal 3:
+
+   source /opt/ros/jazzy/setup.bash
+   source /home/marcos/ros2_ws/install/setup.bash
+   export ROS_DOMAIN_ID=42
+   ros2 service call /physical_nav/start std_srvs/srv/Trigger "{}"
+
+Esse unico comando faz a verificacao interna, registra a origem, envia a meta
+de 5,00 m, aguarda 2 s e comanda o retorno. Nao envie metas pelo RViz durante
+a sequencia. O resultado esperado e:
+
+   estado=CONCLUIDO
+   detalhe=IDA/RETORNO de 5,00m SUCCEEDED
+
+RELATORIO
+---------
+
+   ros2 service call /physical_nav/status std_srvs/srv/Trigger "{}"
+   ros2 run robo_diagnostics latest_report
+
+Compartilhe o status e o relatorio, mesmo quando o teste for aprovado.
+
+Se o comando `start` for recusado ou o percurso falhar, nao execute uma bateria
+de verificacoes no local. Guarde a mensagem, use o cancelamento se necessario
+e analisaremos os registros depois.
+
+O QUE ESTE PACOTE ALTERA
+------------------------
+- Adiciona src/robo_lidar_odometry e atualiza src/robo_physical_test.
+- Nao altera firmware, base_bridge, LiDAR, SLAM ou navigation.
+- Reusa o perfil MPPI ja aprovado e amplia apenas o costmap global para
+  20 x 8 m, pois uma meta a 5 m nao cabe numa janela de 8 x 8 m na origem.
+- No perfil fisico, adiciona ao MPPI uma penalizacao para vx entre zero e
+  0,03 m/s. Isso evita repetir o comando maximo de apenas 0,003 m/s que
+  manteve o PWM em zero no primeiro ensaio; nao altera o perfil do Gazebo.
+- /odom passa a ser medida pelo alinhamento de scans consecutivos.
+- /cmd_vel e apenas a estimativa inicial entre scans.
+- Nao usa os encoders para localizacao.
+- Uma falha isolada do alinhamento pode se recuperar por ate 2 s. O filtro
+  do SLAM tambem se rearma sozinho apos oito amostras estaveis; se o LiDAR
+  nao recuperar, a meta continua sendo cancelada automaticamente.
+- O perfil fisico aceita TF global transitoriamente atrasado por ate 2,5 s.
+  O ensaio anterior foi cancelado por 0,891 s com limite de 0,800 s.

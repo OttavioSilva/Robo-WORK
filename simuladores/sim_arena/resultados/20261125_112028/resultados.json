@@ -1,0 +1,68 @@
+[
+ {
+  "cenario": "f_ws09",
+  "descricao": "nasce em (4.60, 6.93) a 135 graus e volta ao FINISH",
+  "rota": [
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "FINISH",
+    "disse": "FINISH FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)",
+    "sucesso": false,
+    "colisao": true,
+    "visitas_obst": 0,
+    "tempo_s": 87.7,
+    "percurso_m": 3.2,
+    "folga_min_cena_cm": 0.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 508.4,
+    "erro_final_graus": 52.9,
+    "erro_amcl_max_cm": 559.5
+   }
+  ],
+  "tempo_total_s": 87.7,
+  "destravar": 8,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 2,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": false
+ },
+ {
+  "cenario": "f_pp02",
+  "descricao": "nasce em (5.90, 5.63) a -45 graus e volta ao FINISH",
+  "rota": [
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "FINISH",
+    "disse": "FINISH FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)",
+    "sucesso": false,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 18.3,
+    "percurso_m": 0.12,
+    "folga_min_cena_cm": 26.4,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 497.1,
+    "erro_final_graus": 95.7,
+    "erro_amcl_max_cm": 290.8
+   }
+  ],
+  "tempo_total_s": 18.3,
+  "destravar": 0,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 1,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": false
+ }
+]

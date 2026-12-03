@@ -1,0 +1,13 @@
+scan_filter:
+  ros__parameters:
+    input_topic: /scan_raw
+    output_topic: /scan
+    front_topic: /scan_front
+    clearing_topic: /scan_front_clear
+    clearing_upsample_factor: 4
+    front_offset_deg: 0.0
+    # O GPU LiDAR do Gazebo ja usa o sentido angular padrao do ROS.
+    invert_angles: false
+    front_half_angle_deg: 90.0
+    publish_full_filtered: true
+    mask_intervals_deg: []

@@ -1,0 +1,10 @@
+# HOJE_27_11: a missao do teste 11:25 (START caixa de baixo -> WS10 -> WS09 -> WS06 -> FINISH)
+cenarios:
+  - nome: h01_missao_1125
+    start: baixo
+    descricao: "missao real 27/11 11:25: WS09 falhou (fresta SH03), WS06 encosto abortado, FINISH LiDAR"
+    rota: [WS10, WS09, WS06, FINISH]
+  - nome: h02_ilhas
+    start: baixo
+    descricao: "s06_ilhas: volta nas ilhas WS10/WS09 e WS04/WS03"
+    rota: [WS10, WS09, WS04, WS03, FINISH]

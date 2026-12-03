@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Executor de prova do RoboCup@Work Entry-Level (Brasil) - PEGAR pela garra, SOLTAR simulado.
+"""Executor de prova do RoboCup@Work Entry-Level (Brasil) - sem braco por enquanto.
 
 Le o arquivo de tarefa da equipe (formato do atwork_commander: active_service_areas,
 objects, start_state, finish_state), monta o plano de transporte (no maximo 3 objetos
 no robo, regra 5.1) e executa pelo alinhador (/ir_para_area -> /ir_para_area/resultado).
-SOLTAR (e PEGAR com --sem-garra) ainda e "gancho": o robo para, espera um tempo (ou o seu
-Enter com --confirmar) e segue. Termina no FINISH.
+Pegar e soltar ainda sao "ganchos": o robo para, espera um tempo (ou o seu Enter com
+--confirmar) e segue. Termina no FINISH.
 
 Uso:
     # 1) com o robo parado no START (=FINISH), grave a pose uma vez por sessao de mapa:
@@ -15,16 +15,13 @@ Uso:
     # 3) execute:
     python3 executor_prova.py tarefa.yaml
     python3 executor_prova.py tarefa.yaml --manipulacao 5 --confirmar
-    python3 executor_prova.py tarefa.yaml --sem-garra   # PEGAR simulado, sem chamar a garra
-
-PEGAR pela garra (padrao; repo Arthur-Demetrio/garra): com o robo ja parado na mesa, publica
-std_msgs/String em /coleta/pedido (JSON com area e objetos) e espera /coleta/resultado ('ok' ou 'falhou: motivo') por ate
---tempo-coleta s. Do lado da garra, o alcance_cubo.py usa a camera: se o cubo esta fora do
-alcance, pede ao ajuste_base.py um ajuste curto da base (canal 'especial' do arbitro, ate 15 cm)
-e depois chama o pegar_cubo.py. Falha na coleta nao interrompe a prova. SOLTAR segue simulado.
+    # GARRA_COLETA (23/11): pegar/soltar pela garra (subir antes ~/robo_jazzy_ws/ferramentas/subida_unica/subir_garra.sh)
+    python3 executor_prova.py tarefa.yaml --garra
+    # MODO_PROVA (24/11): competicao: nunca para por falha, adia areas e guarda tempo para o FINISH
+    python3 executor_prova.py tarefa.yaml --modo-prova --tempo-prova 20
 """
 import argparse
-import json
+import json  # GARRA_COLETA
 import math
 import os
 import sys
@@ -35,6 +32,53 @@ import yaml
 CAPACIDADE = 3
 PONTOS = os.path.expanduser('~/mapas/pontos.yaml')
 AREAS = os.path.expanduser('~/mapas/service_areas.yaml')
+# GARRA_COLETA (23/11): a garra segura 1 cubo; entrega com o centro do cubo a ENTREGA_X de robo_base
+# (0,445 = 17 cm a frente do para-choque, ponto conferido pelo time da garra) e meia aresta acima do tampo.
+CAPACIDADE_GARRA = 1
+CAPACIDADE_SLOTS = 3  # TAREFA_JUIZES (24/11): 3 slots no robo com --garra
+MEIO_CUBO = 0.021
+ALTURA_MESA_PADRAO = 0.10
+
+
+def altura_mesa(area):
+    """GARRA_COLETA: table.height da mesa em service_areas.yaml (padrao 0,10 m)."""
+    try:
+        a = ((yaml.safe_load(open(AREAS)) or {}).get('service_areas') or {}).get(area) or {}
+        return float((a.get('table') or {}).get('height', ALTURA_MESA_PADRAO))
+    except (OSError, TypeError, ValueError):
+        return ALTURA_MESA_PADRAO
+
+
+def chave_area(nome):
+    """TAREFA_JUIZES: WS_13 / ws13 / WS013 -> ('WS', 13); START -> ('START', None)."""
+    import re
+    s = str(nome).strip().upper()
+    m = re.match(r'^([A-Z]+)_?0*(\d+)$', s)
+    return (m.group(1), int(m.group(2))) if m else (s, None)
+
+
+def resolver_areas(tarefa, conhecidas, traducao=None):
+    """TAREFA_JUIZES: troca os nomes do arquivo pelos cadastrados. Devolve {arquivo: cadastro}."""
+    trad = {chave_area(k): str(v).strip().upper() for k, v in (traducao or {}).items()}
+    cad = {}
+    for n in sorted(conhecidas):
+        cad.setdefault(chave_area(n), n)
+    usados = set(tarefa['origem'].values()) | set(tarefa['destino'].values()) | set(tarefa['areas'])
+    alvo = {a: trad.get(chave_area(a), a) for a in usados}
+    mapa = {a: cad.get(chave_area(alvo[a]), alvo[a]) for a in usados}
+    tarefa['origem'] = {o: mapa[a] for o, a in tarefa['origem'].items()}
+    tarefa['destino'] = {o: mapa[a] for o, a in tarefa['destino'].items()}
+    tarefa['areas'] = [mapa[a] for a in tarefa['areas']]
+    return mapa
+
+
+def id_lido(txt):
+    """TAREFA_JUIZES: 'ok 13' -> 13; 'ok' -> None."""
+    p = str(txt).split()
+    try:
+        return int(p[1]) if len(p) > 1 and p[0] == 'ok' else None
+    except ValueError:
+        return None
 
 
 # ---------------------------------------------------------------------------
@@ -225,6 +269,9 @@ def executar(tarefa, passos, args):
     import rclpy
     from rclpy.node import Node
     from std_msgs.msg import String
+    from geometry_msgs.msg import Point  # GARRA_COLETA
+    from rclpy.qos import DurabilityPolicy, QoSProfile, ReliabilityPolicy  # GARRA_COLETA
+    from std_msgs.msg import Bool  # GARRA_COLETA
 
     class Exec(Node):
         def __init__(self):
@@ -232,27 +279,42 @@ def executar(tarefa, passos, args):
             self.pub = self.create_publisher(String, '/ir_para_area', 10)
             self.create_subscription(String, '/ir_para_area/resultado', self.ao_res, 10)
             self.res = []
-            self.pub_coleta = self.create_publisher(String, '/coleta/pedido', 10)
-            self.create_subscription(String, '/coleta/resultado', self.ao_coleta, 10)
-            self.res_coleta = []
-
-        def ao_coleta(self, m):
-            self.res_coleta.append(m.data)
-
-        def coletar(self, area, objetos, timeout):
-            """Pede a coleta a garra (alcance_cubo.py) e espera o resultado."""
-            if not self.esperar(5.0, lambda: self.pub_coleta.get_subscription_count() > 0):
-                return None, 'ninguem escutando /coleta/pedido (alcance_cubo.py rodando?)'
-            self.res_coleta.clear()
-            self.pub_coleta.publish(String(data=json.dumps(
-                {'area': area, 'objetos': [str(o) for o in objetos]})))
-            if not self.esperar(timeout, lambda: bool(self.res_coleta)):
-                return None, 'sem resposta da garra em %.0f s' % timeout
-            r = self.res_coleta[-1]
-            return r == 'ok', r
+            # GARRA_COLETA (23/11): coleta (alcance_cubo.py) e entrega (pegar_cubo.py)
+            self.garra = args.garra
+            if self.garra:
+                self.pub_coleta = self.create_publisher(String, '/coleta/pedido', 10)
+                self.create_subscription(String, '/coleta/resultado',
+                                         lambda m: self.res_coleta.append(m.data), 10)
+                self.pub_entrega = self.create_publisher(Point, '/entregar_cubo', 10)
+                self.create_subscription(String, '/entregar_cubo/resultado',
+                                         lambda m: self.res_entrega.append(m.data), 10)
+                qos = QoSProfile(depth=1, reliability=ReliabilityPolicy.RELIABLE,
+                                 durability=DurabilityPolicy.TRANSIENT_LOCAL)
+                self.create_subscription(Bool, '/garra/cubo_preso',
+                                         lambda m: setattr(self, 'cubo_preso', m.data), qos)
+            self.res_coleta, self.res_entrega, self.cubo_preso = [], [], None
 
         def ao_res(self, m):
             self.res.append(m.data)
+
+        def _pedir(self, pub, msg, respostas, timeout, quem):
+            """GARRA_COLETA: publica e espera a 1a resposta. (True/False/None, texto)."""
+            if not self.esperar(5.0, lambda: pub.get_subscription_count() > 0):
+                return None, 'ninguem escutando %s (%s rodando?)' % (pub.topic_name, quem)
+            del respostas[:]
+            pub.publish(msg)
+            if not self.esperar(timeout, lambda: bool(respostas)):
+                return None, 'sem resposta em %.0f s' % timeout
+            return respostas[0].split()[:1] == ['ok'], respostas[0]  # TAREFA_JUIZES: 'ok <id>'
+
+        def coletar(self, area, objetos, timeout):
+            return self._pedir(self.pub_coleta, String(data=json.dumps(
+                {'area': area, 'objetos': [str(o) for o in objetos]})),
+                self.res_coleta, timeout, 'alcance_cubo.py')
+
+        def entregar(self, x, z, timeout):
+            return self._pedir(self.pub_entrega, Point(x=float(x), y=0.0, z=float(z)),
+                               self.res_entrega, timeout, 'pegar_cubo.py')
 
         def esperar(self, s, cond=lambda: False):
             fim = time.monotonic() + s
@@ -299,8 +361,39 @@ def executar(tarefa, passos, args):
     log = no.get_logger()
     t0 = time.monotonic()
     feitos, codigo = [], 0
+    na_garra = []  # GARRA_COLETA: objetos que a garra esta segurando
+    slots = [None] * (args.capacidade or CAPACIDADE_SLOTS)  # TAREFA_JUIZES: id em cada slot
+    piloto = None
+    if args.modo_prova:  # MODO_PROVA (24/11)
+        import piloto_prova
+        limite = 60.0 * (args.tempo_prova or tarefa['minutos'] or 20.0)
+        piloto = piloto_prova.Piloto(no, limite, posicoes_conhecidas(), log)
+    fila, i = list(passos), 0  # MODO_PROVA: fila (areas adiadas voltam para o fim)
     try:
-        for i, p in enumerate(passos, 1):
+        while fila:
+            p = fila.pop(0)
+            i += 1
+            if p[0] == 'ir' and piloto is not None:  # MODO_PROVA
+                fim = p[1] == 'FINISH' or not any(q[0] == 'ir' for q in fila)
+                if not fim and not piloto.cabe_visita(p[1]):
+                    log.warning('MODO_PROVA: sem tempo para %s e voltar: vou ao FINISH' % p[1])
+                    fila = [q for q in fila if q[0] == 'ir' and q[1] == 'FINISH'] or [('ir', 'FINISH')]
+                    continue
+                log.info('[%d] ir ate %s (modo prova%s)' % (i, p[1], ', FINISH' if fim else ''))
+                if not getattr(no, 'ligado', False) and not no.sondar():
+                    log.warning('MODO_PROVA: alinhador nao respondeu a sonda; mando assim mesmo')
+                ok, txt = piloto.ir(p[1], no.pub, no.res, finish=fim)
+                feitos.append((p, ok, txt))
+                if ok:
+                    log.info('%s: SUCESSO %s' % (p[1], txt))
+                elif ok is None:
+                    log.error('MODO_PROVA: %s' % txt)
+                    break
+                elif not fim:
+                    fila = piloto_prova.adiar(fila, p)
+                    log.warning('MODO_PROVA: %s ADIADA (%s); fila: %s' % (
+                        p[1], txt, ' '.join(q[1] for q in fila if q[0] == 'ir')))
+                continue
             if p[0] == 'ir':
                 ok = None
                 for tent in range(1, args.tentativas + 1):
@@ -317,24 +410,82 @@ def executar(tarefa, passos, args):
                     codigo = 1
                     break
                 log.info('%s: SUCESSO %s' % (p[1], txt))
+            elif args.garra:  # GARRA_COLETA (23/11) + TAREFA_JUIZES (24/11): 1 cubo por chamada, slots
+                z = altura_mesa(p[1]) + MEIO_CUBO
+                if p[0] == 'pegar':
+                    faltam = list(p[2])
+                    for _ in range(len(p[2]) + 1):  # +1: uma devolucao de cubo errado
+                        if not faltam:
+                            break
+                        if None not in slots:
+                            log.warning('slots cheios %s: nao pego %s' % (slots, faltam))
+                            break
+                        s = slots.index(None)
+                        log.info('[%d/%d] PEGAR um de %s em %s -> slot %d' % (i, len(passos), faltam, p[1], s + 1))
+                        ok, txt = no.coletar(p[1], faltam, args.tempo_coleta)
+                        oid = id_lido(txt) if ok else None
+                        if ok and oid is not None and oid not in faltam:
+                            log.warning('pegou o %d, que nao e para levar: devolvendo em %s' % (oid, p[1]))
+                            ok2, txt2 = no.entregar(args.entrega_x, z, args.tempo_entrega)
+                            feitos.append((('soltar', p[1], [oid]), ok2, 'devolucao ' + str(txt2)))
+                            continue
+                        if ok or no.cubo_preso:
+                            oid = oid if oid is not None else faltam[0]
+                            slots[s] = oid
+                            faltam.remove(oid)
+                        else:
+                            log.warning('PEGAR em %s: %s %s (a prova segue)' % (
+                                p[1], 'FALHOU' if ok is False else 'SEM RESPOSTA', txt))
+                        feitos.append((('pegar', p[1], [oid] if oid is not None else faltam[:1]), ok, txt))
+                        if not ok:
+                            break
+                    log.info('slots: %s' % slots)
+                else:
+                    for o in p[2]:
+                        if o not in slots:
+                            feitos.append((('soltar', p[1], [o]), False, 'nao esta nos slots %s' % slots))
+                            continue
+                        s = slots.index(o)
+                        log.info('[%d/%d] SOLTAR %d (slot %d) em %s (x=%.3f z=%.3f)' % (
+                            i, len(passos), o, s + 1, p[1], args.entrega_x, z))
+                        ok, txt = no.entregar(args.entrega_x, z, args.tempo_entrega)
+                        if ok or no.cubo_preso is False:
+                            slots[s] = None
+                        else:
+                            log.warning('SOLTAR %d em %s: %s (a prova segue)' % (o, p[1], txt))
+                        feitos.append((('soltar', p[1], [o]), ok, txt))
+                    log.info('slots: %s' % slots)
+            elif False:  # TAREFA_JUIZES: fluxo GARRA_COLETA de 1 cubo (mantido para o --desfazer)
+                objs = ', '.join(str(o) for o in p[2])
+                if p[0] == 'pegar' and na_garra:
+                    ok, txt = False, 'garra ocupada com %s: nao pega (derrubaria o cubo aqui)' % na_garra
+                elif p[0] == 'soltar' and not na_garra:
+                    ok, txt = False, 'nada na garra para soltar'
+                elif p[0] == 'pegar':
+                    log.info('[%d/%d] PEGAR %s em %s pela garra' % (i, len(passos), objs, p[1]))
+                    ok, txt = no.coletar(p[1], p[2], args.tempo_coleta)
+                    if ok or no.cubo_preso:
+                        na_garra = list(p[2])
+                else:
+                    z = altura_mesa(p[1]) + MEIO_CUBO
+                    log.info('[%d/%d] SOLTAR %s em %s pela garra (x=%.3f z=%.3f)' % (
+                        i, len(passos), objs, p[1], args.entrega_x, z))
+                    ok, txt = no.entregar(args.entrega_x, z, args.tempo_entrega)
+                    if ok or no.cubo_preso is False:
+                        na_garra = []
+                if not ok:
+                    log.warning('%s %s em %s: %s %s (a prova segue)' % (
+                        p[0].upper(), objs, p[1], 'FALHOU' if ok is False else 'SEM RESPOSTA', txt))
+                feitos.append((p, ok, txt))
             else:
                 acao = 'PEGAR' if p[0] == 'pegar' else 'SOLTAR'
-                if not args.sem_garra and acao == 'PEGAR':
-                    log.info('[%d/%d] PEGAR objeto(s) %s em %s pela garra' % (
-                        i, len(passos), ', '.join(str(o) for o in p[2]), p[1]))
-                    ok, txt = no.coletar(p[1], p[2], args.tempo_coleta)
-                    feitos.append((p, ok, txt))
-                    if not ok:
-                        log.warning('PEGAR em %s: %s %s (a prova segue)' % (
-                            p[1], 'FALHOU' if ok is False else 'SEM RESPOSTA', txt))
+                log.info('[%d/%d] %s objeto(s) %s em %s (simulado: sem braco)' % (
+                    i, len(passos), acao, ', '.join(str(o) for o in p[2]), p[1]))
+                if args.confirmar:
+                    input('   ... faca a %s na mao e aperte Enter ' % acao.lower())
                 else:
-                    log.info('[%d/%d] %s objeto(s) %s em %s (simulado: sem braco)' % (
-                        i, len(passos), acao, ', '.join(str(o) for o in p[2]), p[1]))
-                    if args.confirmar:
-                        input('   ... faca a %s na mao e aperte Enter ' % acao.lower())
-                    else:
-                        no.esperar(args.manipulacao)
-                    feitos.append((p, True, 'simulado'))
+                    no.esperar(args.manipulacao)
+                feitos.append((p, True, 'simulado'))
             if tarefa['minutos'] and time.monotonic() - t0 > tarefa['minutos'] * 60:
                 log.warning('Tempo da prova (%.0f min) estourado.' % tarefa['minutos'])
     except KeyboardInterrupt:
@@ -361,19 +512,32 @@ def main():
         from_ros = remove_ros_args(sys.argv)
     except ImportError:
         pass
-    ap = argparse.ArgumentParser(description='Executor de prova RoboCup@Work.')
+    ap = argparse.ArgumentParser(description='Executor de prova RoboCup@Work (sem braco).')
     ap.add_argument('tarefa', nargs='?', help='arquivo de tarefa da equipe (YAML do commander)')
     ap.add_argument('--marcar-start', action='store_true', help='grava a pose atual como START e FINISH')
     ap.add_argument('--forcar', action='store_true', help='com --marcar-start: grava mesmo sem espaco para girar')
     ap.add_argument('--so-plano', action='store_true', help='so mostra o plano, nao mexe no robo')
     ap.add_argument('--manipulacao', type=float, default=5.0, help='segundos parado ao pegar/soltar')
     ap.add_argument('--confirmar', action='store_true', help='espera Enter em cada pegar/soltar')
-    ap.add_argument('--sem-garra', action='store_true',
-                    help='PEGAR simulado (espera/Enter), sem chamar a garra')
-    ap.add_argument('--tempo-coleta', type=float, default=120.0,
-                    help='segundos maximos por PEGAR pela garra')
+    # GARRA_COLETA (23/11)
+    ap.add_argument('--garra', action='store_true',
+                    help='pegar/soltar pela garra (alcance_cubo.py + pegar_cubo.py); capacidade 1')
+    ap.add_argument('--tempo-coleta', type=float, default=120.0, help='s maximos por PEGAR com --garra')
+    ap.add_argument('--tempo-entrega', type=float, default=90.0, help='s maximos por SOLTAR com --garra')
+    ap.add_argument('--entrega-x', type=float, default=0.445,
+                    help='x (m, robo_base) do centro do cubo ao soltar na mesa (padrao 0.445)')
     ap.add_argument('--tentativas', type=int, default=2)
+    # TAREFA_JUIZES (24/11)
+    ap.add_argument('--capacidade', type=int, default=None,
+                    help='cubos no robo (padrao: 4 slots com --garra, 3 sem)')
+    ap.add_argument('--traduzir', action='append', default=[], metavar='ARQ=MAPA',
+                    help='nome da mesa no arquivo = nome cadastrado (ex.: WS_13=WS03)')
     ap.add_argument('--timeout', type=float, default=240.0, help='segundos maximos por deslocamento')
+    # MODO_PROVA (24/11)
+    ap.add_argument('--modo-prova', action='store_true',
+                    help='competicao: escada de recuperacao, adia areas, relogio e FINISH garantido')
+    ap.add_argument('--tempo-prova', type=float, default=None,
+                    help='minutos da prova com --modo-prova (padrao: duration_min da tarefa ou 20)')
     args = ap.parse_args(from_ros[1:])
     if args.marcar_start:
         return marcar_start()
@@ -381,7 +545,12 @@ def main():
         ap.error('informe o arquivo de tarefa (ou use --marcar-start)')
     tarefa = ler_tarefa(args.tarefa)
     pos = posicoes_conhecidas()
-    passos = montar_plano(tarefa, pos)
+    trad = dict(t.split('=', 1) for t in args.traduzir)  # TAREFA_JUIZES
+    for a, b in sorted(resolver_areas(tarefa, pos, trad).items()):
+        print('mesa %-8s -> %s%s' % (a, b, '' if b in pos else '  (SEM POSICAO)'))
+    cap = args.capacidade or (CAPACIDADE_SLOTS if args.garra else CAPACIDADE)
+    args.capacidade = cap
+    passos = montar_plano(tarefa, pos, capacidade=cap)  # GARRA_COLETA + TAREFA_JUIZES
     print('Tarefa %s (%s), %d objeto(s), limite %.0f min' % (
         tarefa['id'], tarefa['nome'], len(tarefa['objetos']), tarefa['minutos']))
     print(descrever(passos))

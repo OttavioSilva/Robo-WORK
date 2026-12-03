@@ -1,0 +1,13 @@
+===== RESULTADO pwm=45 modo=giro =====
+giro +0.05 rad/s     real 0.22 rad/s (13 graus/s) giro total 14 graus                  
+giro -0.05 rad/s     real 0.26 rad/s (15 graus/s) giro total 23 graus                  
+giro +0.10 rad/s     real 0.28 rad/s (16 graus/s) giro total 24 graus                  
+giro -0.10 rad/s     real 0.28 rad/s (16 graus/s) giro total 24 graus                  
+giro +0.15 rad/s     real 0.30 rad/s (17 graus/s) giro total 25 graus                  
+giro -0.15 rad/s     real 0.30 rad/s (17 graus/s) giro total 27 graus                  
+giro +0.20 rad/s     real 0.33 rad/s (19 graus/s) giro total 29 graus                  
+giro -0.20 rad/s     real 0.33 rad/s (19 graus/s) giro total 29 graus                  
+giro +0.30 rad/s     real 0.37 rad/s (21 graus/s) giro total 34 graus                  
+giro -0.30 rad/s     real 0.38 rad/s (22 graus/s) giro total 33 graus                  
+giro +0.40 rad/s     real 0.41 rad/s (24 graus/s) giro total 37 graus                  
+giro -0.40 rad/s     real 0.42 rad/s (24 graus/s) giro total 38 graus                  

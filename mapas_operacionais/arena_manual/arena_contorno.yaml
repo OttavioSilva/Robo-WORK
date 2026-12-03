@@ -1,0 +1,8 @@
+# MESA_CONTORNO (24/11): gerado por gerar_contorno.py de arena.pgm
+image: arena_contorno.pgm
+mode: trinary
+resolution: 0.05
+origin: [-0.660, -0.660, 0.0]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.25

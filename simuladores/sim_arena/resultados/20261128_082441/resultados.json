@@ -1,0 +1,293 @@
+[
+ {
+  "cenario": "att1",
+  "descricao": "ATT I: 6 cubos, 6 areas (3 por lado, com SH04)",
+  "rota": [
+   "WS01",
+   "WS10",
+   "SH04",
+   "WS04",
+   "WS04",
+   "WS09",
+   "WS09",
+   "WS10",
+   "WS07",
+   "WS01",
+   "SH04",
+   "WS10",
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "WS01",
+    "disse": "WS01 SUCESSO folga=10.5cm ang=+1.2 centro=+2.1cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 71.1,
+    "percurso_m": 3.5,
+    "folga_min_cena_cm": 8.9,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 3.2,
+    "erro_final_graus": 1.0,
+    "erro_amcl_max_cm": 19.0,
+    "onde_folga": {
+     "x": 0.97,
+     "y": 2.52,
+     "yaw": 179,
+     "frac": 0.97
+    }
+   },
+   {
+    "area": "WS10",
+    "disse": "WS10 SUCESSO folga=10.3cm ang=-0.2 centro=-1.4cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 106.1,
+    "percurso_m": 6.66,
+    "folga_min_cena_cm": 7.3,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.0,
+    "erro_final_graus": 0.1,
+    "erro_amcl_max_cm": 17.6,
+    "onde_folga": {
+     "x": 2.74,
+     "y": 6.93,
+     "yaw": 1,
+     "frac": 0.84
+    }
+   },
+   {
+    "area": "SH04",
+    "disse": "SH04 SUCESSO folga=10.5cm ang=+0.4 centro=+1.0cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 104.4,
+    "percurso_m": 5.66,
+    "folga_min_cena_cm": 8.5,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 3.5,
+    "erro_final_graus": 0.4,
+    "erro_amcl_max_cm": 36.0,
+    "onde_folga": {
+     "x": 2.86,
+     "y": 6.94,
+     "yaw": 0,
+     "frac": 0.0
+    }
+   },
+   {
+    "area": "WS04",
+    "disse": "WS04 SUCESSO folga=10.1cm ang=+1.2 centro=-0.4cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 123.6,
+    "percurso_m": 8.28,
+    "folga_min_cena_cm": 5.7,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 5.9,
+    "erro_final_graus": 1.3,
+    "erro_amcl_max_cm": 24.9,
+    "onde_folga": {
+     "x": 4.31,
+     "y": 2.62,
+     "yaw": 180,
+     "frac": 0.86
+    }
+   },
+   {
+    "area": "WS04",
+    "disse": "WS04 SUCESSO folga=8.7cm ang=+1.3 centro=-3.7cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 15.0,
+    "percurso_m": 0.54,
+    "folga_min_cena_cm": 6.9,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 3.8,
+    "erro_final_graus": 1.5,
+    "erro_amcl_max_cm": 6.4,
+    "onde_folga": {
+     "x": 4.28,
+     "y": 2.58,
+     "yaw": 179,
+     "frac": 0.84
+    }
+   },
+   {
+    "area": "WS09",
+    "disse": "WS09 SUCESSO folga=10.7cm ang=+1.1 centro=+1.5cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 99.2,
+    "percurso_m": 6.4,
+    "folga_min_cena_cm": 6.3,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.2,
+    "erro_final_graus": 0.8,
+    "erro_amcl_max_cm": 19.8,
+    "onde_folga": {
+     "x": 4.54,
+     "y": 2.6,
+     "yaw": 178,
+     "frac": 0.07
+    }
+   },
+   {
+    "area": "WS09",
+    "disse": "WS09 SUCESSO folga=10.2cm ang=+1.2 centro=+3.0cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 25.1,
+    "percurso_m": 0.87,
+    "folga_min_cena_cm": 7.7,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.9,
+    "erro_final_graus": 1.1,
+    "erro_amcl_max_cm": 7.6,
+    "onde_folga": {
+     "x": 4.3,
+     "y": 6.93,
+     "yaw": 179,
+     "frac": 0.3
+    }
+   },
+   {
+    "area": "WS10",
+    "disse": "WS10 SUCESSO folga=10.7cm ang=+1.3 centro=-3.2cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 103.9,
+    "percurso_m": 4.36,
+    "folga_min_cena_cm": 3.5,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.7,
+    "erro_final_graus": 1.5,
+    "erro_amcl_max_cm": 32.2,
+    "onde_folga": {
+     "x": 2.9,
+     "y": 7.1,
+     "yaw": -6,
+     "frac": 0.8
+    }
+   },
+   {
+    "area": "WS07",
+    "disse": "WS07 SUCESSO folga=9.3cm ang=+1.7 centro=+1.7cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 45.3,
+    "percurso_m": 1.99,
+    "folga_min_cena_cm": 7.3,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 1.8,
+    "erro_final_graus": 1.7,
+    "erro_amcl_max_cm": 12.1,
+    "onde_folga": {
+     "x": 0.96,
+     "y": 7.06,
+     "yaw": 178,
+     "frac": 0.94
+    }
+   },
+   {
+    "area": "WS01",
+    "disse": "WS01 SUCESSO folga=10.5cm ang=-1.0 centro=+3.3cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 108.4,
+    "percurso_m": 7.15,
+    "folga_min_cena_cm": 7.3,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.8,
+    "erro_final_graus": 1.0,
+    "erro_amcl_max_cm": 22.3,
+    "onde_folga": {
+     "x": 0.96,
+     "y": 7.06,
+     "yaw": 178,
+     "frac": 0.0
+    }
+   },
+   {
+    "area": "SH04",
+    "disse": "SH04 SUCESSO folga=10.4cm ang=+0.7 centro=+0.9cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 172.0,
+    "percurso_m": 11.31,
+    "folga_min_cena_cm": 8.9,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 3.0,
+    "erro_final_graus": 0.5,
+    "erro_amcl_max_cm": 34.4,
+    "onde_folga": {
+     "x": 0.97,
+     "y": 2.51,
+     "yaw": -179,
+     "frac": 0.0
+    }
+   },
+   {
+    "area": "WS10",
+    "disse": "WS10 SUCESSO folga=10.3cm ang=+1.2 centro=-2.8cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 113.5,
+    "percurso_m": 5.27,
+    "folga_min_cena_cm": 4.3,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 1.9,
+    "erro_final_graus": 1.3,
+    "erro_amcl_max_cm": 30.1,
+    "onde_folga": {
+     "x": 2.89,
+     "y": 7.05,
+     "yaw": -5,
+     "frac": 0.82
+    }
+   },
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ROTA_RETAS)",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 80.4,
+    "percurso_m": 5.42,
+    "folga_min_cena_cm": 7.3,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 8.5,
+    "erro_final_graus": 177.9,
+    "erro_amcl_max_cm": 17.8,
+    "onde_folga": {
+     "x": 2.86,
+     "y": 6.93,
+     "yaw": -1,
+     "frac": 0.0
+    }
+   }
+  ],
+  "tempo_total_s": 1168.1,
+  "destravar": 0,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ }
+]

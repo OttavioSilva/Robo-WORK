@@ -1,0 +1,6 @@
+# START e FINISH (frame map). Gravado por teleop_mapeamento_joy.py em 2026-11-25 10:53:45
+pontos:
+  START:
+    x: 0.0
+    y: 0.0
+    yaw: 0.0

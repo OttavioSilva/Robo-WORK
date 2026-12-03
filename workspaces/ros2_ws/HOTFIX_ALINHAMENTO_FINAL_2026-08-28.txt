@@ -1,0 +1,61 @@
+HOTFIX DE ALINHAMENTO FINAL - 2026-08-28
+=========================================
+
+Evidencia do teste
+------------------
+
+O robo chegou a posicao da meta, mas a acao permaneceu ACTIVE e girou para os
+dois lados. A captura de /cmd_vel_nav mostrou o comando angular em -0,15 rad/s,
+desacelerando, cruzando zero e voltando a crescer no sentido positivo.
+
+Causa
+-----
+
+O NavFn recalcula o caminho a 1 Hz. O RotationShimController voltava a avaliar
+a direcao de cada caminho recebido. Perto da meta, o ultimo segmento fica
+quase nulo e sua direcao pode mudar bruscamente. Isso fazia o shim perseguir a
+direcao residual da rota em vez de concluir o yaw da meta.
+
+Alteracoes em robo_navigation 0.4.4
+-----------------------------------
+
+- rotate_to_heading_once: true;
+- rotate_to_goal_heading: true;
+- angular_disengage_threshold: 0.35 rad;
+- closed_loop: true;
+- texto do monitor visual atualizado para distinguir alinhamento angular;
+- mantidos PoseProgressChecker, IDs explicitos dos checkers, geometria, NavFn,
+  DWB e todos os limites de velocidade anteriores.
+
+Instalacao
+----------
+
+Com todos os terminais ROS fechados:
+
+  tar -xzf /home/marcos/Downloads/robo_simulacao_hotfix_alinhamento_final_2026-08-28.tar.gz \
+    -C /home/marcos/ros2_ws
+
+  source /opt/ros/jazzy/setup.bash
+  cd /home/marcos/ros2_ws
+  colcon build --symlink-install --packages-select robo_navigation \
+    --executor sequential
+
+Validacao em execucao
+---------------------
+
+  ros2 param get /controller_server FollowPath.rotate_to_heading_once
+  ros2 param get /controller_server FollowPath.rotate_to_goal_heading
+  ros2 param get /controller_server FollowPath.angular_disengage_threshold
+
+Valores esperados:
+
+  true
+  true
+  0.35
+
+Teste controlado
+----------------
+
+Envie uma meta em espaco aberto e aguarde SUCCEEDED. O robo pode alinhar a
+frente no inicio e ajustar o yaw no final, mas nao deve alternar continuamente
+entre os sentidos. So depois de SUCCEEDED envie a meta de retorno.

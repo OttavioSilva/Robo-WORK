@@ -1,0 +1,10 @@
+# BTT1 (CBR 2026, 5.3.2): 6 min, 3 ATTCs, 3 areas ativas (5 ou 10 cm). Garra leva 1 cubo por vez:
+# rota = origem1 -> destino1 -> origem2 -> destino2 -> origem3 -> destino3 -> FINISH. So navegacao (sem braco).
+# start: baixo = caixa 2 (START 2 do robo real), cima = caixa 1.
+cenarios:
+  - {nome: t01_ilha_norte, start: baixo, rota: [WS10, WS09, WS10, WS09, WS10, WS07, FINISH], descricao: "parecido com a BMT de hoje + WS07"}
+  - {nome: t02_oeste_centro, start: baixo, rota: [WS01, WS05, WS01, WS06, WS05, WS01, FINISH], descricao: "parede oeste sul <-> mesa central, contorna o centro"}
+  - {nome: t03_norte_sul, start: baixo, rota: [WS07, WS03, WS07, WS03, WS05, WS07, FINISH], descricao: "atravessa a arena norte-sul"}
+  - {nome: t04_ilhas, start: cima, rota: [WS03, WS10, WS04, WS09, WS10, WS03, FINISH], descricao: "ilha sul <-> ilha norte pelos dois lados"}
+  - {nome: t05_shelf_pp, start: cima, rota: [SH03, WS06, PP02, WS06, SH03, PP02, FINISH], descricao: "shelf e precision areas (mais longe)"}
+  - {nome: t06_curto, start: baixo, rota: [WS01, WS02, WS01, WS02, WS01, WS02, FINISH], descricao: "duas mesas vizinhas, 3 vezes"}

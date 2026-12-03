@@ -1,0 +1,7 @@
+# Arena grande (arena_manual), START caixa 2: visita as WS do lado direito, identifica os cubos e volta
+mesas: [WS05, WS04, WS03, WS02, WS01]
+cubos: []            # qualquer cubo (menos a plataforma 256)
+altura_mesa_cm: 10
+pausa_s: 6
+pegar: false
+voltar: true

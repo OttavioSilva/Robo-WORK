@@ -1,0 +1,71 @@
+INSTRUMENTACAO DE DIAGNOSTICO DWB - 2026-08-28
+================================================
+
+Diagnostico ja confirmado
+-------------------------
+
+- a rota global continuava valida, com 1,408 m restantes;
+- nao houve aviso de colisao virtual;
+- /cmd_vel acompanhou /cmd_vel_nav, portanto o Collision Monitor nao bloqueou;
+- o proprio /cmd_vel_nav zerou e, depois, o progress checker abortou;
+- a falha esta no controlador local DWB, que entrou em um minimo local.
+
+Objetivo deste pacote
+---------------------
+
+Este pacote NAO muda footprint, inflacao, planner, criticos, velocidades,
+Rotation Shim ou qualquer decisao de movimento. Ele somente adiciona um modo
+de diagnostico reproduzivel para descobrir por que o DWB escolheu parar.
+
+Versoes
+-------
+
+- robo_navigation 0.4.5;
+- robo_simulation 0.1.2.
+
+Recursos adicionados
+--------------------
+
+- argumento navigation_debug:=true em simulation.launch.py;
+- launch Nav2 debug com saida final isolada em /sim/cmd_vel;
+- uma linha DWB AVALIACAO por segundo no log, contendo:
+  - quantidade de trajetorias validas e rejeitadas;
+  - velocidade escolhida;
+  - maiores contribuicoes de custo;
+  - principais motivos de rejeicao.
+
+Instalacao
+----------
+
+Com todos os terminais ROS fechados:
+
+  tar -xzf /home/marcos/Downloads/robo_simulacao_diagnostico_dwb_2026-08-28.tar.gz \
+    -C /home/marcos/ros2_ws
+
+  source /opt/ros/jazzy/setup.bash
+  cd /home/marcos/ros2_ws
+  colcon build --symlink-install \
+    --packages-select robo_navigation robo_simulation \
+    --executor sequential
+
+Teste curto
+-----------
+
+  source /opt/ros/jazzy/setup.bash
+  source /home/marcos/ros2_ws/install/setup.bash
+  export ROS_DOMAIN_ID=42
+
+  ros2 launch robo_simulation simulation.launch.py \
+    profile:=odom \
+    rviz:=true \
+    diagnostics:=true \
+    navigation_debug:=true
+
+Repita uma unica vez a mesma meta que contorna o obstaculo. Depois de SUCCEEDED
+ou ABORTED, encerre o launch com Ctrl+C e extraia:
+
+  session=$(ls -td /home/marcos/robo_testes/*_simulacao_2d/ | head -n 1)
+  grep 'DWB AVALIACAO' "$session/todos_os_nos.log" | tail -n 80
+
+Esses dados definirao a correcao dos criticos e do horizonte sem reduzir a
+seguranca geometrica.

@@ -1,0 +1,91 @@
+{
+  "parameters": {
+    "global_params": {
+      "filters": [
+        "tape_keepout_filter",
+        "tape_inflation"
+      ],
+      "tape_keepout_filter.plugin": "nav2_costmap_2d::KeepoutFilter",
+      "tape_keepout_filter.enabled": true,
+      "tape_keepout_filter.filter_info_topic": "/virtual_wall/filter_info",
+      "tape_inflation.plugin": "nav2_costmap_2d::InflationLayer"
+    },
+    "vision": {
+      "self_mask_file": "",
+      "homography_file": "/home/marcos/Robo-WORK/src/robo_virtual_wall/calibration/front_base_link_expanded_validated_20261113.json"
+    },
+    "local_params": {
+      "filters": [
+        "tape_keepout_filter",
+        "tape_inflation"
+      ],
+      "tape_keepout_filter.plugin": "nav2_costmap_2d::KeepoutFilter",
+      "tape_keepout_filter.enabled": true,
+      "tape_keepout_filter.filter_info_topic": "/virtual_wall/filter_info",
+      "tape_inflation.plugin": "nav2_costmap_2d::InflationLayer"
+    }
+  },
+  "costmaps": {
+    "global": {
+      "frame": "map",
+      "width": 86,
+      "height": 47,
+      "resolution": 0.05000000074505806,
+      "lethal_cells": 261
+    },
+    "mask": {
+      "frame": "map",
+      "width": 86,
+      "height": 47,
+      "resolution": 0.05000000074505806,
+      "lethal_cells": 121
+    },
+    "local": {
+      "frame": "odom",
+      "width": 60,
+      "height": 60,
+      "resolution": 0.05000000074505806,
+      "lethal_cells": 213
+    }
+  },
+  "detections_samples": 15,
+  "last_detection": {
+    "observation_only": true,
+    "stamp": {
+      "sec": 1794617925,
+      "nanosec": 346874224
+    },
+    "image_size": [
+      640,
+      480
+    ],
+    "metric_frame": "base_link",
+    "detections": [
+      {
+        "pixels": [
+          [
+            250,
+            66
+          ],
+          [
+            596,
+            61
+          ]
+        ],
+        "angle_deg": -0.827470600605011,
+        "base_link_m": [
+          [
+            1.2928722498819982,
+            0.09781760163255546
+          ],
+          [
+            1.322527547967647,
+            -0.6076961501675188
+          ]
+        ]
+      }
+    ]
+  },
+  "bt_navigator_state": "active",
+  "ok": true
+}

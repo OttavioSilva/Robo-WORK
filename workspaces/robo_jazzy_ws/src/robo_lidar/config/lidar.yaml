@@ -14,5 +14,8 @@ scan_filter:
     floor_range_m: 1.05             # traseiro: < 1,05 m = obstaculo; >= 1,05 m = chao (NaN)
     floor_side_enabled: true        # CHAO_LADOS 19/11 noite: chao tambem nos lados
     floor_side_min_abs_deg: 60.0    # lados: 60 <= |angulo| < 130 (frente +-60 sem corte)
-    floor_side_range_m: 1.5         # lados: < 1,5 m = obstaculo; >= 1,5 m = chao (NaN)
+    floor_side_range_m: 1.15        # CHAO_ESQUERDA 23/11: era 1.5; chao a esquerda a 1,25-1,45 m
+    floor_front_enabled: false      # CHAO_FRENTE 26/11: na frente o chao aparece a partir de ~1,7 m
+    floor_front_max_abs_deg: 60.0   # frente: |angulo| < 60 (onde comecam os lados)
+    floor_front_range_m: 1.7        # >= 1,7 m na frente = chao (NaN)
     use_sim_time: false

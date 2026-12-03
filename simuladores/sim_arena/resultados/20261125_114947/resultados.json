@@ -1,0 +1,80 @@
+[
+ {
+  "cenario": "z_missao",
+  "descricao": "START -> MESA2 -> SHELF -> MESA1 -> FINISH",
+  "rota": [
+   "MESA2",
+   "SHELF",
+   "MESA1",
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "MESA2",
+    "disse": "MESA2 FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)",
+    "sucesso": false,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 48.3,
+    "percurso_m": 0.0,
+    "folga_min_cena_cm": 1.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 182.3,
+    "erro_final_graus": 90.0,
+    "erro_amcl_max_cm": null
+   },
+   {
+    "area": "SHELF",
+    "disse": "SHELF FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)",
+    "sucesso": false,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 34.8,
+    "percurso_m": 0.0,
+    "folga_min_cena_cm": 1.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 243.5,
+    "erro_final_graus": 45.0,
+    "erro_amcl_max_cm": null
+   },
+   {
+    "area": "MESA1",
+    "disse": "MESA1 FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)",
+    "sucesso": false,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 35.8,
+    "percurso_m": 0.0,
+    "folga_min_cena_cm": 1.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 280.7,
+    "erro_final_graus": 90.0,
+    "erro_amcl_max_cm": null
+   },
+   {
+    "area": "FINISH",
+    "disse": "FINISH FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)",
+    "sucesso": false,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 46.4,
+    "percurso_m": 0.0,
+    "folga_min_cena_cm": 1.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 11.3,
+    "erro_final_graus": 90.0,
+    "erro_amcl_max_cm": null
+   }
+  ],
+  "tempo_total_s": 165.3,
+  "destravar": 130,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 38,
+  "passagem_impossivel": 0,
+  "reinsistir": 32,
+  "memoria_barreira": 32,
+  "ok": false
+ }
+]

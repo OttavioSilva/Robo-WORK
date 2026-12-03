@@ -1,0 +1,29 @@
+slam_scan_filter:
+  ros__parameters:
+    input_topic: /scan_front
+    output_topic: /scan_slam_stable
+    odom_topic: /odom
+
+    # Um ponto precisa aparecer em pelo menos 3 de 5 scans e variar no
+    # maximo 12 cm em torno da mediana para entrar no mapa historico.
+    history_size: 5
+    minimum_confirmations: 3
+    range_tolerance_m: 0.12
+
+    # Limites bem acima do comando atual do robo (aprox. 0,10 m/s e
+    # 0,15 rad/s). Assim, movimento real passa; saltos de encoder nao passam.
+    odom_timeout_s: 0.50
+    stable_odom_samples: 8
+    max_odom_linear_speed_mps: 0.35
+    max_odom_angular_speed_rad_s: 0.80
+    max_odom_translation_jump_m: 0.12
+    max_odom_yaw_jump_rad: 0.20
+
+    # Evita comparar diretamente raios tomados de poses muito diferentes.
+    history_reset_translation_m: 0.06
+    history_reset_yaw_rad: 0.10
+
+    # Um salto trava a entrada do SLAM. O mapa atual fica preservado e o
+    # operador precisa corrigir a odometria antes de uma nova sessao.
+    latch_on_odom_anomaly: true
+    status_period_s: 10.0

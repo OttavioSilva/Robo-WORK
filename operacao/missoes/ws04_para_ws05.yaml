@@ -1,0 +1,7 @@
+# Robo largado na WS04: vai a WS05, identifica, volta ao FINISH (caixa 2)
+mesas: [WS05]
+cubos: []
+altura_mesa_cm: 10
+pausa_s: 6
+pegar: false
+voltar: true

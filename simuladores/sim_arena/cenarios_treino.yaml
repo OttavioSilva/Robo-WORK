@@ -1,0 +1,142 @@
+# TREINO_100 (27/11): 10 lotes x 10 trechos sorteados (seed 20261127), mesas WS01-WS10 + FINISH
+cenarios:
+- nome: r01
+  start: cima
+  rota:
+  - WS01
+  - WS06
+  - WS05
+  - WS10
+  - WS03
+  - WS04
+  - WS06
+  - WS08
+  - WS04
+  - FINISH
+  descricao: treino sorteado 1 (9 mesas + FINISH)
+- nome: r02
+  start: baixo
+  rota:
+  - WS02
+  - WS04
+  - WS09
+  - WS01
+  - WS04
+  - WS05
+  - WS01
+  - WS09
+  - WS03
+  - FINISH
+  descricao: treino sorteado 2 (9 mesas + FINISH)
+- nome: r03
+  start: cima
+  rota:
+  - WS01
+  - WS09
+  - WS10
+  - WS09
+  - WS05
+  - WS09
+  - WS01
+  - WS10
+  - WS01
+  - FINISH
+  descricao: treino sorteado 3 (9 mesas + FINISH)
+- nome: r04
+  start: baixo
+  rota:
+  - WS04
+  - WS10
+  - WS03
+  - WS08
+  - WS05
+  - WS03
+  - WS06
+  - WS08
+  - WS10
+  - FINISH
+  descricao: treino sorteado 4 (9 mesas + FINISH)
+- nome: r05
+  start: cima
+  rota:
+  - WS08
+  - WS04
+  - WS06
+  - WS10
+  - WS09
+  - WS02
+  - WS06
+  - WS02
+  - WS04
+  - FINISH
+  descricao: treino sorteado 5 (9 mesas + FINISH)
+- nome: r06
+  start: cima
+  rota:
+  - WS02
+  - WS09
+  - WS03
+  - WS02
+  - WS03
+  - WS01
+  - WS02
+  - WS06
+  - WS04
+  - FINISH
+  descricao: treino sorteado 6 (9 mesas + FINISH)
+- nome: r07
+  start: cima
+  rota:
+  - WS06
+  - WS09
+  - WS05
+  - WS04
+  - WS01
+  - WS03
+  - WS07
+  - WS02
+  - WS09
+  - FINISH
+  descricao: treino sorteado 7 (9 mesas + FINISH)
+- nome: r08
+  start: cima
+  rota:
+  - WS05
+  - WS03
+  - WS08
+  - WS04
+  - WS06
+  - WS02
+  - WS03
+  - WS07
+  - WS01
+  - FINISH
+  descricao: treino sorteado 8 (9 mesas + FINISH)
+- nome: r09
+  start: cima
+  rota:
+  - WS01
+  - WS03
+  - WS04
+  - WS01
+  - WS10
+  - WS04
+  - WS02
+  - WS06
+  - WS08
+  - FINISH
+  descricao: treino sorteado 9 (9 mesas + FINISH)
+- nome: r10
+  start: baixo
+  rota:
+  - WS01
+  - WS09
+  - WS01
+  - WS06
+  - WS05
+  - WS03
+  - WS08
+  - WS07
+  - WS05
+  - FINISH
+  descricao: treino sorteado 10 (9 mesas + FINISH)

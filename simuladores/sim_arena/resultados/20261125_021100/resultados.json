@@ -1,0 +1,63 @@
+[
+ {
+  "cenario": "b01_oeste_fechado",
+  "descricao": "WS05 (sul da mesa central) com o vao OESTE fechado: tem que dar a volta pelo leste",
+  "rota": [
+   "WS05",
+   "FINISH"
+  ],
+  "obstaculos": [
+   [
+    2.06,
+    4.4,
+    0,
+    "M"
+   ],
+   [
+    2.06,
+    5.1,
+    0,
+    "M"
+   ]
+  ],
+  "trechos": [
+   {
+    "area": "WS05",
+    "disse": "WS05 FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)",
+    "sucesso": false,
+    "colisao": true,
+    "visitas_obst": 4,
+    "tempo_s": 178.8,
+    "percurso_m": 3.66,
+    "folga_min_cena_cm": 0.0,
+    "folga_min_obst_cm": 8.2,
+    "erro_final_cm": 233.4,
+    "erro_final_graus": 65.5,
+    "erro_amcl_max_cm": 645.5
+   },
+   {
+    "area": "FINISH",
+    "disse": "FINISH FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)",
+    "sucesso": false,
+    "colisao": false,
+    "visitas_obst": 1,
+    "tempo_s": 36.3,
+    "percurso_m": 0.0,
+    "folga_min_cena_cm": 19.2,
+    "folga_min_obst_cm": 47.8,
+    "erro_final_cm": 170.2,
+    "erro_final_graus": 154.8,
+    "erro_amcl_max_cm": null
+   }
+  ],
+  "tempo_total_s": 215.1,
+  "destravar": 81,
+  "anti_ciscado": 0,
+  "recuperacoes": 5,
+  "aborts": 18,
+  "passagem_impossivel": 0,
+  "reinsistir": 16,
+  "memoria_barreira": 30,
+  "ok": false
+ }
+]

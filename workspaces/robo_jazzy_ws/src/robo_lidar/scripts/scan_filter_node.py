@@ -70,6 +70,14 @@ def ponto_do_chao(distance, angle, setor_min_deg, alcance_m, lado_min_deg=None, 
     return not math.isfinite(distance) or distance >= alcance_m
 
 
+def ponto_do_chao_frente(distance, angle, setor_max_deg, alcance_m):
+    """CHAO_FRENTE (26/11): no setor frontal (|angulo| < setor_max_deg), retorno a partir de alcance_m e chao.
+    Sem retorno (inf/nan) fica como esta."""
+    if not math.isfinite(distance) or distance < alcance_m:
+        return False
+    return abs(math.degrees(normalize_angle(angle))) < setor_max_deg
+
+
 class ScanFilterNode(Node):
     def __init__(self) -> None:
         super().__init__("scan_filter")
@@ -95,6 +103,12 @@ class ScanFilterNode(Node):
         self.floor_side = (float(self.get_parameter("floor_side_min_abs_deg").value)
                            if bool(self.get_parameter("floor_side_enabled").value) else None)
         self.floor_side_range = float(self.get_parameter("floor_side_range_m").value)
+        self.declare_parameter("floor_front_enabled", False)  # CHAO_FRENTE
+        self.declare_parameter("floor_front_max_abs_deg", 60.0)
+        self.declare_parameter("floor_front_range_m", 1.7)
+        self.floor_front = (float(self.get_parameter("floor_front_max_abs_deg").value)
+                            if bool(self.get_parameter("floor_front_enabled").value) else None)
+        self.floor_front_range = float(self.get_parameter("floor_front_range_m").value)
         self.body_filter_enabled = bool(self.get_parameter("body_filter_enabled").value)
         self.body_laser = tuple(float(self.get_parameter(k).value) for k in
                                 ("body_laser_x", "body_laser_y", "body_laser_yaw"))
@@ -125,6 +139,9 @@ class ScanFilterNode(Node):
             f"inversao angular={'ativa' if self.invert_angles else 'inativa'}; "
             f"intervalos bloqueados={len(self.blocked_intervals)}"
         )
+        if self.floor_front is not None:
+            self.get_logger().info(
+                f"CHAO_FRENTE: |angulo| < {self.floor_front:.0f} graus, retorno >= {self.floor_front_range:.2f} m vira NaN (chao)")
         if self.floor_enabled:
             self.get_logger().info(
                 f"CHAO_TRASEIRO: |angulo| >= {self.floor_sector:.0f} graus, retorno >= {self.floor_range:.2f} m vira NaN (chao)")
@@ -171,6 +188,11 @@ class ScanFilterNode(Node):
                     distance, angle, self.floor_sector, self.floor_range,
                     getattr(self, 'floor_side', None), getattr(self, 'floor_side_range', None)):
                 filtered.ranges[index] = math.nan  # CHAO_TRASEIRO: chao/cego, sem marcar nem limpar
+                if index < len(filtered.intensities):
+                    filtered.intensities[index] = 0.0
+            elif getattr(self, 'floor_front', None) is not None and ponto_do_chao_frente(
+                    distance, angle, self.floor_front, self.floor_front_range):
+                filtered.ranges[index] = math.nan  # CHAO_FRENTE
                 if index < len(filtered.intensities):
                     filtered.intensities[index] = 0.0
             elif invalid_range or angle_is_blocked(angle, self.blocked_intervals):

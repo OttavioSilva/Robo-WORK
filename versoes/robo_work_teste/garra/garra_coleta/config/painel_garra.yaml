@@ -1,0 +1,209 @@
+# PAINEL_GARRA: gerado pelo scripts/painel_garra_web.py (graus; plataforma em m)
+limites:
+  j1: [-39.53, 131.21]
+  j2: [-88.81, 102.56]
+  j3: [-114.02, 69.9]
+  pinca: [60.0, 90.0]
+  plat: [-0.147, 0.092]
+poses:
+  pronta:
+    juntas: [20.05, -36.1, 60.16]
+    pinca: 90.0
+    plat: null
+  slot_0:
+    juntas: [-9.48, 101.47, -44.03]
+    pinca: 90.0
+    plat: 0.0907
+  slot_1:
+    juntas: [1.09, 101.47, -49.76]
+    pinca: 90.0
+    plat: -0.004
+  slot_2:
+    juntas: [1.09, 101.47, -49.76]
+    pinca: 90.0
+    plat: 0.092
+  acima_mesa_5:
+    juntas: [111.92, -66.36, -106.05]
+    pinca: 90.0
+    plat: null
+  acima_mesa_10:
+    juntas: [111.92, -27.81, -77.0]
+    pinca: 90.0
+    plat: null
+  acima_mesa_15:
+    juntas: [111.92, 2.71, -51.57]
+    pinca: 90.0
+    plat: null
+sequencias: {guardar_slot_0: '# cubo na pinca -> slot 0
+
+    pose pronta
+
+    pose slot_0       # plataforma do slot, depois o braco
+
+    pinca abrir
+
+    pose pronta
+
+    ', tirar_slot_0: '# slot 0 -> cubo na pinca
+
+    pose pronta
+
+    pinca abrir
+
+    pose slot_0       # plataforma do slot, depois o braco
+
+    pinca fechar
+
+    pose pronta
+
+    ', guardar_slot_1: '# cubo na pinca -> slot 1
+
+    pose pronta
+
+    pose slot_1       # plataforma do slot, depois o braco
+
+    pinca abrir
+
+    pose pronta
+
+    ', tirar_slot_1: '# slot 1 -> cubo na pinca
+
+    pose pronta
+
+    pinca abrir
+
+    pose slot_1       # plataforma do slot, depois o braco
+
+    pinca fechar
+
+    pose pronta
+
+    ', guardar_slot_2: '# cubo na pinca -> slot 2
+
+    pose pronta
+
+    pose slot_2       # plataforma do slot, depois o braco
+
+    pinca abrir
+
+    pose pronta
+
+    ', tirar_slot_2: '# slot 2 -> cubo na pinca
+
+    pose pronta
+
+    pinca abrir
+
+    pose slot_2       # plataforma do slot, depois o braco
+
+    pinca fechar
+
+    pose pronta
+
+    ', entregar_mesa_5: '# cubo na pinca -> mesa de 5 cm
+
+    pose pronta
+
+    pose acima_mesa_5
+
+    pinca abrir
+
+    pose pronta
+
+    ', entregar_mesa_10: '# cubo na pinca -> mesa de 10 cm
+
+    pose pronta
+
+    pose acima_mesa_10
+
+    pinca abrir
+
+    pose pronta
+
+    ', entregar_mesa_15: '# cubo na pinca -> mesa de 15 cm
+
+    pose pronta
+
+    pose acima_mesa_15
+
+    pinca abrir
+
+    pose pronta
+
+    ', simular_slot0_mesa5: '# SIMULACAO: finge que ja tem um cubo na pinca, guarda
+    no slot 0, pega de volta e entrega na mesa de 5 cm
+
+    pinca fechar          # "cubo na mao"
+
+    seq guardar_slot_2    # pronta -> slot_0 -> abre -> pronta
+
+    esperar 1
+
+    seq tirar_slot_2      # pronta -> abre -> slot_0 -> fecha -> pronta
+
+    esperar 1
+
+    seq entregar_mesa_5   # pronta -> acima_mesa_5 -> abre -> pronta
+
+    ', treino_cubo2: '# TREINO cubo da tag 2: pega pela camera, guarda no slot 0,
+    tira do slot e devolve na mesa de 5 cm
+
+    pose pronta
+
+    pegar 2               # camera mira so no ID 2 -> plataforma alinha -> pegar_cubo
+    desce e pega -> PRONTA
+
+    seq guardar_slot_0    # pronta -> slot_0 -> abre -> pronta
+
+    esperar 1
+
+    seq tirar_slot_0      # pronta -> abre -> slot_0 -> fecha -> pronta
+
+    esperar 1
+
+    seq entregar_mesa_5   # pronta -> acima_mesa_5 -> abre -> pronta
+
+    ', so_pegar_cubo2: '# so a pegada pela camera (para treinar a coleta)
+
+    pose pronta
+
+    pinca abrir
+
+    pegar 2
+
+    ', missao_cubo2_slot2: '# MISSAO: pega o cubo 2 pela camera, guarda no slot 2,
+    garra pronta, tira do slot 2 e devolve na mesa de 5 cm
+
+    pose pronta
+
+    pinca abrir
+
+    pegar 2               # camera mira so no ID 2 -> plataforma alinha -> pegar_cubo
+    pega -> PRONTA
+
+    seq guardar_slot_2    # pronta -> slot_2 (plataforma + braco) -> abre -> pronta
+
+    pose pronta           # garra para frente ("pronta")
+
+    esperar 2
+
+    seq tirar_slot_2      # pronta -> abre -> slot_2 -> fecha -> pronta
+
+    seq entregar_mesa_5   # pronta -> acima_mesa_5 -> abre -> pronta
+
+    ', resto_slot2_mesa5: '# RESTO: cubo JA na pinca -> slot 2 -> pronta -> tira do
+    slot 2 -> mesa de 5 cm (nao abre a pinca antes)
+
+    seq guardar_slot_2
+
+    esperar 2
+
+    seq tirar_slot_2
+
+    seq entregar_mesa_5
+
+    '}
+velocidade: 0.15
+passo: 3.0
+colisao: false
+mesa_cm: 15.0

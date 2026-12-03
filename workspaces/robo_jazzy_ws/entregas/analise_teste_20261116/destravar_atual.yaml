@@ -1,0 +1,18 @@
+/destravar:
+  ros__parameters:
+    cobertura_giro: 0.5
+    cobertura_lateral: 0.5
+    cobertura_re: 0.65
+    deriva_lateral: 0.4
+    giro_orientar: true
+    giro_orientar_max_graus: 360.0
+    giro_orientar_reavaliar: 3
+    giro_orientar_wz: 0.2
+    permitir_giro: true
+    permitir_lateral: true
+    permitir_re: true
+    re_max: 0.3
+    sem_caminho_unico: false
+    start_type_description_service: true
+    use_sim_time: false
+

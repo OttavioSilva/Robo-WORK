@@ -1,0 +1,227 @@
+# MAPA_MANUAL: gerado de estacoes_arena.yaml. SH_COTAS 24/11: SH01/SH03 pelas cotas do Fusion.
+frame: map
+service_areas:
+  SH03:
+    type: shelf
+    table:
+      width: 0.8
+      depth: 0.5
+      height: 0.05
+    face:
+      x: 3.9
+      y: 9.013
+      yaw: 0.0
+    aproximacao:
+      x: 3.45
+      y: 9.013
+      yaw: 0.0
+  SH01:
+    type: shelf
+    table:
+      width: 0.8
+      depth: 0.5
+      height: 0.05
+    face:
+      x: 3.9
+      y: 0.515
+      yaw: 0.0
+    aproximacao:
+      x: 3.45
+      y: 0.515
+      yaw: 0.0
+  WS10:
+    type: workstation
+    table:
+      width: 0.8
+      depth: 0.5
+      height: 0.1
+    face:
+      x: 3.33
+      y: 6.928
+      yaw: 0.0
+    aproximacao:
+      x: 2.88
+      y: 6.928
+      yaw: 0.0
+  WS09:
+    type: workstation
+    table:
+      width: 0.8
+      depth: 0.5
+      height: 0.1
+    face:
+      x: 3.83
+      y: 6.928
+      yaw: 3.142
+    aproximacao:
+      x: 4.28
+      y: 6.928
+      yaw: 3.142
+  WS03:
+    type: workstation
+    table:
+      width: 0.8
+      depth: 0.5
+      height: 0.1
+    face:
+      x: 3.33
+      y: 2.6
+      yaw: 0.0
+    aproximacao:
+      x: 2.88
+      y: 2.6
+      yaw: 0.0
+  WS04:
+    type: workstation
+    table:
+      width: 0.8
+      depth: 0.5
+      height: 0.1
+    face:
+      x: 3.83
+      y: 2.6
+      yaw: 3.142
+    aproximacao:
+      x: 4.28
+      y: 2.6
+      yaw: 3.142
+  WS06:
+    type: workstation
+    table:
+      width: 0.8
+      depth: 0.5
+      height: 0.1
+    face:
+      x: 3.15
+      y: 5.013
+      yaw: -1.571
+    aproximacao:
+      x: 3.15
+      y: 5.438
+      yaw: -1.571
+  WS05:
+    type: workstation
+    table:
+      width: 0.8
+      depth: 0.5
+      height: 0.1
+    face:
+      x: 3.15
+      y: 4.513
+      yaw: 1.571
+    aproximacao:
+      x: 3.15
+      y: 4.088
+      yaw: 1.571
+  PP02:
+    type: precision
+    table:
+      width: 0.8
+      depth: 0.5
+      height: 0.15
+    face:
+      x: 6.66
+      y: 5.634
+      yaw: 0.0
+    aproximacao:
+      x: 6.21
+      y: 5.634
+      yaw: 0.0
+  PP01:
+    type: precision
+    table:
+      width: 0.8
+      depth: 0.5
+      height: 0.15
+    face:
+      x: 6.66
+      y: 3.894
+      yaw: 0.0
+    aproximacao:
+      x: 6.21
+      y: 3.894
+      yaw: 0.0
+  WS08:
+    type: workstation
+    table:
+      width: 0.8
+      depth: 0.5
+      height: 0.1
+    face:
+      x: 0.5
+      y: 8.748
+      yaw: 3.142
+    aproximacao:
+      x: 0.95
+      y: 8.748
+      yaw: 3.142
+  WS07:
+    type: workstation
+    table:
+      width: 0.8
+      depth: 0.5
+      height: 0.1
+    face:
+      x: 0.505
+      y: 7.038
+      yaw: 3.142
+    aproximacao:
+      x: 0.96
+      y: 7.038
+      yaw: 3.142
+  WS01:
+    type: workstation
+    table:
+      width: 0.8
+      depth: 0.5
+      height: 0.1
+    face:
+      x: 0.505
+      y: 2.49
+      yaw: 3.142
+    aproximacao:
+      x: 0.96
+      y: 2.49
+      yaw: 3.142
+  WS02:
+    type: workstation
+    table:
+      width: 0.8
+      depth: 0.5
+      height: 0.1
+    face:
+      x: 0.5
+      y: 0.78
+      yaw: 3.142
+    aproximacao:
+      x: 0.95
+      y: 0.78
+      yaw: 3.142
+  SH04:
+    type: shelf
+    table:
+      width: 0.8
+      depth: 0.5
+      height: 0.05
+    face:
+      x: 6.534
+      y: 8.902
+      yaw: 0.785
+    aproximacao:
+      x: 6.216
+      y: 8.584
+      yaw: 0.785
+  SH02:
+    type: shelf
+    table:
+      width: 0.8
+      depth: 0.5
+      height: 0.05
+    face:
+      x: 6.534
+      y: 0.626
+      yaw: -0.785
+    aproximacao:
+      x: 6.216
+      y: 0.944
+      yaw: -0.785

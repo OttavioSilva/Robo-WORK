@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 import yaml
 
@@ -11,7 +12,8 @@ from launch_ros.parameter_descriptions import ParameterValue
 
 def generate_launch_description():
     package_share = Path(get_package_share_directory("robo_lidar"))
-    parameters = package_share / "config" / "lidar.yaml"
+    # LIDAR_M2M2 (24/11): ROBO_LIDAR_CONFIG=lidar_m2m2.yaml troca a config (padrao: Delta-2D)
+    parameters = package_share / "config" / os.environ.get("ROBO_LIDAR_CONFIG", "lidar.yaml")
 
     with open(parameters) as fp:
         temporal_parameters = yaml.safe_load(fp)['scan_filter']['ros__parameters']

@@ -1,0 +1,58 @@
+[
+  {
+    "t": 1794832141.74,
+    "global_lethal": 4447,
+    "static_map_positive": 4361,
+    "static_map_free": 86,
+    "static_unknown": 0
+  },
+  {
+    "t": 1794832262.0,
+    "global_lethal": 4540,
+    "static_map_positive": 4413,
+    "static_map_free": 127,
+    "static_unknown": 0
+  },
+  {
+    "t": 1794832287.0,
+    "global_lethal": 4498,
+    "static_map_positive": 4413,
+    "static_map_free": 83,
+    "static_unknown": 2
+  },
+  {
+    "t": 1794832307.0,
+    "global_lethal": 4473,
+    "static_map_positive": 4413,
+    "static_map_free": 59,
+    "static_unknown": 1
+  },
+  {
+    "t": 1794832346.0,
+    "global_lethal": 4605,
+    "static_map_positive": 4428,
+    "static_map_free": 176,
+    "static_unknown": 1
+  },
+  {
+    "t": 1794832443.8,
+    "global_lethal": 4596,
+    "static_map_positive": 4473,
+    "static_map_free": 123,
+    "static_unknown": 0
+  },
+  {
+    "t": 1794832504.3,
+    "global_lethal": 4668,
+    "static_map_positive": 4498,
+    "static_map_free": 169,
+    "static_unknown": 1
+  },
+  {
+    "t": 1794832529.4,
+    "global_lethal": 4688,
+    "static_map_positive": 4495,
+    "static_map_free": 193,
+    "static_unknown": 0
+  }
+]

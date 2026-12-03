@@ -1,0 +1,60 @@
+HOTFIX DE PROGRESSO ANGULAR - 2026-08-28
+=========================================
+
+Diagnostico confirmado pelos logs
+---------------------------------
+
+1. A primeira meta ainda estava EXECUTING e fazia o alinhamento final no
+   proprio eixo quando a meta de retorno foi enviada. A segunda meta preemptou
+   a primeira; por isso a primeira apareceu como ABORTED.
+2. O codigo usava SimpleProgressChecker, que considera apenas translacao.
+   Durante uma rotacao valida do RotationShimController, isso podia produzir
+   "Failed to make progress".
+
+Alteracoes desta versao
+-----------------------
+
+- robo_navigation 0.4.3;
+- PoseProgressChecker no lugar de SimpleProgressChecker;
+- progresso aceito com 0,05 m de translacao ou 0,05 rad de rotacao;
+- robo realmente imovel e detectado em 10 s;
+- goal_checker_id e progress_checker_id informados explicitamente nos dois
+  Behavior Trees;
+- nenhuma mudanca na geometria, no DWB ou no simulador.
+
+Instalacao
+----------
+
+Com todos os terminais ROS fechados:
+
+  tar -xzf /home/marcos/Downloads/robo_simulacao_hotfix_progresso_angular_2026-08-28.tar.gz \
+    -C /home/marcos/ros2_ws
+
+  source /opt/ros/jazzy/setup.bash
+  cd /home/marcos/ros2_ws
+  colcon build --symlink-install --packages-select robo_navigation \
+    --executor sequential
+
+Teste controlado
+----------------
+
+Inicie novamente a simulacao. Envie somente uma meta e espere o painel do
+RViz mostrar Feedback: succeeded (ou o terminal mostrar SUCCEEDED). Somente
+depois envie a meta de retorno. Chegar a posicao XY enquanto o robo ainda gira
+nao significa que a acao terminou.
+
+Depois da inicializacao, estes parametros devem aparecer:
+
+  ros2 param get /controller_server progress_checker.plugin
+  ros2 param get /controller_server progress_checker.required_movement_angle
+  ros2 param get /controller_server progress_checker.movement_time_allowance
+
+Valores esperados:
+
+  nav2_controller::PoseProgressChecker
+  0.05
+  10.0
+
+Este hotfix corrige a falha de progresso angular comprovada. Se a meta de
+retorno ainda produzir comando zero, o proximo diagnostico deve investigar a
+avaliacao de trajetorias do DWB; nao ajuste outro parametro antes desse teste.

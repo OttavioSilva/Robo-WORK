@@ -1,0 +1,65 @@
+[
+ {
+  "cenario": "s01_oeste_sul",
+  "descricao": "corredor oeste: WS01 e WS02 colados na parede, volta pela quina do toco sul do START",
+  "rota": [
+   "WS01",
+   "WS02",
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "WS01",
+    "disse": "WS01 SUCESSO folga=10.8cm ang=-0.3 centro=+0.3cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 96.9,
+    "percurso_m": 5.24,
+    "folga_min_cena_cm": 6.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 1.8,
+    "erro_final_graus": 0.4,
+    "erro_amcl_max_cm": 73.8
+   },
+   {
+    "area": "WS02",
+    "disse": "WS02 SUCESSO folga=10.1cm ang=+0.6 centro=+1.5cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 44.5,
+    "percurso_m": 2.21,
+    "folga_min_cena_cm": 6.5,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.0,
+    "erro_final_graus": 0.6,
+    "erro_amcl_max_cm": 20.5
+   },
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ponto sem mesa)",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 101.5,
+    "percurso_m": 6.86,
+    "folga_min_cena_cm": 7.5,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 8.5,
+    "erro_final_graus": 124.3,
+    "erro_amcl_max_cm": 26.8
+   }
+  ],
+  "tempo_total_s": 242.9,
+  "destravar": 35,
+  "anti_ciscado": 4,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ }
+]

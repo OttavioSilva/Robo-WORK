@@ -1,0 +1,63 @@
+{
+  "counts": {
+    "/map": 6,
+    "/local_costmap/costmap_raw": 18,
+    "/virtual_wall/keepout_mask": 1,
+    "/global_costmap/costmap_raw": 6
+  },
+  "/map": {
+    "frame": "map",
+    "age_s": 327.8174775498197,
+    "size": [
+      250,
+      267
+    ],
+    "nonzero": 4518,
+    "lethal": 4518
+  },
+  "/local_costmap/costmap_raw": {
+    "frame": "odom",
+    "age_s": 0.07854956202587893,
+    "size": [
+      60,
+      60
+    ],
+    "nonzero": 2320,
+    "lethal": 105
+  },
+  "/virtual_wall/keepout_mask": {
+    "frame": "map",
+    "age_s": 3516.791948017507,
+    "size": [
+      250,
+      267
+    ],
+    "nonzero": 0,
+    "lethal": 0
+  },
+  "/global_costmap/costmap_raw": {
+    "frame": "map",
+    "age_s": 1.0968108470897215,
+    "size": [
+      250,
+      267
+    ],
+    "nonzero": 37244,
+    "lethal": 4848
+  },
+  "map_base_link": {
+    "x": 1.8632354635254458,
+    "y": 0.024235947862759177,
+    "yaw": -1.4848304858876706
+  },
+  "map_odom": {
+    "x": 1.7751116002163247,
+    "y": -1.147767921670504,
+    "yaw": 0.19941224228685747
+  },
+  "base_link_laser_raw": {
+    "x": 0.33,
+    "y": 0.005,
+    "yaw": 0.0
+  }
+}

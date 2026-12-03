@@ -200,6 +200,12 @@ def marcar(nome, altura):
     disp = max(math.hypot(m[0] - fx, m[1] - fy) for m in medidas)
     ax, ay = fx - DIST_APROX * math.cos(fyaw), fy - DIST_APROX * math.sin(fyaw)
     doc = ler_doc()
+    if nome == 'WS':   # WS_AUTO (26/11): mesma mesa (face a ate 0,40 m) atualiza; senao o menor numero livre
+        perto = [(math.hypot(a['face']['x'] - fx, a['face']['y'] - fy), k) for k, a in doc['service_areas'].items()
+                 if k.startswith('WS_') and 'x' in (a.get('face') or {})]
+        perto = [p for p in perto if p[0] <= 0.40]
+        nome = min(perto)[1] if perto else next('WS_%d' % n for n in range(1, 100)
+                                                 if 'WS_%d' % n not in doc['service_areas'])
     velho = doc['service_areas'].get(nome)
     doc['service_areas'][nome] = {
         'type': tipo_do_nome(nome),

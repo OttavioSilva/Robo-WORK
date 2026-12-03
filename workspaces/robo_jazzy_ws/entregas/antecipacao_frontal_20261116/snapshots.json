@@ -1,0 +1,532 @@
+[
+  {
+    "t": 1794835750.0,
+    "odom": {
+      "t": 1794835749.999696,
+      "type": "<class 'nav_msgs.msg._odometry.Odometry'>"
+    },
+    "scan_raw": {
+      "t": 1794835749.9935217,
+      "type": "<class 'sensor_msgs.msg._laser_scan.LaserScan'>"
+    },
+    "scan_front": {
+      "t": 1794835749.9928892,
+      "type": "<class 'sensor_msgs.msg._laser_scan.LaserScan'>"
+    },
+    "scan_nav": {
+      "t": 1794835749.9966798,
+      "type": "<class 'sensor_msgs.msg._laser_scan.LaserScan'>"
+    },
+    "local_costmap_costmap": {
+      "t": 1794835749.7351704,
+      "type": "<class 'nav_msgs.msg._occupancy_grid.OccupancyGrid'>",
+      "occupied": 2992,
+      "lethal": 161
+    },
+    "local_costmap_costmap_raw": {
+      "t": 1794835749.7352278,
+      "type": "<class 'nav2_msgs.msg._costmap.Costmap'>"
+    },
+    "bloqueio_virtual": {
+      "t": 1794835749.8774698,
+      "type": "<class 'sensor_msgs.msg._point_cloud2.PointCloud2'>"
+    },
+    "plan": {
+      "t": 1794835749.5480888,
+      "type": "<class 'nav_msgs.msg._path.Path'>",
+      "poses": [
+        [
+          2.1493734708433574,
+          4.762340429186509
+        ],
+        [
+          2.1540720335354417,
+          4.73636081454157
+        ],
+        [
+          2.156636273075605,
+          4.711492802696398
+        ],
+        [
+          2.155772244132066,
+          4.686508061113159
+        ],
+        [
+          2.1493734708433574,
+          4.6623404276963925
+        ],
+        [
+          2.1985976696014404,
+          4.627717971801758
+        ]
+      ]
+    },
+    "virtual_wall_detections": {
+      "t": 1794835750.0639923,
+      "type": "<class 'std_msgs.msg._string.String'>",
+      "data": {
+        "observation_only": true,
+        "stamp": {
+          "sec": 1794835749,
+          "nanosec": 955497145
+        },
+        "image_size": [
+          640,
+          480
+        ],
+        "metric_frame": "base_link",
+        "perception_valid": true,
+        "observed_ground_base_link_m": [
+          [
+            1.1327663693988204,
+            -0.6038895893527493
+          ],
+          [
+            0.77019196072686,
+            -0.30200753311429723
+          ],
+          [
+            0.754579264363187,
+            -0.07074868032959279
+          ],
+          [
+            0.7515478948795526,
+            0.22513498755572375
+          ],
+          [
+            0.7531737353892174,
+            0.40643614559974106
+          ],
+          [
+            1.1669768692984834,
+            0.5131989043515718
+          ],
+          [
+            1.3633121703646787,
+            0.38959121463454666
+          ],
+          [
+            1.4737085390655877,
+            0.0014089207267336205
+          ],
+          [
+            1.4562508503634324,
+            -0.3122046389128041
+          ],
+          [
+            1.3628135195287394,
+            -0.6095709750878029
+          ]
+        ],
+        "self_mask": {
+          "mode": "none",
+          "valid": true
+        },
+        "detections": []
+      }
+    },
+    "global_costmap_costmap": {
+      "t": 1794835749.6283023,
+      "type": "<class 'nav_msgs.msg._occupancy_grid.OccupancyGrid'>",
+      "occupied": 36615,
+      "lethal": 4459
+    },
+    "global_costmap_costmap_raw": {
+      "t": 1794835749.6297288,
+      "type": "<class 'nav2_msgs.msg._costmap.Costmap'>"
+    },
+    "map": {
+      "t": 1794835750.61827,
+      "type": "<class 'nav_msgs.msg._occupancy_grid.OccupancyGrid'>",
+      "occupied": 4203,
+      "lethal": 4203
+    },
+    "map_odom": {
+      "t": 1794835750.0058532,
+      "x": 0.9004579640250137,
+      "y": -1.4464861049509588,
+      "yaw": -0.011371608352739933
+    },
+    "odom_base_link": {
+      "t": 1794835749.9997327,
+      "x": 1.1819279455399712,
+      "y": 6.232228672451119,
+      "yaw": 1.6406094968746703
+    }
+  },
+  {
+    "t": 1794835780.0,
+    "scan_raw": {
+      "t": 1794835779.9623947,
+      "type": "<class 'sensor_msgs.msg._laser_scan.LaserScan'>"
+    },
+    "scan_front": {
+      "t": 1794835779.9657655,
+      "type": "<class 'sensor_msgs.msg._laser_scan.LaserScan'>"
+    },
+    "scan_nav": {
+      "t": 1794835779.9672477,
+      "type": "<class 'sensor_msgs.msg._laser_scan.LaserScan'>"
+    },
+    "odom": {
+      "t": 1794835779.9974797,
+      "type": "<class 'nav_msgs.msg._odometry.Odometry'>"
+    },
+    "local_costmap_costmap": {
+      "t": 1794835779.7350922,
+      "type": "<class 'nav_msgs.msg._occupancy_grid.OccupancyGrid'>",
+      "occupied": 2819,
+      "lethal": 100
+    },
+    "local_costmap_costmap_raw": {
+      "t": 1794835779.7351503,
+      "type": "<class 'nav2_msgs.msg._costmap.Costmap'>"
+    },
+    "virtual_wall_detections": {
+      "t": 1794835779.7963068,
+      "type": "<class 'std_msgs.msg._string.String'>",
+      "data": {
+        "observation_only": true,
+        "stamp": {
+          "sec": 1794835779,
+          "nanosec": 712807169
+        },
+        "image_size": [
+          640,
+          480
+        ],
+        "metric_frame": "base_link",
+        "perception_valid": true,
+        "observed_ground_base_link_m": [
+          [
+            1.1327663693988204,
+            -0.6038895893527493
+          ],
+          [
+            0.77019196072686,
+            -0.30200753311429723
+          ],
+          [
+            0.754579264363187,
+            -0.07074868032959279
+          ],
+          [
+            0.7515478948795526,
+            0.22513498755572375
+          ],
+          [
+            0.7531737353892174,
+            0.40643614559974106
+          ],
+          [
+            1.1669768692984834,
+            0.5131989043515718
+          ],
+          [
+            1.3633121703646787,
+            0.38959121463454666
+          ],
+          [
+            1.4737085390655877,
+            0.0014089207267336205
+          ],
+          [
+            1.4562508503634324,
+            -0.3122046389128041
+          ],
+          [
+            1.3628135195287394,
+            -0.6095709750878029
+          ]
+        ],
+        "self_mask": {
+          "mode": "none",
+          "valid": true
+        },
+        "detections": []
+      }
+    },
+    "bloqueio_virtual": {
+      "t": 1794835779.8776271,
+      "type": "<class 'sensor_msgs.msg._point_cloud2.PointCloud2'>"
+    },
+    "global_costmap_costmap": {
+      "t": 1794835779.6169078,
+      "type": "<class 'nav_msgs.msg._occupancy_grid.OccupancyGrid'>",
+      "occupied": 36914,
+      "lethal": 4438
+    },
+    "global_costmap_costmap_raw": {
+      "t": 1794835779.6169932,
+      "type": "<class 'nav2_msgs.msg._costmap.Costmap'>"
+    },
+    "map": {
+      "t": 1794835780.700383,
+      "type": "<class 'nav_msgs.msg._occupancy_grid.OccupancyGrid'>",
+      "occupied": 4203,
+      "lethal": 4203
+    },
+    "map_odom": {
+      "t": 1794835780.0043359,
+      "x": 0.9212366366637279,
+      "y": -1.4107201358511228,
+      "yaw": -0.004391608352739834
+    },
+    "odom_base_link": {
+      "t": 1794835779.9982316,
+      "x": 1.1843823802854645,
+      "y": 6.232450387733318,
+      "yaw": -1.631882850614698
+    }
+  },
+  {
+    "t": 1794835815.0,
+    "scan_raw": {
+      "t": 1794835814.962657,
+      "type": "<class 'sensor_msgs.msg._laser_scan.LaserScan'>"
+    },
+    "scan_front": {
+      "t": 1794835814.966764,
+      "type": "<class 'sensor_msgs.msg._laser_scan.LaserScan'>"
+    },
+    "scan_nav": {
+      "t": 1794835814.9679887,
+      "type": "<class 'sensor_msgs.msg._laser_scan.LaserScan'>"
+    },
+    "odom": {
+      "t": 1794835814.9992592,
+      "type": "<class 'nav_msgs.msg._odometry.Odometry'>"
+    },
+    "virtual_wall_detections": {
+      "t": 1794835814.9721277,
+      "type": "<class 'std_msgs.msg._string.String'>",
+      "data": {
+        "observation_only": true,
+        "stamp": {
+          "sec": 1794835814,
+          "nanosec": 870152075
+        },
+        "image_size": [
+          640,
+          480
+        ],
+        "metric_frame": "base_link",
+        "perception_valid": true,
+        "observed_ground_base_link_m": [
+          [
+            1.1327663693988204,
+            -0.6038895893527493
+          ],
+          [
+            0.77019196072686,
+            -0.30200753311429723
+          ],
+          [
+            0.754579264363187,
+            -0.07074868032959279
+          ],
+          [
+            0.7515478948795526,
+            0.22513498755572375
+          ],
+          [
+            0.7531737353892174,
+            0.40643614559974106
+          ],
+          [
+            1.1669768692984834,
+            0.5131989043515718
+          ],
+          [
+            1.3633121703646787,
+            0.38959121463454666
+          ],
+          [
+            1.4737085390655877,
+            0.0014089207267336205
+          ],
+          [
+            1.4562508503634324,
+            -0.3122046389128041
+          ],
+          [
+            1.3628135195287394,
+            -0.6095709750878029
+          ]
+        ],
+        "self_mask": {
+          "mode": "none",
+          "valid": true
+        },
+        "detections": []
+      }
+    },
+    "bloqueio_virtual": {
+      "t": 1794835814.881745,
+      "type": "<class 'sensor_msgs.msg._point_cloud2.PointCloud2'>"
+    },
+    "local_costmap_costmap": {
+      "t": 1794835815.1346781,
+      "type": "<class 'nav_msgs.msg._occupancy_grid.OccupancyGrid'>",
+      "occupied": 2800,
+      "lethal": 75
+    },
+    "local_costmap_costmap_raw": {
+      "t": 1794835815.134724,
+      "type": "<class 'nav2_msgs.msg._costmap.Costmap'>"
+    },
+    "map": {
+      "t": 1794835814.5975065,
+      "type": "<class 'nav_msgs.msg._occupancy_grid.OccupancyGrid'>",
+      "occupied": 4203,
+      "lethal": 4203
+    },
+    "global_costmap_costmap": {
+      "t": 1794835814.604508,
+      "type": "<class 'nav_msgs.msg._occupancy_grid.OccupancyGrid'>",
+      "occupied": 36690,
+      "lethal": 4291
+    },
+    "global_costmap_costmap_raw": {
+      "t": 1794835814.6072469,
+      "type": "<class 'nav2_msgs.msg._costmap.Costmap'>"
+    },
+    "map_odom": {
+      "t": 1794835815.0037532,
+      "x": 0.9212366366637279,
+      "y": -1.4107201358511228,
+      "yaw": -0.004391608352739834
+    },
+    "odom_base_link": {
+      "t": 1794835814.9993048,
+      "x": 1.1843823802854645,
+      "y": 6.232450387733318,
+      "yaw": -1.632982408043455
+    }
+  },
+  {
+    "t": 1794835935.0,
+    "odom": {
+      "t": 1794835934.9963202,
+      "type": "<class 'nav_msgs.msg._odometry.Odometry'>"
+    },
+    "virtual_wall_detections": {
+      "t": 1794835934.9243093,
+      "type": "<class 'std_msgs.msg._string.String'>",
+      "data": {
+        "observation_only": true,
+        "stamp": {
+          "sec": 1794835934,
+          "nanosec": 855914592
+        },
+        "image_size": [
+          640,
+          480
+        ],
+        "metric_frame": "base_link",
+        "perception_valid": true,
+        "observed_ground_base_link_m": [
+          [
+            1.1327663693988204,
+            -0.6038895893527493
+          ],
+          [
+            0.77019196072686,
+            -0.30200753311429723
+          ],
+          [
+            0.754579264363187,
+            -0.07074868032959279
+          ],
+          [
+            0.7515478948795526,
+            0.22513498755572375
+          ],
+          [
+            0.7531737353892174,
+            0.40643614559974106
+          ],
+          [
+            1.1669768692984834,
+            0.5131989043515718
+          ],
+          [
+            1.3633121703646787,
+            0.38959121463454666
+          ],
+          [
+            1.4737085390655877,
+            0.0014089207267336205
+          ],
+          [
+            1.4562508503634324,
+            -0.3122046389128041
+          ],
+          [
+            1.3628135195287394,
+            -0.6095709750878029
+          ]
+        ],
+        "self_mask": {
+          "mode": "none",
+          "valid": true
+        },
+        "detections": []
+      }
+    },
+    "global_costmap_costmap": {
+      "t": 1794835935.1109684,
+      "type": "<class 'nav_msgs.msg._occupancy_grid.OccupancyGrid'>",
+      "occupied": 36836,
+      "lethal": 4553
+    },
+    "global_costmap_costmap_raw": {
+      "t": 1794835935.1120238,
+      "type": "<class 'nav2_msgs.msg._costmap.Costmap'>"
+    },
+    "scan_raw": {
+      "t": 1794835934.9281902,
+      "type": "<class 'sensor_msgs.msg._laser_scan.LaserScan'>"
+    },
+    "scan_front": {
+      "t": 1794835934.930658,
+      "type": "<class 'sensor_msgs.msg._laser_scan.LaserScan'>"
+    },
+    "scan_nav": {
+      "t": 1794835934.9320304,
+      "type": "<class 'sensor_msgs.msg._laser_scan.LaserScan'>"
+    },
+    "bloqueio_virtual": {
+      "t": 1794835934.882423,
+      "type": "<class 'sensor_msgs.msg._point_cloud2.PointCloud2'>"
+    },
+    "local_costmap_costmap": {
+      "t": 1794835935.1349092,
+      "type": "<class 'nav_msgs.msg._occupancy_grid.OccupancyGrid'>",
+      "occupied": 2945,
+      "lethal": 111
+    },
+    "local_costmap_costmap_raw": {
+      "t": 1794835935.1349552,
+      "type": "<class 'nav2_msgs.msg._costmap.Costmap'>"
+    },
+    "map": {
+      "t": 1794835934.6133697,
+      "type": "<class 'nav_msgs.msg._occupancy_grid.OccupancyGrid'>",
+      "occupied": 4309,
+      "lethal": 4309
+    },
+    "map_odom": {
+      "t": 1794835935.0049741,
+      "x": 0.4301533704871791,
+      "y": -0.9496105987693474,
+      "yaw": -0.0031073443846935567
+    },
+    "odom_base_link": {
+      "t": 1794835934.997546,
+      "x": 1.4604273282680007,
+      "y": 3.4624878359859284,
+      "yaw": -0.0698131700797732
+    }
+  }
+]

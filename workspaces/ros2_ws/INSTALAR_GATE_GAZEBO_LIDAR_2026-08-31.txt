@@ -1,0 +1,27 @@
+SEGUNDO GATE DO ROBO MECANUM NO GAZEBO HARMONIC
+===============================================
+
+Pacote atualizado: robo_gazebo 0.2.0
+
+Este patch preserva o movimento mecanum aprovado e adiciona apenas LiDAR,
+filtro frontal, tres obstaculos estaticos e um monitor de diagnostico.
+
+Nao inicia Nav2, Arduino, base_bridge ou sensores fisicos. O unico topico de
+comando continua sendo /sim/cmd_vel; /cmd_vel fisico nao e criado.
+
+1. Encerre o launch anterior com Ctrl+C e mantenha o Arduino desconectado.
+
+2. Extraia o arquivo:
+
+   tar -xzf /home/marcos/Downloads/robo_gazebo_lidar_gate_2026-08-31.tar.gz \
+     -C /home/marcos/ros2_ws
+
+3. Compile somente os dois pacotes envolvidos:
+
+   source /opt/ros/jazzy/setup.bash
+   cd /home/marcos/ros2_ws
+   colcon build --symlink-install \
+     --packages-select robo_lidar robo_gazebo \
+     --executor sequential
+
+4. Pare depois do Summary. O Gate 2 sera aberto e validado em seguida.

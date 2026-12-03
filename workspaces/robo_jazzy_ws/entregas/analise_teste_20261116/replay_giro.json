@@ -1,0 +1,55 @@
+[
+  {
+    "t": 1794832141.74,
+    "plan_age_s": -25.96204161643982,
+    "angle_deg": -36.2570593002139,
+    "candidate": false
+  },
+  {
+    "t": 1794832262.0,
+    "plan_age_s": 30.556395053863525,
+    "angle_deg": -80.7982042775894,
+    "candidate": false
+  },
+  {
+    "t": 1794832287.0,
+    "plan_age_s": -31.159092664718628,
+    "angle_deg": 5.5915556252112255,
+    "candidate": false
+  },
+  {
+    "t": 1794832307.0,
+    "plan_age_s": -11.159092664718628,
+    "angle_deg": 5.5915556252112255,
+    "candidate": false
+  },
+  {
+    "t": 1794832346.0,
+    "plan_age_s": 6.579537630081177,
+    "angle_deg": 11.347416777193235,
+    "candidate": false
+  },
+  {
+    "t": 1794832443.8,
+    "plan_age_s": 4.034793376922607,
+    "angle_deg": null,
+    "candidate": false
+  },
+  {
+    "t": 1794832504.3,
+    "plan_age_s": 0.10328316688537598,
+    "angle_deg": -16.922878407089176,
+    "candidate": {
+      "giro_graus": 40.0,
+      "folga_antes_m": 0.02,
+      "folga_depois_m": 0.16,
+      "cobertura": 0.625
+    }
+  },
+  {
+    "t": 1794832529.4,
+    "plan_age_s": 1.6302978992462158,
+    "angle_deg": 69.6279057977066,
+    "candidate": false
+  }
+]

@@ -8,6 +8,7 @@ sys.path.insert(0, str(SCRIPTS))
 from giro_frontal import (GiroFrontal, ArbitragemT, disco_observado, ZERO,
                           TempoSensor, Observacao, avaliar_varredura, devolver_controle)
 from alinhador_passagem import Encosto, TravessiaLateral
+from suavizador_nav import comando_corredor
 
 
 class TestGiro(unittest.TestCase):
@@ -267,11 +268,13 @@ class TestAdaptadorROS(unittest.TestCase):
                       twist=NS(linear=NS(x=0, y=0), angular=NS(z=0)))
         ns = dict(Node=object, time=time, math=math, TempoSensor=TempoSensor,
                   json=__import__('json'),
-                  TwistStamped=twist,
+                  TwistStamped=twist, comando_corredor=comando_corredor,
                   yaw_de=lambda q: 2*math.atan2(q.z, q.w))
         exec(compile(module, str(SCRIPTS/'alinhador_passagem.py'), 'exec'), ns)
         self.ns = ns
         self.node = ns['Alinhador'].__new__(ns['Alinhador'])
+        self.node.em_preparo = False
+        self.node.fator_corredor = 0.5
         self.node.lock = threading.Lock()
         self.node.tempos_t, self.node.ultimos_stamps_t = {}, {}
         self.node.p = lambda name: 0.2 if name in ('limite_vel_angular_real_t','limite_vel_linear_real_t') else 0.0
@@ -310,6 +313,16 @@ class TestAdaptadorROS(unittest.TestCase):
         self.assertEqual(len(normal), 1)
         self.assertEqual(len(experimental), 1)
         self.assertEqual(experimental[0].twist.angular.z, 0.1)
+
+    def test_ganho_na_saida_do_alinhador(self):
+        enviados = []
+        self.node.pub_cmd = self.NS(publish=enviados.append)
+        self.node.controle_t_ativo = False
+        for preparo, corredor in ((False, False), (True, False), (False, True), (True, True)):
+            self.node.em_preparo = preparo
+            self.node._publicar_vel(0.06, -0.08, 0.0, corredor=corredor)
+            linear = enviados[-1].twist.linear
+            self.assertEqual((linear.x, linear.y), (0.03, -0.04) if preparo or corredor else (0.06, -0.08))
 
     def test_topologia_com_publicador_extra_e_recusada(self):
         self.node.get_name = lambda: 'alinhador_passagem'

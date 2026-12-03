@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "valid": true,
+    "metric_frame": "base_link",
+    "detections": 0
+  },
+  "mascara": {
+    "width": 250,
+    "height": 267,
+    "cells_nonzero": 0
+  },
+  "commands_sampled": 0,
+  "max_command": null
+}

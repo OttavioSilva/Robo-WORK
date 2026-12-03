@@ -1,0 +1,1 @@
+===== RESULTADO pwm=115 modo=linear =====

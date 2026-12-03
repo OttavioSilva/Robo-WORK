@@ -1,0 +1,8 @@
+# START e FINISH (frame map do mapa arena_21-11_1727). Gravado em 21/11 17:32 com executor_prova.py --marcar-start --forcar,
+# robo fisicamente no START (o mapa tem parede/pontos a 16-25 cm do centro: --forcar).
+pontos:
+  START: &id001
+    x: 0.082
+    y: -0.123
+    yaw: -0.0547
+  FINISH: *id001

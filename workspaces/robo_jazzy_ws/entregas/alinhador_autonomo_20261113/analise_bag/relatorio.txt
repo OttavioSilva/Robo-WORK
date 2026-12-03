@@ -1,0 +1,205 @@
+Analise de arena_start_20261113_112926_056396
+
+============================================================================================
+PACOTE: o que veio e o que falta
+============================================================================================
+Bag: 11:29:33 -> 11:49:29 (19:56.3). Mensagens de /rosout: 1289
+Atraso do /rosout no bag: mediana 0.000 s, max 3.2 s, 37 mensagens > 0,5 s (use o horario do no, nao o de chegada)
+Outros nos falando no /rosout durante a gravacao: rviz
+~/.ros/log: 25 arquivos do periodo, 1117 linhas dentro do bag, 9 linhas (fora RViz/rosbag) que NAO estao no /rosout
+     9x rclcpp: signal_handler(SIGINT/SIGTERM)
+
+============================================================================================
+TRECHOS (executor_prova; horarios do no)
+============================================================================================
+executor_prova nao aparece no /rosout.
+
+============================================================================================
+FOLGAS DO CORPO (/scan_front, corpo real x -0.215..0.375 y +-0.325)
+============================================================================================
+Raios que batem no proprio robo (> 25% dos scans a < 3 cm do corpo): nenhum
+
+Janelas com folga < 2 cm (ao menos 2 pontos no scan; junta se a distancia for <= 1,5 s):
+inicio     dur_s min_cm lado     comando medio vx,vy,wz ponto no corpo/mapa  fase
+11:32:01     0.6    0.1 dir      +0.00 +0.00 +0.00         (+0.36,-0.33) (0.43,-0.18) (antes)
+11:37:05     0.9    0.4 dir      +0.00 +0.00 +0.00         (+0.25,-0.33) (0.32,-0.18) (antes)
+11:38:08     4.8    0.0 dir      +0.02 +0.02 -0.00         (+0.30,-0.33) (2.16,-0.41) TRAVESSIA 1
+11:39:34     0.0    0.2 tras     +0.00 +0.00 +0.00         (-0.22,+0.25) (1.55,1.52) GOAL FINAL (virar para o caminho)
+11:39:36     0.0    1.1 tras     +0.16 +0.01 -0.00         (-0.23,+0.28) (1.50,1.59) GOAL FINAL
+11:42:19     1.3    0.3 dir      +0.02 +0.08 +0.00         (+0.37,-0.33) (1.65,3.70) GOAL FINAL
+11:42:39    42.4    0.4 dir      -0.00 +0.00 +0.00         (+0.22,-0.33) (1.61,3.49) DESTRAVAR
+
+============================================================================================
+PLANNER: falhas, bloqueios e conectividade
+============================================================================================
+Bloqueio apagado por falta de caminho: 6 vez(es).
+Surtos (falhas separadas por no maximo 3 s):
+  11:41:14 -> 11:41:18    4.2 s   6 falhas  destino (1.29, 2.46)  [inicio: sem bloqueio antes]
+  11:41:21 -> 11:41:21    0.0 s   1 falhas  destino (1.29, 2.46)  [inicio: bloqueio ha 2.0 s]
+  11:41:25 -> 11:41:25    0.0 s   1 falhas  destino (1.29, 2.46)  [inicio: bloqueio ha 2.0 s]
+  11:41:28 -> 11:41:33    4.6 s   6 falhas  destino (1.29, 2.46)  [inicio: bloqueio ha 5.9 s]
+  11:41:36 -> 11:41:36    0.0 s   1 falhas  destino (1.29, 2.46)  [inicio: bloqueio ha 2.0 s]
+  11:41:40 -> 11:41:40    0.0 s   1 falhas  destino (1.29, 2.46)  [inicio: bloqueio ha 2.0 s]
+  11:41:49 -> 11:41:49    0.4 s   2 falhas  destino (1.29, 2.46)  [inicio: bloqueio ha 11.5 s]
+  11:41:55 -> 11:41:55    0.0 s   2 falhas  destino (1.29, 2.46)  [inicio: bloqueio ha 17.5 s]
+  11:43:40 -> 11:43:43    2.3 s   3 falhas  destino (0.26, 0.21)  [inicio: bloqueio ha 66.4 s]
+  11:43:46 -> 11:43:46    0.0 s   1 falhas  destino (0.26, 0.21)  [inicio: bloqueio ha 2.0 s]
+  11:43:49 -> 11:43:49    0.0 s   1 falhas  destino (0.26, 0.21)  [inicio: bloqueio ha 2.0 s]
+  11:43:58 -> 11:43:59    1.3 s   4 falhas  destino (0.26, 0.21)  [inicio: bloqueio ha 10.4 s]
+  11:44:06 -> 11:44:09    2.6 s   2 falhas  destino (0.26, 0.21)  [inicio: bloqueio ha 18.7 s]
+Total em surtos: 15.4 s, 31 falhas
+Janelas sem caminho (da 1a falha ate o proximo caminho entregue ao smoother ou ao destravar):
+  11:41:14 -> 11:41:46   32.0 s  destino (1.29, 2.46)
+  11:41:49 -> 11:41:51    2.5 s  destino (1.29, 2.46)
+  11:41:55 -> 11:41:55    0.0 s  destino (1.29, 2.46)
+  11:43:40 -> 11:44:01   20.5 s  destino (0.26, 0.21)
+  11:44:06 -> 11:44:18   11.6 s  destino (0.26, 0.21)
+Soma das janelas: 66.6 s
+
+Bloqueios marcados:
+  11:41:19 robo em (2.08, 5.07) yaw  +90: planner FALHOU com o bloqueio
+  11:41:22 robo em (2.08, 5.07) yaw  +90: planner FALHOU com o bloqueio
+  11:41:34 robo em (2.04, 5.02) yaw +110: planner FALHOU com o bloqueio
+  11:41:37 robo em (2.04, 5.02) yaw +110: planner FALHOU com o bloqueio
+  11:42:34 robo em (1.95, 3.33) yaw -107: sem resposta em 3 s
+  11:43:44 robo em (2.24, 2.42) yaw  -83: planner FALHOU com o bloqueio
+  11:43:47 robo em (2.24, 2.42) yaw  -83: planner FALHOU com o bloqueio
+  11:44:20 robo em (2.05, 1.03) yaw  -87: sem resposta em 3 s
+  11:47:24 robo em (0.06, -0.03) yaw +103: sem resposta em 3 s
+  11:47:56 robo em (0.24, -0.02) yaw +105: sem resposta em 3 s
+  11:41:14 (2.19,5.13)->(1.29,2.46) bloqueio   nan s  A=False B=False C=False custo ini 0 fim 58 marca 0
+  11:41:18 (2.08,5.07)->(1.29,2.46) bloqueio   nan s  A=False B=False C=False custo ini 0 fim 0 marca 0
+  11:41:21 (2.08,5.07)->(1.29,2.46) bloqueio   2.0 s  A=False B=False C=False custo ini 0 fim 0 marca 0
+  11:41:25 (2.08,5.07)->(1.29,2.46) bloqueio   2.0 s  A=False B=False C=False custo ini 0 fim 0 marca 0
+  11:41:28 (2.08,5.07)->(1.29,2.46) bloqueio   5.9 s  A=False B=False C=True  custo ini 0 fim 0 marca 0
+  11:41:33 (2.04,5.02)->(1.29,2.46) bloqueio  10.4 s  A=False B=False C=False custo ini 0 fim 0 marca 0
+  11:41:36 (2.04,5.02)->(1.29,2.46) bloqueio   2.0 s  A=True  B=True  C=True  custo ini 0 fim 0 marca 0
+  11:41:40 (2.04,5.02)->(1.29,2.46) bloqueio   2.0 s  A=False B=False C=False custo ini 0 fim 0 marca 0
+  11:41:49 (2.02,4.77)->(1.29,2.46) bloqueio  11.5 s  A=False B=False C=False custo ini 28 fim 0 marca 0
+  11:41:55 (2.00,4.76)->(1.29,2.46) bloqueio  17.5 s  A=False B=False C=True  custo ini 29 fim 0 marca 0
+  11:43:40 (2.26,2.54)->(0.26,0.21) bloqueio  66.4 s  A=True  B=True  C=False custo ini 0 fim 0 marca 36
+  11:43:46 (2.24,2.42)->(0.26,0.21) bloqueio   2.0 s  A=False B=False C=False custo ini 0 fim 0 marca 0
+  11:43:49 (2.24,2.42)->(0.26,0.21) bloqueio   2.0 s  A=False B=False C=False custo ini 0 fim 0 marca 15
+  11:43:58 (1.98,2.45)->(0.26,0.21) bloqueio  10.4 s  A=False B=False C=True  custo ini 33 fim 0 marca 75
+  11:43:59 (1.99,2.40)->(0.26,0.21) bloqueio  11.2 s  A=True  B=True  C=False custo ini 27 fim 0 marca 25
+  11:44:06 (2.06,1.61)->(0.26,0.21) bloqueio  18.7 s  A=True  B=True  C=True  custo ini 23 fim 0 marca 25
+  11:44:09 (2.04,1.12)->(0.26,0.21) bloqueio  21.3 s  A=True  B=True  C=True  custo ini 22 fim 21 marca 1
+Causa provavel por falha (conectividade + custo do destino):
+   14  sem caminho mesmo so com /map + scan (corredor/obstaculo real)
+    9  costmap de 1 Hz ja mostrava caminho (nao da para atribuir)
+    8  marcas antigas de scan no costmap (so /map + scan conectaria)
+Conectividade nas falhas (True = existe caminho naquele mapa):
+  A = costmap publicado | B = A sem as marcas de bloqueio | C = so /map + scan da hora
+   14  A=False B=False C=False
+    8  A=False B=False C=True
+    6  A=True B=True C=False
+    3  A=True B=True C=True
+
+============================================================================================
+CONTATO: pontos do LiDAR DENTRO do retangulo do corpo (o filtro os apaga do /scan_nav)
+============================================================================================
+Nenhum scan com 2 ou mais pontos dentro do corpo.
+
+============================================================================================
+REPLANEJAMENTO: o MANTER_CAMINHO segurou?
+============================================================================================
+goal          dur_s plan/s planos mudou_m  resultado
+11:39:35       16.6   0.12      2    0.04  succeeded  from current location (1.88, 1.47) to (2.02, 2.49)
+11:40:14        3.8   0.53      2    0.02  canceled  from current location (2.04, 2.49) to (2.13, 5.14)
+11:40:42       26.7   0.19      5    0.25  succeeded  from current location (2.05, 2.74) to (2.13, 5.14)
+11:41:15       40.4   0.30     12    0.73  canceled  from current location (2.19, 5.13) to (1.29, 2.46)
+11:42:10        0.1  20.00      2    0.87  canceled  from current location (2.03, 4.90) to (2.06, 2.88)
+11:42:11       31.1   1.22     38    0.92  failed  from current location (2.03, 4.90) to (1.26, 2.58)
+11:43:35       50.2   0.84     42    0.30  canceled  from current location (2.21, 3.46) to (0.26, 0.21)
+11:47:13       19.3   1.19     23    0.25  canceled  from current location (0.06, -0.03) to (0.26, 0.21)
+11:47:34        1.7   2.36      4    0.00  canceled  from current location (0.27, -0.06) to (0.26, 0.21)
+11:47:44       21.0   1.05     22    0.16  canceled  from current location (0.28, -0.05) to (0.26, 0.21)
+  BT CaminhoAtualServe      SUCCESS  86  FAILURE 155
+  BT ComputeAndSmoothPath   SUCCESS   0  FAILURE   0
+  BT GlobalUpdatedGoal      SUCCESS   6  FAILURE 235
+  BT PathExpiringTimer      SUCCESS   3  FAILURE 232
+  BT IsPathValid            SUCCESS  86  FAILURE 128
+Teste do footprint sobre o caminho (yaw do proprio caminho), do ponto mais perto em diante:
+  BT disse FAILURE  (128 vezes): footprint pega celula >= inscrito em 128
+  BT disse SUCCESS  ( 86 vezes): footprint pega celula >= inscrito em  22
+  poses do caminho com yaw = 0: 99% (NavFn nao orienta o caminho)
+IsPathValid FAILURE (128): resto do caminho, so no ponto central: 0 com letal, 7 com inscrito, 121 sem nenhum dos dois
+  custo maximo nos casos "sem" (0-98): 43 38 82 93 93 82 49 53 82 80 93 93 80 38 38 38 38 34 34 34 34 34 34 34 34 34 34 34 38 38
+
+============================================================================================
+COLLISION MONITOR E COMANDOS
+============================================================================================
+STOP: 20 vezes, 96.3 s no total. Por fase:
+    1 vezes   40.8 s  DESTRAVAR
+    5 vezes   23.9 s  TRAJETO CURTO
+    5 vezes   18.4 s  GOAL FINAL
+    2 vezes    6.6 s  Nav2 (arvore)
+    2 vezes    2.9 s  TRAVESSIA 1
+    4 vezes    2.8 s  CURVA 1
+    1 vezes    0.9 s  GOAL FINAL (virar para o caminho)
+
+Inversoes de sentido do /cmd_vel_nav por fase (|cmd| > 0,01; wz > 0,03):
+    vx     vy     wz    cmd_s  fase
+    25      1      0     75.2  CURVA 1
+     2     10      8     89.2  GOAL FINAL
+     5      8      5     38.9  Nav2 (arvore)
+     3      4      1     82.2  TRAJETO CURTO
+     1      2      0     39.1  TRAVESSIA 1
+     3      0      0     13.3  DESTRAVAR
+     1      0      1      8.5  PREPARO 1 (alinhar fora da passagem)
+     0      1      1     28.0  GOAL FINAL (virar para o caminho)
+
+============================================================================================
+GIROS (comando wz com vx,vy ~ 0; angulo medido na IMU)
+============================================================================================
+Giros >= 15 graus:
+  11:39:27    +58 graus   6.6 s  GOAL FINAL (virar para o caminho)
+  11:39:48    +43 graus   3.4 s  GOAL FINAL
+  11:41:56    +31 graus   2.4 s  GOAL FINAL (virar para o caminho)
+  11:42:01   +108 graus   8.1 s  GOAL FINAL (virar para o caminho)
+  11:43:24    -31 graus   2.4 s  TRAJETO CURTO
+  11:43:27    +93 graus   6.9 s  GOAL FINAL (virar para o caminho)
+  11:46:13   -158 graus  22.2 s  TRAJETO CURTO
+  11:48:21    -89 graus   8.1 s  TRAJETO CURTO
+  11:48:45    +18 graus   2.1 s  TRAJETO CURTO
+
+Giro somado por fase:
+    6 giros    299 graus   35.3 s  TRAJETO CURTO
+    4 giros    289 graus   24.1 s  GOAL FINAL (virar para o caminho)
+   27 giros     49 graus   14.7 s  GOAL FINAL
+    4 giros     23 graus    2.5 s  DESTRAVAR
+    9 giros     15 graus    4.0 s  Nav2 (arvore)
+    1 giros      2 graus    0.3 s  PREPARO 1 (alinhar fora da passagem)
+Giro total comandado na missao: 676 graus
+Durante o Nav2, |wz| > 0,20 (acima do max_vel_theta do DWB: so o RotationShim manda isso): 0.0 s, 0 graus
+
+============================================================================================
+DESLIZES LATERAIS NA CURVA (/cmd_vel_nav so com vy)
+============================================================================================
+Nenhum deslize.
+
+============================================================================================
+ENCOSTOS (/scan_front na faixa a frente do para-choque; memoria do filtro nao e gravada)
+============================================================================================
+
+============================================================================================
+TRAJETO CURTO: o que o alinhador contou x o que a pose no mapa mostrou
+============================================================================================
+11:48:14  34.2 s  12 cm em linha reta, sem Nav2 (angulo 2 graus) somou 0.63 m, mapa 0.15 m, giro -78 graus; SUCESSO (3 cm do ponto)
+
+============================================================================================
+SLAM: saltos do map->odom
+============================================================================================
+530 correcoes do SLAM. Na pose do robo: mediana 2.7 cm; 84 acima de 5 cm; 12 acima de 10 cm; maior 18.1 cm. Giro: 67 acima de 3 graus; maior 22.6 graus
+  11:46:38   18.1 cm   +3.9 graus
+  11:31:29   16.0 cm   +0.1 graus
+  11:30:24   15.8 cm   -0.7 graus
+  11:48:03   13.9 cm   +9.8 graus
+  11:48:32   13.3 cm  -22.6 graus
+  11:45:12   13.1 cm   +6.4 graus
+  11:45:01   12.4 cm   +0.9 graus
+  11:44:58   12.3 cm   -1.2 graus
+  11:39:23   10.7 cm   -3.6 graus
+  11:39:35   10.4 cm   +4.7 graus
+
+Arquivos em /tmp/claude-1000/-home-marcos/86879e5e-c562-436b-bf5e-9237c2f6af6e/scratchpad/arena_start

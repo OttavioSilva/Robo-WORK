@@ -10,170 +10,110 @@
     <!--CHAINS: When a chain is specified, all the links along the chain (including endpoints) are included in the group. Additionally, all the joints that are parents to included links are also included. This means that joints along the chain and the parent joint of the base link are included in the group-->
     <!--SUBGROUPS: Groups can also be formed by referencing to already defined group names-->
     <group name="garra">
-        <chain base_link="base_link" tip_link="tool0"/>
+        <chain base_link="garra_base" tip_link="tool0"/>
     </group>
     <!--GROUP STATES: Purpose: Define a named state for a particular group, in terms of joint values. This is useful to define states like 'folded arms'-->
     <group_state name="home" group="garra">
         <joint name="Revolucionar_46" value="0"/>
         <joint name="Revolucionar_49" value="0"/>
-        <joint name="Revolucionar_52" value="0"/>
+        <joint name="Revolucionar_72" value="0"/>
     </group_state>
+    <!-- Pose de espera (garra_coleta/garra_coleta/cliente_garra.py, PRONTA): TCP ~25 cm do chao, 20 cm a frente da base
+         da garra, inclinado 45 graus para baixo, no meio da regiao de coleta.
+         "home" (q=0) e o comando de 90 graus nos tres servos: braco e garra na vertical. -->
+    <group_state name="pronta" group="garra">
+        <joint name="Revolucionar_46" value="0.12"/>
+        <joint name="Revolucionar_49" value="-0.95"/>
+        <joint name="Revolucionar_72" value="0.87"/>
+    </group_state>
+    <!-- J4: dedos (servo no pino 12). Valores = angulo do comando do servo em rad. -->
+    <group name="dedos">
+        <joint name="dedos"/>
+    </group>
+    <!-- Aberta em 60 graus (1.047 rad) desde 2026-11-20; antes 50 graus (2026-11-17, engrenagem dos dedos remontada) e 0 no inicio. Temporario, pode mudar depois. -->
+    <group_state name="aberta" group="dedos">
+        <joint name="dedos" value="1.047"/>
+    </group_state>
+    <!-- 95 graus: prende o cubo sem o servo forcar. -->
+    <group_state name="fechada" group="dedos">
+        <joint name="dedos" value="1.484"/>
+    </group_state>
+    <end_effector name="dedos" parent_link="tool0" group="dedos" parent_group="garra"/>
     <!--DISABLE COLLISIONS: By default it is assumed that any link of the robot could potentially come into collision with any other link in the robot. This tag disables collision checking between a specified pair of links. -->
-    <disable_collisions link1="Caixa_motor_pequeno" link2="Componente4" reason="Never"/>
-    <disable_collisions link1="Caixa_motor_pequeno" link2="Componente4_Espelhar" reason="Default"/>
-    <disable_collisions link1="Caixa_motor_pequeno" link2="Componente5" reason="Never"/>
-    <disable_collisions link1="Caixa_motor_pequeno" link2="Componente5_Espelhar" reason="Never"/>
-    <disable_collisions link1="Caixa_motor_pequeno" link2="Componente5_Espelhar_1" reason="Never"/>
-    <disable_collisions link1="Caixa_motor_pequeno" link2="Componente5_Espelhar_Espelhar" reason="Never"/>
-    <disable_collisions link1="Caixa_motor_pequeno" link2="Componente6" reason="Default"/>
-    <disable_collisions link1="Caixa_motor_pequeno" link2="Componente6_Espelhar" reason="Never"/>
-    <disable_collisions link1="Caixa_motor_pequeno" link2="Healical_Gear_20R_0_00_m_1_0" reason="Never"/>
-    <disable_collisions link1="Caixa_motor_pequeno" link2="Healical_Gear_20R_0_00_m_1_0_1" reason="Never"/>
-    <disable_collisions link1="Caixa_motor_pequeno" link2="Healical_Gear_8R_0_00_m_1_0" reason="Never"/>
-    <disable_collisions link1="Caixa_motor_pequeno" link2="MOTOR_1" reason="Never"/>
-    <disable_collisions link1="Caixa_motor_pequeno" link2="MOTOR_1_1" reason="Adjacent"/>
-    <disable_collisions link1="Caixa_motor_pequeno" link2="M_dulo_1" reason="Never"/>
-    <disable_collisions link1="Caixa_motor_pequeno" link2="M_dulo_2" reason="Never"/>
-    <disable_collisions link1="Caixa_motor_pequeno" link2="garra_final_showder_servo_horn" reason="Never"/>
-    <disable_collisions link1="Caixa_motor_pequeno" link2="garra_final_showder_servo_horn_2" reason="Never"/>
-    <disable_collisions link1="Caixa_motor_pequeno" link2="motor_pequeno" reason="Adjacent"/>
-    <disable_collisions link1="Componente4" link2="Componente4_Espelhar" reason="Never"/>
-    <disable_collisions link1="Componente4" link2="Componente5" reason="Never"/>
-    <disable_collisions link1="Componente4" link2="Componente5_Espelhar" reason="Never"/>
-    <disable_collisions link1="Componente4" link2="Componente5_Espelhar_1" reason="Never"/>
-    <disable_collisions link1="Componente4" link2="Componente5_Espelhar_Espelhar" reason="Never"/>
-    <disable_collisions link1="Componente4" link2="Componente6" reason="Default"/>
-    <disable_collisions link1="Componente4" link2="Componente6_Espelhar" reason="Default"/>
-    <disable_collisions link1="Componente4" link2="Healical_Gear_20R_0_00_m_1_0" reason="Default"/>
-    <disable_collisions link1="Componente4" link2="Healical_Gear_20R_0_00_m_1_0_1" reason="Adjacent"/>
-    <disable_collisions link1="Componente4" link2="Healical_Gear_8R_0_00_m_1_0" reason="Default"/>
-    <disable_collisions link1="Componente4" link2="M_dulo_2" reason="Never"/>
-    <disable_collisions link1="Componente4" link2="garra_final_showder_servo_horn_2" reason="Never"/>
-    <disable_collisions link1="Componente4" link2="motor_pequeno" reason="Never"/>
-    <disable_collisions link1="Componente4_Espelhar" link2="Componente5" reason="Never"/>
-    <disable_collisions link1="Componente4_Espelhar" link2="Componente5_Espelhar" reason="Never"/>
-    <disable_collisions link1="Componente4_Espelhar" link2="Componente5_Espelhar_1" reason="Never"/>
-    <disable_collisions link1="Componente4_Espelhar" link2="Componente5_Espelhar_Espelhar" reason="Never"/>
-    <disable_collisions link1="Componente4_Espelhar" link2="Componente6" reason="Never"/>
-    <disable_collisions link1="Componente4_Espelhar" link2="Componente6_Espelhar" reason="Never"/>
-    <disable_collisions link1="Componente4_Espelhar" link2="Healical_Gear_20R_0_00_m_1_0" reason="Adjacent"/>
-    <disable_collisions link1="Componente4_Espelhar" link2="Healical_Gear_20R_0_00_m_1_0_1" reason="Adjacent"/>
-    <disable_collisions link1="Componente4_Espelhar" link2="Healical_Gear_8R_0_00_m_1_0" reason="Adjacent"/>
-    <disable_collisions link1="Componente4_Espelhar" link2="M_dulo_2" reason="Never"/>
-    <disable_collisions link1="Componente4_Espelhar" link2="garra_final_showder_servo_horn_2" reason="Never"/>
-    <disable_collisions link1="Componente4_Espelhar" link2="motor_pequeno" reason="Adjacent"/>
-    <disable_collisions link1="Componente5" link2="Componente5_Espelhar" reason="Never"/>
-    <disable_collisions link1="Componente5" link2="Componente5_Espelhar_1" reason="Never"/>
-    <disable_collisions link1="Componente5" link2="Componente5_Espelhar_Espelhar" reason="Never"/>
-    <disable_collisions link1="Componente5" link2="Componente6" reason="Adjacent"/>
-    <disable_collisions link1="Componente5" link2="Componente6_Espelhar" reason="Never"/>
-    <disable_collisions link1="Componente5" link2="Healical_Gear_20R_0_00_m_1_0" reason="Never"/>
-    <disable_collisions link1="Componente5" link2="Healical_Gear_20R_0_00_m_1_0_1" reason="Adjacent"/>
-    <disable_collisions link1="Componente5" link2="Healical_Gear_8R_0_00_m_1_0" reason="Never"/>
-    <disable_collisions link1="Componente5" link2="MOTOR_1" reason="Never"/>
-    <disable_collisions link1="Componente5" link2="MOTOR_1_1" reason="Never"/>
-    <disable_collisions link1="Componente5" link2="M_dulo_2" reason="Never"/>
-    <disable_collisions link1="Componente5" link2="garra_final_showder_servo_horn" reason="Never"/>
-    <disable_collisions link1="Componente5" link2="garra_final_showder_servo_horn_2" reason="Never"/>
-    <disable_collisions link1="Componente5" link2="motor_pequeno" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar" link2="Componente5_Espelhar_1" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar" link2="Componente5_Espelhar_Espelhar" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar" link2="Componente6" reason="Default"/>
-    <disable_collisions link1="Componente5_Espelhar" link2="Componente6_Espelhar" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar" link2="Healical_Gear_20R_0_00_m_1_0" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar" link2="Healical_Gear_20R_0_00_m_1_0_1" reason="Adjacent"/>
-    <disable_collisions link1="Componente5_Espelhar" link2="Healical_Gear_8R_0_00_m_1_0" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar" link2="MOTOR_1" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar" link2="MOTOR_1_1" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar" link2="M_dulo_2" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar" link2="garra_final_showder_servo_horn_2" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar" link2="motor_pequeno" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar_1" link2="Componente5_Espelhar_Espelhar" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar_1" link2="Componente6" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar_1" link2="Componente6_Espelhar" reason="Default"/>
-    <disable_collisions link1="Componente5_Espelhar_1" link2="Healical_Gear_20R_0_00_m_1_0" reason="Adjacent"/>
-    <disable_collisions link1="Componente5_Espelhar_1" link2="Healical_Gear_20R_0_00_m_1_0_1" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar_1" link2="Healical_Gear_8R_0_00_m_1_0" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar_1" link2="MOTOR_1" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar_1" link2="MOTOR_1_1" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar_1" link2="M_dulo_2" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar_1" link2="garra_final_showder_servo_horn_2" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar_1" link2="motor_pequeno" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar_Espelhar" link2="Componente6" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar_Espelhar" link2="Componente6_Espelhar" reason="Adjacent"/>
-    <disable_collisions link1="Componente5_Espelhar_Espelhar" link2="Healical_Gear_20R_0_00_m_1_0" reason="Adjacent"/>
-    <disable_collisions link1="Componente5_Espelhar_Espelhar" link2="Healical_Gear_20R_0_00_m_1_0_1" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar_Espelhar" link2="Healical_Gear_8R_0_00_m_1_0" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar_Espelhar" link2="MOTOR_1" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar_Espelhar" link2="MOTOR_1_1" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar_Espelhar" link2="M_dulo_2" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar_Espelhar" link2="garra_final_showder_servo_horn_2" reason="Never"/>
-    <disable_collisions link1="Componente5_Espelhar_Espelhar" link2="motor_pequeno" reason="Never"/>
-    <disable_collisions link1="Componente6" link2="Componente6_Espelhar" reason="Never"/>
-    <disable_collisions link1="Componente6" link2="Healical_Gear_20R_0_00_m_1_0" reason="Never"/>
-    <disable_collisions link1="Componente6" link2="Healical_Gear_20R_0_00_m_1_0_1" reason="Default"/>
-    <disable_collisions link1="Componente6" link2="Healical_Gear_8R_0_00_m_1_0" reason="Never"/>
-    <disable_collisions link1="Componente6" link2="MOTOR_1" reason="Never"/>
-    <disable_collisions link1="Componente6" link2="MOTOR_1_1" reason="Never"/>
-    <disable_collisions link1="Componente6" link2="M_dulo_2" reason="Never"/>
-    <disable_collisions link1="Componente6" link2="base_link" reason="Default"/>
-    <disable_collisions link1="Componente6" link2="garra_final_showder_servo_horn_2" reason="Never"/>
-    <disable_collisions link1="Componente6" link2="motor_pequeno" reason="Never"/>
-    <disable_collisions link1="Componente6_Espelhar" link2="Healical_Gear_20R_0_00_m_1_0" reason="Default"/>
-    <disable_collisions link1="Componente6_Espelhar" link2="Healical_Gear_20R_0_00_m_1_0_1" reason="Never"/>
-    <disable_collisions link1="Componente6_Espelhar" link2="Healical_Gear_8R_0_00_m_1_0" reason="Never"/>
-    <disable_collisions link1="Componente6_Espelhar" link2="MOTOR_1" reason="Never"/>
-    <disable_collisions link1="Componente6_Espelhar" link2="MOTOR_1_1" reason="Never"/>
-    <disable_collisions link1="Componente6_Espelhar" link2="M_dulo_2" reason="Never"/>
-    <disable_collisions link1="Componente6_Espelhar" link2="garra_final_showder_servo_horn_2" reason="Never"/>
-    <disable_collisions link1="Componente6_Espelhar" link2="motor_pequeno" reason="Never"/>
-    <disable_collisions link1="Healical_Gear_20R_0_00_m_1_0" link2="Healical_Gear_20R_0_00_m_1_0_1" reason="Default"/>
-    <disable_collisions link1="Healical_Gear_20R_0_00_m_1_0" link2="Healical_Gear_8R_0_00_m_1_0" reason="Default"/>
-    <disable_collisions link1="Healical_Gear_20R_0_00_m_1_0" link2="MOTOR_1" reason="Never"/>
-    <disable_collisions link1="Healical_Gear_20R_0_00_m_1_0" link2="MOTOR_1_1" reason="Never"/>
-    <disable_collisions link1="Healical_Gear_20R_0_00_m_1_0" link2="M_dulo_2" reason="Never"/>
-    <disable_collisions link1="Healical_Gear_20R_0_00_m_1_0" link2="garra_final_showder_servo_horn_2" reason="Never"/>
-    <disable_collisions link1="Healical_Gear_20R_0_00_m_1_0" link2="motor_pequeno" reason="Never"/>
-    <disable_collisions link1="Healical_Gear_20R_0_00_m_1_0_1" link2="Healical_Gear_8R_0_00_m_1_0" reason="Default"/>
-    <disable_collisions link1="Healical_Gear_20R_0_00_m_1_0_1" link2="MOTOR_1" reason="Never"/>
-    <disable_collisions link1="Healical_Gear_20R_0_00_m_1_0_1" link2="M_dulo_2" reason="Never"/>
-    <disable_collisions link1="Healical_Gear_20R_0_00_m_1_0_1" link2="garra_final_showder_servo_horn" reason="Never"/>
-    <disable_collisions link1="Healical_Gear_20R_0_00_m_1_0_1" link2="garra_final_showder_servo_horn_2" reason="Never"/>
-    <disable_collisions link1="Healical_Gear_20R_0_00_m_1_0_1" link2="motor_pequeno" reason="Never"/>
-    <disable_collisions link1="Healical_Gear_8R_0_00_m_1_0" link2="MOTOR_1" reason="Never"/>
-    <disable_collisions link1="Healical_Gear_8R_0_00_m_1_0" link2="MOTOR_1_1" reason="Never"/>
-    <disable_collisions link1="Healical_Gear_8R_0_00_m_1_0" link2="M_dulo_2" reason="Never"/>
-    <disable_collisions link1="Healical_Gear_8R_0_00_m_1_0" link2="garra_final_showder_servo_horn" reason="Never"/>
-    <disable_collisions link1="Healical_Gear_8R_0_00_m_1_0" link2="garra_final_showder_servo_horn_2" reason="Never"/>
-    <disable_collisions link1="Healical_Gear_8R_0_00_m_1_0" link2="motor_pequeno" reason="Never"/>
-    <disable_collisions link1="MOTOR_1" link2="MOTOR_1_1" reason="Never"/>
-    <disable_collisions link1="MOTOR_1" link2="M_dulo_1" reason="Adjacent"/>
-    <disable_collisions link1="MOTOR_1" link2="M_dulo_2" reason="Default"/>
-    <disable_collisions link1="MOTOR_1" link2="base_link" reason="Never"/>
-    <disable_collisions link1="MOTOR_1" link2="garra_final_showder_servo_horn" reason="Never"/>
+
+    <!-- Matriz refeita para a exportacao com J3 paralelo a J1/J2 e colisao pelas malhas visuais.
+         Os dedos estao fixos (J4 ainda nao integrado): cada grupo abaixo e um corpo rigido. So ficam desabilitados
+         pares do mesmo corpo, os adjacentes pela junta e os contatos de encaixe do CAD (secao seguinte). -->
+    <disable_collisions link1="garra_base" link2="shoulder_motor" reason="Rigid"/>
+    <disable_collisions link1="garra_final_showder_servo_horn" link2="M_dulo_1" reason="Rigid"/>
+    <disable_collisions link1="garra_final_showder_servo_horn" link2="MOTOR_1" reason="Rigid"/>
+    <disable_collisions link1="M_dulo_1" link2="MOTOR_1" reason="Rigid"/>
+    <disable_collisions link1="garra_final_showder_servo_horn_2" link2="M_dulo_2" reason="Rigid"/>
+    <disable_collisions link1="garra_final_showder_servo_horn_2" link2="MOTOR_1_1" reason="Rigid"/>
+    <disable_collisions link1="M_dulo_2" link2="MOTOR_1_1" reason="Rigid"/>
+    <disable_collisions link1="garra_final_showder_servo_horn_3" link2="Base" reason="Rigid"/>
+    <disable_collisions link1="garra_final_showder_servo_horn_3" link2="Motor" reason="Rigid"/>
+    <disable_collisions link1="garra_final_showder_servo_horn_3" link2="Engr_1" reason="Rigid"/>
+    <disable_collisions link1="garra_final_showder_servo_horn_3" link2="Engr_2" reason="Rigid"/>
+    <disable_collisions link1="garra_final_showder_servo_horn_3" link2="Junta" reason="Rigid"/>
+    <disable_collisions link1="garra_final_showder_servo_horn_3" link2="Junta_1" reason="Rigid"/>
+    <disable_collisions link1="garra_final_showder_servo_horn_3" link2="Junta_1_1" reason="Rigid"/>
+    <disable_collisions link1="garra_final_showder_servo_horn_3" link2="Junta_2" reason="Rigid"/>
+    <disable_collisions link1="garra_final_showder_servo_horn_3" link2="P_1" reason="Rigid"/>
+    <disable_collisions link1="garra_final_showder_servo_horn_3" link2="P_1_1" reason="Rigid"/>
+    <disable_collisions link1="Base" link2="Motor" reason="Rigid"/>
+    <disable_collisions link1="Base" link2="Engr_1" reason="Rigid"/>
+    <disable_collisions link1="Base" link2="Engr_2" reason="Rigid"/>
+    <disable_collisions link1="Base" link2="Junta" reason="Rigid"/>
+    <disable_collisions link1="Base" link2="Junta_1" reason="Rigid"/>
+    <disable_collisions link1="Base" link2="Junta_1_1" reason="Rigid"/>
+    <disable_collisions link1="Base" link2="Junta_2" reason="Rigid"/>
+    <disable_collisions link1="Base" link2="P_1" reason="Rigid"/>
+    <disable_collisions link1="Base" link2="P_1_1" reason="Rigid"/>
+    <disable_collisions link1="Motor" link2="Engr_1" reason="Rigid"/>
+    <disable_collisions link1="Motor" link2="Engr_2" reason="Rigid"/>
+    <disable_collisions link1="Motor" link2="Junta" reason="Rigid"/>
+    <disable_collisions link1="Motor" link2="Junta_1" reason="Rigid"/>
+    <disable_collisions link1="Motor" link2="Junta_1_1" reason="Rigid"/>
+    <disable_collisions link1="Motor" link2="Junta_2" reason="Rigid"/>
+    <disable_collisions link1="Motor" link2="P_1" reason="Rigid"/>
+    <disable_collisions link1="Motor" link2="P_1_1" reason="Rigid"/>
+    <disable_collisions link1="Engr_1" link2="Engr_2" reason="Rigid"/>
+    <disable_collisions link1="Engr_1" link2="Junta" reason="Rigid"/>
+    <disable_collisions link1="Engr_1" link2="Junta_1" reason="Rigid"/>
+    <disable_collisions link1="Engr_1" link2="Junta_1_1" reason="Rigid"/>
+    <disable_collisions link1="Engr_1" link2="Junta_2" reason="Rigid"/>
+    <disable_collisions link1="Engr_1" link2="P_1" reason="Rigid"/>
+    <disable_collisions link1="Engr_1" link2="P_1_1" reason="Rigid"/>
+    <disable_collisions link1="Engr_2" link2="Junta" reason="Rigid"/>
+    <disable_collisions link1="Engr_2" link2="Junta_1" reason="Rigid"/>
+    <disable_collisions link1="Engr_2" link2="Junta_1_1" reason="Rigid"/>
+    <disable_collisions link1="Engr_2" link2="Junta_2" reason="Rigid"/>
+    <disable_collisions link1="Engr_2" link2="P_1" reason="Rigid"/>
+    <disable_collisions link1="Engr_2" link2="P_1_1" reason="Rigid"/>
+    <disable_collisions link1="Junta" link2="Junta_1" reason="Rigid"/>
+    <disable_collisions link1="Junta" link2="Junta_1_1" reason="Rigid"/>
+    <disable_collisions link1="Junta" link2="Junta_2" reason="Rigid"/>
+    <disable_collisions link1="Junta" link2="P_1" reason="Rigid"/>
+    <disable_collisions link1="Junta" link2="P_1_1" reason="Rigid"/>
+    <disable_collisions link1="Junta_1" link2="Junta_1_1" reason="Rigid"/>
+    <disable_collisions link1="Junta_1" link2="Junta_2" reason="Rigid"/>
+    <disable_collisions link1="Junta_1" link2="P_1" reason="Rigid"/>
+    <disable_collisions link1="Junta_1" link2="P_1_1" reason="Rigid"/>
+    <disable_collisions link1="Junta_1_1" link2="Junta_2" reason="Rigid"/>
+    <disable_collisions link1="Junta_1_1" link2="P_1" reason="Rigid"/>
+    <disable_collisions link1="Junta_1_1" link2="P_1_1" reason="Rigid"/>
+    <disable_collisions link1="Junta_2" link2="P_1" reason="Rigid"/>
+    <disable_collisions link1="Junta_2" link2="P_1_1" reason="Rigid"/>
+    <disable_collisions link1="P_1" link2="P_1_1" reason="Rigid"/>
+    <disable_collisions link1="shoulder_motor" link2="garra_final_showder_servo_horn" reason="Adjacent"/>
     <disable_collisions link1="MOTOR_1" link2="garra_final_showder_servo_horn_2" reason="Adjacent"/>
-    <disable_collisions link1="MOTOR_1" link2="motor_pequeno" reason="Never"/>
-    <disable_collisions link1="MOTOR_1" link2="shoulder_motor" reason="Never"/>
-    <disable_collisions link1="MOTOR_1_1" link2="M_dulo_1" reason="Never"/>
-    <disable_collisions link1="MOTOR_1_1" link2="M_dulo_2" reason="Adjacent"/>
-    <disable_collisions link1="MOTOR_1_1" link2="garra_final_showder_servo_horn" reason="Never"/>
-    <disable_collisions link1="MOTOR_1_1" link2="garra_final_showder_servo_horn_2" reason="Never"/>
-    <disable_collisions link1="MOTOR_1_1" link2="motor_pequeno" reason="Never"/>
-    <disable_collisions link1="MOTOR_1_1" link2="shoulder_motor" reason="Never"/>
-    <disable_collisions link1="M_dulo_1" link2="M_dulo_2" reason="Never"/>
-    <disable_collisions link1="M_dulo_1" link2="base_link" reason="Default"/>
-    <disable_collisions link1="M_dulo_1" link2="garra_final_showder_servo_horn" reason="Adjacent"/>
-    <disable_collisions link1="M_dulo_1" link2="garra_final_showder_servo_horn_2" reason="Never"/>
-    <disable_collisions link1="M_dulo_1" link2="shoulder_motor" reason="Default"/>
-    <disable_collisions link1="M_dulo_2" link2="garra_final_showder_servo_horn" reason="Never"/>
-    <disable_collisions link1="M_dulo_2" link2="garra_final_showder_servo_horn_2" reason="Adjacent"/>
-    <disable_collisions link1="M_dulo_2" link2="motor_pequeno" reason="Never"/>
-    <disable_collisions link1="M_dulo_2" link2="shoulder_motor" reason="Never"/>
-    <disable_collisions link1="base_link" link2="garra_final_showder_servo_horn" reason="Default"/>
-    <disable_collisions link1="base_link" link2="garra_final_showder_servo_horn_2" reason="Never"/>
-    <disable_collisions link1="base_link" link2="shoulder_motor" reason="Adjacent"/>
-    <disable_collisions link1="garra_final_showder_servo_horn" link2="garra_final_showder_servo_horn_2" reason="Never"/>
-    <disable_collisions link1="garra_final_showder_servo_horn" link2="shoulder_motor" reason="Adjacent"/>
-    <disable_collisions link1="garra_final_showder_servo_horn_2" link2="motor_pequeno" reason="Never"/>
-    <disable_collisions link1="garra_final_showder_servo_horn_2" link2="shoulder_motor" reason="Never"/>
+    <disable_collisions link1="MOTOR_1_1" link2="garra_final_showder_servo_horn_3" reason="Adjacent"/>
+    <!-- Encaixes do CAD: em contato nas 343 poses da varredura (corpos vizinhos, montados encostados). -->
+    <disable_collisions link1="M_dulo_1" link2="shoulder_motor" reason="CADContact"/>
+    <disable_collisions link1="Base" link2="MOTOR_1_1" reason="CADContact"/>
+    <!-- Estrutura do robo: so os links fixos da base da garra sao liberados. -->
+    <disable_collisions link1="robo_base" link2="garra_base" reason="Adjacent"/>
+    <disable_collisions link1="robo_base" link2="shoulder_motor" reason="Rigid"/>
 </robot>
+

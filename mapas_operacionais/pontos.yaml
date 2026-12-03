@@ -1,10 +1,18 @@
-# START e FINISH (frame map desta sessao). Gerado por executor_prova.py
+# caixa 2 medida pelo LiDAR em 26/11
 pontos:
-  START:
-    x: 0.192
-    y: 0.004
-    yaw: -0.171
   FINISH:
-    x: 0.192
-    y: 0.004
-    yaw: -0.171
+    x: 0.882
+    y: 5.326
+    yaw: 0.013
+  FINISH_2:
+    x: 0.15
+    y: 4.13
+    yaw: 0.09
+  START:
+    x: 0.882
+    y: 5.326
+    yaw: 0.013
+  START_2:
+    x: 0.15
+    y: 4.13
+    yaw: 0.09

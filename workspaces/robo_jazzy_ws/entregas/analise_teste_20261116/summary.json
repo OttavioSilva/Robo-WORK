@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "/rosout": 1418,
+    "/scan_raw": 6487,
+    "/odom": 53136,
+    "/scan_front": 6486,
+    "/local_costmap/costmap": 1773,
+    "/map": 532,
+    "/global_costmap/costmap": 815,
+    "/bloqueio_virtual": 2139,
+    "/scan_nav": 6479,
+    "/virtual_wall/detections": 9371,
+    "/plan": 257,
+    "/destravar/estado": 43
+  },
+  "processing_s": 40.10829645500007,
+  "logs": 877,
+  "events": 43,
+  "scan_samples": 647,
+  "cost_samples": 517
+}

@@ -1,0 +1,700 @@
+{
+  "samples": 30,
+  "valid": 0,
+  "states": [
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": false,
+      "reason": "rastreio insuficiente: deteccoes suspensas",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 0,
+          "tracked": false
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 0,
+          "tracked": false
+        }
+      ]
+    }
+  ],
+  "detection_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "elapsed_s": 6.088301837000472,
+  "scope": "Stationary live preview only. No arm/base commands. No Nav2."
+}

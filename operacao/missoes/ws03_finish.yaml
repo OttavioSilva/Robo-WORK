@@ -1,0 +1,6 @@
+mesas: [WS03]
+cubos: []
+altura_mesa_cm: 10
+pausa_s: 6
+pegar: false
+voltar: true

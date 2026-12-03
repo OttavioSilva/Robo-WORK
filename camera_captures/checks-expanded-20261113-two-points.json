@@ -1,0 +1,48 @@
+{
+  "image_size": [
+    640,
+    480
+  ],
+  "frame_id": "virtual_wall_front",
+  "source_preview": "/home/marcos/Robo-WORK/src/robo_virtual_wall/calibration/front_diagnostic_registered_20261113_212518.json",
+  "pixels": [
+    [
+      203.0,
+      73.0
+    ],
+    [
+      453.0,
+      122.0
+    ]
+  ],
+  "metres": [
+    [
+      0.9,
+      0.2
+    ],
+    [
+      0.7,
+      -0.25
+    ]
+  ],
+  "observations": [
+    {
+      "source_image": "raw-20261113-212417-370244.png",
+      "projected_m": [
+        0.8946368148,
+        0.1885828717
+      ],
+      "measurement_source": "User confirmed 90/20 cm; recomputed with registered preview, target excluded from registration."
+    },
+    {
+      "source_image": "raw-20261113-212759-345790.png",
+      "projected_m": [
+        0.6997271468776699,
+        -0.25551249104539897
+      ],
+      "measurement_source": "User saved after requested check at 70/-25 cm."
+    }
+  ],
+  "status": "two_independent_positions_only_third_required",
+  "notes": "Two saved images at 21:27 show same clicked point and count as a single spatial check. Not a validated base_link calibration."
+}

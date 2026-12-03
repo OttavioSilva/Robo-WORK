@@ -4,8 +4,8 @@
     <contributor>
       <authoring_tool>Fusion URDF/XACRO Exporter</authoring_tool>
     </contributor>
-    <created>2026-10-30T15:35:28Z</created>
-    <modified>2026-10-30T15:35:28Z</modified>
+    <created>2026-11-09T23:41:36Z</created>
+    <modified>2026-11-09T23:41:36Z</modified>
     <unit name="meter" meter="1.0"/>
     <up_axis>Z_UP</up_axis>
   </asset>

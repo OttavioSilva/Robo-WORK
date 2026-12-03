@@ -1,0 +1,11 @@
+===== RESULTADO pwm=30 modo=lateral =====
+lateral +0.02 m/s    real 0.008 m/s               andou 0.01 m em 1.6 s (com o embalo) 
+lateral -0.02 m/s    real 0.014 m/s               andou 0.02 m em 1.6 s (com o embalo) 
+lateral +0.03 m/s    real 0.027 m/s               andou 0.02 m em 1.6 s (com o embalo) 
+lateral -0.03 m/s    real 0.024 m/s               andou 0.03 m em 1.6 s (com o embalo) 
+lateral +0.05 m/s    real 0.013 m/s               andou 0.02 m em 1.6 s (com o embalo) 
+lateral -0.05 m/s    real 0.033 m/s               andou 0.04 m em 1.6 s (com o embalo) 
+lateral +0.08 m/s    real 0.048 m/s               andou 0.05 m em 1.6 s (com o embalo) 
+lateral -0.08 m/s    real 0.045 m/s               andou 0.06 m em 1.6 s (com o embalo) 
+lateral +0.12 m/s    real 0.069 m/s               andou 0.08 m em 1.6 s (com o embalo) 
+lateral -0.12 m/s    real 0.028 m/s               andou 0.04 m em 1.6 s (com o embalo) INVALIDO

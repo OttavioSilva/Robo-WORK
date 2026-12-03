@@ -22,7 +22,7 @@ controller_server:
       plugin: nav2_controller::SimpleGoalChecker
       stateful: true
       xy_goal_tolerance: 0.06
-      yaw_goal_tolerance: 0.17
+      yaw_goal_tolerance: 3.14
     FollowPath:
       plugin: dwb_core::DWBLocalPlanner
       debug_trajectory_details: true
@@ -62,7 +62,7 @@ controller_server:
       - Twirling
       Twirling.class: dwb_critics::TwirlingCritic
       Twirling.scale: 5.0
-      ObstacleFootprint.scale: 0.1
+      ObstacleFootprint.scale: 0.6
       PathAlign.scale: 24.0
       PathAlign.forward_point_distance: 0.1
       GoalAlign.scale: 18.0
@@ -100,7 +100,7 @@ local_costmap:
           clearing: true
           marking: true
           obstacle_min_range: 0.08
-          obstacle_max_range: 5.0
+          obstacle_max_range: 1.7
           raytrace_min_range: 0.08
           raytrace_max_range: 5.5
           max_obstacle_height: 2.0
@@ -118,21 +118,8 @@ local_costmap:
         plugin: nav2_costmap_2d::InflationLayer
         enabled: true
         inflation_radius: 0.55
-        cost_scaling_factor: 5.0
+        cost_scaling_factor: 3.0
       always_send_full_costmap: true
-      tape_keepout_filter:
-        plugin: nav2_costmap_2d::KeepoutFilter
-        enabled: true
-        filter_info_topic: /virtual_wall/filter_info
-        transform_tolerance: 0.3
-      tape_inflation:
-        plugin: nav2_costmap_2d::InflationLayer
-        enabled: true
-        inflation_radius: 0.55
-        cost_scaling_factor: 5.0
-      filters:
-      - tape_keepout_filter
-      - tape_inflation
 global_costmap:
   global_costmap:
     ros__parameters:
@@ -148,12 +135,20 @@ global_costmap:
       footprint_padding: 0.01
       plugins:
       - static_layer
+      - bloqueio_layer
       - obstacle_layer
       - inflation_layer
       static_layer:
         plugin: nav2_costmap_2d::StaticLayer
         map_subscribe_transient_local: true
         subscribe_to_updates: true
+        map_topic: /map_nav
+      bloqueio_layer:
+        plugin: nav2_costmap_2d::StaticLayer
+        map_topic: /bloqueios_mapa
+        map_subscribe_transient_local: true
+        subscribe_to_updates: false
+        use_maximum: true
       obstacle_layer:
         plugin: nav2_costmap_2d::ObstacleLayer
         enabled: true
@@ -164,9 +159,9 @@ global_costmap:
           clearing: true
           marking: true
           obstacle_min_range: 0.08
-          obstacle_max_range: 3.5
+          obstacle_max_range: 1.7
           raytrace_min_range: 0.08
-          raytrace_max_range: 4.0
+          raytrace_max_range: 6.0
           max_obstacle_height: 2.0
           inf_is_valid: true
         bloqueio:
@@ -181,22 +176,9 @@ global_costmap:
       inflation_layer:
         plugin: nav2_costmap_2d::InflationLayer
         enabled: true
-        inflation_radius: 0.55
+        inflation_radius: 0.7
         cost_scaling_factor: 5.0
       always_send_full_costmap: true
-      tape_keepout_filter:
-        plugin: nav2_costmap_2d::KeepoutFilter
-        enabled: true
-        filter_info_topic: /virtual_wall/filter_info
-        transform_tolerance: 0.3
-      tape_inflation:
-        plugin: nav2_costmap_2d::InflationLayer
-        enabled: true
-        inflation_radius: 0.55
-        cost_scaling_factor: 5.0
-      filters:
-      - tape_keepout_filter
-      - tape_inflation
 planner_server:
   ros__parameters:
     use_sim_time: false

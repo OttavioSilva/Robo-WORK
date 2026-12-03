@@ -1,0 +1,28 @@
+PRIMEIRO GATE DO ROBO MECANUM NO GAZEBO HARMONIC
+================================================
+
+Pacote novo: robo_gazebo 0.1.0
+
+O pacote nao altera robo_simulation nem robo_navigation. Ele nao usa Arduino,
+nao inicia base_bridge e nao publica no topico fisico /cmd_vel.
+
+1. Encerre todos os launches com Ctrl+C e mantenha o Arduino desconectado.
+
+2. Extraia o arquivo:
+
+   tar -xzf /home/marcos/Downloads/robo_gazebo_mecanum_gate_2026-08-31.tar.gz \
+     -C /home/marcos/ros2_ws
+
+3. Compile somente o pacote novo:
+
+   source /opt/ros/jazzy/setup.bash
+   cd /home/marcos/ros2_ws
+   colcon build --symlink-install \
+     --packages-select robo_gazebo \
+     --executor sequential
+
+4. Pare depois do Summary. O launch e os testes serao executados em gates.
+
+O pacote usa apenas componentes Gazebo que ja foram encontrados no notebook:
+Gazebo Harmonic, ros_gz_sim e ros_gz_bridge. Nao instala gz_ros2_control e nao
+baixa modelos externos.

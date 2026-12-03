@@ -1,0 +1,9 @@
+# Teste 28/11: WS07 (conteineres) e WS08 (cubos 14 e 2), reconhecer e voltar ao FINISH (sem braco)
+task_id: TESTE_CORES_WS07_WS08
+name: Reconhecer conteineres na WS07 e cubos na WS08
+duration_min: 10
+active_service_areas: [WS_7, WS_8]
+reconhecer: [WS_7, WS_8]
+objects: []
+start_state: {}
+finish_state: {}

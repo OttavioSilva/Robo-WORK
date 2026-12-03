@@ -1,0 +1,69 @@
+HOTFIX DE DESVIO LATERAL E PERSISTENCIA DE OBSTACULOS - 2026-08-28
+==================================================================
+
+Diagnostico confirmado
+----------------------
+
+- a terceira meta parou com 1,474 m de rota global restante;
+- durante os ultimos dez segundos, 199 de 199 trajetorias eram validas;
+- o DWB escolheu repetidamente vx=0, vy=0 e wz=0;
+- GoalDist e GoalAlign dominavam a pontuacao;
+- nao houve rejeicao pelo ObstacleFootprint nem bloqueio do Collision Monitor;
+- o horizonte anterior de 1,2 s alcancava somente 7,2 cm a 0,06 m/s na
+  lateral e nao mostrava o beneficio do primeiro afastamento.
+
+Correcoes
+---------
+
+robo_navigation 0.4.6:
+
+- horizonte DWB de 1,2 s para 2,5 s;
+- amostras vx/vy/wz de 5/5/7 para 7/7/9;
+- prioridade maior para PathDist e PathAlign;
+- prioridade menor para GoalDist e GoalAlign durante o percurso;
+- lookahead de alinhamento aumentado para 0,30 m;
+- persistencia de 0,5 s das marcacoes do LiDAR;
+- ObstacleFootprint, footprint, inflacao e velocidades maximas preservados;
+- Rotation Shim e orientacao final preservados.
+
+robo_lidar 0.2.2:
+
+- raios originais permanecem inalterados;
+- sub-raio sintetico somente limpa quando os dois raios vizinhos sao +inf;
+- retorno finito ou NaN gera sub-raio NaN e nao pode apagar obstaculo;
+- testes cobrem retornos finitos, setores livres, setores mistos e fator 1.
+
+robo_simulation permanece 0.1.2 e esta incluido para manter o launch de
+diagnostico reproduzivel.
+
+Instalacao
+----------
+
+Com todos os terminais ROS fechados:
+
+  tar -xzf /home/marcos/Downloads/robo_simulacao_desvio_lateral_2026-08-28.tar.gz \
+    -C /home/marcos/ros2_ws
+
+  source /opt/ros/jazzy/setup.bash
+  cd /home/marcos/ros2_ws
+  colcon build --symlink-install \
+    --packages-select robo_lidar robo_navigation robo_simulation \
+    --executor sequential
+
+Teste
+-----
+
+Manter o Arduino desconectado e iniciar:
+
+  source /opt/ros/jazzy/setup.bash
+  source /home/marcos/ros2_ws/install/setup.bash
+  export ROS_DOMAIN_ID=42
+
+  ros2 launch robo_simulation simulation.launch.py \
+    profile:=odom \
+    rviz:=true \
+    diagnostics:=true \
+    navigation_debug:=true
+
+Enviar uma unica meta com o mesmo obstaculo presente. O resultado esperado e
+um deslocamento lateral antes de continuar, sem desaparecimento do obstaculo.

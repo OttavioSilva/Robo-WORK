@@ -1,0 +1,6 @@
+# RELOC_MESAS (26/11): rota de hoje no robo real, saindo da caixa 2 (START de baixo)
+cenarios:
+  - nome: r01_direita
+    descricao: "caixa 2 -> WS05 -> WS04 -> WS03 -> FINISH (Delta com cortes de chao, AMCL 3,7 m)"
+    start: baixo
+    rota: [WS05, WS04, WS03, FINISH]

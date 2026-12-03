@@ -1,0 +1,63 @@
+{
+  "capture": "/home/marcos/robo_jazzy_ws/entregas/diagnostico_curva_20261117/captura_085330",
+  "pose": {
+    "x": 0.05276769527801904,
+    "y": 0.2926524375097151,
+    "yaw": 0.021852061951269257
+  },
+  "note": "Contagens candidatas na captura parada; nao sao evidencia dos pontos da falha de ontem.",
+  "scan_front": {
+    "left": {
+      "count": 0,
+      "xy_base_m": []
+    },
+    "right": {
+      "count": 0,
+      "xy_base_m": []
+    },
+    "diag_esq": {
+      "count": 0,
+      "xy_base_m": []
+    },
+    "diag_dir": {
+      "count": 0,
+      "xy_base_m": []
+    },
+    "stopped": {
+      "count": 0,
+      "xy_base_m": []
+    }
+  },
+  "scan_nav": {
+    "left": {
+      "count": 0,
+      "xy_base_m": []
+    },
+    "right": {
+      "count": 0,
+      "xy_base_m": []
+    },
+    "diag_esq": {
+      "count": 0,
+      "xy_base_m": []
+    },
+    "diag_dir": {
+      "count": 0,
+      "xy_base_m": []
+    },
+    "stopped": {
+      "count": 0,
+      "xy_base_m": []
+    }
+  },
+  "nav_sem_frontal_a_3cm": {
+    "count": 0,
+    "note": "Scans separados por ~12 ms; diferenca pode ser memoria/reestruturacao, nao prova retorno falso."
+  },
+  "costmap_global": {
+    "lethal_total": 4053,
+    "sobre_mapa_ocupado": 3924,
+    "sobre_mapa_livre": 120,
+    "sobre_desconhecido_ou_intermediario": 9
+  }
+}

@@ -112,7 +112,8 @@ def _metodos(*nomes):
     arv = ast.parse(SRC.read_text())
     fns = [n for n in ast.walk(arv) if isinstance(n, ast.FunctionDef) and n.name in nomes]
     assert {f.name for f in fns} == set(nomes)
-    ns = {'time': time, 'math': math, 'rota_no_mapa': ap.rota_no_mapa, '_comp_rota': ap._comp_rota}
+    ns = {'time': time, 'math': math, 'rota_no_mapa': ap.rota_no_mapa, '_comp_rota': ap._comp_rota,
+          'com_barreiras': ap.com_barreiras}   # MEMORIA_BARREIRA (25/11)
     exec(compile(ast.Module(body=fns, type_ignores=[]), str(SRC), 'exec'), ns)
     return [ns[n] for n in nomes]
 

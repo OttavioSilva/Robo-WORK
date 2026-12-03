@@ -1,0 +1,176 @@
+TESTE BRUTO NO CHÃO — PWM 180 E DESLOCAMENTO DE 0,50 M PELO LIDAR
+================================================================
+
+CONTEÚDO
+--------
+
+firmware/mega_ros2_base_pwm180_lidar/mega_ros2_base_pwm180_lidar.ino
+  Firmware para Arduino Mega. Mantém a pinagem validada na bancada.
+  Os encoders continuam sendo transmitidos como diagnóstico, porém NÃO
+  participam do controle dos motores. Cada roda ativa recebe no mínimo
+  180 PWM e parte por uma rampa suave.
+
+src/robo_motion_test/
+  Pacote ROS 2 que realiza um avanço de pelo menos 0,50 m. O deslocamento
+  principal é a redução da distância até uma parede, medida diretamente
+  no setor central do LiDAR. O SLAM é apenas uma conferência opcional;
+  encoders e transformação global não são necessários para iniciar.
+  Após o primeiro ensaio, foi adicionada uma antecipação de 0,10 m para
+  compensar a latência do scan e o deslocamento residual na parada.
+
+POR QUE O ROBÔ ESTAVA TÃO LENTO
+-------------------------------
+
+Com o comando linear de 0,04 m/s e roda de raio 0,055 m, a meta de cada
+roda é aproximadamente 0,73 rad/s. A curva antiga gerava cerca de 22 PWM
+e o PI antigo estabilizava normalmente entre 24 e 27 PWM. O PI foi
+removido completamente do acionamento.
+
+No firmware de teste bruto, para o mesmo comando, a faixa prevista é:
+
+  FL: aproximadamente 186 PWM
+  FR: aproximadamente 186 PWM
+  RL: aproximadamente 186 PWM
+  RR: aproximadamente 186 PWM
+
+Não existe pulso brusco de partida. A rampa sobe de zero até 180 em cerca
+de 0,9 segundo. O limite absoluto de movimento permanece em 215.
+
+INSTALAÇÃO
+----------
+
+1. Feche todos os processos ROS que usam /dev/ttyUSB0 e feche o Monitor
+   Serial da IDE Arduino.
+
+2. Abra o sketch abaixo na IDE Arduino. O nome do arquivo e da pasta são
+   iguais para impedir que a IDE crie ou compile uma cópia diferente:
+
+     firmware/mega_ros2_base_pwm180_lidar/mega_ros2_base_pwm180_lidar.ino
+
+   Selecione:
+
+     Placa: Arduino Mega or Mega 2560
+     Porta: /dev/ttyUSB0
+
+   Compile e envie. O robô deve permanecer suspenso ou com parada de
+   emergência acessível durante essa etapa.
+
+   Depois de reiniciar o base_bridge, confirme a assinatura da versão:
+
+     ros2 topic echo /base_status --once
+
+   Em repouso e com o LiDAR ativo, o resultado esperado é 259. O valor 3
+   identifica que a versão antiga ainda está gravada.
+
+3. Extraia este pacote no workspace, caso ainda não tenha feito isso, e
+   compile o teste:
+
+     source /opt/ros/jazzy/setup.bash
+     cd /home/marcos/ros2_ws
+     colcon build --symlink-install \
+       --packages-select robo_motion_test \
+       --executor sequential
+
+4. Em cada terminal novo:
+
+     source /opt/ros/jazzy/setup.bash
+     source /home/marcos/ros2_ws/install/setup.bash
+     export ROS_DOMAIN_ID=42
+
+TESTE CURTO OBRIGATÓRIO
+-----------------------
+
+Antes dos 0,50 m, abra a base e o LiDAR com os mesmos launches já validados.
+A odometria sem encoders e o SLAM podem permanecer abertos como conferência,
+mas não controlam a parada. Deixe pelo menos 1,0 m livre à frente.
+
+Confirme que nenhum outro controlador publica comando:
+
+  ros2 topic info /cmd_vel -v
+
+O resultado deve mostrar Publisher count: 0 antes do comando curto.
+
+Em um terminal, observe o PWM:
+
+  timeout 5 ros2 topic echo /motor_pwm
+
+Em outro, envie 0,04 m/s durante aproximadamente 1,5 s:
+
+  ros2 topic pub --rate 10 --times 15 \
+    --wait-matching-subscriptions 2 \
+    /cmd_vel geometry_msgs/msg/Twist \
+    "{linear: {x: 0.04}}"
+
+Envie também uma parada explícita:
+
+  ros2 topic pub --once \
+    /cmd_vel geometry_msgs/msg/Twist \
+    "{linear: {x: 0.0, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 0.0}}"
+
+Esperado: movimento para a frente, parada rápida e PWM estabilizado perto
+de 186. Se qualquer roda girar no sentido errado, o robô desviar muito
+ou não parar, não execute o teste longo.
+
+TESTE AUTOMÁTICO DE 0,50 M
+--------------------------
+
+1. Posicione o robô perpendicular a uma parede plana, preferencialmente a
+   1,00–1,10 m. O programa recusa iniciar se a parede central estiver a
+   menos de 0,88 m. Mantenha toda a faixa de deslocamento livre.
+
+2. Confirme obrigatoriamente o LiDAR:
+
+     timeout 4 ros2 topic hz /scan_front
+
+   O scan deve estar chegando. Se o SLAM estiver aberto, também é possível
+   conferir `ros2 lifecycle get /slam_toolbox`, mas ele não é obrigatório.
+
+3. Abra o teste em outro terminal:
+
+     ros2 launch robo_motion_test lidar_distance_test.launch.py
+
+4. Confirme que esse é o único publicador de /cmd_vel e então inicie:
+
+     ros2 topic info /cmd_vel -v
+
+     ros2 service call \
+       /lidar_distance_test/start \
+       std_srvs/srv/Trigger \
+       "{}"
+
+5. Consulte o andamento ou resultado:
+
+     ros2 service call \
+       /lidar_distance_test/status \
+       std_srvs/srv/Trigger \
+       "{}"
+
+PARADA MANUAL
+-------------
+
+Em qualquer momento:
+
+  ros2 service call \
+    /lidar_distance_test/stop \
+    std_srvs/srv/Trigger \
+    "{}"
+
+Também é possível pressionar Ctrl+C no terminal do teste. O watchdog do
+Arduino corta os motores se ficar 300 ms sem comando.
+
+PROTEÇÕES DO TESTE LONGO
+------------------------
+
+- alvo mínimo fixado em 0,50 m;
+- comando zero antecipado aos 0,40 m;
+- medição final realizada após 1,50 s de repouso;
+- velocidade comandada inicial: 0,04 m/s;
+- scan atrasado por mais de 0,50 s: parada;
+- obstáculo a 0,35 m no setor frontal: parada;
+- com SLAM disponível, desvio lateral maior que 0,20 m: parada;
+- com SLAM disponível, desvio angular maior que 0,35 rad: parada;
+- duração maior que 45 s: parada;
+- publicação de zero por 1 s depois da conclusão ou falha.
+
+O campo deslocamento_lidar do status é a medição que encerra o teste.
+O campo deslocamento_global é apenas a conferência opcional do SLAM.

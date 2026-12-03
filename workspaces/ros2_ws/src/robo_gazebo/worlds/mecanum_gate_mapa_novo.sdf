@@ -1,0 +1,216 @@
+<?xml version="1.0" ?>
+<sdf version="1.10">
+  <world name="mecanum_gate">
+
+    <gravity>0 0 -9.81</gravity>
+
+    <scene>
+      <ambient>0.65 0.65 0.65 1</ambient>
+      <background>0.9 0.9 0.9 1</background>
+      <shadows>true</shadows>
+    </scene>
+
+    <light name="sun" type="directional">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <attenuation>
+        <range>1000</range>
+        <constant>0.9</constant>
+        <linear>0.01</linear>
+        <quadratic>0.001</quadratic>
+      </attenuation>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+
+    <!-- Piso -->
+    <model name="ground">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <box><size>8.0 10.0 0.10</size></box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box><size>8.0 10.0 0.10</size></box>
+          </geometry>
+          <material>
+            <ambient>0.72 0.72 0.72 1</ambient>
+            <diffuse>0.72 0.72 0.72 1</diffuse>
+          </material>
+        </visual>
+        <pose>0 1.2 -0.05 0 0 0</pose>
+      </link>
+    </model>
+
+    <!--
+      GEOMETRIA PRINCIPAL
+
+      Corredor livre superior: 2.38 m
+      Abertura entre os dois batentes: 1.92 m
+      Obstaculo lateral direito: 1.40 m de comprimento
+      Altura das paredes: 1.00 m
+      Espessura das paredes: 0.10 m
+
+      O desenho enviado nao informa as dimensoes da area inferior.
+      Ela foi reproduzida proporcionalmente com largura ~= 3.80 m
+      e profundidade ~= 1.60 m.
+    -->
+
+    <!-- Parede esquerda do corredor -->
+    <model name="wall_corridor_left">
+      <static>true</static>
+      <pose>-1.24 3.00 0.50 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry><box><size>0.10 6.00 1.00</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.10 6.00 1.00</size></box></geometry>
+          <material><ambient>0.18 0.18 0.18 1</ambient><diffuse>0.18 0.18 0.18 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Parede direita do corredor -->
+    <model name="wall_corridor_right">
+      <static>true</static>
+      <pose>1.24 3.00 0.50 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry><box><size>0.10 6.00 1.00</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.10 6.00 1.00</size></box></geometry>
+          <material><ambient>0.18 0.18 0.18 1</ambient><diffuse>0.18 0.18 0.18 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Batente esquerdo: reduz a passagem de 2.38 m para 1.92 m -->
+    <model name="gate_post_left">
+      <static>true</static>
+      <pose>-1.075 4.35 0.50 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry><box><size>0.23 0.65 1.00</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.23 0.65 1.00</size></box></geometry>
+          <material><ambient>0.35 0.35 0.35 1</ambient><diffuse>0.35 0.35 0.35 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Batente direito -->
+    <model name="gate_post_right">
+      <static>true</static>
+      <pose>1.075 4.35 0.50 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry><box><size>0.23 0.65 1.00</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.23 0.65 1.00</size></box></geometry>
+          <material><ambient>0.35 0.35 0.35 1</ambient><diffuse>0.35 0.35 0.35 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Obstaculo grande lateral direito, 1.40 m no sentido longitudinal -->
+    <model name="right_obstacle_140cm">
+      <static>true</static>
+      <pose>0.79 2.25 0.50 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry><box><size>0.80 1.40 1.00</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.80 1.40 1.00</size></box></geometry>
+          <material><ambient>0.30 0.30 0.30 1</ambient><diffuse>0.30 0.30 0.30 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- AREA INFERIOR MAIS LARGA (formato do croqui) -->
+
+    <!-- Ombro esquerdo: liga corredor a area inferior -->
+    <model name="lower_shoulder_left">
+      <static>true</static>
+      <pose>-1.595 0.00 0.50 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry><box><size>0.71 0.10 1.00</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.71 0.10 1.00</size></box></geometry>
+          <material><ambient>0.18 0.18 0.18 1</ambient><diffuse>0.18 0.18 0.18 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Ombro direito -->
+    <model name="lower_shoulder_right">
+      <static>true</static>
+      <pose>1.595 0.00 0.50 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry><box><size>0.71 0.10 1.00</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.71 0.10 1.00</size></box></geometry>
+          <material><ambient>0.18 0.18 0.18 1</ambient><diffuse>0.18 0.18 0.18 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Parede esquerda da area inferior -->
+    <model name="lower_wall_left">
+      <static>true</static>
+      <pose>-1.95 -0.80 0.50 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry><box><size>0.10 1.60 1.00</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.10 1.60 1.00</size></box></geometry>
+          <material><ambient>0.18 0.18 0.18 1</ambient><diffuse>0.18 0.18 0.18 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Parede direita da area inferior -->
+    <model name="lower_wall_right">
+      <static>true</static>
+      <pose>1.95 -0.80 0.50 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry><box><size>0.10 1.60 1.00</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.10 1.60 1.00</size></box></geometry>
+          <material><ambient>0.18 0.18 0.18 1</ambient><diffuse>0.18 0.18 0.18 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Parede inferior -->
+    <model name="lower_wall_bottom">
+      <static>true</static>
+      <pose>0 -1.60 0.50 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry><box><size>3.90 0.10 1.00</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>3.90 0.10 1.00</size></box></geometry>
+          <material><ambient>0.18 0.18 0.18 1</ambient><diffuse>0.18 0.18 0.18 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+  </world>
+</sdf>

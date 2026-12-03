@@ -1,0 +1,9 @@
+# Teste 28/11: ir a WS07, reconhecer todos os cubos e as cores, voltar ao FINISH (sem braco)
+task_id: TESTE_CORES_WS07
+name: Reconhecer cubos e cores na WS07
+duration_min: 10
+active_service_areas: [WS_7]
+reconhecer: [WS_7]
+objects: []
+start_state: {}
+finish_state: {}

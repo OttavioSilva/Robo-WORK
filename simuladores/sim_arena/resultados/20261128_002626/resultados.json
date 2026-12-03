@@ -1,0 +1,90 @@
+[
+ {
+  "cenario": "fr_c1_ws07",
+  "descricao": "caixa 1, vindo da WS07",
+  "rota": [
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [],
+  "falha": "Nav2 nao ficou ativo (veja fr_c1_ws07_nav.log)"
+ },
+ {
+  "cenario": "fr_c1_norte",
+  "descricao": "caixa 1, vindo do norte aberto",
+  "rota": [
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ponto sem mesa, entrada transladando)",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 74.9,
+    "percurso_m": 6.88,
+    "folga_min_cena_cm": 11.4,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 14.2,
+    "erro_final_graus": 178.9,
+    "erro_amcl_max_cm": 33.1,
+    "onde_folga": {
+     "x": 3.77,
+     "y": 5.47,
+     "yaw": -172,
+     "frac": 0.72
+    }
+   }
+  ],
+  "tempo_total_s": 74.9,
+  "destravar": 0,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ },
+ {
+  "cenario": "fr_c2_ws01",
+  "descricao": "caixa 2, vindo da WS01",
+  "rota": [
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ROTA_RETAS)",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 61.5,
+    "percurso_m": 2.84,
+    "folga_min_cena_cm": 1.8,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 12.7,
+    "erro_final_graus": 174.3,
+    "erro_amcl_max_cm": 39.6,
+    "onde_folga": {
+     "x": 0.8,
+     "y": 3.89,
+     "yaw": 170,
+     "frac": 0.7
+    }
+   }
+  ],
+  "tempo_total_s": 61.5,
+  "destravar": 0,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": true
+ }
+]

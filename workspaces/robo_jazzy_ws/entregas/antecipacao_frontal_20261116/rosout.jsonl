@@ -1,0 +1,405 @@
+{"t": 1794835590.843696, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794835590.9400258, "node": "alinhador_passagem", "text": "Novo goal: x=1.94 y=2.45 yaw=0 graus"}
+{"t": 1794835591.7054164, "node": "alinhador_passagem", "text": "Passagem 1: entrada (0.96, 0.03), eixo -3 graus, largura no mapa 0.73 m, preparo a 0.60 m da entrada"}
+{"t": 1794835591.7147472, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): x=0.36 y=0.06 yaw=-3 graus"}
+{"t": 1794835591.8078253, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem) (posicao): x=0.36 y=0.06 yaw=-15 graus"}
+{"t": 1794835591.80939, "node": "bt_navigator", "text": "Begin navigating from current location (0.00, 0.16) to (0.36, 0.06)"}
+{"t": 1794835591.8326151, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794835591.832625, "node": "controller_server", "text": "No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once."}
+{"t": 1794835591.8326318, "node": "controller_server", "text": "No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once."}
+{"t": 1794835593.9447694, "node": "controller_server", "text": "Reached the goal!"}
+{"t": 1794835593.9708865, "node": "bt_navigator", "text": "Goal succeeded"}
+{"t": 1794835594.3300235, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem) (posicao): SUCESSO"}
+{"t": 1794835594.3325284, "node": "alinhador_passagem", "text": "PREPARO 1 (alinhar fora da passagem): SUCESSO (4 cm e 5 graus do preparo)"}
+{"t": 1794835595.2246053, "node": "alinhador_passagem", "text": "Passagem 1 termina num cruzamento em (1.90, -0.01) com curva para a ESQUERDA: modo de curva: lateral"}
+{"t": 1794835595.233257, "node": "alinhador_passagem", "text": "TRAVESSIA 1: travessia pelo LiDAR ate (1.82, -0.01) + 0.00 m"}
+{"t": 1794835595.5509872, "node": "alinhador_passagem", "text": "TRAVESSIA 1: Paredes vistas (largura 0.87 m): parando na boca para alinhar"}
+{"t": 1794835596.5028121, "node": "alinhador_passagem", "text": "TRAVESSIA 1: Medicao 1: girar +4.8 graus, centro a -8.0 cm, largura 0.87 m"}
+{"t": 1794835598.8608615, "node": "alinhador_passagem", "text": "TRAVESSIA 1: Medicao 2: girar +5.1 graus, centro a +0.1 cm, largura 0.85 m"}
+{"t": 1794835600.4846933, "node": "alinhador_passagem", "text": "TRAVESSIA 1: Medicao 3: girar +0.9 graus, centro a -0.2 cm, largura 0.85 m"}
+{"t": 1794835600.4847019, "node": "alinhador_passagem", "text": "TRAVESSIA 1: Alinhado: atravessando"}
+{"t": 1794835617.4274933, "node": "alinhador_passagem", "text": "TRAVESSIA 1: Parei no cruzamento pelo LiDAR: parede a 8 cm do para-choque (alvo 5 cm; pelo mapa faltavam -6 cm)"}
+{"t": 1794835617.4758434, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794835617.7090414, "node": "alinhador_passagem", "text": "TRAVESSIA 1 (LiDAR): SUCESSO"}
+{"t": 1794835617.7208822, "node": "alinhador_passagem", "text": "CURVA 1: saindo de lado para a ESQUERDA ate (1.85, 0.86) + 0.60 m"}
+{"t": 1794835617.720892, "node": "alinhador_passagem", "text": "CURVA 1: Cruzamento: saindo de lado para a ESQUERDA"}
+{"t": 1794835619.5656376, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794835619.7259216, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794835620.1937723, "node": "alinhador_passagem", "text": "CURVA 1: Medicao: girar +0.0 graus, centro +4.5 cm a frente (1 parede(s)), folga frente 10 / tras - cm"}
+{"t": 1794835621.7893898, "node": "alinhador_passagem", "text": "CURVA 1: RECUO_CURVA: Collision Monitor segurando em \"deslizar\" (folga frente 10 / tras - cm): recuo 5 cm e deslizo de novo (1/2)"}
+{"t": 1794835621.9670405, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794835622.3674703, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794835623.1782758, "node": "alinhador_passagem", "text": "CURVA 1: Medicao: girar +0.0 graus, centro -2.1 cm a frente (1 parede(s)), folga frente 3 / tras - cm"}
+{"t": 1794835623.1794899, "node": "alinhador_passagem", "text": "CURVA 1: Perto da parede: afastando -4.0 cm"}
+{"t": 1794835623.3217034, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794835623.6687806, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794835624.4496315, "node": "alinhador_passagem", "text": "CURVA 1: Medicao: girar +0.0 graus, centro -4.0 cm a frente (1 parede(s)), folga frente 5 / tras - cm"}
+{"t": 1794835624.6176436, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794835625.1291263, "node": "alinhador_passagem", "text": "CURVA 1: PARADA DE SEGURANCA: folga frente 10 / tras 1 cm"}
+{"t": 1794835626.1908822, "node": "alinhador_passagem", "text": "CURVA 1: Medicao: girar +0.0 graus, centro -0.8 cm a frente (1 parede(s)), folga frente 7 / tras - cm"}
+{"t": 1794835628.9068968, "node": "alinhador_passagem", "text": "CURVA 1: PARADA DE SEGURANCA: folga frente 18 / tras 4 cm"}
+{"t": 1794835629.266335, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794835629.7374315, "node": "alinhador_passagem", "text": "CURVA 1: Medicao: girar +0.0 graus, centro +7.1 cm a frente (1 parede(s)), folga frente 19 / tras 3 cm"}
+{"t": 1794835629.7390795, "node": "alinhador_passagem", "text": "CURVA 1: Perto da parede: afastando +4.0 cm"}
+{"t": 1794835629.8672729, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794835630.999846, "node": "alinhador_passagem", "text": "CURVA 1: Medicao: girar +0.0 graus, centro +3.8 cm a frente (1 parede(s)), folga frente 15 / tras 6 cm"}
+{"t": 1794835633.7261164, "node": "alinhador_passagem", "text": "CURVA 1: PARADA DE SEGURANCA: folga frente 17 / tras 4 cm"}
+{"t": 1794835633.8662481, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794835634.4837384, "node": "alinhador_passagem", "text": "CURVA 1: Medicao: girar -1.1 graus, centro +6.9 cm a frente (folgas), folga frente 17 / tras 3 cm"}
+{"t": 1794835634.4893947, "node": "alinhador_passagem", "text": "CURVA 1: Perto da parede: afastando +6.9 cm"}
+{"t": 1794835634.6323307, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794835636.0945132, "node": "alinhador_passagem", "text": "CURVA 1: Medicao: girar -1.7 graus, centro +1.2 cm a frente (folgas), folga frente 11 / tras 9 cm"}
+{"t": 1794835640.724342, "node": "alinhador_passagem", "text": "CURVA 1: PARADA DE SEGURANCA: folga frente 14 / tras 4 cm"}
+{"t": 1794835641.1680562, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794835641.5031385, "node": "alinhador_passagem", "text": "CURVA 1: Medicao: girar +0.0 graus, centro +6.3 cm a frente (folgas), folga frente 16 / tras 4 cm"}
+{"t": 1794835641.517673, "node": "alinhador_passagem", "text": "CURVA 1: Perto da parede: afastando +6.3 cm"}
+{"t": 1794835641.6663485, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794835643.074409, "node": "alinhador_passagem", "text": "CURVA 1: Medicao: girar +0.0 graus, centro +0.5 cm a frente (1 parede(s)), folga frente 10 / tras 5 cm"}
+{"t": 1794835643.4445179, "node": "alinhador_passagem", "text": "CURVA 1: PARADA DE SEGURANCA: folga frente 10 / tras 2 cm"}
+{"t": 1794835644.1795766, "node": "alinhador_passagem", "text": "CURVA 1: Medicao: girar +0.0 graus, centro +0.7 cm a frente (1 parede(s)), folga frente 11 / tras 15 cm"}
+{"t": 1794835644.5063453, "node": "alinhador_passagem", "text": "CURVA 1: PARADA DE SEGURANCA: folga frente 11 / tras 2 cm"}
+{"t": 1794835645.3172772, "node": "alinhador_passagem", "text": "CURVA 1: Medicao: girar +0.0 graus, centro +0.7 cm a frente (1 parede(s)), folga frente 10 / tras 2 cm"}
+{"t": 1794835645.3242617, "node": "alinhador_passagem", "text": "CURVA 1: Perto da parede: afastando +4.0 cm"}
+{"t": 1794835646.7475297, "node": "alinhador_passagem", "text": "CURVA 1: Medicao: girar +0.9 graus, centro -2.9 cm a frente (1 parede(s)), folga frente - / tras 17 cm"}
+{"t": 1794835651.9954448, "node": "alinhador_passagem", "text": "CURVA 1: PARADA DE SEGURANCA: folga frente - / tras 3 cm"}
+{"t": 1794835652.8037384, "node": "alinhador_passagem", "text": "CURVA 1: Medicao: girar +0.0 graus, centro -3.5 cm a frente (1 parede(s)), folga frente - / tras 5 cm"}
+{"t": 1794835655.854903, "node": "alinhador_passagem", "text": "CURVA 1: PARADA DE SEGURANCA: folga frente - / tras 4 cm"}
+{"t": 1794835656.6276631, "node": "alinhador_passagem", "text": "CURVA 1: Medicao: girar +0.0 graus, centro -1.8 cm a frente (1 parede(s)), folga frente - / tras 6 cm"}
+{"t": 1794835659.461707, "node": "alinhador_passagem", "text": "CURVA 1: Saida lateral concluida"}
+{"t": 1794835659.7654254, "node": "alinhador_passagem", "text": "CURVA 1: SUCESSO"}
+{"t": 1794835660.4310899, "node": "alinhador_passagem", "text": "Analise: nenhuma passagem estreita no caminho."}
+{"t": 1794835660.4966607, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): o caminho sai a +55 graus da frente: viro antes do Nav2"}
+{"t": 1794835660.7908905, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): girando 54 graus a quina pegaria: primeiro 20 cm para esq"}
+{"t": 1794835664.4591615, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): andei 20 cm para esq"}
+{"t": 1794835664.7392015, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): girando 54 graus a quina pegaria: primeiro 10 cm para esq"}
+{"t": 1794835666.827472, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): andei 9 cm para esq"}
+{"t": 1794835671.5740352, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): angulo 49 graus (erro 2.3)"}
+{"t": 1794835671.838901, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): SUCESSO"}
+{"t": 1794835671.852391, "node": "alinhador_passagem", "text": "GOAL FINAL: x=1.94 y=2.45 yaw=0 graus"}
+{"t": 1794835671.8543751, "node": "bt_navigator", "text": "Begin navigating from current location (1.73, 1.65) to (1.94, 2.45)"}
+{"t": 1794835671.8855774, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794835673.4886055, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835675.093566, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835675.5873044, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835676.587598, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835677.6868184, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835678.1911342, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835678.6904397, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835679.2865484, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835680.3169513, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 352! "}
+{"t": 1794835681.6048114, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835681.697574, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835681.7974036, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835681.9011316, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835682.906689, "node": "controller_server", "text": "Reached the goal!"}
+{"t": 1794835682.944961, "node": "bt_navigator", "text": "Goal succeeded"}
+{"t": 1794835683.3122976, "node": "alinhador_passagem", "text": "GOAL FINAL: SUCESSO"}
+{"t": 1794835690.4006, "node": "alinhador_passagem", "text": "Novo goal: x=2.20 y=4.63 yaw=0 graus"}
+{"t": 1794835690.410129, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794835691.2485242, "node": "alinhador_passagem", "text": "Analise: nenhuma passagem estreita no caminho."}
+{"t": 1794835691.3275254, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): o caminho sai a +72 graus da frente: viro antes do Nav2"}
+{"t": 1794835695.9520748, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): angulo 79 graus (erro 4.2)"}
+{"t": 1794835696.2276464, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): SUCESSO"}
+{"t": 1794835696.244352, "node": "alinhador_passagem", "text": "GOAL FINAL: x=2.20 y=4.63 yaw=0 graus"}
+{"t": 1794835696.2455976, "node": "bt_navigator", "text": "Begin navigating from current location (2.00, 2.43) to (2.20, 4.63)"}
+{"t": 1794835696.2725399, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794835696.8752532, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835697.8736498, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835698.4754262, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835699.4739063, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835699.9754896, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835701.075794, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835701.5735378, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835702.0736575, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835703.1728318, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835704.27316, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835705.2740471, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835705.8727844, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835707.3739123, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835707.9729207, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835708.4729912, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835708.978123, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835710.5733674, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835711.073157, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835713.6728077, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835714.1732032, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835714.6736345, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835717.5892665, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835717.6961641, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835720.5981345, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835720.687886, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835720.7914815, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835720.893643, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835721.3912086, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835721.5988874, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835721.6934316, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835722.1880796, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835722.2841475, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835725.7914498, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835725.885414, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835725.996548, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835726.0897653, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835726.796581, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835726.8878684, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835727.1917667, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835727.5891206, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835727.6926246, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835730.572808, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835734.992811, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835735.1117268, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835736.1728861, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835739.1905496, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835741.1728594, "node": "controller_server", "text": "Cancellation was successful. Stopping the robot."}
+{"t": 1794835741.172882, "node": "controller_server", "text": "[follow_path] [ActionServer] Client requested to cancel the goal. Cancelling."}
+{"t": 1794835741.1735952, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling."}
+{"t": 1794835741.1745274, "node": "bt_navigator", "text": "Goal canceled"}
+{"t": 1794835741.47419, "node": "alinhador_passagem", "text": "ANTI_CISCADO 1: GOAL FINAL: 4 inversoes em 4 s sem sair do lugar (5 cm, 5 graus): paro, destravo e mando o goal de novo"}
+{"t": 1794835741.5121949, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)"}
+{"t": 1794835742.1296487, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.6 s"}
+{"t": 1794835744.430298, "node": "destravar", "text": "DESTRAVAR: caminho novo (3 pontos)"}
+{"t": 1794835744.9805686, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: dwb_sem_trajetoria (planner ok, frente 147 cm, retornos 0)"}
+{"t": 1794835745.389111, "node": "destravar", "text": "DESTRAVAR: DECISAO: afastar (encostado (4 cm): 10 cm para frente, folga vai a 14 cm) | recusadas: retomar: planner sem caminho | lateral: esq 25 cm: depois o caminho so anda 0 cm; esq 15 cm: depois o caminho so anda 0 cm; esq 10 cm: depois o caminho so anda 0 cm; dir 25 cm: depois o caminho so anda 0 cm | giro: caminho a menos de 45 graus: giro nao ajuda"}
+{"t": 1794835749.1875682, "node": "destravar", "text": "DESTRAVAR: RESULTADO afastar: ok | chegou | ICP: 9 cm na direcao pedida (dx +9, dy -1 cm)"}
+{"t": 1794835749.1991565, "node": "destravar", "text": "DESTRAVAR: OK: afastar (encostado (4 cm): 10 cm para frente, folga vai a 14 cm; ICP: 9 cm na direcao pedida (dx +9, dy -1 cm))"}
+{"t": 1794835749.4634483, "node": "destravar", "text": "DESTRAVAR: afastar (encostado (4 cm): 10 cm para frente, folga vai a 14 cm; ICP: 9 cm na direcao pedida (dx +9, dy -1 cm))"}
+{"t": 1794835749.4797206, "node": "alinhador_passagem", "text": "ANTI_CISCADO 1: destravar terminou"}
+{"t": 1794835749.5363123, "node": "alinhador_passagem", "text": "GOAL FINAL: x=2.20 y=4.63 yaw=0 graus"}
+{"t": 1794835749.5444582, "node": "bt_navigator", "text": "Begin navigating from current location (2.13, 4.77) to (2.20, 4.63)"}
+{"t": 1794835749.5739877, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794835751.1737163, "node": "controller_server", "text": "Cancellation was successful. Stopping the robot."}
+{"t": 1794835751.173781, "node": "controller_server", "text": "[follow_path] [ActionServer] Client requested to cancel the goal. Cancelling."}
+{"t": 1794835751.2365658, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)"}
+{"t": 1794835752.144334, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.9 s"}
+{"t": 1794835754.3490021, "node": "destravar", "text": "DESTRAVAR: caminho novo (8 pontos)"}
+{"t": 1794835754.953706, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: dwb_sem_trajetoria (planner ok, frente 134 cm, retornos 1)"}
+{"t": 1794835755.8865557, "node": "destravar", "text": "DESTRAVAR: DECISAO: falhar (sem alternativa segura) | recusadas: retomar: caminho para tras (-171 graus): o DWB nao da re | lateral: dir 40 cm: depois o caminho so anda 0 cm; dir 30 cm: depois o caminho so anda 0 cm; dir 25 cm: depois o caminho so anda 0 cm; dir 15 cm: depois o caminho so anda 0 cm | orientar: -171 graus pelo lado curto: 1 ponto(s) do LiDAR na area varrida; +189 graus pelo outro lado: 1 ponto(s) do LiDAR na area varrida | giro: 1 ponto(s) do LiDAR na area varrida | re: 30 cm: 1 ponto(s) do LiDAR na area varrida; 10 cm: 1 ponto(s) do LiDAR na area varrida"}
+{"t": 1794835755.890252, "node": "destravar", "text": "DESTRAVAR: FALHA: sem alternativa segura (retomar: caminho para tras (-171 graus): o DWB nao da re | lateral: dir 40 cm: depois o caminho so anda 0 cm; dir 30 cm: depois o caminho so anda 0 cm; dir 25 cm: depois o caminho so anda 0 cm; dir 15 cm: depois o caminho so anda 0 cm | orientar: -171 graus pelo lado curto: 1 ponto(s) do LiDAR na area varrida; +189 graus pelo outro lado: 1 ponto(s) do LiDAR na area varrida | giro: 1 ponto(s) do LiDAR na area varrida | re: 30 cm: 1 ponto(s) do LiDAR na area varrida; 10 cm: 1 ponto(s) do LiDAR na area varrida)"}
+{"t": 1794835756.1593459, "node": "destravar", "text": "DESTRAVAR: sem alternativa segura (retomar: caminho para tras (-171 graus): o DWB nao da re | lateral: dir 40 cm: depois o caminho so anda 0 cm; dir 30 cm: depois o caminho so anda 0 cm; dir 25 cm: depois o caminho so anda 0 cm; dir 15 cm: depois o caminho so anda 0 cm | orientar: -171 graus pelo lado curto: 1 ponto(s) do LiDAR na area varrida; +189 graus pelo outro lado: 1 ponto(s) do LiDAR na area varrida | giro: 1 ponto(s) do LiDAR na area varrida | re: 30 cm: 1 ponto(s) do LiDAR na area varrida; 10 cm: 1 ponto(s) do LiDAR na area varrida)"}
+{"t": 1794835756.1884527, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Aborting handle."}
+{"t": 1794835756.1894171, "node": "bt_navigator", "text": "Goal failed"}
+{"t": 1794835756.5746572, "node": "alinhador_passagem", "text": "GOAL FINAL: FALHOU"}
+{"t": 1794835766.240291, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794835766.2407286, "node": "alinhador_passagem", "text": "Novo goal: x=2.31 y=1.75 yaw=1 graus"}
+{"t": 1794835767.0273747, "node": "alinhador_passagem", "text": "ROTA_MAPA_OBSTACULO (recusar): 15 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (2.27, 3.04)"}
+{"t": 1794835767.674621, "node": "alinhador_passagem", "text": "Planner: sem caminho; mapa: 3.2 m: sigo a rota do mapa"}
+{"t": 1794835767.7349644, "node": "alinhador_passagem", "text": "Analise: nenhuma passagem estreita no caminho."}
+{"t": 1794835770.5915668, "node": "alinhador_passagem", "text": "GOAL FINAL: VIRAR_REPLANEJA: planner continua sem caminho; rota do mapa com o 1o metro livre no costmap atual: viro por ela"}
+{"t": 1794835770.6204436, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): o caminho sai a +169 graus da frente: viro antes do Nav2"}
+{"t": 1794835780.074758, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): angulo -91 graus (erro 2.7)"}
+{"t": 1794835780.3898795, "node": "alinhador_passagem", "text": "GOAL FINAL (virar para o caminho): SUCESSO"}
+{"t": 1794835780.4188411, "node": "alinhador_passagem", "text": "GOAL FINAL: x=2.31 y=1.75 yaw=1 graus"}
+{"t": 1794835780.427701, "node": "bt_navigator", "text": "Begin navigating from current location (2.13, 4.82) to (2.31, 1.75)"}
+{"t": 1794835780.5072682, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Aborting handle."}
+{"t": 1794835780.5074105, "node": "bt_navigator", "text": "Goal failed"}
+{"t": 1794835780.9021199, "node": "alinhador_passagem", "text": "GOAL FINAL: FALHOU"}
+{"t": 1794835781.31322, "node": "destravar", "text": "DESTRAVAR: caminho novo (9 pontos)"}
+{"t": 1794835781.9100885, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: caminho_invalido,dwb_sem_trajetoria (planner ok, frente 102 cm, retornos 2)"}
+{"t": 1794835781.9551418, "node": "destravar", "text": "DESTRAVAR: DECISAO: retomar (caminho novo e corpo passa 50 cm na direcao dele) | recusadas: -"}
+{"t": 1794835781.9584858, "node": "destravar", "text": "DESTRAVAR: OK: contorno normal: caminho novo e corpo passa 50 cm na direcao dele"}
+{"t": 1794835782.2195811, "node": "destravar", "text": "DESTRAVAR: contorno normal: caminho novo e corpo passa 50 cm na direcao dele"}
+{"t": 1794835846.5698264, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794835846.5864348, "node": "alinhador_passagem", "text": "Novo goal: x=2.24 y=2.03 yaw=1 graus"}
+{"t": 1794835847.1676493, "node": "alinhador_passagem", "text": "ROTA_MAPA_OBSTACULO (recusar): 35 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (2.07, 2.79)"}
+{"t": 1794835847.5811303, "node": "alinhador_passagem", "text": "Planner: sem caminho; mapa: 2.8 m: sigo a rota do mapa"}
+{"t": 1794835847.646986, "node": "alinhador_passagem", "text": "Analise: nenhuma passagem estreita no caminho."}
+{"t": 1794835849.9505417, "node": "alinhador_passagem", "text": "GOAL FINAL: VIRAR_REPLANEJA: rota do mapa com objeto do momento a < 35 cm no 1o metro (2.07, 5.09): nao viro por ela"}
+{"t": 1794835849.9710226, "node": "alinhador_passagem", "text": "Novo goal: x=2.58 y=3.44 yaw=1 graus"}
+{"t": 1794835849.9722004, "node": "alinhador_passagem", "text": "GOAL FINAL: x=2.24 y=2.03 yaw=1 graus"}
+{"t": 1794835849.9757056, "node": "bt_navigator", "text": "Begin navigating from current location (2.13, 4.82) to (2.24, 2.03)"}
+{"t": 1794835849.9879625, "node": "alinhador_passagem", "text": "Goal substituido por um novo."}
+{"t": 1794835849.9892778, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794835850.001892, "node": "alinhador_passagem", "text": "ENVIO_GOAL_SEGURO: goal aceito depois de abandonado: cancelo"}
+{"t": 1794835850.0145097, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling."}
+{"t": 1794835850.0147848, "node": "bt_navigator", "text": "Goal canceled"}
+{"t": 1794835850.6453366, "node": "alinhador_passagem", "text": "Analise: nenhuma passagem estreita no caminho."}
+{"t": 1794835850.697683, "node": "alinhador_passagem", "text": "GOAL FINAL: x=2.58 y=3.44 yaw=1 graus"}
+{"t": 1794835850.7027326, "node": "bt_navigator", "text": "Begin navigating from current location (2.13, 4.82) to (2.58, 3.44)"}
+{"t": 1794835850.7257898, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794835851.3269033, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835851.8292472, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835852.3295143, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835852.928599, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835853.430007, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835853.9333975, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835854.5274923, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835855.0271323, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835855.527844, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835855.9666557, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794835856.0278416, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835856.1656783, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794835856.5653417, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794835856.6277924, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835856.6908731, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794835856.7659373, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794835857.1279027, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835857.265531, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794835857.3656175, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794835857.5658598, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794835857.6276402, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835858.127698, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835858.3456087, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 384! "}
+{"t": 1794835858.7261565, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835859.229044, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835859.7310932, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835860.0438015, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835860.2268207, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835860.2281775, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794835860.3289294, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794835860.8275945, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835861.0492053, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835861.1433976, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835861.3262975, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835861.8273764, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835861.9456074, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 344! "}
+{"t": 1794835862.0282826, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794835862.0658138, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794835862.2278886, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794835862.3278947, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794835862.4281995, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835862.6445115, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 344! "}
+{"t": 1794835862.7495477, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 352! "}
+{"t": 1794835862.9266677, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835863.4272268, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835864.0268667, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835864.529439, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835865.026447, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835865.5283062, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835866.1284957, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835866.6295722, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835867.1261575, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835867.7291074, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835868.2261565, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835868.7280374, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835869.2278602, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835869.8266294, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835870.1487472, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 352! "}
+{"t": 1794835870.3279676, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835871.326579, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835871.827131, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835872.4285893, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835872.9262133, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835873.4265232, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835874.5264387, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835875.0276315, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835875.6267464, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835876.1265965, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835876.6276164, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835876.7512681, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835877.0460722, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835877.150059, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835877.2275856, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835877.327378, "node": "controller_server", "text": "Cancellation was successful. Stopping the robot."}
+{"t": 1794835877.3274972, "node": "controller_server", "text": "[follow_path] [ActionServer] Client requested to cancel the goal. Cancelling."}
+{"t": 1794835877.3299987, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling."}
+{"t": 1794835877.3314564, "node": "bt_navigator", "text": "Goal canceled"}
+{"t": 1794835877.6419532, "node": "alinhador_passagem", "text": "ANTI_CISCADO 1: GOAL FINAL: 11 inversoes em 4 s sem sair do lugar (5 cm, 2 graus): paro, destravo e mando o goal de novo"}
+{"t": 1794835877.6714892, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)"}
+{"t": 1794835878.275295, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.6 s"}
+{"t": 1794835879.547916, "node": "destravar", "text": "DESTRAVAR: caminho novo (6 pontos)"}
+{"t": 1794835879.9906235, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: caminho_invalido,dwb_sem_trajetoria,oscilacao,quina_esq (planner ok, frente 38 cm, retornos 0)"}
+{"t": 1794835880.3860805, "node": "destravar", "text": "DESTRAVAR: DECISAO: falhar (sem alternativa segura) | recusadas: retomar: planner sem caminho | lateral: dir 25 cm: depois o caminho so anda 0 cm; dir 15 cm: depois o caminho so anda 0 cm; dir 10 cm: depois o caminho so anda 0 cm; esq 25 cm: 4 ponto(s) do LiDAR na area varrida | giro: caminho a menos de 45 graus: giro nao ajuda | afastar: frente 10 cm: folga so iria a 2 cm; frente 6 cm: folga so iria a 2 cm; esq 10 cm: 2 ponto(s) do LiDAR na area varrida; esq 6 cm: 2 ponto(s) do LiDAR na area varrida | re: 30 cm: 2 ponto(s) do LiDAR na area varrida; 10 cm: 2 ponto(s) do LiDAR na area varrida"}
+{"t": 1794835880.402306, "node": "destravar", "text": "DESTRAVAR: FALHA: sem alternativa segura (retomar: planner sem caminho | lateral: dir 25 cm: depois o caminho so anda 0 cm; dir 15 cm: depois o caminho so anda 0 cm; dir 10 cm: depois o caminho so anda 0 cm; esq 25 cm: 4 ponto(s) do LiDAR na area varrida | giro: caminho a menos de 45 graus: giro nao ajuda | afastar: frente 10 cm: folga so iria a 2 cm; frente 6 cm: folga so iria a 2 cm; esq 10 cm: 2 ponto(s) do LiDAR na area varrida; esq 6 cm: 2 ponto(s) do LiDAR na area varrida | re: 30 cm: 2 ponto(s) do LiDAR na area varrida; 10 cm: 2 ponto(s) do LiDAR na area varrida)"}
+{"t": 1794835880.6709888, "node": "destravar", "text": "DESTRAVAR: sem alternativa segura (retomar: planner sem caminho | lateral: dir 25 cm: depois o caminho so anda 0 cm; dir 15 cm: depois o caminho so anda 0 cm; dir 10 cm: depois o caminho so anda 0 cm; esq 25 cm: 4 ponto(s) do LiDAR na area varrida | giro: caminho a menos de 45 graus: giro nao ajuda | afastar: frente 10 cm: folga so iria a 2 cm; frente 6 cm: folga so iria a 2 cm; esq 10 cm: 2 ponto(s) do LiDAR na area varrida; esq 6 cm: 2 ponto(s) do LiDAR na area varrida | re: 30 cm: 2 ponto(s) do LiDAR na area varrida; 10 cm: 2 ponto(s) do LiDAR na area varrida)"}
+{"t": 1794835880.694481, "node": "alinhador_passagem", "text": "ANTI_CISCADO 1: destravar falhou"}
+{"t": 1794835880.7235334, "node": "alinhador_passagem", "text": "GOAL FINAL: x=2.58 y=3.44 yaw=1 graus"}
+{"t": 1794835880.7279358, "node": "bt_navigator", "text": "Begin navigating from current location (2.55, 3.33) to (2.58, 3.44)"}
+{"t": 1794835880.7496257, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794835881.3504238, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835881.8511355, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835881.8719556, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835881.9622273, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835882.0711563, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835882.3500686, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835882.4640703, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835882.567685, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835882.6600833, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835882.8500314, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835883.0652063, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835883.1671553, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835883.2608202, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835883.3639026, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835883.4504313, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835883.4656491, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794835883.5907052, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794835883.9501898, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835884.120303, "node": "collision_monitor", "text": "Robot to stop due to VelocityPolygonStop polygon"}
+{"t": 1794835884.2660546, "node": "collision_monitor", "text": "Robot to continue normal operation"}
+{"t": 1794835884.450046, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835884.8475878, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling."}
+{"t": 1794835884.8476696, "node": "bt_navigator", "text": "Goal canceled"}
+{"t": 1794835884.8500555, "node": "controller_server", "text": "Cancellation was successful. Stopping the robot."}
+{"t": 1794835884.8500824, "node": "controller_server", "text": "[follow_path] [ActionServer] Client requested to cancel the goal. Cancelling."}
+{"t": 1794835885.1169786, "node": "alinhador_passagem", "text": "ANTI_CISCADO 2: GOAL FINAL: 11 inversoes em 4 s sem sair do lugar (4 cm, 6 graus): paro, destravo e mando o goal de novo"}
+{"t": 1794835885.1495924, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: o controlador ainda comandava com a recuperacao chamada; pedi cancelar o FollowPath (aceito)"}
+{"t": 1794835885.8515007, "node": "destravar", "text": "DESTRAVAR: CONTROLADOR_ORFAO: comando exclusivo depois de 0.7 s"}
+{"t": 1794835887.5499039, "node": "destravar", "text": "DESTRAVAR: caminho novo (6 pontos)"}
+{"t": 1794835888.1138546, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: caminho_invalido,cm_bloqueou,dwb_sem_trajetoria,oscilacao (planner ok, frente 39 cm, retornos 1)"}
+{"t": 1794835889.9910975, "node": "destravar", "text": "DESTRAVAR: DECISAO: re (re 30 cm para abrir espaco (area 78% observada); depois reavalia) | recusadas: retomar: planner sem caminho | lateral: esq 25 cm: 5 ponto(s) do LiDAR na area varrida; esq 15 cm: 2 ponto(s) do LiDAR na area varrida; esq 10 cm: 1 ponto(s) do LiDAR na area varrida; dir 25 cm: depois o caminho so anda 0 cm | giro: caminho a menos de 45 graus: giro nao ajuda | afastar: corpo a 11 cm do mais perto: nao esta encostado"}
+{"t": 1794835892.29577, "node": "destravar", "text": "DESTRAVAR: RESULTADO re: nao_verificado | LiDAR: obstaculo a menos de 4 cm na direcao | ICP: so 3 cm na direcao pedida"}
+{"t": 1794835892.6639106, "node": "destravar", "text": "DESTRAVAR: DECISAO: afastar (encostado (2 cm): 10 cm para dir, folga vai a 12 cm) | recusadas: retomar: planner sem caminho | lateral: esq 25 cm: 8 ponto(s) do LiDAR na area varrida; esq 15 cm: 5 ponto(s) do LiDAR na area varrida; esq 10 cm: 4 ponto(s) do LiDAR na area varrida; dir 25 cm: depois o caminho so anda 0 cm | giro: caminho a menos de 45 graus: giro nao ajuda"}
+{"t": 1794835894.9155324, "node": "destravar", "text": "DESTRAVAR: RESULTADO afastar: nao_verificado | LiDAR: obstaculo a menos de 4 cm na direcao | ICP: so 0 cm na direcao pedida"}
+{"t": 1794835894.9310987, "node": "destravar", "text": "DESTRAVAR: FALHA: nenhuma manobra confirmada (re=nao_verificado; afastar=nao_verificado)"}
+{"t": 1794835895.1916232, "node": "destravar", "text": "DESTRAVAR: nenhuma manobra confirmada (re=nao_verificado; afastar=nao_verificado)"}
+{"t": 1794835895.213475, "node": "alinhador_passagem", "text": "ANTI_CISCADO 2: destravar falhou"}
+{"t": 1794835895.2154264, "node": "alinhador_passagem", "text": "ANTI_CISCADO 2: GOAL FINAL: o destravar nao resolveu de novo; nao repito o goal (CISCADO_PROGRESSO)"}
+{"t": 1794835901.1234758, "node": "alinhador_passagem", "text": "Novo goal: x=1.87 y=2.55 yaw=1 graus"}
+{"t": 1794835901.137761, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794835901.723173, "node": "alinhador_passagem", "text": "Analise: nenhuma passagem estreita no caminho."}
+{"t": 1794835901.7712066, "node": "alinhador_passagem", "text": "GOAL FINAL: x=1.87 y=2.55 yaw=1 graus"}
+{"t": 1794835901.7736194, "node": "bt_navigator", "text": "Begin navigating from current location (2.55, 3.36) to (1.87, 2.55)"}
+{"t": 1794835901.796169, "node": "controller_server", "text": "Received a goal, begin computing control effort."}
+{"t": 1794835902.400565, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835903.399712, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835903.9007611, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835904.5023048, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835905.0014167, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835905.5050535, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835907.1005018, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835908.104576, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835909.6998303, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835910.2053328, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835915.8046076, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835917.0220413, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835917.1284108, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835918.4022079, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835919.003453, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835919.5005615, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835920.0044043, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835920.5025482, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835921.102642, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835921.600307, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835922.8135636, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835923.0114987, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835923.1160257, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835923.4108012, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835923.5165687, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835923.616165, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 392! "}
+{"t": 1794835924.6162026, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835924.712805, "node": "controller_server", "text": "Could not find a legal trajectory: No valid trajectories out of 400! "}
+{"t": 1794835925.2005792, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835926.3039887, "node": "controller_server", "text": "Passing new path to controller."}
+{"t": 1794835927.619562, "node": "controller_server", "text": "Reached the goal!"}
+{"t": 1794835927.64535, "node": "bt_navigator", "text": "Goal succeeded"}
+{"t": 1794835928.0337474, "node": "alinhador_passagem", "text": "GOAL FINAL: SUCESSO"}
+{"t": 1794835933.9672863, "node": "alinhador_passagem", "text": "Novo goal: x=0.14 y=0.07 yaw=1 graus"}
+{"t": 1794835933.991665, "node": "alinhador_passagem", "text": "TRABALHADOR RECEBEU: goal sem area"}
+{"t": 1794835934.7290688, "node": "alinhador_passagem", "text": "ROTA_MAPA_OBSTACULO (recusar): 20 celula(s) de objeto do momento a < 35 cm da rota do mapa, a 1a em (1.42, -0.06)"}
+{"t": 1794835935.7047992, "node": "alinhador_passagem", "text": "Planner: sem caminho; mapa: 4.1 m: sigo a rota do mapa"}
+{"t": 1794835935.7879474, "node": "alinhador_passagem", "text": "Analise: passagem em (1.84, 0.86) sem espaco livre para a pose de preparo."}
+{"t": 1794835938.086295, "node": "alinhador_passagem", "text": "GOAL FINAL: VIRAR_REPLANEJA: rota do mapa com objeto do momento a < 35 cm no 1o metro (1.62, 2.49): nao viro por ela"}
+{"t": 1794835938.0919628, "node": "alinhador_passagem", "text": "GOAL FINAL: x=0.14 y=0.07 yaw=1 graus"}
+{"t": 1794835938.0954206, "node": "bt_navigator", "text": "Begin navigating from current location (1.90, 2.51) to (0.14, 0.07)"}
+{"t": 1794835939.9146607, "node": "destravar", "text": "DESTRAVAR: caminho novo (2 pontos)"}
+{"t": 1794835940.3756506, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: dwb_sem_trajetoria (planner ok, frente 57 cm, retornos 0)"}
+{"t": 1794835941.026056, "node": "destravar", "text": "DESTRAVAR: DECISAO: afastar (encostado (6 cm): 10 cm para frente, folga vai a 16 cm) | recusadas: retomar: planner sem caminho | lateral: esq 40 cm: depois o caminho so anda 0 cm; esq 30 cm: depois o caminho so anda 0 cm; esq 25 cm: depois o caminho so anda 0 cm; esq 15 cm: depois o caminho so anda 0 cm | giro: caminho a menos de 45 graus: giro nao ajuda"}
+{"t": 1794835943.9390903, "node": "destravar", "text": "DESTRAVAR: RESULTADO afastar: ok | chegou | ICP: 8 cm na direcao pedida (dx +8, dy -1 cm)"}
+{"t": 1794835943.94502, "node": "destravar", "text": "DESTRAVAR: OK: afastar (encostado (6 cm): 10 cm para frente, folga vai a 16 cm; ICP: 8 cm na direcao pedida (dx +8, dy -1 cm))"}
+{"t": 1794835944.2085383, "node": "destravar", "text": "DESTRAVAR: afastar (encostado (6 cm): 10 cm para frente, folga vai a 16 cm; ICP: 8 cm na direcao pedida (dx +8, dy -1 cm))"}
+{"t": 1794835946.011734, "node": "destravar", "text": "DESTRAVAR: caminho novo (2 pontos)"}
+{"t": 1794835946.5689337, "node": "destravar", "text": "DESTRAVAR: DIAGNOSTICO: dwb_sem_trajetoria (planner ok, frente 49 cm, retornos 1)"}
+{"t": 1794835947.189781, "node": "destravar", "text": "DESTRAVAR: DECISAO: falhar (sem alternativa segura) | recusadas: retomar: planner sem caminho | lateral: esq 40 cm: depois o caminho so anda 0 cm; esq 30 cm: depois o caminho so anda 0 cm; esq 25 cm: depois o caminho so anda 0 cm; esq 15 cm: depois o caminho so anda 0 cm | giro: caminho a menos de 45 graus: giro nao ajuda | afastar: ja tentado aqui sem resultado | re: 30 cm: 1 ponto(s) do LiDAR na area varrida; 10 cm: 1 ponto(s) do LiDAR na area varrida"}
+{"t": 1794835947.1978178, "node": "destravar", "text": "DESTRAVAR: FALHA: sem alternativa segura (retomar: planner sem caminho | lateral: esq 40 cm: depois o caminho so anda 0 cm; esq 30 cm: depois o caminho so anda 0 cm; esq 25 cm: depois o caminho so anda 0 cm; esq 15 cm: depois o caminho so anda 0 cm | giro: caminho a menos de 45 graus: giro nao ajuda | afastar: ja tentado aqui sem resultado | re: 30 cm: 1 ponto(s) do LiDAR na area varrida; 10 cm: 1 ponto(s) do LiDAR na area varrida)"}
+{"t": 1794835947.459592, "node": "destravar", "text": "DESTRAVAR: sem alternativa segura (retomar: planner sem caminho | lateral: esq 40 cm: depois o caminho so anda 0 cm; esq 30 cm: depois o caminho so anda 0 cm; esq 25 cm: depois o caminho so anda 0 cm; esq 15 cm: depois o caminho so anda 0 cm | giro: caminho a menos de 45 graus: giro nao ajuda | afastar: ja tentado aqui sem resultado | re: 30 cm: 1 ponto(s) do LiDAR na area varrida; 10 cm: 1 ponto(s) do LiDAR na area varrida)"}
+{"t": 1794835947.4883878, "node": "bt_navigator", "text": "[navigate_to_pose] [ActionServer] Aborting handle."}
+{"t": 1794835947.4901483, "node": "bt_navigator", "text": "Goal failed"}
+{"t": 1794835947.8918855, "node": "alinhador_passagem", "text": "GOAL FINAL: FALHOU"}

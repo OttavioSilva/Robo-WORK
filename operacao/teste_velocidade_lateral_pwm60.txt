@@ -1,0 +1,4 @@
+===== RESULTADO pwm=60 modo=lateral =====
+lateral +0.02 m/s    real 0.055 m/s               andou 0.07 m em 1.6 s (com o embalo) 
+lateral -0.02 m/s    real 0.055 m/s               andou 0.63 m em 1.6 s (com o embalo) 
+lateral +0.03 m/s    real 0.062 m/s               andou 0.63 m em 1.6 s (com o embalo) INVALIDO

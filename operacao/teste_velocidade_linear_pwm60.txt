@@ -1,0 +1,14 @@
+===== RESULTADO pwm=60 modo=linear =====
+linear +0.02 m/s     real 0.087 m/s               andou 0.14 m em 1.6 s (com o embalo) 
+linear -0.02 m/s     real 0.085 m/s               andou 0.14 m em 1.6 s (com o embalo) 
+linear +0.03 m/s     real 0.091 m/s               andou 0.15 m em 1.6 s (com o embalo) 
+linear -0.03 m/s     real 0.088 m/s               andou 0.14 m em 1.6 s (com o embalo) 
+linear +0.05 m/s     real 2.111 m/s               andou 0.16 m em 1.6 s (com o embalo) 
+linear -0.05 m/s     real 0.956 m/s               andou 0.16 m em 1.6 s (com o embalo) 
+linear +0.08 m/s     real 0.116 m/s               andou 0.19 m em 1.6 s (com o embalo) 
+linear -0.08 m/s     real 0.117 m/s               andou 0.19 m em 1.6 s (com o embalo) 
+linear +0.12 m/s     real 0.136 m/s               andou 0.21 m em 1.6 s (com o embalo) 
+linear -0.12 m/s     real 0.137 m/s               andou 0.21 m em 1.6 s (com o embalo) 
+linear +0.16 m/s     real 0.159 m/s               andou 0.24 m em 1.6 s (com o embalo) 
+linear -0.16 m/s     real 0.159 m/s               andou 0.24 m em 1.6 s (com o embalo) 
+linear +0.20 m/s     real 1.067 m/s               andou 0.25 m em 1.6 s (com o embalo) INVALIDO

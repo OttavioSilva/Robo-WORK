@@ -1,0 +1,40 @@
+{
+  "source_image": "raw-20261113-212155-288704.png",
+  "source_calibration": "front_diagnostic_expanded_20261113_211934.json",
+  "pixel": [
+    204.0,
+    74.0
+  ],
+  "user_requested_ground_xy_m": [
+    0.9,
+    0.2
+  ],
+  "predicted_m": [
+    0.8771790544573673,
+    0.1712868810225623
+  ],
+  "error_m": [
+    -0.022820945542632698,
+    -0.028713118977437724
+  ],
+  "error_norm_m": 0.03667749660039929,
+  "status": "independent_check_failed_2cm_limit",
+  "image_registration": {
+    "method": "ORB_floor_upper_image_affine_RANSAC",
+    "matches": 179,
+    "inliers": 127,
+    "affine": [
+      [
+        0.998013625428586,
+        0.002581600306800698,
+        7.591933551945459
+      ],
+      [
+        -0.002581600306800698,
+        0.998013625428586,
+        3.6126188657984946
+      ]
+    ]
+  },
+  "notes": "90/20 cm location inferred from requested check and user saved response. Floor image registration changed; physical cause not established. Do not refit using this check or promote navigation calibration."
+}

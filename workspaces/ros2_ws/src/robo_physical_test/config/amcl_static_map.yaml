@@ -1,0 +1,50 @@
+amcl:
+  ros__parameters:
+    use_sim_time: false
+    alpha1: 0.20
+    alpha2: 0.20
+    alpha3: 0.20
+    alpha4: 0.20
+    alpha5: 0.10
+    base_frame_id: base_link
+    global_frame_id: map
+    odom_frame_id: odom
+    tf_broadcast: true
+    transform_tolerance: 2.0
+
+    # O robô é mecanum/omnidirecional.
+    robot_model_type: nav2_amcl::OmniMotionModel
+
+    # Localização conservadora para o LiDAR frontal de 180 graus.
+    min_particles: 500
+    max_particles: 2000
+    pf_err: 0.05
+    pf_z: 0.99
+    recovery_alpha_fast: 0.0
+    recovery_alpha_slow: 0.0
+    resample_interval: 1
+    save_pose_rate: 0.5
+
+    # Atualiza a pose com deslocamentos pequenos, sem exigir grandes movimentos.
+    update_min_d: 0.03
+    update_min_a: 0.03
+
+    scan_topic: /scan_front
+    laser_model_type: likelihood_field
+    laser_likelihood_max_dist: 2.0
+    laser_max_range: 6.0
+    laser_min_range: 0.08
+    max_beams: 90
+    z_hit: 0.90
+    z_rand: 0.10
+    sigma_hit: 0.20
+    do_beamskip: false
+
+map_server:
+  ros__parameters:
+    use_sim_time: false
+    frame_id: map
+
+autostart_localization:
+  ros__parameters:
+    use_sim_time: false

@@ -1,0 +1,80 @@
+[
+ {
+  "cenario": "r01_direita",
+  "descricao": "caixa 2 -> WS05 -> WS04 -> WS03 -> FINISH (Delta com cortes de chao, AMCL 3,7 m)",
+  "rota": [
+   "WS05",
+   "WS04",
+   "WS03",
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "WS05",
+    "disse": "WS05 SUCESSO folga=10.7cm ang=+0.7 centro=+0.8cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 71.4,
+    "percurso_m": 3.64,
+    "folga_min_cena_cm": 3.9,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 2.3,
+    "erro_final_graus": 0.6,
+    "erro_amcl_max_cm": 18.4
+   },
+   {
+    "area": "WS04",
+    "disse": "WS04 SUCESSO folga=10.4cm ang=+1.0 centro=-2.4cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 147.4,
+    "percurso_m": 6.24,
+    "folga_min_cena_cm": 5.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 6.1,
+    "erro_final_graus": 1.2,
+    "erro_amcl_max_cm": 27.8
+   },
+   {
+    "area": "WS03",
+    "disse": "WS03 SUCESSO folga=10.7cm ang=-0.5 centro=+1.7cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 128.8,
+    "percurso_m": 5.42,
+    "folga_min_cena_cm": 6.8,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 6.6,
+    "erro_final_graus": 0.8,
+    "erro_amcl_max_cm": 46.9
+   },
+   {
+    "area": "FINISH",
+    "disse": "FINISH SUCESSO chegou (ROTA_RETAS)",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 98.5,
+    "percurso_m": 4.6,
+    "folga_min_cena_cm": 6.8,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 3.8,
+    "erro_final_graus": 0.3,
+    "erro_amcl_max_cm": 13.9
+   }
+  ],
+  "tempo_total_s": 446.1,
+  "destravar": 35,
+  "anti_ciscado": 12,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 2,
+  "memoria_barreira": 2,
+  "ok": true
+ }
+]

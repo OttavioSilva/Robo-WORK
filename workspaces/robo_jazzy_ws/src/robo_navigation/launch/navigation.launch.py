@@ -234,8 +234,9 @@ def generate_launch_description():
                     "~/robo_jazzy_ws/src/robo_navigation/scripts/alinhador_passagem.py"),
                      "--ros-args", "-p", ["supervisor_modo:=", LaunchConfiguration("supervisor_modo")], "-p", ["nav2_principal:=", principal],
                      "-p", "insistir_curva:=0", "-p", "curva_segue_nav2:=false",
-                     "-p", "reinsistir_goal_final:=0",  # BASELINE_LEGADO_LAUNCH (11/11)
+                     "-p", "reinsistir_goal_final:=8",  # REINSISTIR_SEMPRE (25/11): era 0 (BASELINE_LEGADO_LAUNCH 11/11)
                      "-p", "rota_mapa_obstaculo:=recusar",  # ROTA_SEGURA_LAUNCH (11/11)
+                     "-p", "giro_final_comum:=true",  # GIRO_SO_ALINHADOR (25/11): goal sem area tambem: Nav2 so posicao
                      "-r", ["/cmd_vel_nav:=", saida_especial],
                      "-p", ["modo_curva_t:=", modo_curva_t],
                      "-p", ["limite_vel_angular_real_t:=", LaunchConfiguration("limite_vel_angular_real_t")],

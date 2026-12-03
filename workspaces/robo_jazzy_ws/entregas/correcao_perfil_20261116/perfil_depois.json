@@ -1,0 +1,25 @@
+{
+  "/alinhador_passagem": {
+    "nav2_principal": false
+  },
+  "/destravar": {
+    "giro_abertura": true
+  },
+  "/local_costmap/local_costmap": {
+    "filters": [
+      "tape_keepout_filter",
+      "tape_inflation"
+    ]
+  },
+  "/global_costmap/global_costmap": {
+    "filters": [
+      "tape_keepout_filter",
+      "tape_inflation"
+    ]
+  },
+  "bt_navigator": "active",
+  "arbitros_no_grafo": [],
+  "cmd_vel_publishers": [
+    "collision_monitor"
+  ]
+}

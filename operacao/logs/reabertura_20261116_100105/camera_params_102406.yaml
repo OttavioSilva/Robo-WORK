@@ -1,0 +1,11 @@
+/**:
+  ros__parameters:
+    device: /dev/video2
+    height: 480
+    homography_file: /home/marcos/Robo-WORK/src/robo_virtual_wall/calibration/front_base_link_expanded_validated_20261113.json
+    preview_homography_file: /home/marcos/Robo-WORK/src/robo_virtual_wall/calibration/front_diagnostic_registered_20261113_212518.json
+    roi_bottom: 0.85
+    roi_top: 0.0
+    self_mask_file: ''
+    show_windows: true
+    width: 640

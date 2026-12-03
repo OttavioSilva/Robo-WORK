@@ -1,0 +1,98 @@
+# TESTE_FINISH (25/11): so a volta ao FINISH, de pontos variados da arena (yaw sorteado, semente 25).
+cenarios:
+- nome: f_ws07
+  descricao: nasce em (0.96, 7.04) a -90 graus e volta ao FINISH
+  inicio:
+  - 0.96
+  - 7.04
+  - -90
+  rota:
+  - FINISH
+- nome: f_sh03
+  descricao: nasce em (3.45, 9.01) a 0 graus e volta ao FINISH
+  inicio:
+  - 3.45
+  - 9.01
+  - 0
+  rota:
+  - FINISH
+- nome: f_ws09
+  descricao: nasce em (4.60, 6.93) a 135 graus e volta ao FINISH
+  inicio:
+  - 4.6
+  - 6.93
+  - 135
+  rota:
+  - FINISH
+- nome: f_norte_aberto
+  descricao: nasce em (5.20, 7.60) a 180 graus e volta ao FINISH
+  inicio:
+  - 5.2
+  - 7.6
+  - 180
+  rota:
+  - FINISH
+- nome: f_pp02
+  descricao: nasce em (5.90, 5.63) a -45 graus e volta ao FINISH
+  inicio:
+  - 5.9
+  - 5.63
+  - -45
+  rota:
+  - FINISH
+- nome: f_pp01
+  descricao: nasce em (6.21, 3.89) a 0 graus e volta ao FINISH
+  inicio:
+  - 6.21
+  - 3.89
+  - 0
+  rota:
+  - FINISH
+- nome: f_sh02
+  descricao: nasce em (6.22, 0.94) a 180 graus e volta ao FINISH
+  inicio:
+  - 6.22
+  - 0.94
+  - 180
+  rota:
+  - FINISH
+- nome: f_ws04
+  descricao: nasce em (4.28, 2.60) a 0 graus e volta ao FINISH
+  inicio:
+  - 4.28
+  - 2.6
+  - 0
+  rota:
+  - FINISH
+- nome: f_ws05
+  descricao: nasce em (3.15, 4.09) a 180 graus e volta ao FINISH
+  inicio:
+  - 3.15
+  - 4.09
+  - 180
+  rota:
+  - FINISH
+- nome: f_ws06
+  descricao: nasce em (3.15, 5.44) a -90 graus e volta ao FINISH
+  inicio:
+  - 3.15
+  - 5.44
+  - -90
+  rota:
+  - FINISH
+- nome: f_ws01
+  descricao: nasce em (0.96, 2.49) a 45 graus e volta ao FINISH
+  inicio:
+  - 0.96
+  - 2.49
+  - 45
+  rota:
+  - FINISH
+- nome: f_sul_aberto
+  descricao: nasce em (2.00, 1.60) a 45 graus e volta ao FINISH
+  inicio:
+  - 2.0
+  - 1.6
+  - 45
+  rota:
+  - FINISH

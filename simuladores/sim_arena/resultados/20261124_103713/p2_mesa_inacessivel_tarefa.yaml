@@ -1,0 +1,25 @@
+active_service_areas:
+- WS01
+- WS06
+- WS07
+- WS08
+duration_min: 8
+finish_state:
+  WS06:
+    obj_ids:
+    - 1
+  WS08:
+    obj_ids:
+    - 2
+name: mesa inacessivel
+objects:
+- id: 1
+- id: 2
+start_state:
+  WS01:
+    obj_ids:
+    - 1
+  WS07:
+    obj_ids:
+    - 2
+task_id: P2

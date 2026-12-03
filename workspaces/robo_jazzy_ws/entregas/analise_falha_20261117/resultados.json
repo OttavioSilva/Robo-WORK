@@ -1,0 +1,459 @@
+{
+  "curva_diag_20261117_085622": {
+    "first_local": "2026-11-17T08:56:24.054806",
+    "last_local": "2026-11-17T09:06:23.295456",
+    "sensors": {
+      "/imu/data": {
+        "count": 14550,
+        "median_hz": 24.993617972171737,
+        "max_header_gap_s": 0.05988264083862305,
+        "gaps_over_0_5_s": 0,
+        "age_p50_p99_s": [
+          0.0015320777893066406,
+          0.0057474589347839364
+        ]
+      },
+      "/scan_front": {
+        "count": 3633,
+        "median_hz": 6.091590902489325,
+        "max_header_gap_s": 0.32999658584594727,
+        "gaps_over_0_5_s": 0,
+        "age_p50_p99_s": [
+          0.004849672317504883,
+          0.00984623908996582
+        ],
+        "median_finite_fraction": 0.6333333333333333
+      },
+      "/scan_raw": {
+        "count": 3631,
+        "median_hz": 6.091590902489325,
+        "max_header_gap_s": 0.32999658584594727,
+        "gaps_over_0_5_s": 0,
+        "age_p50_p99_s": [
+          0.0021419525146484375,
+          0.00856239795684814
+        ],
+        "median_finite_fraction": 0.8888888888888888
+      },
+      "/scan_nav": {
+        "count": 3631,
+        "median_hz": 6.091590902489325,
+        "max_header_gap_s": 0.32999658584594727,
+        "gaps_over_0_5_s": 0,
+        "age_p50_p99_s": [
+          0.007334470748901367,
+          0.01294002532958984
+        ],
+        "median_finite_fraction": 0.6333333333333333
+      }
+    },
+    "logged_sensor_errors": {
+      "Message Filter dropping message: frame 'laser_raw' at time 1794916623.162 for reason 'the timestamp on the message is earlier than all the data in the transform cache'": 1,
+      "Message Filter dropping message: frame 'laser_raw' at time 1794917068.344 for reason 'the timestamp on the message is earlier than all the data in the transform cache'": 1,
+      "Message Filter dropping message: frame 'laser_raw' at time 1794917123.482 for reason 'the timestamp on the message is earlier than all the data in the transform cache'": 1
+    },
+    "hardware": {
+      "first": {
+        "serial_port": "/dev/serial/by-id/usb-1a86_USB_Serial-if00-port0",
+        "protocol_version": "2",
+        "mega_uptime_ms": "933949",
+        "command_sequence": "18703",
+        "command_age_ms": "65535",
+        "target_pwm_FL": "0",
+        "current_pwm_FL": "0",
+        "target_pwm_FR": "0",
+        "current_pwm_FR": "0",
+        "target_pwm_RL": "0",
+        "current_pwm_RL": "0",
+        "target_pwm_RR": "0",
+        "current_pwm_RR": "0",
+        "lidar_scan_hz": "6.050000",
+        "lidar_rpm": "363",
+        "valid_scan_bins": "161",
+        "good_lidar_packets": "54151",
+        "bad_lidar_checksums": "152",
+        "bad_lidar_frames": "13",
+        "bad_usb_rx_frames": "171",
+        "dropped_usb_tx_frames": "0",
+        "host_bad_crc_frames": "0",
+        "host_invalid_frames": "0",
+        "published_scans": "3351",
+        "published_imu": "23138",
+        "host_rx_bytes": "2279211",
+        "host_rx_reads": "54613",
+        "host_tx_bytes": "355376",
+        "watchdog_active": "true",
+        "lidar_motor_pwm": "200",
+        "imu_present": "true",
+        "imu_cal_system": "0",
+        "imu_cal_gyro": "3",
+        "imu_cal_accel": "1",
+        "imu_cal_mag": "0",
+        "lidar_bad_timeout": "0",
+        "lidar_bad_size": "6",
+        "lidar_bad_version": "4",
+        "lidar_bad_packet_type": "3",
+        "lidar_bad_measurement": "0",
+        "lidar_bad_unknown_type": "0",
+        "lidar_bad_overflow": "0",
+        "lidar_max_serial2_available": "255",
+        "max_loop_gap_us": "19780",
+        "heading_hold_enabled": "true",
+        "heading_hold_active": "false",
+        "heading_hold_mode": "inactive",
+        "heading_hold_target_deg": "0.000000",
+        "heading_hold_error_deg": "0.000000",
+        "heading_hold_correction_rps": "0.000000",
+        "heading_hold_feedback_rps": "0.000000",
+        "heading_hold_feedforward_rps": "0.000000",
+        "heading_hold_active_kp": "0.000000",
+        "heading_hold_active_kd": "0.000000",
+        "heading_hold_effective_limit_rps": "0.000000",
+        "heading_hold_activations": "0",
+        "latest_yaw_deg": "1.812000",
+        "imu_age_s": "0.030001"
+      },
+      "last": {
+        "serial_port": "/dev/serial/by-id/usb-1a86_USB_Serial-if00-port0",
+        "protocol_version": "2",
+        "mega_uptime_ms": "1529025",
+        "command_sequence": "30679",
+        "command_age_ms": "65535",
+        "target_pwm_FL": "0",
+        "current_pwm_FL": "0",
+        "target_pwm_FR": "0",
+        "current_pwm_FR": "0",
+        "target_pwm_RL": "0",
+        "current_pwm_RL": "0",
+        "target_pwm_RR": "0",
+        "current_pwm_RR": "0",
+        "lidar_scan_hz": "6.050000",
+        "lidar_rpm": "363",
+        "valid_scan_bins": "161",
+        "good_lidar_packets": "111997",
+        "bad_lidar_checksums": "298",
+        "bad_lidar_frames": "22",
+        "bad_usb_rx_frames": "286",
+        "dropped_usb_tx_frames": "0",
+        "host_bad_crc_frames": "0",
+        "host_invalid_frames": "0",
+        "published_scans": "6982",
+        "published_imu": "37676",
+        "host_rx_bytes": "4295886",
+        "host_rx_reads": "100758",
+        "host_tx_bytes": "582920",
+        "watchdog_active": "true",
+        "lidar_motor_pwm": "200",
+        "imu_present": "true",
+        "imu_cal_system": "0",
+        "imu_cal_gyro": "3",
+        "imu_cal_accel": "1",
+        "imu_cal_mag": "0",
+        "lidar_bad_timeout": "0",
+        "lidar_bad_size": "13",
+        "lidar_bad_version": "6",
+        "lidar_bad_packet_type": "3",
+        "lidar_bad_measurement": "0",
+        "lidar_bad_unknown_type": "0",
+        "lidar_bad_overflow": "0",
+        "lidar_max_serial2_available": "255",
+        "max_loop_gap_us": "19780",
+        "heading_hold_enabled": "true",
+        "heading_hold_active": "false",
+        "heading_hold_mode": "inactive",
+        "heading_hold_target_deg": "0.000000",
+        "heading_hold_error_deg": "0.000000",
+        "heading_hold_correction_rps": "0.000000",
+        "heading_hold_feedback_rps": "0.000000",
+        "heading_hold_feedforward_rps": "0.000000",
+        "heading_hold_active_kp": "0.000000",
+        "heading_hold_active_kd": "0.000000",
+        "heading_hold_effective_limit_rps": "0.000000",
+        "heading_hold_activations": "0",
+        "latest_yaw_deg": "1.812000",
+        "imu_age_s": "0.004082"
+      },
+      "delta": {
+        "good_lidar_packets": 57846,
+        "bad_lidar_checksums": 146,
+        "bad_lidar_frames": 9,
+        "bad_usb_rx_frames": 115,
+        "published_scans": 3631,
+        "published_imu": 14538,
+        "host_bad_crc_frames": 0,
+        "host_invalid_frames": 0
+      }
+    },
+    "map_odom_increments": {
+      "max_xy_m": 0.0,
+      "max_yaw_deg": 0.0,
+      "xy_over_10cm": 0,
+      "yaw_over_5deg": 0
+    },
+    "/map": {
+      "header_local": "2026-11-17T09:06:22.350076",
+      "connectivity_at_failed_goal_coordinates": {
+        "False": {
+          "start": {
+            "cell": [
+              99,
+              106
+            ],
+            "value": 0,
+            "component": 1
+          },
+          "far": {
+            "cell": [
+              100,
+              153
+            ],
+            "value": 0,
+            "component": 1
+          },
+          "near": {
+            "cell": [
+              101,
+              132
+            ],
+            "value": 0,
+            "component": 1
+          },
+          "far_connected_in_10cm": true,
+          "near_connected_in_10cm": true
+        },
+        "True": {
+          "start": {
+            "cell": [
+              99,
+              106
+            ],
+            "value": 0,
+            "component": 1
+          },
+          "far": {
+            "cell": [
+              100,
+              153
+            ],
+            "value": 0,
+            "component": 1
+          },
+          "near": {
+            "cell": [
+              101,
+              132
+            ],
+            "value": 0,
+            "component": 1
+          },
+          "far_connected_in_10cm": true,
+          "near_connected_in_10cm": true
+        }
+      }
+    },
+    "/global_costmap/costmap_raw": {
+      "header_local": "2026-11-17T09:06:22.440875",
+      "connectivity_at_failed_goal_coordinates": {
+        "False": {
+          "start": {
+            "cell": [
+              99,
+              106
+            ],
+            "value": 98,
+            "component": 24
+          },
+          "far": {
+            "cell": [
+              100,
+              153
+            ],
+            "value": 126,
+            "component": 24
+          },
+          "near": {
+            "cell": [
+              101,
+              132
+            ],
+            "value": 0,
+            "component": 24
+          },
+          "far_connected_in_10cm": true,
+          "near_connected_in_10cm": true
+        },
+        "True": {
+          "start": {
+            "cell": [
+              99,
+              106
+            ],
+            "value": 98,
+            "component": 14
+          },
+          "far": {
+            "cell": [
+              100,
+              153
+            ],
+            "value": 126,
+            "component": 14
+          },
+          "near": {
+            "cell": [
+              101,
+              132
+            ],
+            "value": 0,
+            "component": 14
+          },
+          "far_connected_in_10cm": true,
+          "near_connected_in_10cm": true
+        }
+      }
+    }
+  },
+  "curva_diag_20261117_103139_888337": {
+    "first_local": "2026-11-17T10:31:40.966228",
+    "last_local": "2026-11-17T10:31:55.469085",
+    "sensors": {},
+    "logged_sensor_errors": {},
+    "hardware": {
+      "first": {
+        "serial_port": "/dev/serial/by-id/usb-1a86_USB_Serial-if00-port0"
+      },
+      "last": {
+        "serial_port": "/dev/serial/by-id/usb-1a86_USB_Serial-if00-port0"
+      },
+      "delta": {}
+    },
+    "map_odom_increments": {
+      "max_xy_m": 0.0,
+      "max_yaw_deg": 0.0,
+      "xy_over_10cm": 0,
+      "yaw_over_5deg": 0
+    },
+    "/map": {
+      "header_local": "2026-11-17T10:30:41.024367",
+      "connectivity_at_failed_goal_coordinates": {
+        "False": {
+          "start": {
+            "cell": [
+              99,
+              106
+            ],
+            "value": 0,
+            "component": 1
+          },
+          "far": {
+            "cell": [
+              100,
+              153
+            ],
+            "value": 0,
+            "component": 1
+          },
+          "near": {
+            "cell": [
+              101,
+              132
+            ],
+            "value": 0,
+            "component": 1
+          },
+          "far_connected_in_10cm": true,
+          "near_connected_in_10cm": true
+        },
+        "True": {
+          "start": {
+            "cell": [
+              99,
+              106
+            ],
+            "value": 0,
+            "component": 1
+          },
+          "far": {
+            "cell": [
+              100,
+              153
+            ],
+            "value": 0,
+            "component": 1
+          },
+          "near": {
+            "cell": [
+              101,
+              132
+            ],
+            "value": 0,
+            "component": 1
+          },
+          "far_connected_in_10cm": true,
+          "near_connected_in_10cm": true
+        }
+      }
+    },
+    "/global_costmap/costmap_raw": {
+      "header_local": "2026-11-17T10:31:55.443806",
+      "connectivity_at_failed_goal_coordinates": {
+        "False": {
+          "start": {
+            "cell": [
+              99,
+              106
+            ],
+            "value": 253,
+            "component": 0
+          },
+          "far": {
+            "cell": [
+              100,
+              153
+            ],
+            "value": 253,
+            "component": 0
+          },
+          "near": {
+            "cell": [
+              101,
+              132
+            ],
+            "value": 253,
+            "component": 0
+          },
+          "far_connected_in_10cm": false,
+          "near_connected_in_10cm": false
+        },
+        "True": {
+          "start": {
+            "cell": [
+              99,
+              106
+            ],
+            "value": 253,
+            "component": 0
+          },
+          "far": {
+            "cell": [
+              100,
+              153
+            ],
+            "value": 253,
+            "component": 0
+          },
+          "near": {
+            "cell": [
+              101,
+              132
+            ],
+            "value": 253,
+            "component": 0
+          },
+          "far_connected_in_10cm": false,
+          "near_connected_in_10cm": false
+        }
+      }
+    }
+  }
+}

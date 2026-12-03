@@ -1,0 +1,82 @@
+[
+ {
+  "cenario": "btt2_1",
+  "descricao": "BTT2 sorteio 1: 5 cubos, 4 mesas, bloqueio total (5 caixas y 4,65) + parcial (WS10)",
+  "rota": [
+   "WS10",
+   "WS01",
+   "WS01",
+   "WS03",
+   "WS10",
+   "WS03",
+   "WS07",
+   "WS10",
+   "WS01",
+   "WS03",
+   "FINISH"
+  ],
+  "obstaculos": [
+   [
+    1.55,
+    4.65,
+    90
+   ],
+   [
+    1.83,
+    4.65,
+    90
+   ],
+   [
+    2.11,
+    4.65,
+    90
+   ],
+   [
+    2.39,
+    4.65,
+    90
+   ],
+   [
+    2.6,
+    4.65,
+    90
+   ],
+   [
+    2.04,
+    5.7,
+    90
+   ]
+  ],
+  "trechos": [
+   {
+    "area": "WS10",
+    "disse": "SEM RESPOSTA (timeout 240 s)",
+    "sucesso": false,
+    "colisao": false,
+    "visitas_obst": 2,
+    "tempo_s": 244.5,
+    "percurso_m": 13.41,
+    "folga_min_cena_cm": 6.4,
+    "folga_min_obst_cm": 11.2,
+    "erro_final_cm": 13.5,
+    "erro_final_graus": 0.9,
+    "erro_amcl_max_cm": 38.8,
+    "onde_folga": {
+     "x": 2.98,
+     "y": 5.81,
+     "yaw": 137,
+     "frac": 0.56
+    }
+   }
+  ],
+  "tempo_total_s": 244.5,
+  "destravar": 29,
+  "anti_ciscado": 4,
+  "recuperacoes": 2,
+  "aborts": 1,
+  "passagem_impossivel": 3,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": false
+ }
+]

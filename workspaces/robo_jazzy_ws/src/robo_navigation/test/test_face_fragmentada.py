@@ -287,6 +287,7 @@ class TestEncosto(unittest.TestCase):
 
     def test_medir_sem_centro_falha_explicita(self):
         e = Encosto(distancia_alvo=.08, log=lambda _: None)
+        e.recuo_cego_max = 0   # RECUO_CEGO (24/11): aqui vale o caminho sem recuo
         e.t0 = 0.
         e._mudar('medir', 10., Z)
         for k in range(4):

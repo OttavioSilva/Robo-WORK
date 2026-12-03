@@ -1,0 +1,45 @@
+{
+  "/navegacao/cancelar": "std_srvs.srv.Trigger_Response(success=True, message='cancelamento solicitado; aguarde estado parado')",
+  "action_states": {
+    "spin": [
+      4
+    ],
+    "destravar": [
+      4,
+      4,
+      6,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "follow_path": [
+      6,
+      4
+    ],
+    "navigate_to_pose": [
+      5,
+      6,
+      4,
+      4,
+      6,
+      4
+    ]
+  },
+  "/reset_odometry": "std_srvs.srv.Trigger_Response(success=True, message='Odometria zerada na pose atual')",
+  "/slam_toolbox/deserialize_map": "slam_toolbox.srv.DeserializePoseGraph_Response()",
+  "/global_costmap/clear_entirely_global_costmap": "nav2_msgs.srv.ClearEntireCostmap_Response(response=std_msgs.msg.Empty())",
+  "/local_costmap/clear_entirely_local_costmap": "nav2_msgs.srv.ClearEntireCostmap_Response(response=std_msgs.msg.Empty())",
+  "map_base_link": {
+    "x": -0.9120947826150088,
+    "y": -1.7004820183740184,
+    "yaw_deg": -1.5928091273642233
+  },
+  "odom_base_link": {
+    "x": 0.0,
+    "y": 0.0,
+    "yaw_deg": 0.0
+  }
+}

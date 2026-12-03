@@ -1,0 +1,930 @@
+{
+  "samples": 40,
+  "valid": 40,
+  "states": [
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 12,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 45,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 12,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 45,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 12,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 45,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 12,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 45,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 12,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 45,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 12,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 45,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 12,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 45,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 12,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 45,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 14,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 42,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 14,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 42,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 14,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 42,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 14,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 42,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 14,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 42,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 14,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 42,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 14,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 42,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 14,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 42,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 15,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 38,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 15,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 38,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 15,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 38,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 15,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 38,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 15,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 38,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 15,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 38,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 15,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 38,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 15,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 9,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 38,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 13,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 8,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 40,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 13,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 8,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 40,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 13,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 8,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 40,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 13,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 8,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 40,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 13,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 8,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 40,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 13,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 8,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 40,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 13,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 8,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 40,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 13,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 8,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 40,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 13,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 6,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 43,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 13,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 6,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 43,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 13,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 6,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 43,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 13,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 6,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 43,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 13,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 6,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 43,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 13,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 6,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 43,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 13,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 6,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 43,
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "valid": true,
+      "reason": "rastreando partes da garra",
+      "parts": [
+        {
+          "name": "dedo_esquerdo",
+          "inliers": 13,
+          "tracked": true
+        },
+        {
+          "name": "dedo_direito",
+          "inliers": 6,
+          "tracked": true
+        },
+        {
+          "name": "corpo_braco",
+          "inliers": 43,
+          "tracked": true
+        }
+      ]
+    }
+  ],
+  "detection_counts": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "elapsed_s": 2.847327495001082,
+  "scope": "Current-pose live commissioning, no physical arm/base movement commanded by agent. No Nav2."
+}

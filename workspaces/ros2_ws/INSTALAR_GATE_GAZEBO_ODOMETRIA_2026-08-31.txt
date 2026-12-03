@@ -1,0 +1,34 @@
+TERCEIRO GATE DO ROBO MECANUM NO GAZEBO HARMONIC
+================================================
+
+Pacote atualizado: robo_gazebo 0.3.0
+
+Este patch preserva os Gates 1 e 2 e acrescenta:
+
+- adaptador /joint_states -> /wheel_speeds a 20 Hz;
+- as mesmas escalas FL/FR/RL/RR usadas pelos encoders fisicos;
+- execucao do wheel_odometry real do projeto;
+- comparacao de /odom com /ground_truth/odom;
+- medicao do erro final e do maior pico durante o movimento.
+
+Nao inicia Arduino, base_bridge ou Nav2. O unico topico de comando continua
+sendo /sim/cmd_vel; /cmd_vel fisico nao e criado.
+
+1. Encerre todos os terminais ROS e mantenha o Arduino desconectado.
+
+2. Extraia o arquivo:
+
+   tar -xzf /home/marcos/Downloads/robo_gazebo_odometria_gate_2026-08-31.tar.gz \
+     -C /home/marcos/ros2_ws
+
+3. Compile somente os pacotes envolvidos:
+
+   source /opt/ros/jazzy/setup.bash
+   cd /home/marcos/ros2_ws
+   colcon build --symlink-install \
+     --packages-select robo_odometry robo_lidar robo_gazebo \
+     --executor sequential
+
+4. Pare depois do Summary. O Gate 3 sera aberto e validado em seguida.
+
+Depois de aprovar este gate, sera preparado o teste completo com Nav2.

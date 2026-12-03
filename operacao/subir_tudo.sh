@@ -1,0 +1,1 @@
+/home/marcos/robo_jazzy_ws/ferramentas/subida_unica/subir_tudo.sh

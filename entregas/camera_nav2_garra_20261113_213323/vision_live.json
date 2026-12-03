@@ -1,0 +1,50 @@
+{
+  "samples": 30,
+  "detection_counts": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "metric_frames": [
+    ""
+  ],
+  "scope": "Live stationary observation only. No velocity publisher. No Nav2 started.",
+  "scene_note": "A real red/white tape was visible above/in front of gripper during live check (see screenshot). Count of 1 is this observed tape; not a gripper-only scene.",
+  "sample_segment_pixels": [
+    [
+      309,
+      47
+    ],
+    [
+      315,
+      157
+    ]
+  ]
+}

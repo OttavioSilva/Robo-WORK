@@ -1,0 +1,17 @@
+pontos:
+  FINISH:
+    x: 0.14
+    y: 4.07
+    yaw: 0.052
+  FINISH_2:
+    x: 0.14
+    y: 4.07
+    yaw: 0.052
+  START:
+    x: 0.14
+    y: 4.07
+    yaw: 0.052
+  START_2:
+    x: 0.14
+    y: 4.07
+    yaw: 0.052

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-br"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Painel do Robô</title>
+<style>
+:root{--bg:#111418;--card:#1b2027;--tx:#e8eaed;--mut:#8a939e;--ok:#2ecc71;--wa:#f5a623;--er:#ff5252;--in:#4aa3ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.4 system-ui,sans-serif}
+header{display:flex;align-items:center;gap:16px;padding:12px 18px;background:#0b0d10;border-bottom:1px solid #2a3038}
+h1{font-size:20px;margin:0}#relogio{font:700 28px ui-monospace,monospace;margin-left:auto}
+main{display:grid;grid-template-columns:340px 1fr 1fr;gap:12px;padding:12px}
+section{background:var(--card);border-radius:10px;padding:12px;min-height:0}h2{font-size:14px;margin:0 0 8px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
+button{font:600 15px system-ui;border:0;border-radius:8px;padding:10px 12px;margin:3px 0;width:100%;cursor:pointer;color:#fff;background:#2d3640}
+button:hover{filter:brightness(1.2)}.go{background:#1e8e4e}.mi{background:#1565c0;font-size:18px;padding:14px}.st{background:#b23b3b}.wa{background:#a66c00}
+.row{display:flex;gap:6px}.row button{flex:1}
+.comp{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:8px;background:#232a33;margin:4px 0;font-weight:600}
+.dot{width:12px;height:12px;border-radius:50%;background:#555;flex:none}.ok .dot{background:var(--ok)}.wa .dot{background:var(--wa)}.er .dot{background:var(--er)}
+.procs{display:grid;grid-template-columns:1fr 1fr;gap:2px 8px;font-size:13px;color:var(--mut)}.procs span::before{content:"● ";color:var(--er)}.procs span.ok::before{color:var(--ok)}
+#ev{max-height:62vh;overflow:auto}.e{display:grid;grid-template-columns:62px 82px 1fr;gap:6px;padding:5px 4px;border-bottom:1px solid #262d36}
+.tag{font:700 12px ui-monospace,monospace;padding:2px 6px;border-radius:5px;text-align:center;background:#2d3640}
+.CUBO .tag,.OK .tag,.FIM .tag{background:var(--ok);color:#000}.ERRO .tag{background:var(--er)}.PULADO .tag,.AVISO .tag,.RELOGIO .tag{background:var(--wa);color:#000}.NAV .tag,.GARRA .tag,.INICIO .tag{background:var(--in);color:#000}
+.CUBO{font-size:17px;font-weight:700}
+#cubos{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}.cubo{background:var(--ok);color:#000;font:700 18px system-ui;padding:6px 12px;border-radius:8px}
+pre{white-space:pre-wrap;font:12px/1.35 ui-monospace,monospace;margin:0;max-height:30vh;overflow:auto;color:#cfd5dc}
+#erros div{font:12px ui-monospace,monospace;padding:3px 0;border-bottom:1px solid #2a2f36;color:#ffb3b3}#erros b{color:var(--mut)}
+#msg{color:var(--wa);font-weight:600;min-height:1.4em}small{color:var(--mut)}
+select{font:15px system-ui;padding:6px;border-radius:6px;background:#2d3640;color:#fff;border:0}
+/* MODO_MISSAO */
+.so-missao{display:none}body.missao .so-missao{display:block}body.missao .so-principal{display:none}
+.sel_tarefa{width:100%;margin:3px 0}#b_modo{width:auto;margin:0}#cm .mi:disabled,#cm .go:disabled{opacity:.45;cursor:default}
+body.missao #erros{max-height:30vh;overflow:auto}body.missao #saida{max-height:40vh}
+#dados{display:grid;grid-template-columns:auto 1fr;gap:2px 10px}#dados span{color:var(--mut)}
+/* USB_TOPO */
+#faixa{margin:12px 12px 0;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}#faixa h2{margin:0}
+#usb,#procs{display:flex;flex-wrap:wrap;gap:6px}
+#faixa span{padding:4px 10px;border-radius:6px;font-size:13px;font-weight:600;background:#4a2226;color:#ffb3b3;border:1px solid var(--er)}
+#faixa span::before{content:"✖ "}#faixa span.ok{background:#17352a;color:#c9f5da;border-color:var(--ok)}#faixa span.ok::before{content:"✔ "}
+#usb span{font-size:16px}
+/* COR_E_ENTREGA */
+.cubo{background:#616161;color:#fff}.cubo.VERMELHO{background:#d32f2f}.cubo.AZUL{background:#1565c0}
+.CUBO .tag{background:#616161;color:#fff}.CUBO.VERMELHO .tag{background:#d32f2f}.CUBO.AZUL .tag{background:#1565c0}
+</style></head><body>
+<header><h1>🤖 Painel do Robô — @Work</h1><span id="tarefa"></span><span id="relogio">--:--</span><button id="b_modo" onclick="modo(!document.body.classList.contains('missao'))"></button></header>
+<section id="faixa"><h2>USB</h2><div id="usb"></div><h2>Processos</h2><div id="procs"></div></section>
+<main>
+<div>
+ <div class="so-missao" id="cm">
+  <section><h2>Robô</h2>
+   <button class="go" onclick="post('iniciar')">▶ INICIAR ROBÔ (Nav2 + Garra)</button>
+   <div id="m_nav" class="comp"><span class="dot"></span>NAV2 / Base<small style="margin-left:auto"></small></div>
+   <div id="m_garra" class="comp"><span class="dot"></span>GARRA / Câmera<small style="margin-left:auto"></small></div>
+   <button class="st" onclick="if(confirm('Parar TUDO?'))post('parar_tudo')">■ PARAR TUDO</button>
+  </section>
+  <section style="margin-top:12px"><h2>Missão</h2>
+   <select class="sel_tarefa" onchange="post('tarefa?v='+encodeURIComponent(this.value))"></select>
+   <button class="wa" onclick="if(confirm('Os slots estão VAZIOS de verdade no robô? Zerar?'))post('esvaziar_slots')">🗑 Esvaziar slots <span class="slots"></span></button>
+   <button id="m_com" class="mi" onclick="iniciar(1)">🦾 INICIAR COM GARRA</button>
+   <button id="m_rec" class="go" onclick="iniciar(0)">👁 INICIAR SÓ RECONHECENDO OS CUBOS</button>
+   <button class="wa" onclick="post('encerrar_missao')">⏹ Encerrar → ir ao FINISH</button>
+   <button class="st" onclick="if(confirm('Matar a missão agora?'))post('abortar_missao')">✖ Abortar missão</button>
+   <div id="msg2" style="color:var(--wa);font-weight:600;min-height:1.4em"></div>
+  </section>
+  <section style="margin-top:12px"><h2>Dados da missão</h2><div id="dados"></div></section>
+ </div>
+ <div class="so-principal">
+ <section><h2>Subida</h2>
+  <div class="row" style="align-items:center"><small>Caixa START</small><select id="caixa" onchange="post('caixa?v='+this.value)"><option>1</option><option>2</option></select>
+  <small>Mapa</small><select id="mapa" onchange="post('mapa?v='+this.value)"><option value="arena_manual">Arena oficial</option></select><!-- PAINEL_OFICIAL --></div>
+  <button class="go" onclick="post('iniciar')">▶ INICIAR TUDO (Nav2 + Garra)</button>
+  <div id="c_nav" class="comp"><span class="dot"></span>NAV2 / Base / AMCL<small id="s_nav" style="margin-left:auto"></small></div>
+  <div id="c_garra" class="comp"><span class="dot"></span>GARRA<small id="s_garra" style="margin-left:auto"></small></div>
+  <div class="row"><button onclick="post('reiniciar_garra')">↻ Reiniciar garra</button><button onclick="post('rviz')">RViz</button></div>
+  <div class="row"><button onclick="post('nav')">Subir só Nav2</button><button onclick="post('garra')">Subir só garra</button></div>
+  <div class="row"><button class="st" onclick="post('parar_nav')">Parar Nav2</button><button class="st" onclick="post('parar_garra')">Parar garra</button></div>
+  <button class="st" onclick="if(confirm('Parar TUDO?'))post('parar_tudo')">■ PARAR TUDO</button>
+ </section>
+ <section style="margin-top:12px"><h2>Missão</h2>
+  <small>Arquivo da missão</small><select class="sel_tarefa" onchange="post('tarefa?v='+encodeURIComponent(this.value))"></select>
+  <button class="wa" onclick="if(confirm('Os slots estão VAZIOS de verdade no robô? Zerar?'))post('esvaziar_slots')">🗑 Esvaziar slots <span class="slots"></span></button>
+  <button id="b_missao" class="mi" onclick="post('missao')">▶ RODAR MISSÃO</button>
+  <div class="row"><button class="wa" onclick="if(confirm('Rodar mesmo sem Nav2/garra prontos?'))post('missao?forcar=1')">Rodar mesmo assim</button>
+  <button onclick="if(confirm('Teste: a garra falha de propósito'))post('missao?forcar=1&teste=1')">Teste falha garra</button></div>
+  <div class="row" style="align-items:center"><small>Cubo do teste de bancada (0 = o que a câmera vir)</small><input id="cubo" type="number" min="0" value="5" style="width:70px;font:16px system-ui;padding:6px"></div>
+  <button class="go" onclick="post('missao?bancada=1&cubo='+$('cubo').value)">▶ Missão TESTE bancada (START→WS01→pega→FINISH)</button>
+  <div class="row"><button onclick="if(confirm('O robo pode GIRAR para se achar. Area livre?'))post('localizar')">📍 Achar posição (pode girar)</button>
+  <button onclick="post('encaixar')">🧲 Encaixar clique do RViz</button></div>
+  <button class="wa" onclick="post('encerrar_missao')">⏹ Encerrar → ir ao FINISH</button>
+  <button class="st" onclick="if(confirm('Matar a missão agora?'))post('abortar_missao')">✖ Abortar missão</button>
+  <div id="msg"></div>
+ </section>
+ </div>
+</div>
+<section><h2>Linha do tempo da missão</h2><div id="cubos"></div><div id="ev"><small>Missão ainda não rodou.</small></div></section>
+<div>
+ <section><h2>Erros (todos os logs)</h2><div id="erros"><small>nenhum</small></div></section>
+ <section style="margin-top:12px"><h2>Plano da tarefa</h2><pre id="plano"></pre></section>
+ <section style="margin-top:12px"><h2>Saída da missão</h2><pre id="saida"></pre></section>
+</div>
+</main>
+<script>
+const $=id=>document.getElementById(id);const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const msg=t=>{$('msg').textContent=$('msg2').textContent=t};
+async function post(a){msg('...');const r=await fetch('/acao/'+a,{method:'POST'});msg((await r.json()).msg);tick()}
+// MODO_MISSAO
+function modo(m){document.body.classList.toggle('missao',m);localStorage.setItem('modo_missao',m?'1':'');
+ $('b_modo').textContent=m?'☰ Menu principal':'🎯 Modo missão'}
+let tarefaTela='';
+function iniciar(g){if(!tarefaTela){msg('Sem tarefa: escolha o arquivo');return}
+ if(!confirm((g?'COM GARRA: o robô anda e o BRAÇO se move.':'SÓ RECONHECIMENTO: o robô anda, o braço não pega.')+'\nTarefa: '+tarefaTela+'\nIniciar?'))return;
+ post('missao?conferir=1&garra='+g+'&t='+encodeURIComponent(tarefaTela))}
+function telaMissao(s){tarefaTela=s.tarefa||'';
+ document.querySelectorAll('.sel_tarefa').forEach(el=>{if(document.activeElement===el)return;
+  const h='<option value="">Automático (arquivo mais novo)</option>'+s.tarefas.map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join('')
+   +(s.escolhida&&!s.tarefas.includes(s.escolhida)?`<option value="${esc(s.escolhida)}">SUMIU: ${esc(s.escolhida)}</option>`:'');
+  if(el.dataset.h!==h){el.innerHTML=h;el.dataset.h=h}el.value=s.escolhida;el.disabled=s.comp.missao.vivo});
+ for(const [id,c] of [['nav',s.comp.nav],['garra',s.comp.garra]]){const el=$('m_'+id);el.className='comp '+(c.pronto?'ok':c.vivo?'wa':'er');
+  el.querySelector('small').textContent=c.pronto?'PRONTO':id=='garra'&&s.comp.camera.pronto?'SÓ CÂMERA':c.vivo?'subindo...':'parado'}
+ const ok=s.comp.nav.pronto&&s.comp.garra.pronto&&!s.comp.missao.vivo&&!!s.tarefa;$('m_com').disabled=!ok;/* CAMERA_AUTO */$('m_rec').disabled=!(s.comp.nav.pronto&&(s.comp.camera.pronto||s.comp.garra.pronto)&&!s.comp.missao.vivo&&!!s.tarefa);
+ const n=t=>s.eventos.filter(e=>e.tipo==t).length;
+ $('dados').innerHTML=[['Situação',s.comp.missao.vivo?'RODANDO':'parada'],['Tarefa',s.tarefa||'nenhuma'],['Última partida',s.modo||'-'],
+  ['Mapa',s.mapa],['Caixa START',s.caixa],['Chegadas',n('NAV')],['Cubos identificados',new Set(s.eventos.filter(e=>e.tipo=='CUBO').map(e=>e.texto)).size],
+  ['Pulados',n('PULADO')],['Erros',n('ERRO')]].map(([a,b])=>`<span>${a}</span><b>${esc(b)}</b>`).join('')}
+function comp(id,c,txt){const el=$('c_'+id);el.className='comp '+(c.pronto?'ok':c.vivo?'wa':'er');$('s_'+id).textContent=txt}
+const hora=t=>new Date(t*1000).toLocaleTimeString('pt-BR');
+async function tick(){
+ let s;try{s=await (await fetch('/estado')).json()}catch(e){msg('painel fora do ar');return}
+ telaMissao(s);
+ document.querySelectorAll('.slots').forEach(el=>el.textContent=s.slots.map((o,i)=>`[${i}: ${o?'CHEIO':'livre'}]`).join(' '));   // ESVAZIAR_SLOTS
+ $('tarefa').textContent=s.tarefa?('Tarefa: '+s.tarefa):'SEM .yaml DA TAREFA';$('caixa').value=s.caixa;$('mapa').value=s.mapa;
+ comp('nav',s.comp.nav,s.comp.nav.pronto?'PRONTO':s.comp.nav.vivo?'subindo...':'parado');
+ const mr=s.comp.nav.mapa;if(mr){$('s_nav').textContent+=' · '+mr;if(mr!=s.mapa){$('s_nav').textContent='RODANDO '+mr+': pare e suba o Nav2';$('c_nav').className='comp wa'}}
+ comp('garra',s.comp.garra,s.comp.garra.pronto?'PRONTA':s.comp.garra.vivo?'subindo...':'parada');
+ const pronto=s.comp.nav.pronto&&s.comp.garra.pronto,m=s.comp.missao;
+ $('b_missao').disabled=m.vivo;$('b_missao').style.opacity=(pronto&&!m.vivo)?1:.45;
+ $('b_missao').textContent=m.vivo?'MISSÃO RODANDO...':pronto?'▶ RODAR MISSÃO':'▶ RODAR MISSÃO (esperando Nav2+garra)';
+ $('usb').innerHTML=s.portas.map(p=>`<span class="${p.ok?'ok':''}">${p.nome}${p.ok?'':' DESCONECTADA'}</span>`).join('');
+ $('procs').innerHTML=s.procs.map(p=>`<span class="${p.ok?'ok':''}">${p.nome}</span>`).join('');
+ const ev=s.eventos;
+ if(ev.length){const ini=ev[0].t,lim=(ev[0].texto.match(/limite (\d+)/)||[0,360])[1];
+  const fim=ev.find(e=>e.tipo=='FIM')||(!m.vivo&&ev[ev.length-1]);const dt=((fim?fim.t:s.agora)-ini),rest=lim-dt;
+  $('relogio').textContent=`${Math.floor(dt/60)}:${String(Math.floor(dt%60)).padStart(2,'0')}  (resta ${Math.floor(rest/60)}:${String(Math.max(0,Math.floor(rest%60))).padStart(2,'0')})`;
+  $('relogio').style.color=rest<60?'var(--er)':'';
+  $('cubos').innerHTML=[...new Set(ev.filter(e=>e.tipo=='CUBO').map(e=>e.texto.match(/cubo (\d+( VERMELHO| AZUL)?)/)[1]))].map(c=>`<span class="cubo ${c.split(' ')[1]||''}">✔ cubo ${c}</span>`).join('');
+  const box=$('ev'),baixo=box.scrollTop+box.clientHeight>=box.scrollHeight-20;
+  box.innerHTML=ev.map(e=>`<div class="e ${e.tipo} ${(e.texto.match(/VERMELHO|AZUL/)||[''])[0]}"><small>${hora(e.t)}</small><span class="tag">${e.tipo}</span><span>${esc(e.texto)}</span></div>`).join('');
+  if(baixo)box.scrollTop=box.scrollHeight}
+ $('erros').innerHTML=s.erros.length?s.erros.map(e=>`<div><b>${esc(e.arq)}</b> ${esc(e.txt)}</div>`).join(''):'<small>nenhum</small>';
+ $('plano').textContent=s.plano;const sa=$('saida');sa.textContent=s.saida_missao.join('\n');sa.scrollTop=sa.scrollHeight}
+modo(location.hash=='#missao'||!!localStorage.getItem('modo_missao'));
+tick();setInterval(tick,1500);
+</script></body></html>

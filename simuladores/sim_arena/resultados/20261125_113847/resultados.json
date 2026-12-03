@@ -1,0 +1,146 @@
+[
+ {
+  "cenario": "z_missao",
+  "descricao": "START -> MESA2 -> SHELF -> MESA1 -> FINISH",
+  "rota": [
+   "MESA2",
+   "SHELF",
+   "MESA1",
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "MESA2",
+    "disse": "MESA2 FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)",
+    "sucesso": false,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 40.6,
+    "percurso_m": 0.0,
+    "folga_min_cena_cm": 1.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 182.3,
+    "erro_final_graus": 90.0,
+    "erro_amcl_max_cm": null
+   },
+   {
+    "area": "SHELF",
+    "disse": "SHELF FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)",
+    "sucesso": false,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 32.5,
+    "percurso_m": 0.0,
+    "folga_min_cena_cm": 1.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 243.5,
+    "erro_final_graus": 45.0,
+    "erro_amcl_max_cm": null
+   },
+   {
+    "area": "MESA1",
+    "disse": "MESA1 FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)",
+    "sucesso": false,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 33.1,
+    "percurso_m": 0.0,
+    "folga_min_cena_cm": 1.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 280.7,
+    "erro_final_graus": 90.0,
+    "erro_amcl_max_cm": null
+   },
+   {
+    "area": "FINISH",
+    "disse": "FINISH FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)",
+    "sucesso": false,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 44.6,
+    "percurso_m": 0.0,
+    "folga_min_cena_cm": 1.0,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 11.3,
+    "erro_final_graus": 90.0,
+    "erro_amcl_max_cm": null
+   }
+  ],
+  "tempo_total_s": 150.9,
+  "destravar": 122,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 37,
+  "passagem_impossivel": 0,
+  "reinsistir": 32,
+  "memoria_barreira": 32,
+  "ok": false
+ },
+ {
+  "cenario": "z_shelf_fin",
+  "descricao": "nasce na aproximacao da SHELF e volta ao FINISH",
+  "rota": [
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "FINISH",
+    "disse": "FINISH FALHOU nao chegou na pose de aproximacao (navegacao, preparo ou passagem falhou)",
+    "sucesso": false,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 139.4,
+    "percurso_m": 2.26,
+    "folga_min_cena_cm": 7.8,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 83.2,
+    "erro_final_graus": 87.4,
+    "erro_amcl_max_cm": 15.1
+   }
+  ],
+  "tempo_total_s": 139.4,
+  "destravar": 39,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 9,
+  "passagem_impossivel": 0,
+  "reinsistir": 8,
+  "memoria_barreira": 8,
+  "ok": false
+ },
+ {
+  "cenario": "z_mesa1_fin",
+  "descricao": "nasce na aproximacao da MESA1 e volta ao FINISH",
+  "rota": [
+   "FINISH"
+  ],
+  "obstaculos": [],
+  "trechos": [
+   {
+    "area": "FINISH",
+    "disse": "SEM RESPOSTA (timeout 240 s)",
+    "sucesso": false,
+    "colisao": false,
+    "visitas_obst": 0,
+    "tempo_s": 242.0,
+    "percurso_m": 0.0,
+    "folga_min_cena_cm": 7.5,
+    "folga_min_obst_cm": 900.0,
+    "erro_final_cm": 269.7,
+    "erro_final_graus": 0.0,
+    "erro_amcl_max_cm": null
+   }
+  ],
+  "tempo_total_s": 242.0,
+  "destravar": 35,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 5,
+  "passagem_impossivel": 0,
+  "reinsistir": 5,
+  "memoria_barreira": 5,
+  "ok": false
+ }
+]

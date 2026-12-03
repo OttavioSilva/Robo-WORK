@@ -1,0 +1,3 @@
+modo,partida,ganhos,k,lado,n_pulsos,tempo,retomadas,parou,lat_odom,giro_imu,dx_parede,frente_depois,dx_icp,dy_icp,giro_icp,resid,amb,dx_por_dy,dx_cm_s
+pulso,False,1.00/1.00/1.45/1.45,0.3,esq,3,8.489996616845019e-07,0,frente a 0 cm,0.0,0.0,0.0,0.21592051107943278,0.0,0.0,0.0,0.0,0.0,nan,0.0
+pulso,False,1.00/1.00/1.45/1.45,0.3,dir,3,5.98999577050563e-07,0,frente a 0 cm,0.0,0.0,0.0,0.21592051107943278,0.0,0.0,0.0,0.0,0.0,nan,0.0

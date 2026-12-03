@@ -1,0 +1,122 @@
+[
+ {
+  "cenario": "btt2_2",
+  "descricao": "BTT2 sorteio 2: 5 cubos, 4 mesas, bloqueio total (5 caixas y 4,65) + parcial (WS10)",
+  "rota": [
+   "WS07",
+   "WS01",
+   "WS10",
+   "WS01",
+   "WS10",
+   "WS03",
+   "WS07",
+   "WS10",
+   "WS01",
+   "WS10",
+   "FINISH"
+  ],
+  "obstaculos": [
+   [
+    1.55,
+    4.65,
+    90
+   ],
+   [
+    1.83,
+    4.65,
+    90
+   ],
+   [
+    2.11,
+    4.65,
+    90
+   ],
+   [
+    2.39,
+    4.65,
+    90
+   ],
+   [
+    2.6,
+    4.65,
+    90
+   ],
+   [
+    2.04,
+    5.7,
+    90
+   ]
+  ],
+  "trechos": [
+   {
+    "area": "WS07",
+    "disse": "WS07 SUCESSO folga=10.3cm ang=+0.4 centro=-4.7cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 2,
+    "tempo_s": 198.1,
+    "percurso_m": 10.54,
+    "folga_min_cena_cm": 9.0,
+    "folga_min_obst_cm": 11.3,
+    "erro_final_cm": 4.5,
+    "erro_final_graus": 0.3,
+    "erro_amcl_max_cm": 37.7,
+    "onde_folga": {
+     "x": 0.99,
+     "y": 6.94,
+     "yaw": 177,
+     "frac": 0.93
+    }
+   },
+   {
+    "area": "WS01",
+    "disse": "WS01 SUCESSO folga=10.2cm ang=+1.0 centro=+1.7cm",
+    "sucesso": true,
+    "colisao": false,
+    "visitas_obst": 2,
+    "tempo_s": 244.1,
+    "percurso_m": 12.25,
+    "folga_min_cena_cm": 8.5,
+    "folga_min_obst_cm": 28.4,
+    "erro_final_cm": 2.6,
+    "erro_final_graus": 1.1,
+    "erro_amcl_max_cm": 41.6,
+    "onde_folga": {
+     "x": 0.97,
+     "y": 2.51,
+     "yaw": 179,
+     "frac": 0.99
+    }
+   },
+   {
+    "area": "WS10",
+    "disse": "SEM RESPOSTA (timeout 240 s)",
+    "sucesso": false,
+    "colisao": false,
+    "visitas_obst": 1,
+    "tempo_s": 245.0,
+    "percurso_m": 11.82,
+    "folga_min_cena_cm": 8.5,
+    "folga_min_obst_cm": 37.0,
+    "erro_final_cm": 43.0,
+    "erro_final_graus": 0.0,
+    "erro_amcl_max_cm": 68.6,
+    "onde_folga": {
+     "x": 0.97,
+     "y": 2.51,
+     "yaw": 179,
+     "frac": 0.0
+    }
+   }
+  ],
+  "tempo_total_s": 687.2,
+  "destravar": 0,
+  "anti_ciscado": 0,
+  "recuperacoes": 2,
+  "aborts": 0,
+  "passagem_impossivel": 0,
+  "reinsistir": 0,
+  "memoria_barreira": 0,
+  "ok": false
+ }
+]

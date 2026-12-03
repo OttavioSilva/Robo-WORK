@@ -1,0 +1,13 @@
+{
+  "/alinhador_passagem": {
+    "nav2_principal": false,
+    "distancia_preparo": 0.6
+  },
+  "/controller_server": {
+    "FollowPath.sim_time": 1.5
+  },
+  "/destravar": {
+    "giro_abertura": true
+  },
+  "bt_navigator": "active"
+}
