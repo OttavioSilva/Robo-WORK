@@ -4,7 +4,7 @@
 
 O painel e os scripts de partida estão em [operacao/MISSAO_TAREFA](operacao/MISSAO_TAREFA). O executor e a navegação estão no [workspace ROS 2 Jazzy](workspaces/robo_jazzy_ws). Consulte também a [garra](versoes/robo_work_teste/garra), as [missões](operacao/missoes), o [mapa da arena](mapas_operacionais/arena_manual) e a [calibração local da câmera](operacao/.config/garra/camera_montagem.json).
 
-Os atalhos e scripts preservam os caminhos usados no notebook do robô. O inventário de captura em [docs/atualizacao_20261203](docs/atualizacao_20261203) identifica cada arquivo e seu destino. A classe de dados inclui as gravações ROS. Sua presença no inventário identifica a cópia local e não confirma a transferência de um anexo de release.
+Os atalhos e scripts preservam os caminhos usados no notebook do robô. O inventário de captura em [docs/atualizacao_20261203](docs/atualizacao_20261203) identifica cada arquivo e seu destino. O relatório distingue o conteúdo confirmado no GitHub dos arquivos que ainda aguardam envio por release.
 
 Robô móvel omnidirecional com rodas mecanum, ROS 2 Jazzy, Nav2, LiDAR e IMU. Este repositório reúne o desenvolvimento operacional, as análises e o treinamento em simulação.
 
